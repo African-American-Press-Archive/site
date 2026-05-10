@@ -11,6 +11,16 @@ import { notFoundPage, errorPage } from './templates/error-page';
 
 const app = new Hono<{ Bindings: Env }>();
 
+// Canonical host: redirect beta.* and www.* to apex with a 301
+app.use('*', async (c, next) => {
+  const url = new URL(c.req.url);
+  if (url.hostname === 'beta.dangerouspress.org' || url.hostname === 'www.dangerouspress.org') {
+    url.hostname = 'dangerouspress.org';
+    return c.redirect(url.toString(), 301);
+  }
+  return next();
+});
+
 app.route('/', home);
 app.route('/papers', papers);
 app.route('/date', dateBrowse);
