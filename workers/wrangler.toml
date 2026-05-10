@@ -1,7 +1,7 @@
 name = "dangerouspress"
 main = "src/index.ts"
 compatibility_date = "2025-01-01"
-workers_dev = true
+workers_dev = false
 
 # Custom domains — apex is canonical, www and beta redirect to it (see src/index.ts)
 routes = [
