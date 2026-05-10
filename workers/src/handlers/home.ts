@@ -8,18 +8,18 @@ const home = new Hono<{ Bindings: Env }>();
 
 home.get('/', async (c) => {
   try {
-    // Get today's month-day for "Today in History"
+    // Today's "MM-DD" for the "Today in History" lookup. Indexed via idx_issues_month_day.
     const now = new Date();
     const mm = String(now.getMonth() + 1).padStart(2, '0');
     const dd = String(now.getDate()).padStart(2, '0');
-    const monthDay = `%-${mm}-${dd}`;
+    const monthDay = `${mm}-${dd}`;
 
     const [papers, todayResult] = await Promise.all([
       getAllPapers(c.env.DB),
       c.env.DB.prepare(
         `SELECT i.*, p.title as paper_title, p.location
          FROM issues i JOIN papers p ON p.slug = i.paper_slug
-         WHERE i.date LIKE ?
+         WHERE substr(i.date, 6, 5) = ?
          ORDER BY RANDOM()
          LIMIT 20`
       ).bind(monthDay).all<Issue & { paper_title: string; location: string | null }>(),

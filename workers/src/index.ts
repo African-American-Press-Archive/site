@@ -21,6 +21,25 @@ app.use('*', async (c, next) => {
   return next();
 });
 
+// Edge cache: serve GETs from caches.default when handlers emit "Cache-Control: public".
+// Admin/POST/etc. are skipped because their handlers don't set a public cache-control.
+app.use('*', async (c, next) => {
+  if (c.req.method !== 'GET') return next();
+  if (c.req.path.startsWith('/admin')) return next();
+
+  const cacheKey = new Request(c.req.url, { method: 'GET', headers: c.req.raw.headers });
+  const cache = caches.default;
+  const hit = await cache.match(cacheKey);
+  if (hit) return hit;
+
+  await next();
+  const res = c.res;
+  const cc = res?.headers.get('cache-control') ?? '';
+  if (res && res.status === 200 && /\bpublic\b/.test(cc) && !/\bno-store\b/.test(cc)) {
+    c.executionCtx.waitUntil(cache.put(cacheKey, res.clone()));
+  }
+});
+
 app.route('/', home);
 app.route('/papers', papers);
 app.route('/date', dateBrowse);

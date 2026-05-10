@@ -41,6 +41,8 @@ CREATE INDEX IF NOT EXISTS idx_issues_paper ON issues(paper_slug);
 CREATE INDEX IF NOT EXISTS idx_issues_date ON issues(date);
 CREATE INDEX IF NOT EXISTS idx_issues_paper_date ON issues(paper_slug, date);
 CREATE INDEX IF NOT EXISTS idx_issues_paper_seq ON issues(paper_slug, seq);
+-- Expression index for "today in history" lookups (matches WHERE substr(date, 6, 5) = ?)
+CREATE INDEX IF NOT EXISTS idx_issues_month_day ON issues(substr(date, 6, 5));
 CREATE UNIQUE INDEX IF NOT EXISTS idx_pages_issue_page ON pages(issue_id, page_num);
 
 -- FTS5 virtual table (external content backed by pages)

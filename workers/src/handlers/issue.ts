@@ -26,7 +26,11 @@ export async function issuePageHandler(
 
     const safePageNum = Math.max(1, Math.min(pageNum, issue.page_count || 1));
 
-    return c.html(issuePage(paper, issue, pages, adjacent.prev, adjacent.next, safePageNum));
+    return c.html(
+      issuePage(paper, issue, pages, adjacent.prev, adjacent.next, safePageNum),
+      200,
+      { 'Cache-Control': 'public, max-age=604800' },
+    );
   } catch (err) {
     console.error('Issue page handler error:', err);
     return c.html(errorPage(), 500);

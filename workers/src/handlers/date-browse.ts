@@ -15,7 +15,7 @@ dateBrowse.get('/:date', async (c) => {
 
   try {
     const issues = await getIssuesByDate(c.env.DB, date);
-    return c.html(dateBrowsePage(date, issues));
+    return c.html(dateBrowsePage(date, issues), 200, { 'Cache-Control': 'public, max-age=86400' });
   } catch (err) {
     console.error('Date browse error:', err);
     return c.html(errorPage(), 500);
