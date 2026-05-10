@@ -2,14 +2,18 @@ import { Hono } from 'hono';
 import type { Env } from '../types';
 import { getAllPaperSlugs, getIssueUrlsForPaper } from '../db/queries';
 
-const BASE = 'https://dangerouspress.com';
+const BASE = 'https://dangerouspress.org';
 
 function sitemapXml(urls: string[]): string {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  ${urls.join('\n  ')}\n</urlset>`;
 }
 
-function urlEntry(loc: string, changefreq?: string, priority?: string): string {
-  return `<url><loc>${loc}</loc>${changefreq ? `<changefreq>${changefreq}</changefreq>` : ''}${priority ? `<priority>${priority}</priority>` : ''}</url>`;
+function urlEntry(loc: string, lastmod?: string, changefreq?: string): string {
+  return `<url><loc>${loc}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}${changefreq ? `<changefreq>${changefreq}</changefreq>` : ''}</url>`;
+}
+
+function today(): string {
+  return new Date().toISOString().slice(0, 10);
 }
 
 function sitemapIndex(sitemapUrls: string[]): string {
@@ -40,11 +44,12 @@ sitemap.get('/sitemap.xml', async (c) => {
 
 // GET /sitemap/static.xml — static pages
 sitemap.get('/sitemap/static.xml', (c) => {
+  const lastmod = today();
   const urls = [
-    urlEntry(`${BASE}/`, 'weekly', '1.0'),
-    urlEntry(`${BASE}/papers`, 'weekly', '0.9'),
-    urlEntry(`${BASE}/about`, 'monthly', '0.5'),
-    urlEntry(`${BASE}/search`, 'monthly', '0.5'),
+    urlEntry(`${BASE}/`, lastmod, 'weekly'),
+    urlEntry(`${BASE}/papers`, lastmod, 'weekly'),
+    urlEntry(`${BASE}/about`, lastmod, 'monthly'),
+    urlEntry(`${BASE}/search`, lastmod, 'monthly'),
   ];
   return c.text(sitemapXml(urls), 200, {
     'Content-Type': 'application/xml; charset=utf-8',
@@ -64,9 +69,11 @@ sitemap.get('/sitemap/:filename', async (c) => {
     if (issues.length === 0) {
       return c.text('Not found', 404);
     }
+    // Paper-detail lastmod = today so Google recrawls as new issues are ingested.
+    // Issue-page lastmod = the issue date — stable and distinct per URL.
     const urls = [
-      urlEntry(`${BASE}/papers/${slug}`, 'monthly', '0.8'),
-      ...issues.map((i) => urlEntry(`${BASE}/papers/${i.slug}/${i.date}`, 'never', '0.6')),
+      urlEntry(`${BASE}/papers/${slug}`, today(), 'monthly'),
+      ...issues.map((i) => urlEntry(`${BASE}/papers/${i.slug}/${i.date}`, i.date, 'never')),
     ];
     return c.text(sitemapXml(urls), 200, {
       'Content-Type': 'application/xml; charset=utf-8',
