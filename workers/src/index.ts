@@ -21,6 +21,18 @@ app.use('*', async (c, next) => {
   return next();
 });
 
+// Canonical path: strip trailing slash (e.g. /papers/foo/ → /papers/foo) with a 301.
+// External links (legacy archive.dangerouspress.org, search results, manual typing)
+// often include trailing slashes; Hono's :slug routes don't match them and would 404.
+app.use('*', async (c, next) => {
+  const url = new URL(c.req.url);
+  if (url.pathname.length > 1 && url.pathname.endsWith('/')) {
+    url.pathname = url.pathname.replace(/\/+$/, '');
+    return c.redirect(url.toString(), 301);
+  }
+  return next();
+});
+
 // Edge cache: serve GETs from caches.default when handlers emit "Cache-Control: public".
 // Admin/POST/etc. are skipped because their handlers don't set a public cache-control.
 app.use('*', async (c, next) => {

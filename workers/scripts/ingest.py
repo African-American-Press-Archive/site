@@ -192,10 +192,10 @@ def cmd_add_issues(args):
             print(f"  Skipping {dirname!r}: no .jpg files found")
             continue
 
-        # Build R2-style paths: paper_slug/year/date/filename.jpg
-        r2_prefix = f"{paper_slug}/{year}/{date_str}"
+        # Build full R2 URLs: https://pages.dangerouspress.org/paper_slug/year/date/filename.jpg
+        r2_prefix = f"{R2_BASE_URL}/{paper_slug}/{year}/{date_str}"
         page_paths = [f"{r2_prefix}/{jpg}" for jpg in jpg_files]
-        issue_thumb = page_paths[0]
+        issue_thumb = f"{r2_prefix}/thumb.jpg"
 
         parsed_issues.append((date_str, year, month, page_paths, issue_thumb))
 
@@ -230,19 +230,13 @@ def cmd_add_issues(args):
     print(f"Inserting {len(page_statements)} pages ...")
     execute_batches(page_statements, remote=args.remote)
 
-    # Update paper stats
-    all_dates = [i[0] for i in parsed_issues]
-    first_date = all_dates[0]
-    last_date  = all_dates[-1]
-    issue_count = len(parsed_issues)
-    thumbnail_url = parsed_issues[0][4]
-
+    # Update paper stats — derive from all issues in DB, not just this batch
     update_sql = (
         f"UPDATE papers SET "
-        f"issue_count = {issue_count}, "
-        f"first_date = {escape_sql(first_date)}, "
-        f"last_date = {escape_sql(last_date)}, "
-        f"thumbnail_url = {escape_sql(thumbnail_url)} "
+        f"issue_count = (SELECT COUNT(*) FROM issues WHERE paper_slug = {escape_sql(paper_slug)}), "
+        f"first_date = (SELECT MIN(date) FROM issues WHERE paper_slug = {escape_sql(paper_slug)}), "
+        f"last_date = (SELECT MAX(date) FROM issues WHERE paper_slug = {escape_sql(paper_slug)}), "
+        f"thumbnail_url = (SELECT thumbnail_url FROM issues WHERE paper_slug = {escape_sql(paper_slug)} ORDER BY date ASC LIMIT 1) "
         f"WHERE slug = {escape_sql(paper_slug)};"
     )
     run_sql(update_sql, remote=args.remote)
