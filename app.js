@@ -128,11 +128,19 @@ document.addEventListener('DOMContentLoaded', async () => {
         BrowseRouter.navigateTo('date');
     });
 
-    // Handle backward compat: ?paper=X&date=Y opens viewer
+    // Open viewer from a deep link. Supports BOTH the path form
+    // /papers/{slug}/{YYYY-MM-DD}[#chunk-N] and the legacy query form
+    // ?paper=X&date=Y[&page=N][#chunk-N]. The path form is preferred for sharing.
     const urlParams = new URLSearchParams(window.location.search);
-    const paperSlug = urlParams.get('paper');
-    const dateParam = urlParams.get('date');
+    let paperSlug = urlParams.get('paper');
+    let dateParam = urlParams.get('date');
     const pageParam = urlParams.get('page');
+
+    const pathMatch = window.location.pathname.match(/\/papers\/([^/]+)\/(\d{4}-\d{2}-\d{2})\b/);
+    if (pathMatch) {
+        if (!paperSlug) paperSlug = pathMatch[1];
+        if (!dateParam) dateParam = pathMatch[2];
+    }
 
     if (dateParam) {
         let issue;
