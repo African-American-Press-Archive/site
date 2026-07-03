@@ -32,7 +32,12 @@ CREATE TABLE IF NOT EXISTS pages (
   page_num INTEGER NOT NULL,
   image_url TEXT NOT NULL,
   thumbnail_url TEXT,
-  ocr_text TEXT
+  ocr_text TEXT,
+  -- 1 = a duplicate scan of another page in the same issue (flagged by the OCR
+  -- dedup pass via is_duplicate in the R2 JSON). Duplicates are kept in the table
+  -- but excluded from search + the issue viewer. See migrations/2026-07-03_add_is_duplicate.sql
+  -- for the one-time ALTER against the existing remote DB.
+  is_duplicate INTEGER NOT NULL DEFAULT 0
 );
 
 -- Indexes

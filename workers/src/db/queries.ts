@@ -1,10 +1,11 @@
 import type { Paper, Issue, Page, SearchResult, SearchFilters, YearStat } from '../types';
+import { MIN_YEAR, MAX_YEAR } from '../types';
 
 const ITEMS_PER_PAGE = 20;
 const ISSUES_PER_PAGE = 12;
 
 export async function getAllPapers(db: D1Database): Promise<Paper[]> {
-  const { results } = await db.prepare('SELECT * FROM papers ORDER BY issue_count DESC').all<Paper>();
+  const { results } = await db.prepare("SELECT * FROM papers ORDER BY CASE WHEN title LIKE 'The %' THEN SUBSTR(title, 5) ELSE title END").all<Paper>();
   return results;
 }
 
@@ -50,7 +51,25 @@ export async function getIssuesByDate(db: D1Database, date: string): Promise<(Is
 }
 
 export async function getPages(db: D1Database, issueId: string): Promise<Page[]> {
-  const { results } = await db.prepare('SELECT * FROM pages WHERE issue_id = ? ORDER BY page_num').bind(issueId).all<Page>();
+  const { results } = await db.prepare('SELECT * FROM pages WHERE issue_id = ? AND is_duplicate = 0 ORDER BY page_num').bind(issueId).all<Page>();
+  return results;
+}
+
+export async function getOneIssuePerYear(db: D1Database, slug: string): Promise<Issue[]> {
+  const { results } = await db.prepare(
+    `SELECT * FROM issues WHERE paper_slug = ? AND id IN (
+       SELECT id FROM issues i2 WHERE i2.paper_slug = issues.paper_slug AND i2.year = issues.year ORDER BY i2.date ASC LIMIT 1
+     ) ORDER BY year ASC`
+  ).bind(slug).all<Issue>();
+  return results;
+}
+
+export async function getOneIssuePerMonth(db: D1Database, slug: string, year: number): Promise<Issue[]> {
+  const { results } = await db.prepare(
+    `SELECT * FROM issues WHERE paper_slug = ? AND year = ? AND id IN (
+       SELECT id FROM issues i2 WHERE i2.paper_slug = issues.paper_slug AND i2.year = issues.year AND i2.month = issues.month ORDER BY i2.date ASC LIMIT 1
+     ) ORDER BY month ASC`
+  ).bind(slug, year).all<Issue>();
   return results;
 }
 
@@ -130,10 +149,10 @@ export async function searchOCR(db: D1Database, query: string, filters: SearchFi
   paperCounts: Map<string, { title: string; count: number }>;
   yearCounts: { year: number; count: number }[];
 }> {
-  const { fromYear = 1905, toYear = 1929, papers, sort = 'relevance', page = 1 } = filters;
+  const { fromYear = MIN_YEAR, toYear = MAX_YEAR, papers, sort = 'relevance', page = 1 } = filters;
   const ftsQuery = sanitizeFtsQuery(query);
   const offset = (page - 1) * ITEMS_PER_PAGE;
-  let filterWhere = 'AND i.year BETWEEN ? AND ?';
+  let filterWhere = 'AND pg.is_duplicate = 0 AND i.year BETWEEN ? AND ?';
   const filterParams: (string | number)[] = [fromYear, toYear];
   if (papers && papers.length > 0) {
     const placeholders = papers.map(() => '?').join(', ');
@@ -157,14 +176,14 @@ export async function searchOCR(db: D1Database, query: string, filters: SearchFi
     db.prepare(
       `SELECT i.paper_slug, p.title, COUNT(*) as count FROM ocr_search
        JOIN pages pg ON pg.id = ocr_search.rowid JOIN issues i ON i.id = pg.issue_id
-       JOIN papers p ON p.slug = i.paper_slug WHERE ocr_search MATCH ? AND i.year BETWEEN ? AND ?
+       JOIN papers p ON p.slug = i.paper_slug WHERE ocr_search MATCH ? AND pg.is_duplicate = 0 AND i.year BETWEEN ? AND ?
        GROUP BY i.paper_slug ORDER BY count DESC`
     ).bind(ftsQuery, fromYear, toYear).all<{ paper_slug: string; title: string; count: number }>(),
     // Year histogram — counts across full range regardless of year filter
     db.prepare(
       `SELECT i.year, COUNT(*) as count FROM ocr_search
        JOIN pages pg ON pg.id = ocr_search.rowid JOIN issues i ON i.id = pg.issue_id
-       WHERE ocr_search MATCH ? AND i.year BETWEEN 1905 AND 1929
+       WHERE ocr_search MATCH ? AND pg.is_duplicate = 0 AND i.year BETWEEN ${MIN_YEAR} AND ${MAX_YEAR}
        GROUP BY i.year ORDER BY i.year`
     ).bind(ftsQuery).all<{ year: number; count: number }>(),
   ]);

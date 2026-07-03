@@ -125,6 +125,7 @@ app.post('/admin/ocr-index', async (c) => {
     const r2 = c.env.R2;
     let indexed = 0;
     let skipped = 0;
+    let deduped = 0;
 
     for (const key of keys) {
       const imageUrl = 'https://pages.dangerouspress.org/' + key.replace(/\.json$/, '.jpg');
@@ -143,6 +144,16 @@ app.post('/admin/ocr-index', async (c) => {
       let data: any;
       try { data = await obj.json(); } catch { skipped++; continue; }
 
+      // Duplicate scans (flagged by the OCR dedup pass) must not appear in search.
+      // Blank ocr_text so the pages_au trigger removes the row from the FTS index,
+      // and set is_duplicate so search + the issue viewer can exclude it.
+      if (data.is_duplicate === true) {
+        await db.prepare('UPDATE pages SET is_duplicate = 1, ocr_text = NULL WHERE id = ?')
+          .bind(page.id).run();
+        deduped++;
+        continue;
+      }
+
       const text = (data.regions ?? [])
         .filter((r: any) => r.status === 'ok' && r.text?.trim())
         .map((r: any) => r.text.trim())
@@ -159,7 +170,7 @@ app.post('/admin/ocr-index', async (c) => {
       }
       indexed++;
     }
-    return c.json({ indexed, skipped, total: keys.length });
+    return c.json({ indexed, skipped, deduped, total: keys.length });
   } catch (e: any) {
     return c.json({ error: e.message }, 500);
   }

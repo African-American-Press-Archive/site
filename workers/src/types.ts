@@ -1,3 +1,8 @@
+/** Archive year range — update these when the collection expands */
+export const MIN_YEAR = 1900;
+export const MAX_YEAR = 1930;
+export const YEAR_LABEL = `${MIN_YEAR}\u2013${MAX_YEAR}`;
+
 export interface Env {
   DB: D1Database;
   R2: R2Bucket;
@@ -36,6 +41,7 @@ export interface Page {
   image_url: string;
   thumbnail_url: string | null;
   ocr_text: string | null;
+  is_duplicate: number;
 }
 
 export interface SearchResult {
