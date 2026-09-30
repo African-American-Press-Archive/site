@@ -135,7 +135,7 @@ const STOPWORDS = new Set([
  * - Strip characters that FTS5 treats as operators
  * - Wrap each resulting token in double quotes so punctuation is literal
  */
-function sanitizeFtsQuery(raw: string): string {
+function sanitizeFtsQuery(raw: string): { fts: string; dropped: string[]; stopwordsOnly: boolean } {
   // Normalize smart/curly quotes to straight quotes
   let q = raw.replace(/[\u201C\u201D\u201E\u201F\u2033\u2036]/g, '"').replace(/[\u2018\u2019\u201A\u201B\u2032\u2035]/g, "'");
   // Convert dotted abbreviations into quoted phrase of single letters.
@@ -150,8 +150,11 @@ function sanitizeFtsQuery(raw: string): string {
   // Strip FTS5 special characters except * (used for prefix search): ^ : ( ) { }
   q = q.replace(/[\^:(){}]/g, ' ');
   // Split into tokens, preserving quoted phrases
-  const parts: { fts: string; stop: boolean }[] = [];
-  const bare = (t: string) => ({ fts: wrapToken(t), stop: !t.endsWith('*') && STOPWORDS.has(t.toLowerCase().replace(/[^a-z]/g, '')) });
+  const parts: { fts: string; word: string; stop: boolean }[] = [];
+  const bare = (t: string) => {
+    const word = t.toLowerCase().replace(/[^a-z]/g, '');
+    return { fts: wrapToken(t), word, stop: !t.endsWith('*') && STOPWORDS.has(word) };
+  };
   const quoteRe = /"[^"]*"/g;
   let lastIdx = 0;
   let m: RegExpExecArray | null;
@@ -160,7 +163,7 @@ function sanitizeFtsQuery(raw: string): string {
     for (const t of before.split(/\s+/).filter((s) => s.length > 0)) {
       parts.push(bare(t));
     }
-    parts.push({ fts: m[0], stop: false }); // already quoted phrase: stopwords inside are kept
+    parts.push({ fts: m[0], word: '', stop: false }); // already quoted phrase: stopwords inside are kept
     lastIdx = m.index + m[0].length;
   }
   const remaining = q.slice(lastIdx);
@@ -169,8 +172,10 @@ function sanitizeFtsQuery(raw: string): string {
   }
   // Unquoted stopwords are on nearly every page, so requiring them changes almost nothing
   // but makes ranking read their huge posting lists. Drop them unless nothing else is left.
-  const kept = parts.some((p) => !p.stop) ? parts.filter((p) => !p.stop) : parts;
-  return kept.length > 0 ? kept.map((p) => p.fts).join(' ') : '""';
+  const stopwordsOnly = parts.length > 0 && parts.every((p) => p.stop);
+  const kept = stopwordsOnly ? parts : parts.filter((p) => !p.stop);
+  const dropped = stopwordsOnly ? [] : [...new Set(parts.filter((p) => p.stop).map((p) => p.word))];
+  return { fts: kept.length > 0 ? kept.map((p) => p.fts).join(' ') : '""', dropped, stopwordsOnly };
 }
 
 /** FTS5 expression matching any of the given facet tokens in the facets column. */
@@ -204,13 +209,22 @@ export async function searchOCR(
   facetsCapped: boolean;
   paperCounts: Map<string, { title: string; count: number }>;
   yearCounts: { year: number; count: number }[];
+  /** Sort actually used: stopword-only searches are sorted by date, not relevance. */
+  sort: NonNullable<SearchFilters['sort']>;
+  /** Unquoted stopwords dropped from the search. */
+  droppedWords: string[];
+  stopwordsOnly: boolean;
 }> {
-  const { papers, sort = 'relevance', page = 1 } = filters;
+  const { papers, page = 1 } = filters;
   const clampYear = (y: number | undefined, dflt: number) =>
     y === undefined || Number.isNaN(y) ? dflt : Math.max(MIN_YEAR, Math.min(MAX_YEAR, y));
   const fromYear = clampYear(filters.fromYear, MIN_YEAR);
   const toYear = Math.max(fromYear, clampYear(filters.toYear, MAX_YEAR));
-  const ftsQuery = sanitizeFtsQuery(query);
+  const { fts: ftsQuery, dropped: droppedWords, stopwordsOnly } = sanitizeFtsQuery(query);
+  // Relevance for a search of only common words ("the") is meaningless and ranking it scores
+  // every page (~2 s); date order reads the index in order and stops after one page.
+  const requested = filters.sort ?? 'relevance';
+  const sort = stopwordsOnly && requested === 'relevance' ? 'date-asc' : requested;
   const offset = (Math.max(1, page) - 1) * ITEMS_PER_PAGE;
 
   // The full range is always applied: the archive has issues outside MIN_YEAR..MAX_YEAR
@@ -289,6 +303,9 @@ export async function searchOCR(
     facetsCapped,
     paperCounts: sortedPapers,
     yearCounts,
+    sort,
+    droppedWords,
+    stopwordsOnly,
   };
 }
 

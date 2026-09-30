@@ -29,12 +29,13 @@ search.get('/', async (c) => {
 
   try {
     const t = new Timings();
-    const [{ results, total, totalCapped, facetsCapped, paperCounts, yearCounts }, allPapers] = await Promise.all([
+    const [{ results, total, totalCapped, facetsCapped, paperCounts, yearCounts, sort, droppedWords, stopwordsOnly }, allPapers] = await Promise.all([
       searchOCR(c.env.DB, c.env.R2, query, filters, t, (p) => c.executionCtx.waitUntil(p)),
       t.time('d1_papers', getAllPapers(c.env.DB)),
     ]);
 
-    const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts, facetsCapped, totalCapped);
+    const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts, facetsCapped, totalCapped,
+      { sort, droppedWords, stopwordsOnly });
 
     return c.html(html, 200, {
       'Cache-Control': 'public, max-age=3600',

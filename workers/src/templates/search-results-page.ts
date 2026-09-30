@@ -66,8 +66,11 @@ export function searchResultsPage(
   yearCounts: { year: number; count: number }[] = [],
   facetsCapped = false,
   totalCapped = false,
+  notice: { sort?: SearchFilters['sort']; droppedWords?: string[]; stopwordsOnly?: boolean } = {},
 ): string {
-  const { fromYear = MIN_YEAR, toYear = MAX_YEAR, papers: selectedPapers = [], sort = 'relevance', page = 1 } = filters;
+  const { fromYear = MIN_YEAR, toYear = MAX_YEAR, papers: selectedPapers = [], page = 1 } = filters;
+  // The sort actually applied (stopword-only searches fall back to date order)
+  const sort = notice.sort ?? filters.sort ?? 'relevance';
 
   const baseSearchUrl = buildSearchUrl(query, filters, { page: 1 });
 
@@ -186,6 +189,13 @@ export function searchResultsPage(
       ? `More than ${total.toLocaleString()} results for "${escapeHtml(query)}"`
       : `${total.toLocaleString()} result${total !== 1 ? 's' : ''} for "${escapeHtml(query)}"`;
 
+  const quoteList = (ws: string[]) => ws.map((w) => `“${escapeHtml(w)}”`).join(', ');
+  const noticeHtml = notice.stopwordsOnly && (filters.sort ?? 'relevance') === 'relevance' && total > 0
+    ? `<p class="search-notice">Words like ${quoteList([query.trim().toLowerCase().split(/\s+/)[0]])} appear on nearly every page, so these results are in date order. Add a more specific word to sort by relevance.</p>`
+    : notice.droppedWords && notice.droppedWords.length > 0
+      ? `<p class="search-notice">Common word${notice.droppedWords.length > 1 ? 's' : ''} ${quoteList(notice.droppedWords)} ignored. To search the exact phrase, use quotes: <a href="${escapeAttr(buildSearchUrl(`"${query.replace(/"/g, '')}"`, filters, { page: 1 }))}">“${escapeHtml(query.replace(/"/g, ''))}”</a>.</p>`
+      : '';
+
   const content = `
 <div class="search-page">
   <div class="search-page-header">
@@ -194,6 +204,7 @@ export function searchResultsPage(
       <button type="submit" class="search-button">Search</button>
     </form>
     <p class="search-result-count">${resultCountText}</p>
+    ${noticeHtml}
   </div>
   ${sortBar}
   <div class="search-layout">

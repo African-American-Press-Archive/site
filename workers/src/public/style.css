@@ -1396,6 +1396,15 @@ main {
   white-space: nowrap;
 }
 
+/* Full-width line under the search box: ignored common words, date-order fallback */
+.search-notice {
+  flex-basis: 100%;
+  margin: -0.75rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
 .search-layout {
   display: grid;
   grid-template-columns: 240px 1fr;
