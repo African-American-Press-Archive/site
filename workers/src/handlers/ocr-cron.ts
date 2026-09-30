@@ -10,57 +10,34 @@
  */
 
 import type { Env } from '../types';
+import { extractText, fetchOcrData } from '../lib/ocr-text';
+import { setPageText } from '../db/ocr-writes';
 
 const BATCH_SIZE = 200;   // pages to check per cron run
 const EXCERPT_LEN = 300;
 
-interface OcrRegion {
-  bbox: number[];
-  text: string;
-  status: string;
-}
-
-interface OcrData {
-  width: number;
-  height: number;
-  regions: OcrRegion[];
-}
-
-function extractText(data: OcrData): string {
-  if (!data || !data.regions) return '';
-  return data.regions
-    .filter((r) => r.status === 'ok' && r.text?.trim())
-    .map((r) => r.text.trim())
-    .join('\n');
-}
-
-function imageUrlToR2Key(imageUrl: string): string {
-  return imageUrl
-    .replace('https://pages.dangerouspress.org/', '')
-    .replace(/\.jpg$/, '.json');
+interface CronPage {
+  id: number;
+  issue_id: string;
+  page_num: number;
+  image_url: string;
+  paper_slug: string;
+  year: number;
 }
 
 async function indexPage(
   db: D1Database,
   r2: R2Bucket,
-  page: { id: number; issue_id: string; page_num: number; image_url: string },
+  page: CronPage,
   issueExcerpts: Map<string, string>,
 ): Promise<boolean> {
-  const key = imageUrlToR2Key(page.image_url);
-  const obj = await r2.get(key);
-  if (!obj) return false;
-
-  let data: OcrData;
-  try {
-    data = await obj.json<OcrData>();
-  } catch {
-    return false;
-  }
+  const data = await fetchOcrData(r2, page.image_url);
+  if (!data || data.is_duplicate === true) return false;
 
   const text = extractText(data);
   if (!text) return false;
 
-  await db.prepare('UPDATE pages SET ocr_text = ? WHERE id = ?').bind(text, page.id).run();
+  await setPageText(db, page, text);
 
   if (page.page_num === 1 && !issueExcerpts.has(page.issue_id)) {
     const excerpt = text.length > EXCERPT_LEN
@@ -85,19 +62,14 @@ export async function handleOcrCron(env: Env, limitOverride?: number): Promise<s
   // These are the most likely to have new R2 uploads (same paper being OCR'd).
   const { results: likelyPages } = await db
     .prepare(
-      `SELECT p.id, p.issue_id, p.page_num, p.image_url
+      `SELECT p.id, p.issue_id, p.page_num, p.image_url, p.paper_slug, p.year
        FROM pages p
-       JOIN issues i ON i.id = p.issue_id
-       WHERE p.ocr_text IS NULL
-         AND i.paper_slug IN (
-           SELECT DISTINCT i2.paper_slug FROM pages p2
-           JOIN issues i2 ON i2.id = p2.issue_id
-           WHERE p2.ocr_text IS NOT NULL
-         )
+       WHERE p.has_text = 0 AND p.is_duplicate = 0
+         AND p.paper_slug IN (SELECT DISTINCT paper_slug FROM pages WHERE has_text = 1)
        LIMIT ?`
     )
     .bind(limit)
-    .all<{ id: number; issue_id: string; page_num: number; image_url: string }>();
+    .all<CronPage>();
 
   for (const page of likelyPages) {
     checked++;
@@ -127,9 +99,9 @@ export async function handleOcrCron(env: Env, limitOverride?: number): Promise<s
       if (checked >= limit) break;
       const imageUrl = 'https://pages.dangerouspress.org/' + key.replace(/\.json$/, '.jpg');
       const page = await db
-        .prepare('SELECT p.id, p.issue_id, p.page_num, p.image_url FROM pages p WHERE p.image_url = ? AND p.ocr_text IS NULL')
+        .prepare('SELECT p.id, p.issue_id, p.page_num, p.image_url, p.paper_slug, p.year FROM pages p WHERE p.image_url = ? AND p.has_text = 0 AND p.is_duplicate = 0')
         .bind(imageUrl)
-        .first<{ id: number; issue_id: string; page_num: number; image_url: string }>();
+        .first<CronPage>();
       if (!page) continue;
       checked++;
       if (await indexPage(db, r2, page, issueExcerpts)) indexed++;

@@ -18,6 +18,8 @@ import subprocess
 import sys
 import tempfile
 
+from d1v2 import day_base, page_id, ocr_text_from_data, set_page_text_sql, mark_duplicate_sql, SLOTS_PER_DAY
+
 # ---------------------------------------------------------------------------
 # Config
 # ---------------------------------------------------------------------------
@@ -206,6 +208,18 @@ def cmd_add_issues(args):
     # Sort by date ascending for seq numbering
     parsed_issues.sort(key=lambda x: x[0])
 
+    # Page ids are date-ordered (see d1v2.py): find the next free slot on each date.
+    # Existing pages keep their ids; ON CONFLICT below only refreshes their image URL.
+    next_slot = {}
+    for date_str in sorted({d for d, *_ in parsed_issues}):
+        base = day_base(date_str)
+        rows = run_sql_json(
+            f"SELECT MAX(id) AS m FROM pages WHERE id >= {base} AND id < {base + SLOTS_PER_DAY};",
+            remote=args.remote,
+        )
+        m = rows[0]["m"] if rows and rows[0]["m"] is not None else None
+        next_slot[date_str] = 0 if m is None else m - base + 1
+
     for seq, (date_str, year, month, page_paths, issue_thumb) in enumerate(parsed_issues, start=1):
         issue_id   = _make_issue_id(paper_slug, date_str)
         page_count = len(page_paths)
@@ -219,9 +233,12 @@ def cmd_add_issues(args):
         )
 
         for page_num, image_url in enumerate(page_paths, start=1):
+            pid = page_id(date_str, next_slot[date_str])
+            next_slot[date_str] += 1
             page_statements.append(
-                f"INSERT OR REPLACE INTO pages (issue_id, page_num, image_url) "
-                f"VALUES ({escape_sql(issue_id)}, {page_num}, {escape_sql(image_url)});"
+                f"INSERT INTO pages (id, issue_id, paper_slug, year, page_num, image_url) "
+                f"VALUES ({pid}, {escape_sql(issue_id)}, {escape_sql(paper_slug)}, {year}, {page_num}, {escape_sql(image_url)}) "
+                f"ON CONFLICT(issue_id, page_num) DO UPDATE SET image_url = excluded.image_url;"
             )
 
     print(f"Inserting {len(issue_statements)} issues ...")
@@ -256,24 +273,14 @@ def _fetch_r2_json(r2_path: str) -> dict | None:
     url = f"{R2_BASE_URL}/{r2_path}"
     try:
         import urllib.request
-        with urllib.request.urlopen(url, timeout=15) as resp:
+        # pages.dangerouspress.org rejects Python's default user agent (403)
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (dangerouspress ingest)"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
             if resp.status == 200:
                 return json.loads(resp.read().decode("utf-8"))
     except Exception:
         pass
     return None
-
-
-def _ocr_text_from_data(data: dict) -> str:
-    """Extract plain text from an OCR JSON object (regions[].text)."""
-    if not data or "regions" not in data:
-        return ""
-    parts = []
-    for region in data.get("regions", []):
-        text = region.get("text", "").strip()
-        if text:
-            parts.append(text)
-    return "\n\n".join(parts)
 
 
 def cmd_add_ocr(args):
@@ -282,11 +289,10 @@ def cmd_add_ocr(args):
 
     # Get all pages for this paper
     rows = run_sql_json(
-        f"SELECT p.issue_id, p.page_num, p.image_url "
+        f"SELECT p.id, p.issue_id, p.page_num, p.image_url, p.year "
         f"FROM pages p "
-        f"JOIN issues i ON i.id = p.issue_id "
-        f"WHERE i.paper_slug = {escape_sql(paper_slug)} "
-        f"ORDER BY p.issue_id, p.page_num;",
+        f"WHERE p.paper_slug = {escape_sql(paper_slug)} "
+        f"ORDER BY p.id;",
         remote=args.remote,
     )
 
@@ -296,10 +302,12 @@ def cmd_add_ocr(args):
 
     print(f"Found {len(rows)} pages for {paper_slug!r}. Fetching OCR JSON from R2 ...")
 
-    page_updates   = []  # (issue_id, page_num, ocr_text)
+    statements     = []
+    duplicates     = 0
     issue_excerpts = {}  # issue_id -> first non-empty text chunk
 
     for i, row in enumerate(rows, start=1):
+        pid       = row["id"]
         issue_id  = row["issue_id"]
         page_num  = row["page_num"]
         image_url = row["image_url"]
@@ -315,24 +323,22 @@ def cmd_add_ocr(args):
         if i % 20 == 0 or i == len(rows):
             print(f"  [{i}/{len(rows)}] {r2_json_path}")
 
-        data     = _fetch_r2_json(r2_json_path)
-        ocr_text = _ocr_text_from_data(data) if data else ""
-
-        page_updates.append((issue_id, page_num, ocr_text))
+        data = _fetch_r2_json(r2_json_path)
+        if data and data.get("is_duplicate") is True:
+            statements += mark_duplicate_sql(pid)
+            duplicates += 1
+            continue
+        ocr_text = ocr_text_from_data(data)
+        if ocr_text:
+            statements += set_page_text_sql(pid, paper_slug, row["year"], ocr_text)
 
         # First page of each issue becomes the excerpt
         if ocr_text and issue_id not in issue_excerpts:
             # Take up to 500 characters for the excerpt
             issue_excerpts[issue_id] = ocr_text[:500].strip()
 
-    # Build SQL updates for pages
-    print(f"\nUpdating OCR text for {len(page_updates)} pages ...")
-    statements = []
-    for issue_id, page_num, ocr_text in page_updates:
-        statements.append(
-            f"UPDATE pages SET ocr_text = {escape_sql(ocr_text or None)} "
-            f"WHERE issue_id = {escape_sql(issue_id)} AND page_num = {page_num};"
-        )
+    # Index text in ocr_search (text itself stays in R2)
+    print(f"\nIndexing OCR text ({len(statements)} statements, {duplicates} duplicates flagged) ...")
     execute_batches(statements, remote=args.remote)
 
     # Update issue ocr_excerpt
@@ -344,11 +350,11 @@ def cmd_add_ocr(args):
     ]
     execute_batches(excerpt_stmts, remote=args.remote)
 
-    # Optionally rebuild FTS
+    # Optionally merge FTS segments (contentless tables can't 'rebuild')
     if rebuild_fts:
-        print("Rebuilding FTS index ...")
-        run_sql("INSERT INTO pages_fts(pages_fts) VALUES('rebuild');", remote=args.remote)
-        print("FTS index rebuilt.")
+        print("Optimizing FTS index ...")
+        run_sql("INSERT INTO ocr_search(ocr_search) VALUES('optimize');", remote=args.remote)
+        print("FTS index optimized.")
 
     print("Done.")
 

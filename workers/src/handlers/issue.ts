@@ -2,6 +2,7 @@ import type { Context } from 'hono';
 import type { Env } from '../types';
 import { getPaper, getIssue, getPages, getAdjacentIssues } from '../db/queries';
 import { issuePage } from '../templates/issue-page';
+import { fetchPageText } from '../lib/ocr-text';
 import { notFoundPage, errorPage } from '../templates/error-page';
 
 export async function issuePageHandler(
@@ -23,6 +24,11 @@ export async function issuePageHandler(
       getPages(c.env.DB, issue.id),
       getAdjacentIssues(c.env.DB, slug, issue.seq),
     ]);
+
+    // Page text lives in R2; the issue page embeds it for crawlers
+    await Promise.all(pages.map(async (p) => {
+      p.ocr_text = p.has_text ? await fetchPageText(c.env.R2, p.image_url).catch(() => null) : null;
+    }));
 
     const safePageNum = Math.max(1, Math.min(pageNum, issue.page_count || 1));
 

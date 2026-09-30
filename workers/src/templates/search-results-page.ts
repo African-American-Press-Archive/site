@@ -64,7 +64,8 @@ export function searchResultsPage(
   paperCounts: Map<string, { title: string; count: number }>,
   allPapers: Array<{ slug: string; title: string }>,
   yearCounts: { year: number; count: number }[] = [],
-  capped = false,
+  facetsCapped = false,
+  totalCapped = false,
 ): string {
   const { fromYear = MIN_YEAR, toYear = MAX_YEAR, papers: selectedPapers = [], sort = 'relevance', page = 1 } = filters;
 
@@ -94,7 +95,7 @@ export function searchResultsPage(
   const dateRangeSidebar = `<div class="filter-section">
   <h3 class="filter-heading">Date Range</h3>
   <div class="year-histogram">
-    ${capped
+    ${facetsCapped
       ? `<p class="filter-note">Too many matches to chart by year. Add words or narrow the date range.</p>`
       : `<div class="year-histogram-bars">${histogramBars}</div>
     <div class="year-histogram-labels">${yearLabels}</div>`}
@@ -128,9 +129,9 @@ export function searchResultsPage(
 </div>`;
 
   // Sidebar: newspapers — collapsible, only show papers with results by default.
-  // When capped there are no per-paper counts, so every paper is listed without one.
-  const papersWithResults = capped ? allPapers : allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) > 0);
-  const papersWithoutResults = capped ? [] : allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) === 0);
+  // When facets are capped there are no per-paper counts, so every paper is listed without one.
+  const papersWithResults = facetsCapped ? allPapers : allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) > 0);
+  const papersWithoutResults = facetsCapped ? [] : allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) === 0);
   const selectedCount = selectedPapers.length;
 
   const paperCheckboxes = papersWithResults
@@ -140,7 +141,7 @@ export function searchResultsPage(
       return `<label class="filter-checkbox">
       <input type="checkbox" name="paper" value="${escapeAttr(p.slug)}" ${checked}>
       <span class="filter-checkbox-label">${escapeHtml(p.title)}</span>
-      ${capped ? '' : `<span class="filter-count">${count}</span>`}
+      ${facetsCapped ? '' : `<span class="filter-count">${count}</span>`}
     </label>`;
     })
     .join('\n');
@@ -158,7 +159,7 @@ export function searchResultsPage(
   const papersSidebar = `<div class="filter-section">
   <h3 class="filter-heading">Newspapers${selectedCount > 0 ? ` (${selectedCount} selected)` : ''}</h3>
   <details class="filter-papers-details">
-    <summary class="filter-papers-toggle">${capped ? `${allPapers.length} papers` : `${papersWithResults.length} papers with results`}</summary>
+    <summary class="filter-papers-toggle">${facetsCapped ? `${allPapers.length} papers` : `${papersWithResults.length} papers with results`}</summary>
     <div class="filter-papers">
       <div class="filter-papers-actions">
         <button type="button" id="select-all-papers" class="filter-action-btn">Select all</button>
@@ -181,7 +182,7 @@ export function searchResultsPage(
 
   const resultCountText = total === 0
     ? `No results for "${escapeHtml(query)}"`
-    : capped
+    : totalCapped
       ? `More than ${total.toLocaleString()} results for "${escapeHtml(query)}"`
       : `${total.toLocaleString()} result${total !== 1 ? 's' : ''} for "${escapeHtml(query)}"`;
 

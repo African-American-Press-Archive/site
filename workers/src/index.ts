@@ -7,6 +7,8 @@ import about from './handlers/about';
 import sitemap from './handlers/sitemap';
 import search from './handlers/search';
 import { handleOcrCron } from './handlers/ocr-cron';
+import { extractText } from './lib/ocr-text';
+import { setPageText, markDuplicate } from './db/ocr-writes';
 import { notFoundPage, errorPage } from './templates/error-page';
 
 const app = new Hono<{ Bindings: Env }>();
@@ -92,8 +94,8 @@ app.get('/admin/ocr-status', async (c) => {
   const db = c.env.DB;
   const [total, indexed, missing] = await Promise.all([
     db.prepare('SELECT COUNT(*) as n FROM pages').first<{ n: number }>(),
-    db.prepare('SELECT COUNT(*) as n FROM pages WHERE ocr_text IS NOT NULL').first<{ n: number }>(),
-    db.prepare('SELECT COUNT(*) as n FROM pages WHERE ocr_text IS NULL').first<{ n: number }>(),
+    db.prepare('SELECT COUNT(*) as n FROM pages WHERE has_text = 1').first<{ n: number }>(),
+    db.prepare('SELECT COUNT(*) as n FROM pages WHERE has_text = 0 AND is_duplicate = 0').first<{ n: number }>(),
   ]);
   const excerpts = await db.prepare('SELECT COUNT(*) as n FROM issues WHERE ocr_excerpt IS NOT NULL').first<{ n: number }>();
   const lastRun = await db.prepare("SELECT value FROM ocr_stats WHERE key = 'last_run'").first<{ value: string }>().catch(() => null);
@@ -132,9 +134,9 @@ app.post('/admin/ocr-index', async (c) => {
 
       // Find matching page in D1
       const page = await db
-        .prepare('SELECT p.id, p.issue_id, p.page_num FROM pages p WHERE p.image_url = ?')
+        .prepare('SELECT p.id, p.issue_id, p.page_num, p.paper_slug, p.year FROM pages p WHERE p.image_url = ?')
         .bind(imageUrl)
-        .first<{ id: number; issue_id: string; page_num: number }>();
+        .first<{ id: number; issue_id: string; page_num: number; paper_slug: string; year: number }>();
       if (!page) { skipped++; continue; }
 
       // Fetch OCR JSON from R2
@@ -145,23 +147,18 @@ app.post('/admin/ocr-index', async (c) => {
       try { data = await obj.json(); } catch { skipped++; continue; }
 
       // Duplicate scans (flagged by the OCR dedup pass) must not appear in search.
-      // Blank ocr_text so the pages_au trigger removes the row from the FTS index,
-      // and set is_duplicate so search + the issue viewer can exclude it.
+      // Drop it from the FTS index and set is_duplicate so the issue viewer excludes it.
       if (data.is_duplicate === true) {
-        await db.prepare('UPDATE pages SET is_duplicate = 1, ocr_text = NULL WHERE id = ?')
-          .bind(page.id).run();
+        await markDuplicate(db, page.id);
         deduped++;
         continue;
       }
 
-      const text = (data.regions ?? [])
-        .filter((r: any) => r.status === 'ok' && r.text?.trim())
-        .map((r: any) => r.text.trim())
-        .join('\n');
+      const text = extractText(data);
       if (!text) { skipped++; continue; }
 
-      // Update page OCR text (FTS triggers fire automatically)
-      await db.prepare('UPDATE pages SET ocr_text = ? WHERE id = ?').bind(text, page.id).run();
+      // Index the text (it stays in R2; D1 keeps only the FTS index)
+      await setPageText(db, page, text);
 
       // Update issue excerpt for front pages
       if (page.page_num === 1) {

@@ -27,12 +27,12 @@ search.get('/', async (c) => {
   };
 
   try {
-    const [{ results, total, capped, paperCounts, yearCounts }, allPapers] = await Promise.all([
-      searchOCR(c.env.DB, query, filters),
+    const [{ results, total, totalCapped, facetsCapped, paperCounts, yearCounts }, allPapers] = await Promise.all([
+      searchOCR(c.env.DB, c.env.R2, query, filters),
       getAllPapers(c.env.DB),
     ]);
 
-    const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts, capped);
+    const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts, facetsCapped, totalCapped);
 
     return c.html(html, 200, {
       'Cache-Control': 'public, max-age=3600',

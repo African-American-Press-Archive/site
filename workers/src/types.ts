@@ -37,11 +37,16 @@ export interface Issue {
 export interface Page {
   id: number;
   issue_id: string;
+  paper_slug: string;
+  year: number;
   page_num: number;
   image_url: string;
   thumbnail_url: string | null;
-  ocr_text: string | null;
+  /** 1 = text is indexed in ocr_search (the text itself is in R2). */
+  has_text: number;
   is_duplicate: number;
+  /** Filled from R2 by handlers that display page text; not a D1 column. */
+  ocr_text?: string | null;
 }
 
 export interface SearchResult {
