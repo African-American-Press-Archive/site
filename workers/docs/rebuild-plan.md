@@ -3,8 +3,10 @@
 Status (2026-09-30): Phases 1–4 done. `dangerouspress-db-v2` (id `bb1b901f-a5a7-4b44-8a67-8be0177e23ad`) is imported
 and verified against the local build (1.99 GB). Waiting on cutover approval. The old DB `dangerouspress-db` is untouched.
 
-Open follow-up: relevance ranking on very common words (`the`: ~3.4 s, `church`: ~0.7 s) scores every match.
-Fix with stopword handling or by ranking a capped candidate set.
+Cutover done 2026-09-30. Since then: year filters are rowid ranges (2x faster ranking), unquoted
+stopwords are dropped, excerpt CPU cut ~3x, page text is edge-cached, Smart Placement is on.
+Remaining slow case: ranking a single very common word scores every match (`the` alone ~2.1 s SQL,
+`church`/`Negro` ~0.5 s). Repeat searches come from the edge cache.
 
 ## Why
 
