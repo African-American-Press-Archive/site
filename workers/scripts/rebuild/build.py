@@ -16,7 +16,7 @@ from pathlib import Path
 
 WORKERS_DIR = Path(__file__).resolve().parents[2]
 REBUILD = WORKERS_DIR / '.rebuild'
-SCHEMA = WORKERS_DIR / 'src' / 'db' / 'schema-v2.sql'
+SCHEMA = WORKERS_DIR / 'src' / 'db' / 'schema.sql'
 EPOCH = dt.date(1800, 1, 1)
 SLOTS_PER_DAY = 4096
 

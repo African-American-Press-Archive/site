@@ -26,7 +26,7 @@ from d1v2 import day_base, page_id, ocr_text_from_data, set_page_text_sql, mark_
 
 SCRIPT_DIR  = os.path.dirname(os.path.abspath(__file__))
 WORKERS_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
-DB_NAME     = "dangerouspress-db"
+DB_NAME     = "dangerouspress-db-v2"
 R2_BASE_URL = "https://pages.dangerouspress.org"
 
 BATCH_SIZE  = 500  # SQL statements per wrangler invocation

@@ -1,5 +1,5 @@
 """
-d1v2.py — Shared helpers for the v2 D1 schema (src/db/schema-v2.sql).
+d1v2.py — Shared helpers for the v2 D1 schema (src/db/schema.sql).
 
 - Page ids are date-ordered: (days since 1800-01-01) * 4096 + slot.
   Keep page_id() in sync with src/lib/ocr-text.ts and scripts/rebuild/build.py.

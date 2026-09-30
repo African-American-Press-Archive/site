@@ -20,10 +20,13 @@ crons = []
 directory = "./src/public/"
 binding = "ASSETS"
 
+# Schema v2 (src/db/schema.sql). Rollback: the v1 database is untouched —
+# database_name = "dangerouspress-db", database_id = "399bcc68-1807-49c8-8d15-c8cc6ae57f13",
+# used with the Worker code from before the v2 merge (schema-v1.sql).
 [[d1_databases]]
 binding = "DB"
-database_name = "dangerouspress-db"
-database_id = "399bcc68-1807-49c8-8d15-c8cc6ae57f13"
+database_name = "dangerouspress-db-v2"
+database_id = "bb1b901f-a5a7-4b44-8a67-8be0177e23ad"
 
 [[r2_buckets]]
 binding = "R2"

@@ -32,7 +32,7 @@ npm run dev                   # local dev against local D1
 
 ## Bindings
 
-- D1: `dangerouspress-db` → `env.DB`
+- D1: `dangerouspress-db-v2` → `env.DB` (schema v2 since 2026-09-30; the old 8.3 GB `dangerouspress-db` is kept for rollback, schema in `src/db/schema-v1.sql`)
 - R2: `african-american-press-archive` → `env.R2` (also exposed at `pages.dangerouspress.org`)
 - Static assets: `workers/src/public/` → `env.ASSETS`
 
@@ -40,7 +40,9 @@ npm run dev                   # local dev against local D1
 
 - All canonical URLs in templates use `https://dangerouspress.org`.
 - Edge cache lives in `workers/src/index.ts`. It caches GET responses **only when the handler emits `Cache-Control: public`** — to make a new route cacheable at the edge, add that header on the response.
-- FTS5 search is wired through triggers on the `pages` table in `src/db/schema.sql`. Schema changes that touch `pages.ocr_text` must keep the `pages_ai`/`pages_ad`/`pages_au` triggers consistent.
+- Page OCR text is **not** in D1: it lives in R2 as the per-page OCR JSON. `ocr_search` is a contentless FTS5 index with no triggers; write it through `src/db/ocr-writes.ts` (Worker) or `scripts/d1v2.py` (ingest) so `pages.has_text` stays in sync. Search excerpts are built in the Worker (`src/lib/snippet.ts`).
+- `pages.id` is date-encoded (days since 1800-01-01 × 4096 + slot) so FTS rowid order is publication order. Never insert pages without computing ids this way.
+- Paper/year filters are FTS tokens in the `facets` column (`pchicagodefender y1925`).
 - Ingest is Python CLIs in `workers/scripts/`, not an admin API. They talk to D1 via wrangler's remote execute.
 
 ## Gotchas

@@ -22,7 +22,7 @@ import tempfile
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 WORKERS_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
 DESCRIPTIONS_DIR = os.path.abspath(os.path.join(WORKERS_DIR, "..", "paper-descriptions"))
-DB_NAME = "dangerouspress-db"
+DB_NAME = "dangerouspress-db-v2"
 
 
 def escape_sql(s):

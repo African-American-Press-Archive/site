@@ -1,6 +1,6 @@
 /**
  * ocr-text.ts — Page OCR text lives in R2 as the per-page OCR JSON, next to the image.
- * D1 only holds the FTS index (see src/db/schema-v2.sql).
+ * D1 only holds the FTS index (see src/db/schema.sql).
  */
 
 interface OcrRegion {

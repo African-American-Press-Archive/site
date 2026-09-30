@@ -5,8 +5,8 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "db:migrate": "wrangler d1 execute dangerouspress-db --local --file=src/db/schema.sql",
-    "db:migrate:remote": "wrangler d1 execute dangerouspress-db --remote --file=src/db/schema.sql"
+    "db:migrate": "wrangler d1 execute dangerouspress-db-v2 --local --file=src/db/schema.sql",
+    "db:migrate:remote": "wrangler d1 execute dangerouspress-db-v2 --remote --file=src/db/schema.sql"
   },
   "dependencies": {
     "hono": "^4"
