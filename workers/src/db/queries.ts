@@ -7,7 +7,7 @@ const ITEMS_PER_PAGE = 20;
 const ISSUES_PER_PAGE = 12;
 // Above this many FTS matches, search skips exact counts and facets and reports "N+".
 // Counting matches in the FTS index is cheap; grouping them by paper/year needs a pages join.
-export const SEARCH_COUNT_CAP = 10000;
+export const SEARCH_COUNT_CAP = 50000;
 
 export async function getAllPapers(db: D1Database): Promise<Paper[]> {
   const { results } = await db.prepare("SELECT * FROM papers ORDER BY CASE WHEN title LIKE 'The %' THEN SUBSTR(title, 5) ELSE title END").all<Paper>();
