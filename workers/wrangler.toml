@@ -10,6 +10,12 @@ routes = [
   { pattern = "beta.dangerouspress.org", custom_domain = true }
 ]
 
+# Smart Placement: run the Worker near D1/R2 (both ENAM) when that beats running it at the
+# visitor's edge. Searches make 2-3 sequential round trips to D1/R2, which is what it optimizes.
+# Check the cf-placement response header ("remote-XXX" = placed, "local-XXX" = not).
+[placement]
+mode = "smart"
+
 # Cron: hourly scan of R2 for new OCR files (backstop for webhook).
 # Disabled 2026-09-30: OCR backfill is done, and each run full-scans pages and blocks D1.
 # To re-enable: crons = ["0 * * * *"]
