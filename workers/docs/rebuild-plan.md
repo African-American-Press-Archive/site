@@ -1,6 +1,10 @@
 # D1 rebuild: OCR text out of D1, date-ordered ids, filters in FTS
 
-Status: Phase 1 in progress (2026-09-30). Old DB `dangerouspress-db` stays untouched until cutover.
+Status (2026-09-30): Phases 1–4 done. `dangerouspress-db-v2` (id `bb1b901f-a5a7-4b44-8a67-8be0177e23ad`) is imported
+and verified against the local build (1.99 GB). Waiting on cutover approval. The old DB `dangerouspress-db` is untouched.
+
+Open follow-up: relevance ranking on very common words (`the`: ~3.4 s, `church`: ~0.7 s) scores every match.
+Fix with stopword handling or by ranking a capped candidate set.
 
 ## Why
 
