@@ -4,6 +4,7 @@ import { MIN_YEAR, MAX_YEAR } from '../types';
 import { searchOCR, getAllPapers } from '../db/queries';
 import { searchResultsPage } from '../templates/search-results-page';
 import { errorPage } from '../templates/error-page';
+import { Timings } from '../lib/timing';
 
 const search = new Hono<{ Bindings: Env }>();
 
@@ -27,15 +28,17 @@ search.get('/', async (c) => {
   };
 
   try {
+    const t = new Timings();
     const [{ results, total, totalCapped, facetsCapped, paperCounts, yearCounts }, allPapers] = await Promise.all([
-      searchOCR(c.env.DB, c.env.R2, query, filters),
-      getAllPapers(c.env.DB),
+      searchOCR(c.env.DB, c.env.R2, query, filters, t),
+      t.time('d1_papers', getAllPapers(c.env.DB)),
     ]);
 
     const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts, facetsCapped, totalCapped);
 
     return c.html(html, 200, {
       'Cache-Control': 'public, max-age=3600',
+      'Server-Timing': t.header(),
     });
   } catch (err) {
     console.error('Search error:', err);

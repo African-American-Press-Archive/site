@@ -2,6 +2,7 @@ import type { Paper, Issue, Page, SearchResult, SearchFilters, YearStat } from '
 import { MIN_YEAR, MAX_YEAR } from '../types';
 import { fetchPageText, paperFacet, yearFacet } from '../lib/ocr-text';
 import { queryTerms, buildSnippet } from '../lib/snippet';
+import { Timings } from '../lib/timing';
 
 const ITEMS_PER_PAGE = 20;
 const ISSUES_PER_PAGE = 12;
@@ -162,11 +163,11 @@ function yearRange(from: number, to: number): string[] {
   return years;
 }
 
-async function countUpTo(db: D1Database, match: string, cap: number): Promise<number> {
-  const row = await db.prepare(
+async function countUpTo(db: D1Database, match: string, cap: number, t: Timings, name: string): Promise<number> {
+  const { results } = await t.d1(name, db.prepare(
     `SELECT COUNT(*) as n FROM (SELECT rowid FROM ocr_search WHERE ocr_search MATCH ? LIMIT ?)`
-  ).bind(match, cap).first<{ n: number }>();
-  return row?.n ?? 0;
+  ).bind(match, cap).all<{ n: number }>());
+  return results[0]?.n ?? 0;
 }
 
 /**
@@ -175,7 +176,7 @@ async function countUpTo(db: D1Database, match: string, cap: number): Promise<nu
  * publication order, so filtering, date sorting and counting never join pages.
  * Only the result page is joined, and its excerpts are built from the R2 OCR JSON.
  */
-export async function searchOCR(db: D1Database, r2: R2Bucket, query: string, filters: SearchFilters = {}): Promise<{
+export async function searchOCR(db: D1Database, r2: R2Bucket, query: string, filters: SearchFilters = {}, t: Timings = new Timings()): Promise<{
   results: SearchResult[]; total: number;
   /** More than SEARCH_COUNT_CAP results match the filters; total is the cap. */
   totalCapped: boolean;
@@ -202,36 +203,45 @@ export async function searchOCR(db: D1Database, r2: R2Bucket, query: string, fil
 
   const [order, outerOrder] = sort === 'date-asc' ? ['rowid ASC', 'm.id ASC']
     : sort === 'date-desc' ? ['rowid DESC', 'm.id DESC'] : ['rank', 'm.r'];
+  const phase1 = Date.now();
   const [main, filteredCount, baseCount] = await Promise.all([
-    db.prepare(
+    t.d1('d1_results', db.prepare(
       `SELECT pg.page_num, pg.image_url, i.id as issue_id, i.date, i.thumbnail_url, i.ocr_excerpt, i.paper_slug,
               p.title as paper_title, p.location
        FROM (SELECT rowid AS id, rank AS r FROM ocr_search WHERE ocr_search MATCH ? ORDER BY ${order} LIMIT ? OFFSET ?) m
        JOIN pages pg ON pg.id = m.id JOIN issues i ON i.id = pg.issue_id JOIN papers p ON p.slug = i.paper_slug
        ORDER BY ${outerOrder}`
-    ).bind(filteredMatch, ITEMS_PER_PAGE, offset).all<Omit<SearchResult, 'excerpt'> & { image_url: string }>(),
-    countUpTo(db, filteredMatch, SEARCH_COUNT_CAP + 1),
-    isFiltered ? countUpTo(db, baseMatch, SEARCH_COUNT_CAP + 1) : Promise.resolve(-1),
+    ).bind(filteredMatch, ITEMS_PER_PAGE, offset).all<Omit<SearchResult, 'excerpt'> & { image_url: string }>()),
+    countUpTo(db, filteredMatch, SEARCH_COUNT_CAP + 1, t, 'd1_count'),
+    isFiltered ? countUpTo(db, baseMatch, SEARCH_COUNT_CAP + 1, t, 'd1_count_base') : Promise.resolve(-1),
   ]);
+  t.add('phase1', Date.now() - phase1, 'results+counts');
   const unfilteredCount = isFiltered ? baseCount : filteredCount;
 
   const terms = queryTerms(ftsQuery);
   const facetsCapped = unfilteredCount > SEARCH_COUNT_CAP;
   // Excerpts (R2 reads) and the facet query (D1) are independent: run them together.
+  const phase2 = Date.now();
+  let r2Max = 0;
+  let r2Bytes = 0;
   const [results, groups] = await Promise.all([
-    Promise.all(main.results.map(async ({ image_url, ...r }): Promise<SearchResult> => ({
-      ...r,
-      excerpt: buildSnippet(await fetchPageText(r2, image_url).catch(() => ''), terms),
-    }))),
+    t.time('r2_excerpts', Promise.all(main.results.map(async ({ image_url, ...r }): Promise<SearchResult> => {
+      const start = Date.now();
+      const text = await fetchPageText(r2, image_url).catch(() => '');
+      r2Max = Math.max(r2Max, Date.now() - start);
+      r2Bytes += text.length;
+      return { ...r, excerpt: buildSnippet(text, terms) };
+    })), () => `n=${main.results.length} slowest=${r2Max}ms text=${Math.round(r2Bytes / 1024)}KB`),
     facetsCapped
       ? Promise.resolve([])
       // Paper counts honor the year filter only; the histogram ignores both filters.
-      : db.prepare(
+      : t.d1('d1_facets', db.prepare(
         `SELECT pg.paper_slug, p.title, pg.year, COUNT(*) as count
          FROM ocr_search JOIN pages pg ON pg.id = ocr_search.rowid JOIN papers p ON p.slug = pg.paper_slug
          WHERE ocr_search MATCH ? GROUP BY pg.paper_slug, pg.year`
-      ).bind(baseMatch).all<{ paper_slug: string; title: string; year: number; count: number }>().then((r) => r.results),
+      ).bind(baseMatch).all<{ paper_slug: string; title: string; year: number; count: number }>()).then((r) => r.results),
   ]);
+  t.add('phase2', Date.now() - phase2, 'excerpts+facets');
 
   const paperCounts = new Map<string, { title: string; count: number }>();
   const yearCounts: { year: number; count: number }[] = [];

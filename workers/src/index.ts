@@ -43,11 +43,21 @@ app.use('*', async (c, next) => {
 
   const cacheKey = new Request(c.req.url, { method: 'GET', headers: c.req.raw.headers });
   const cache = caches.default;
+  const lookupStart = Date.now();
   const hit = await cache.match(cacheKey);
-  if (hit) return hit;
+  const lookup = Date.now() - lookupStart;
+  const colo = (c.req.raw.cf as { colo?: string } | undefined)?.colo ?? '?';
+  if (hit) {
+    // Replace the stored timings (from the original miss) with this hit's
+    const res = new Response(hit.body, hit);
+    res.headers.set('Server-Timing', `edge_cache;dur=${lookup};desc="HIT ${colo}"`);
+    return res;
+  }
 
   await next();
   const res = c.res;
+  const st = res?.headers.get('Server-Timing');
+  if (st) res.headers.set('Server-Timing', `edge_cache;dur=${lookup};desc="MISS ${colo}", ${st}`);
   const cc = res?.headers.get('cache-control') ?? '';
   if (res && res.status === 200 && /\bpublic\b/.test(cc) && !/\bno-store\b/.test(cc)) {
     c.executionCtx.waitUntil(cache.put(cacheKey, res.clone()));
