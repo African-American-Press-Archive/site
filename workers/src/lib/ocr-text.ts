@@ -88,6 +88,11 @@ export function dayNumber(date: string): number {
   return Math.round((Date.UTC(y, m - 1, d) - EPOCH_MS) / 86400000);
 }
 
+/** First page id on or after Jan 1 of `year`. Year filters are id ranges: [yearStartId(from), yearStartId(to + 1)). */
+export function yearStartId(year: number): number {
+  return dayNumber(`${String(year).padStart(4, '0')}-01-01`) * SLOTS_PER_DAY;
+}
+
 /** First and one-past-last page id for a date. */
 export function pageIdRange(date: string): [number, number] {
   const base = dayNumber(date) * SLOTS_PER_DAY;

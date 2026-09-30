@@ -1,6 +1,6 @@
 import type { Paper, Issue, Page, SearchResult, SearchFilters, YearStat } from '../types';
 import { MIN_YEAR, MAX_YEAR } from '../types';
-import { fetchPageText, paperFacet, yearFacet } from '../lib/ocr-text';
+import { fetchPageText, paperFacet, yearStartId } from '../lib/ocr-text';
 import { queryTerms, buildSnippet } from '../lib/snippet';
 import { Timings } from '../lib/timing';
 
@@ -121,6 +121,13 @@ function wrapToken(t: string): string {
   return `"${clean.replace(/\*/g, '')}"`;
 }
 
+// Common English words dropped from unquoted multi-word searches (see sanitizeFtsQuery)
+const STOPWORDS = new Set([
+  'a', 'an', 'and', 'are', 'as', 'at', 'be', 'but', 'by', 'for', 'from', 'had', 'has', 'have', 'he', 'her',
+  'his', 'i', 'in', 'is', 'it', 'its', 'of', 'on', 'or', 'she', 'that', 'the', 'their', 'them', 'there',
+  'they', 'this', 'to', 'was', 'were', 'which', 'who', 'will', 'with', 'you',
+]);
+
 /**
  * Sanitize a user query for FTS5 MATCH.
  * - Convert dotted abbreviations (N.A.A.C.P.) into quoted phrases of single letters
@@ -143,23 +150,27 @@ function sanitizeFtsQuery(raw: string): string {
   // Strip FTS5 special characters except * (used for prefix search): ^ : ( ) { }
   q = q.replace(/[\^:(){}]/g, ' ');
   // Split into tokens, preserving quoted phrases
-  const parts: string[] = [];
+  const parts: { fts: string; stop: boolean }[] = [];
+  const bare = (t: string) => ({ fts: wrapToken(t), stop: !t.endsWith('*') && STOPWORDS.has(t.toLowerCase().replace(/[^a-z]/g, '')) });
   const quoteRe = /"[^"]*"/g;
   let lastIdx = 0;
   let m: RegExpExecArray | null;
   while ((m = quoteRe.exec(q)) !== null) {
     const before = q.slice(lastIdx, m.index);
     for (const t of before.split(/\s+/).filter((s) => s.length > 0)) {
-      parts.push(wrapToken(t));
+      parts.push(bare(t));
     }
-    parts.push(m[0]); // already quoted phrase
+    parts.push({ fts: m[0], stop: false }); // already quoted phrase: stopwords inside are kept
     lastIdx = m.index + m[0].length;
   }
   const remaining = q.slice(lastIdx);
   for (const t of remaining.split(/\s+/).filter((s) => s.length > 0)) {
-    parts.push(wrapToken(t));
+    parts.push(bare(t));
   }
-  return parts.length > 0 ? parts.join(' ') : '""';
+  // Unquoted stopwords are on nearly every page, so requiring them changes almost nothing
+  // but makes ranking read their huge posting lists. Drop them unless nothing else is left.
+  const kept = parts.some((p) => !p.stop) ? parts.filter((p) => !p.stop) : parts;
+  return kept.length > 0 ? kept.map((p) => p.fts).join(' ') : '""';
 }
 
 /** FTS5 expression matching any of the given facet tokens in the facets column. */
@@ -167,23 +178,19 @@ function facetClause(tokens: string[]): string {
   return `facets : (${tokens.join(' OR ')})`;
 }
 
-function yearRange(from: number, to: number): string[] {
-  const years: string[] = [];
-  for (let y = from; y <= to; y++) years.push(yearFacet(y));
-  return years;
-}
-
-async function countUpTo(db: D1Database, match: string, cap: number, t: Timings, name: string): Promise<number> {
+async function countUpTo(db: D1Database, match: string, range: [number, number], cap: number, t: Timings, name: string): Promise<number> {
   const { results } = await t.d1(name, db.prepare(
-    `SELECT COUNT(*) as n FROM (SELECT rowid FROM ocr_search WHERE ocr_search MATCH ? LIMIT ?)`
-  ).bind(match, cap).all<{ n: number }>());
+    `SELECT COUNT(*) as n FROM (SELECT rowid FROM ocr_search WHERE ocr_search MATCH ? AND rowid >= ? AND rowid < ? LIMIT ?)`
+  ).bind(match, range[0], range[1], cap).all<{ n: number }>());
   return results[0]?.n ?? 0;
 }
 
 /**
  * Full-text search over the contentless ocr_search index (schema v2).
- * Year and paper filters are FTS terms on the facets column, and rowid order is
- * publication order, so filtering, date sorting and counting never join pages.
+ * rowid order is publication order, so year filters are rowid ranges and date sorts
+ * are rowid order; paper filters are FTS terms on the facets column. Filtering, date
+ * sorting and counting never join pages. (Year facet tokens are also indexed, but OR-ing
+ * 31 of them into the query made bm25 score 32 phrases per match: 2x slower ranking.)
  * Only the result page is joined, and its excerpts are built from the R2 OCR JSON.
  */
 export async function searchOCR(
@@ -207,12 +214,13 @@ export async function searchOCR(
   const offset = (Math.max(1, page) - 1) * ITEMS_PER_PAGE;
 
   // The full range is always applied: the archive has issues outside MIN_YEAR..MAX_YEAR
-  const text = `ocr_text : (${ftsQuery})`;
-  const baseMatch = `${text} AND ${facetClause(yearRange(MIN_YEAR, MAX_YEAR))}`;
-  let filteredMatch = `${text} AND ${facetClause(yearRange(fromYear, toYear))}`;
+  const baseMatch = `ocr_text : (${ftsQuery})`;
+  const baseRange: [number, number] = [yearStartId(MIN_YEAR), yearStartId(MAX_YEAR + 1)];
+  const range: [number, number] = [yearStartId(fromYear), yearStartId(toYear + 1)];
+  let filteredMatch = baseMatch;
   const paperTokens = (papers ?? []).map((p) => paperFacet(p.toLowerCase().replace(/[^a-z0-9-]/g, ''))).filter((t) => t.length > 1);
   if (paperTokens.length > 0) filteredMatch += ` AND ${facetClause(paperTokens)}`;
-  const isFiltered = filteredMatch !== baseMatch;
+  const isFiltered = filteredMatch !== baseMatch || range[0] !== baseRange[0] || range[1] !== baseRange[1];
 
   const [order, outerOrder] = sort === 'date-asc' ? ['rowid ASC', 'm.id ASC']
     : sort === 'date-desc' ? ['rowid DESC', 'm.id DESC'] : ['rank', 'm.r'];
@@ -221,12 +229,13 @@ export async function searchOCR(
     t.d1('d1_results', db.prepare(
       `SELECT pg.page_num, pg.image_url, i.id as issue_id, i.date, i.thumbnail_url, i.ocr_excerpt, i.paper_slug,
               p.title as paper_title, p.location
-       FROM (SELECT rowid AS id, rank AS r FROM ocr_search WHERE ocr_search MATCH ? ORDER BY ${order} LIMIT ? OFFSET ?) m
+       FROM (SELECT rowid AS id, rank AS r FROM ocr_search WHERE ocr_search MATCH ? AND rowid >= ? AND rowid < ?
+             ORDER BY ${order} LIMIT ? OFFSET ?) m
        JOIN pages pg ON pg.id = m.id JOIN issues i ON i.id = pg.issue_id JOIN papers p ON p.slug = i.paper_slug
        ORDER BY ${outerOrder}`
-    ).bind(filteredMatch, ITEMS_PER_PAGE, offset).all<Omit<SearchResult, 'excerpt'> & { image_url: string }>()),
-    countUpTo(db, filteredMatch, SEARCH_COUNT_CAP + 1, t, 'd1_count'),
-    isFiltered ? countUpTo(db, baseMatch, SEARCH_COUNT_CAP + 1, t, 'd1_count_base') : Promise.resolve(-1),
+    ).bind(filteredMatch, range[0], range[1], ITEMS_PER_PAGE, offset).all<Omit<SearchResult, 'excerpt'> & { image_url: string }>()),
+    countUpTo(db, filteredMatch, range, SEARCH_COUNT_CAP + 1, t, 'd1_count'),
+    isFiltered ? countUpTo(db, baseMatch, baseRange, SEARCH_COUNT_CAP + 1, t, 'd1_count_base') : Promise.resolve(-1),
   ]);
   t.add('phase1', Date.now() - phase1, 'results+counts');
   const unfilteredCount = isFiltered ? baseCount : filteredCount;
@@ -252,8 +261,9 @@ export async function searchOCR(
       : t.d1('d1_facets', db.prepare(
         `SELECT pg.paper_slug, p.title, pg.year, COUNT(*) as count
          FROM ocr_search JOIN pages pg ON pg.id = ocr_search.rowid JOIN papers p ON p.slug = pg.paper_slug
-         WHERE ocr_search MATCH ? GROUP BY pg.paper_slug, pg.year`
-      ).bind(baseMatch).all<{ paper_slug: string; title: string; year: number; count: number }>()).then((r) => r.results),
+         WHERE ocr_search MATCH ? AND ocr_search.rowid >= ? AND ocr_search.rowid < ?
+         GROUP BY pg.paper_slug, pg.year`
+      ).bind(baseMatch, baseRange[0], baseRange[1]).all<{ paper_slug: string; title: string; year: number; count: number }>()).then((r) => r.results),
   ]);
   t.add('phase2', Date.now() - phase2, 'excerpts+facets');
 
