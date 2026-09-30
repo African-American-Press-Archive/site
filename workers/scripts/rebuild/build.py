@@ -31,6 +31,12 @@ def facets(slug: str, year: int) -> str:
     return f'p{slug.replace("-", "")} y{year}'
 
 
+def schema_statements(schema: str) -> list[str]:
+    """Schema as one-line statements. Comments are stripped first: they may contain ';'."""
+    code = '\n'.join(l for l in schema.splitlines() if not l.strip().startswith('--'))
+    return [' '.join(st.split()) + ';' for st in code.split(';') if st.strip()]
+
+
 def sql_lit(v) -> str:
     if v is None:
         return 'NULL'
@@ -78,11 +84,8 @@ def main():
     schema = SCHEMA.read_text()
     v2.executescript(schema)
     out = ChunkWriter(REBUILD / 'sql', args.chunk_mb * 1024 * 1024)
-    # Schema goes in the first chunk, one statement per line
-    for stmt in (s.strip() for s in schema.split(';')):
-        body = '\n'.join(l for l in stmt.splitlines() if not l.strip().startswith('--')).strip()
-        if body:
-            out.write(' '.join(body.split()) + ';')
+    for stmt in schema_statements(schema):
+        out.write(stmt)
 
     # Facet tokens must be unique per paper
     slugs = [r[0] for r in old.execute('SELECT slug FROM papers')]
