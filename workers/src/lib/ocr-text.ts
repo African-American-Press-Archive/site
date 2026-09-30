@@ -45,8 +45,37 @@ export async function fetchOcrData(r2: R2Bucket, imageUrl: string): Promise<OcrD
   }
 }
 
-export async function fetchPageText(r2: R2Bucket, imageUrl: string): Promise<string> {
-  return extractText(await fetchOcrData(r2, imageUrl));
+// Extracted page text is cached in the colo's Cache API: result pages recur across the
+// filter/sort/page variants of a search, and a cache hit skips both R2 and JSON parsing.
+const TEXT_CACHE_PREFIX = 'https://dangerouspress.org/__ocr-text/';
+const TEXT_CACHE_TTL = 86400;
+
+/**
+ * Page text, from the edge cache or R2. Pass `waitUntil` so the cache write can
+ * finish after the response is sent. `onSource` reports where the text came from.
+ */
+export async function fetchPageText(
+  r2: R2Bucket,
+  imageUrl: string,
+  waitUntil?: (p: Promise<unknown>) => void,
+  onSource?: (source: 'cache' | 'r2') => void,
+): Promise<string> {
+  const key = new Request(TEXT_CACHE_PREFIX + imageUrlToR2Key(imageUrl));
+  const cache = caches.default;
+  const hit = await cache.match(key);
+  if (hit) {
+    onSource?.('cache');
+    return hit.text();
+  }
+  onSource?.('r2');
+  const text = extractText(await fetchOcrData(r2, imageUrl));
+  if (text) {
+    const put = cache.put(key, new Response(text, {
+      headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': `public, max-age=${TEXT_CACHE_TTL}` },
+    })).catch(() => {});
+    if (waitUntil) waitUntil(put); else await put;
+  }
+  return text;
 }
 
 // Date-ordered page ids: rowid order in ocr_search is publication order.

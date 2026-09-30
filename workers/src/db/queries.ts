@@ -186,7 +186,10 @@ async function countUpTo(db: D1Database, match: string, cap: number, t: Timings,
  * publication order, so filtering, date sorting and counting never join pages.
  * Only the result page is joined, and its excerpts are built from the R2 OCR JSON.
  */
-export async function searchOCR(db: D1Database, r2: R2Bucket, query: string, filters: SearchFilters = {}, t: Timings = new Timings()): Promise<{
+export async function searchOCR(
+  db: D1Database, r2: R2Bucket, query: string, filters: SearchFilters = {}, t: Timings = new Timings(),
+  waitUntil?: (p: Promise<unknown>) => void,
+): Promise<{
   results: SearchResult[]; total: number;
   /** More than SEARCH_COUNT_CAP results match the filters; total is the cap. */
   totalCapped: boolean;
@@ -234,14 +237,15 @@ export async function searchOCR(db: D1Database, r2: R2Bucket, query: string, fil
   const phase2 = Date.now();
   let r2Max = 0;
   let r2Bytes = 0;
+  let cacheHits = 0;
   const [results, groups] = await Promise.all([
-    t.time('r2_excerpts', Promise.all(main.results.map(async ({ image_url, ...r }): Promise<SearchResult> => {
+    t.time('excerpts', Promise.all(main.results.map(async ({ image_url, ...r }): Promise<SearchResult> => {
       const start = Date.now();
-      const text = await fetchPageText(r2, image_url).catch(() => '');
+      const text = await fetchPageText(r2, image_url, waitUntil, (src) => { if (src === 'cache') cacheHits++; }).catch(() => '');
       r2Max = Math.max(r2Max, Date.now() - start);
       r2Bytes += text.length;
       return { ...r, excerpt: buildSnippet(text, terms) };
-    })), () => `n=${main.results.length} slowest=${r2Max}ms text=${Math.round(r2Bytes / 1024)}KB`),
+    })), () => `n=${main.results.length} cached=${cacheHits} slowest=${r2Max}ms text=${Math.round(r2Bytes / 1024)}KB`),
     facetsCapped
       ? Promise.resolve([])
       // Paper counts honor the year filter only; the histogram ignores both filters.

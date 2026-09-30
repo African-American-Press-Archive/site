@@ -27,7 +27,9 @@ export async function issuePageHandler(
 
     // Page text lives in R2; the issue page embeds it for crawlers
     await Promise.all(pages.map(async (p) => {
-      p.ocr_text = p.has_text ? await fetchPageText(c.env.R2, p.image_url).catch(() => null) : null;
+      p.ocr_text = p.has_text
+        ? await fetchPageText(c.env.R2, p.image_url, (w) => c.executionCtx.waitUntil(w)).catch(() => null)
+        : null;
     }));
 
     const safePageNum = Math.max(1, Math.min(pageNum, issue.page_count || 1));
