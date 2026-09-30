@@ -17,8 +17,11 @@ export interface QueryTerm {
   prefix: boolean;
 }
 
+const NON_ASCII = /[^\x00-\x7f]/;
+
 function normalize(token: string): string {
-  return token.normalize('NFD').replace(/\p{M}+/gu, '').toLowerCase();
+  // Diacritic stripping only matters for non-ASCII tokens (most OCR text is ASCII)
+  return NON_ASCII.test(token) ? token.normalize('NFD').replace(/\p{M}+/gu, '').toLowerCase() : token.toLowerCase();
 }
 
 /** Terms to highlight, from the sanitized FTS query (quoted words/phrases and prefix* tokens). */
@@ -49,24 +52,49 @@ function escapeHtml(s: string): string {
  * with hits wrapped in <mark>. Returns an unhighlighted opening if nothing matches.
  */
 export function buildSnippet(text: string, terms: QueryTerm[]): string {
-  const tokens: { start: number; end: number; stem: string; term: number }[] = [];
-  for (const m of text.matchAll(TOKEN_RE)) {
-    tokens.push({ start: m.index!, end: m.index! + m[0].length, stem: stem(normalize(m[0])), term: -1 });
+  // Porter stemming never changes a word's first letter, so only words starting with the
+  // first letter of some term stem can match; skip stemming the rest (most of the page).
+  // Verified on 85,945 words from the corpus (scripts/rebuild/check-porter.mjs word list).
+  const firstLetters = new Set(terms.flatMap((t) => t.stems.map((s) => s[0])));
+  const cache = new Map<string, string>();
+  // Parallel arrays instead of one object per token: pages run to ~10,000 tokens
+  const starts: number[] = [];
+  const ends: number[] = [];
+  const stems: string[] = [];
+  const re = new RegExp(TOKEN_RE.source, 'gu');
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    const word = m[0];
+    const c = word.charCodeAt(0);
+    // Cheap first-letter check before normalizing (ASCII fast path)
+    const first = c < 128 ? word[0].toLowerCase() : normalize(word)[0];
+    let st = '';
+    if (firstLetters.has(first)) {
+      const norm = normalize(word);
+      st = cache.get(norm) ?? stem(norm);
+      cache.set(norm, st);
+    }
+    starts.push(m.index);
+    ends.push(m.index + word.length);
+    stems.push(st);
   }
-  if (tokens.length === 0) return '';
+  const n = starts.length;
+  if (n === 0) return '';
 
   // Mark every token covered by a full match of some term
-  for (let i = 0; i < tokens.length; i++) {
+  const term = new Int16Array(n).fill(-1);
+  for (let i = 0; i < n; i++) {
+    if (stems[i] === '') continue;
     for (let k = 0; k < terms.length; k++) {
-      const { stems, prefix } = terms[k];
-      if (i + stems.length > tokens.length) continue;
+      const { stems: want, prefix } = terms[k];
+      if (i + want.length > n) continue;
       let ok = true;
-      for (let j = 0; j < stems.length && ok; j++) {
-        const s = tokens[i + j].stem;
-        ok = prefix && j === stems.length - 1 ? s.startsWith(stems[j]) : s === stems[j];
+      for (let j = 0; j < want.length && ok; j++) {
+        const s = stems[i + j];
+        ok = prefix && j === want.length - 1 ? s !== '' && s.startsWith(want[j]) : s === want[j];
       }
       if (ok) {
-        for (let j = 0; j < stems.length; j++) tokens[i + j].term = k;
+        for (let j = 0; j < want.length; j++) term[i + j] = k;
         break;
       }
     }
@@ -75,28 +103,27 @@ export function buildSnippet(text: string, terms: QueryTerm[]): string {
   // Pick the window with the most distinct terms, then the most hits, a few tokens before its first hit
   let best = 0;
   let bestScore = -1;
-  for (let i = 0; i < tokens.length; i++) {
-    if (tokens[i].term < 0) continue;
-    const start = Math.max(0, Math.min(i - 5, tokens.length - WINDOW));
+  for (let i = 0; i < n; i++) {
+    if (term[i] < 0) continue;
+    const start = Math.max(0, Math.min(i - 5, n - WINDOW));
     const seen = new Set<number>();
     let hits = 0;
-    for (let j = start; j < Math.min(tokens.length, start + WINDOW); j++) {
-      if (tokens[j].term >= 0) { seen.add(tokens[j].term); hits++; }
+    for (let j = start; j < Math.min(n, start + WINDOW); j++) {
+      if (term[j] >= 0) { seen.add(term[j]); hits++; }
     }
     const score = seen.size * 1000 + hits;
     if (score > bestScore) { bestScore = score; best = start; }
   }
 
-  const last = Math.min(tokens.length, best + WINDOW) - 1;
+  const last = Math.min(n, best + WINDOW) - 1;
   let out = best > 0 ? '...' : '';
-  let pos = tokens[best].start;
+  let pos = starts[best];
   for (let j = best; j <= last; j++) {
-    const t = tokens[j];
-    out += escapeHtml(text.slice(pos, t.start));
-    const word = escapeHtml(text.slice(t.start, t.end));
-    out += t.term >= 0 ? `<mark>${word}</mark>` : word;
-    pos = t.end;
+    out += escapeHtml(text.slice(pos, starts[j]));
+    const word = escapeHtml(text.slice(starts[j], ends[j]));
+    out += term[j] >= 0 ? `<mark>${word}</mark>` : word;
+    pos = ends[j];
   }
-  if (last < tokens.length - 1) out += '...';
+  if (last < n - 1) out += '...';
   return out;
 }

@@ -10,9 +10,19 @@ const ISSUES_PER_PAGE = 12;
 // Counting matches in the FTS index is cheap; grouping them by paper/year needs a pages join.
 export const SEARCH_COUNT_CAP = 50000;
 
+// The papers table (77 rows) changes only when a paper is added, so keep it in isolate
+// memory briefly instead of spending a D1 round trip on every request.
+const PAPERS_TTL_MS = 5 * 60 * 1000;
+let papersCache: { at: number; papers: Promise<Paper[]> } | null = null;
+
 export async function getAllPapers(db: D1Database): Promise<Paper[]> {
-  const { results } = await db.prepare("SELECT * FROM papers ORDER BY CASE WHEN title LIKE 'The %' THEN SUBSTR(title, 5) ELSE title END").all<Paper>();
-  return results;
+  if (!papersCache || Date.now() - papersCache.at > PAPERS_TTL_MS) {
+    const papers = db.prepare("SELECT * FROM papers ORDER BY CASE WHEN title LIKE 'The %' THEN SUBSTR(title, 5) ELSE title END")
+      .all<Paper>().then((r) => r.results);
+    papersCache = { at: Date.now(), papers };
+    papers.catch(() => { papersCache = null; });
+  }
+  return papersCache.papers;
 }
 
 export async function getPaper(db: D1Database, slug: string): Promise<Paper | null> {
