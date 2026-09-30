@@ -4,17 +4,15 @@ Historical descriptions for newspapers in the Dangerous Press Archive. These are
 
 ## File Format
 
-Each file is named `{slug}.md` where `{slug}` matches the paper's slug in the database (e.g., `chicago-defender.md`). Use YAML frontmatter for metadata:
+Each file is a `.md` file with YAML frontmatter. The `slug` field must match the paper's slug in D1 (the filename does not need to match).
 
 ```markdown
 ---
 slug: chicago-whip
-description_source: "[Illinois Digital Newspaper Collection](https://example.com)"
 image_source: "[Illinois Digital Newspaper Collection](https://example.com), a project of the University of Illinois"
 ---
 
-Your prose paragraphs here. Use *italics* for newspaper names.
-Separate paragraphs with blank lines.
+One paragraph of prose. Link the first mention of the paper title to the source of the description text, e.g. the [*Chicago Whip*](https://example.com). Use *italics* for newspaper names mentioned after the first linked reference.
 ```
 
 ### Frontmatter fields
@@ -22,8 +20,16 @@ Separate paragraphs with blank lines.
 | Field | Required | Description |
 |---|---|---|
 | `slug` | Yes | Must match the paper's slug in D1 |
-| `description_source` | No | Credit for the description text, as Markdown link |
-| `image_source` | No | Credit for the digitized images, as Markdown link |
+| `image_source` | No | Credit for the digitized images, as Markdown link. Rendered as "Digitized pages provided by X." at the end of the description. |
+
+### Writing conventions
+
+- Keep each description to a single paragraph.
+- Link the first *italicized* mention of the paper title to the source URL for the description text (e.g., LOC page, IDNC collection page). This serves as the citation.
+- Use `*italics*` for all newspaper names.
+- Use `--` for em dashes (converted automatically).
+- Use `[text](url)` for links (converted to `<a>` tags).
+- Write original prose. Do not copy from source descriptions.
 
 ## Uploading to the site
 
@@ -50,9 +56,7 @@ python3 scripts/upload-descriptions.py --local
 
 ## Adding a new paper description
 
-1. Create `{slug}.md` in this folder
-2. Add frontmatter with at least `slug`
-3. Write the prose (Markdown, will be converted to HTML)
+1. Create a `.md` file in this folder (any name works)
+2. Add frontmatter with `slug` and `image_source`
+3. Write one paragraph with the first title mention linked to the source
 4. Run `python3 scripts/upload-descriptions.py --remote`
-5. Deploy: `cd workers && npx wrangler deploy`
-   (Only needed if template code changed; description updates are data-only)

@@ -1,72 +1,134 @@
-import type { Paper, Issue, YearStat } from '../types';
-import { layout, escapeHtml } from './layout';
+import type { Paper, Issue } from '../types';
+import { layout, escapeHtml, escapeAttr } from './layout';
 import { breadcrumb } from './components/breadcrumb';
 import { issueCard } from './components/issue-card';
-import { timeline, monthPills } from './components/timeline';
 import { pagination } from './components/pagination';
 
 const ISSUES_PER_PAGE = 12;
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December'];
+const MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 export function paperDetailPage(
   paper: Paper,
   issues: Issue[],
   total: number,
-  yearStats: YearStat[],
-  monthStats: { month: number; count: number }[],
-  opts: { year?: number; month?: number; page?: number; sort?: string },
+  opts: { year?: number; month?: number; page?: number; sort?: string; mode: 'years' | 'months' | 'issues' },
 ): string {
-  const { year, month, page = 1, sort = 'date-asc' } = opts;
+  const { year, month, page = 1, sort = 'date-asc', mode } = opts;
 
-  const crumbs = breadcrumb([
+  // Breadcrumbs
+  const crumbItems: { label: string; href?: string }[] = [
     { label: 'Papers', href: '/papers' },
-    { label: paper.title },
-  ]);
+  ];
+  if (mode === 'years') {
+    crumbItems.push({ label: paper.title });
+  } else if (mode === 'months') {
+    crumbItems.push({ label: paper.title, href: `/papers/${paper.slug}` });
+    crumbItems.push({ label: String(year) });
+  } else {
+    crumbItems.push({ label: paper.title, href: `/papers/${paper.slug}` });
+    if (year) crumbItems.push({ label: String(year), href: `/papers/${paper.slug}?year=${year}` });
+    if (month) crumbItems.push({ label: MONTH_NAMES[month - 1] });
+  }
+  const crumbs = breadcrumb(crumbItems);
 
-  const timelineHtml = timeline(yearStats, year ?? null, paper.slug, total);
-
-  let monthPillsHtml = '';
-  if (year && monthStats.length > 0) {
-    const baseWithYear = `/papers/${paper.slug}?year=${year}`;
-    monthPillsHtml = monthPills(monthStats, month ?? null, baseWithYear);
+  // Contextual search placeholder
+  const shortName = paper.title.split(' ').slice(0, 3).join(' ');
+  let searchPlaceholder = `Search the ${shortName}...`;
+  let searchRestriction = `paper=${paper.slug}`;
+  if (year) {
+    searchPlaceholder = `Search the ${shortName}, ${year}...`;
+    searchRestriction += `&from=${year}&to=${year}`;
+  }
+  if (year && month) {
+    searchPlaceholder = `Search the ${shortName}, ${MONTH_NAMES[month - 1]} ${year}...`;
   }
 
-  const baseUrl = buildBaseUrl(paper.slug, year, month);
-  const sortOther = sort === 'date-asc' ? 'date-desc' : 'date-asc';
-  const sortLabel = sort === 'date-asc' ? 'Oldest first' : 'Newest first';
-  const sortToggleUrl = buildBaseUrl(paper.slug, year, month, sortOther);
+  const searchBar = `
+    <form action="/search" method="get" class="paper-search-form">
+      <input type="hidden" name="paper" value="${escapeAttr(paper.slug)}">
+      ${year ? `<input type="hidden" name="from" value="${year}"><input type="hidden" name="to" value="${year}">` : ''}
+      <input type="search" name="q" placeholder="${escapeAttr(searchPlaceholder)}" class="search-input" aria-label="${escapeAttr(searchPlaceholder)}">
+      <button type="submit" class="search-button">Search</button>
+    </form>
+  `;
 
-  const cards = issues.map((i) => issueCard(i, paper.title, paper.slug)).join('');
-  const paginationHtml = pagination(baseUrl, page, total, ISSUES_PER_PAGE);
-
+  // Year range
   const years = paper.first_date?.slice(0, 4) ?? '';
   const yearsEnd = paper.last_date?.slice(0, 4) ?? '';
-  const dateRange = years && yearsEnd ? `${years}–${yearsEnd}` : '';
+  const dateRange = years && yearsEnd ? `${years}\u2013${yearsEnd}` : '';
+
+  // Grid content depends on mode
+  let gridHtml = '';
+  let controlsHtml = '';
+
+  if (mode === 'years') {
+    // Cover cards with year overlay
+    gridHtml = issues.map((issue) => {
+      const href = `/papers/${paper.slug}?year=${issue.year}`;
+      const thumb = issue.thumbnail_url ?? '';
+      return `<a href="${escapeAttr(href)}" class="browse-card">
+        <div class="browse-card-img">
+          ${thumb ? `<img src="${escapeAttr(thumb)}" alt="${issue.year}" loading="lazy">` : '<div class="browse-card-placeholder"></div>'}
+        </div>
+        <div class="browse-card-label">${issue.year}</div>
+      </a>`;
+    }).join('');
+    controlsHtml = '';
+  } else if (mode === 'months') {
+    // Cover cards with month overlay
+    gridHtml = issues.map((issue) => {
+      const href = `/papers/${paper.slug}?year=${year}&month=${issue.month}`;
+      const thumb = issue.thumbnail_url ?? '';
+      return `<a href="${escapeAttr(href)}" class="browse-card">
+        <div class="browse-card-img">
+          ${thumb ? `<img src="${escapeAttr(thumb)}" alt="${MONTH_SHORT[issue.month - 1]} ${year}" loading="lazy">` : '<div class="browse-card-placeholder"></div>'}
+        </div>
+        <div class="browse-card-label">${MONTH_SHORT[issue.month - 1]}</div>
+      </a>`;
+    }).join('');
+    controlsHtml = '';
+  } else {
+    // Normal issue cards with pagination
+    const baseUrl = buildBaseUrl(paper.slug, year, month);
+    const sortOther = sort === 'date-asc' ? 'date-desc' : 'date-asc';
+    const sortLabel = sort === 'date-asc' ? 'Oldest first' : 'Newest first';
+    const sortToggleUrl = buildBaseUrl(paper.slug, year, month, sortOther);
+
+    gridHtml = issues.map((i) => issueCard(i, paper.title, paper.slug)).join('');
+    controlsHtml = `
+      <p class="paper-detail-count">${total.toLocaleString()} issue${total !== 1 ? 's' : ''}</p>
+      <a href="${sortToggleUrl}&sort=${sortOther}" class="sort-toggle">${sortLabel}</a>
+    `;
+  }
+
+  const paginationHtml = mode === 'issues'
+    ? pagination(buildBaseUrl(paper.slug, year, month), page, total, ISSUES_PER_PAGE)
+    : '';
+
+  // Compact header for drill-down views vs full header for overview
+  const showDescription = mode === 'years' && paper.description;
+  const subheading = mode === 'months' && year ? String(year)
+    : mode === 'issues' && year && month ? `${MONTH_NAMES[month - 1]} ${year}`
+    : null;
 
   const content = `
     ${crumbs}
     <div class="paper-detail-header">
       <div class="paper-detail-title-block">
-        <h1>${escapeHtml(paper.title)}</h1>
-        ${paper.location ? `<p class="paper-detail-location">${escapeHtml(paper.location)}</p>` : ''}
-        <p class="paper-detail-meta">${dateRange ? `${dateRange} · ` : ''}${paper.issue_count.toLocaleString()} issues</p>
+        <h1>${escapeHtml(paper.title)}${subheading ? `, <span class="paper-detail-sub">${subheading}</span>` : ''}</h1>
+        ${!subheading && paper.location ? `<p class="paper-detail-location">${escapeHtml(paper.location)}</p>` : ''}
+        ${!subheading ? `<p class="paper-detail-meta">${dateRange ? `${dateRange} \u00B7 ` : ''}${paper.issue_count.toLocaleString()} issues</p>` : ''}
       </div>
-      ${paper.thumbnail_url ? `<div class="paper-detail-masthead"><img src="${escapeHtml(paper.thumbnail_url)}" alt="${escapeHtml(paper.title)}" loading="lazy"></div>` : ''}
+      <div class="paper-detail-search">${searchBar}</div>
     </div>
-    ${paper.description ? `<div class="paper-about">
-      ${paper.description_source ? `<p class="paper-about-credit">This description is from ${paper.description_source}.</p>` : ''}
-      <div class="paper-about-text">${paper.description}</div>
-      ${paper.image_source ? `<p class="paper-about-credit">About these images: The digitized newspaper pages are provided by ${paper.image_source}.</p>` : ''}
+    ${showDescription ? `<div class="paper-about">
+      <div class="paper-about-text">${paper.image_source ? paper.description.replace(/<\/p>\s*$/, ` Digitized pages provided by ${paper.image_source}.</p>`) : paper.description}</div>
     </div>` : ''}
-    <div class="paper-detail-timeline">
-      ${timelineHtml}
-      ${monthPillsHtml}
-    </div>
-    <div class="paper-detail-controls">
-      <p class="paper-detail-count">${total.toLocaleString()} issue${total !== 1 ? 's' : ''}</p>
-      <a href="${sortToggleUrl}&sort=${sortOther}" class="sort-toggle">${sortLabel}</a>
-    </div>
-    <div class="issue-grid">
-      ${cards || '<p class="no-results">No issues found for the selected filters.</p>'}
+    ${controlsHtml ? `<div class="paper-detail-controls">${controlsHtml}</div>` : ''}
+    <div class="${mode === 'issues' ? 'issue-grid' : 'browse-grid'}">
+      ${gridHtml || '<p class="no-results">No issues found.</p>'}
     </div>
     ${paginationHtml}
   `;
@@ -75,10 +137,10 @@ export function paperDetailPage(
 
   return layout(
     {
-      title: paper.title,
+      title: year && month ? `${paper.title} — ${MONTH_NAMES[month - 1]} ${year}` : year ? `${paper.title} — ${year}` : paper.title,
       description,
       ogImage: paper.thumbnail_url ?? undefined,
-      canonicalUrl: `https://dangerouspress.com/papers/${paper.slug}`,
+      canonicalUrl: `https://dangerouspress.org/papers/${paper.slug}`,
       bodyClass: 'paper-detail-page',
     },
     content,

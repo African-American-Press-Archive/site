@@ -52,6 +52,7 @@ const PaperData = {
         'Voice of the People': 'Laurel, Mississippi',
         'Wichita Searchlight': 'Wichita, Kansas',
         'Wisconsin Weekly Blade': 'Milwaukee, Wisconsin',
+        'Dayton Forum': 'Dayton, Ohio',
     }),
 
     /**

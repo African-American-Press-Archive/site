@@ -2,17 +2,31 @@ import type { YearStat } from '../../types';
 
 export function timeline(yearStats: YearStat[], selectedYear: number | null, baseUrl: string, totalIssues: number): string {
   if (yearStats.length === 0) return '';
-  const maxCount = Math.max(...yearStats.map((s) => s.count));
-  const maxBarHeight = 60;
-  const minBarHeight = 4;
-  const bars = yearStats.map((stat) => {
-    const height = Math.max(minBarHeight, Math.round((stat.count / maxCount) * maxBarHeight));
+
+  // Completeness tiers: weekly papers produce ~52 issues/year
+  function tier(count: number): string {
+    if (count >= 48) return 'full';
+    if (count >= 36) return 'high';
+    if (count >= 20) return 'mid';
+    return 'low';
+  }
+
+  const badges = yearStats.map((stat) => {
     const selected = stat.year === selectedYear;
     const href = selected ? `/papers/${baseUrl}` : `/papers/${baseUrl}?year=${stat.year}`;
-    return `<a href="${href}" class="timeline-bar-col ${selected ? 'selected' : ''}" data-year="${stat.year}" data-count="${stat.count}" title="${stat.year}: ${stat.count} issues"><div class="timeline-bar" style="height:${height}px"></div></a>`;
+    return `<a href="${href}" class="year-badge year-badge--${tier(stat.count)} ${selected ? 'year-badge--selected' : ''}" title="${stat.year}: ${stat.count} issues">
+      <span class="year-badge-year">${stat.year}</span>
+      <span class="year-badge-count">${stat.count}</span>
+    </a>`;
   });
-  const labels = yearStats.filter((_, i) => i % 5 === 0 || i === yearStats.length - 1).map((s) => `<span class="timeline-label">${s.year}</span>`);
-  return `<div class="timeline-scrubber"><div class="timeline-header"><span class="timeline-title">TIMELINE</span><span class="timeline-total">${totalIssues.toLocaleString()} issues</span></div><div class="timeline-bars">${bars.join('')}</div><div class="timeline-labels">${labels.join('')}</div></div>`;
+
+  return `<div class="year-strip">
+    <div class="year-strip-header">
+      <span class="year-strip-title">YEARS</span>
+      <span class="year-strip-total">${totalIssues.toLocaleString()} issues</span>
+    </div>
+    <div class="year-strip-badges">${badges.join('')}</div>
+  </div>`;
 }
 
 export function monthPills(months: { month: number; count: number }[], selectedMonth: number | null, baseUrl: string): string {

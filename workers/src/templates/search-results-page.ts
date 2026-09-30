@@ -1,4 +1,5 @@
 import type { SearchResult, SearchFilters } from '../types';
+import { MIN_YEAR, MAX_YEAR, YEAR_LABEL } from '../types';
 import { layout, escapeHtml, escapeAttr } from './layout';
 import { pagination } from './components/pagination';
 
@@ -20,8 +21,8 @@ function buildSearchUrl(
   if (q) params.set('q', q);
   const from = overrides.fromYear ?? filters.fromYear;
   const to = overrides.toYear ?? filters.toYear;
-  if (from && from !== 1905) params.set('from', String(from));
-  if (to && to !== 1929) params.set('to', String(to));
+  if (from && from !== MIN_YEAR) params.set('from', String(from));
+  if (to && to !== MAX_YEAR) params.set('to', String(to));
   const papers = overrides.papers ?? filters.papers;
   if (papers && papers.length > 0) papers.forEach((p) => params.append('paper', p));
   const sort = overrides.sort ?? filters.sort;
@@ -63,15 +64,16 @@ export function searchResultsPage(
   paperCounts: Map<string, { title: string; count: number }>,
   allPapers: Array<{ slug: string; title: string }>,
   yearCounts: { year: number; count: number }[] = [],
+  capped = false,
 ): string {
-  const { fromYear = 1905, toYear = 1929, papers: selectedPapers = [], sort = 'relevance', page = 1 } = filters;
+  const { fromYear = MIN_YEAR, toYear = MAX_YEAR, papers: selectedPapers = [], sort = 'relevance', page = 1 } = filters;
 
   const baseSearchUrl = buildSearchUrl(query, filters, { page: 1 });
 
-  // Build year histogram — always show all years 1905-1929
+  // Build year histogram — always show all years
   const yearMap = new Map(yearCounts.map((y) => [y.year, y.count]));
   const maxCount = Math.max(1, ...yearCounts.map((y) => y.count));
-  const allYears = Array.from({ length: 25 }, (_, i) => 1905 + i);
+  const allYears = Array.from({ length: MAX_YEAR - MIN_YEAR + 1 }, (_, i) => MIN_YEAR + i);
   const histogramBars = allYears.map((year) => {
     const count = yearMap.get(year) ?? 0;
     const heightPct = count > 0 ? Math.max(4, Math.round((count / maxCount) * 50)) : 0;
@@ -84,7 +86,7 @@ export function searchResultsPage(
   }).join('');
 
   const yearLabels = allYears
-    .filter((y) => y % 5 === 0 || y === 1929)
+    .filter((y) => y % 5 === 0 || y === MAX_YEAR)
     .map((y) => `<span class="year-label">${y}</span>`)
     .join('');
 
@@ -92,11 +94,13 @@ export function searchResultsPage(
   const dateRangeSidebar = `<div class="filter-section">
   <h3 class="filter-heading">Date Range</h3>
   <div class="year-histogram">
-    <div class="year-histogram-bars">${histogramBars}</div>
-    <div class="year-histogram-labels">${yearLabels}</div>
+    ${capped
+      ? `<p class="filter-note">Too many matches to chart by year. Add words or narrow the date range.</p>`
+      : `<div class="year-histogram-bars">${histogramBars}</div>
+    <div class="year-histogram-labels">${yearLabels}</div>`}
     <div class="year-histogram-range">
-      <input type="range" id="from-year-range" min="1905" max="1929" value="${fromYear}" class="year-range-input">
-      <input type="range" id="to-year-range" min="1905" max="1929" value="${toYear}" class="year-range-input">
+      <input type="range" id="from-year-range" min="${MIN_YEAR}" max="${MAX_YEAR}" value="${fromYear}" class="year-range-input">
+      <input type="range" id="to-year-range" min="${MIN_YEAR}" max="${MAX_YEAR}" value="${toYear}" class="year-range-input">
     </div>
     <div class="year-range-display">
       <span id="from-year-display">${fromYear}</span> – <span id="to-year-display">${toYear}</span>
@@ -123,9 +127,10 @@ export function searchResultsPage(
   <div class="filter-sort-inline">${sortLinks}</div>
 </div>`;
 
-  // Sidebar: newspapers — collapsible, only show papers with results by default
-  const papersWithResults = allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) > 0);
-  const papersWithoutResults = allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) === 0);
+  // Sidebar: newspapers — collapsible, only show papers with results by default.
+  // When capped there are no per-paper counts, so every paper is listed without one.
+  const papersWithResults = capped ? allPapers : allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) > 0);
+  const papersWithoutResults = capped ? [] : allPapers.filter((p) => (paperCounts.get(p.slug)?.count ?? 0) === 0);
   const selectedCount = selectedPapers.length;
 
   const paperCheckboxes = papersWithResults
@@ -135,7 +140,7 @@ export function searchResultsPage(
       return `<label class="filter-checkbox">
       <input type="checkbox" name="paper" value="${escapeAttr(p.slug)}" ${checked}>
       <span class="filter-checkbox-label">${escapeHtml(p.title)}</span>
-      <span class="filter-count">${count}</span>
+      ${capped ? '' : `<span class="filter-count">${count}</span>`}
     </label>`;
     })
     .join('\n');
@@ -153,8 +158,12 @@ export function searchResultsPage(
   const papersSidebar = `<div class="filter-section">
   <h3 class="filter-heading">Newspapers${selectedCount > 0 ? ` (${selectedCount} selected)` : ''}</h3>
   <details class="filter-papers-details">
-    <summary class="filter-papers-toggle">${papersWithResults.length} papers with results</summary>
+    <summary class="filter-papers-toggle">${capped ? `${allPapers.length} papers` : `${papersWithResults.length} papers with results`}</summary>
     <div class="filter-papers">
+      <div class="filter-papers-actions">
+        <button type="button" id="select-all-papers" class="filter-action-btn">Select all</button>
+        <button type="button" id="select-none-papers" class="filter-action-btn">Select none</button>
+      </div>
       ${paperCheckboxes}
       ${papersWithoutResults.length > 0 ? `
         <details class="filter-papers-empty-details">
@@ -172,7 +181,9 @@ export function searchResultsPage(
 
   const resultCountText = total === 0
     ? `No results for "${escapeHtml(query)}"`
-    : `${total.toLocaleString()} result${total !== 1 ? 's' : ''} for "${escapeHtml(query)}"`;
+    : capped
+      ? `More than ${total.toLocaleString()} results for "${escapeHtml(query)}"`
+      : `${total.toLocaleString()} result${total !== 1 ? 's' : ''} for "${escapeHtml(query)}"`;
 
   const content = `
 <div class="search-page">
@@ -211,7 +222,7 @@ export function searchResultsPage(
   return layout(
     {
       title: `Search: ${query}`,
-      description: `Search results for "${query}" across the Dangerous Press archive of African American newspapers 1905–1929.`,
+      description: `Search results for "${query}" across the Dangerous Press archive of African American newspapers ${YEAR_LABEL}.`,
       bodyClass: 'search-page-body',
     },
     content,

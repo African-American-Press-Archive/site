@@ -1,6 +1,6 @@
 import { Hono } from 'hono';
-import type { Env } from '../types';
-import { getAllPapers, getPaper, getIssuesByPaper, getYearStats, getMonthStats } from '../db/queries';
+import type { Env, Issue } from '../types';
+import { getAllPapers, getPaper, getIssuesByPaper, getYearStats, getMonthStats, getOneIssuePerYear, getOneIssuePerMonth } from '../db/queries';
 import { paperGalleryPage } from '../templates/paper-gallery-page';
 import { paperDetailPage } from '../templates/paper-detail-page';
 import { notFoundPage, errorPage } from '../templates/error-page';
@@ -12,14 +12,18 @@ const papers = new Hono<{ Bindings: Env }>();
 papers.get('/', async (c) => {
   try {
     const allPapers = await getAllPapers(c.env.DB);
-    return c.html(paperGalleryPage(allPapers));
+    return c.html(paperGalleryPage(allPapers), 200, { 'Cache-Control': 'public, max-age=3600' });
   } catch (err) {
     console.error('Paper gallery error:', err);
     return c.html(errorPage(), 500);
   }
 });
 
-// GET /papers/:slug — paper detail with issue grid + timeline
+// GET /papers/:slug — paper detail with issue grid
+// Three modes:
+//   1. No year/month → year overview (one cover per year)
+//   2. year set, no month → month overview (one cover per month)
+//   3. year+month set → all issues for that month, paginated
 papers.get('/:slug', async (c) => {
   const slug = c.req.param('slug');
   const query = c.req.query();
@@ -32,13 +36,33 @@ papers.get('/:slug', async (c) => {
     const paper = await getPaper(c.env.DB, slug);
     if (!paper) return c.html(notFoundPage(), 404);
 
-    const [{ issues, total }, yearStats, monthStats] = await Promise.all([
-      getIssuesByPaper(c.env.DB, slug, { year, month, page, sort }),
-      getYearStats(c.env.DB, slug),
-      year ? getMonthStats(c.env.DB, year, slug) : Promise.resolve([]),
-    ]);
+    let issues: Issue[];
+    let total: number;
+    let mode: 'years' | 'months' | 'issues';
 
-    return c.html(paperDetailPage(paper, issues, total, yearStats, monthStats, { year, month, page, sort }));
+    if (!year && !month) {
+      // Mode 1: year overview
+      issues = await getOneIssuePerYear(c.env.DB, slug);
+      total = paper.issue_count;
+      mode = 'years';
+    } else if (year && !month) {
+      // Mode 2: month overview for a year
+      issues = await getOneIssuePerMonth(c.env.DB, slug, year);
+      total = issues.length;
+      mode = 'months';
+    } else {
+      // Mode 3: all issues for year+month
+      const result = await getIssuesByPaper(c.env.DB, slug, { year, month, page, sort });
+      issues = result.issues;
+      total = result.total;
+      mode = 'issues';
+    }
+
+    return c.html(
+      paperDetailPage(paper, issues, total, { year, month, page, sort, mode }),
+      200,
+      { 'Cache-Control': 'public, max-age=3600' },
+    );
   } catch (err) {
     console.error('Paper detail error:', err);
     return c.html(errorPage(), 500);

@@ -1,4 +1,17 @@
+# dangerouspress.org
+# Content (papers, issues, date browse, about) stays crawlable so search
+# engines can index the archive. The disallowed paths are crawl-traps or
+# expensive endpoints that scrapers should not walk:
+#   /search  — effectively infinite query-string URL space; hits D1 + FTS5
+#   /ocr/    — per-page OCR JSON; each request also fetches R2
+#   /download/ — per-page image downloads
+#   /admin/  — internal indexing endpoints, not for crawling
+
 User-agent: *
 Allow: /
+Disallow: /search
+Disallow: /ocr/
+Disallow: /download/
+Disallow: /admin/
 
 Sitemap: https://dangerouspress.org/sitemap.xml

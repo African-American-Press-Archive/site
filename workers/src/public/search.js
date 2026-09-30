@@ -63,4 +63,20 @@
 
   // Initial sync
   update();
+
+  // Paper filter: select all / select none
+  var selectAll = document.getElementById('select-all-papers');
+  var selectNone = document.getElementById('select-none-papers');
+  var paperCheckboxes = document.querySelectorAll('input[name="paper"]');
+
+  if (selectAll) {
+    selectAll.addEventListener('click', function () {
+      paperCheckboxes.forEach(function (cb) { cb.checked = true; });
+    });
+  }
+  if (selectNone) {
+    selectNone.addEventListener('click', function () {
+      paperCheckboxes.forEach(function (cb) { cb.checked = false; });
+    });
+  }
 })();

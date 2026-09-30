@@ -1,6 +1,6 @@
 import { Hono } from 'hono';
-import type { Env } from '../types';
-import type { SearchFilters } from '../types';
+import type { Env, SearchFilters } from '../types';
+import { MIN_YEAR, MAX_YEAR } from '../types';
 import { searchOCR, getAllPapers } from '../db/queries';
 import { searchResultsPage } from '../templates/search-results-page';
 import { errorPage } from '../templates/error-page';
@@ -19,20 +19,20 @@ search.get('/', async (c) => {
   const paperParams: string[] = c.req.queries('paper') ?? [];
 
   const filters: SearchFilters = {
-    fromYear: fromParam ? parseInt(fromParam, 10) : 1905,
-    toYear: toParam ? parseInt(toParam, 10) : 1929,
+    fromYear: fromParam ? parseInt(fromParam, 10) : MIN_YEAR,
+    toYear: toParam ? parseInt(toParam, 10) : MAX_YEAR,
     papers: paperParams.length > 0 ? paperParams : undefined,
     sort: sortParam && ['relevance', 'date-asc', 'date-desc'].includes(sortParam) ? sortParam : 'relevance',
     page: pageParam ? parseInt(pageParam, 10) : 1,
   };
 
   try {
-    const [{ results, total, paperCounts, yearCounts }, allPapers] = await Promise.all([
+    const [{ results, total, capped, paperCounts, yearCounts }, allPapers] = await Promise.all([
       searchOCR(c.env.DB, query, filters),
       getAllPapers(c.env.DB),
     ]);
 
-    const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts);
+    const html = searchResultsPage(query, results, total, filters, paperCounts, allPapers, yearCounts, capped);
 
     return c.html(html, 200, {
       'Cache-Control': 'public, max-age=3600',

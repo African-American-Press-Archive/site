@@ -633,12 +633,14 @@
     ocrState.panelVisible = true;
     ocrPanel.classList.remove('hidden');
     ocrToggleBtn.classList.add('active');
+    ocrOverlays.classList.add('ocr-overlays-visible');
   }
 
   function hideOCRPanel() {
     ocrState.panelVisible = false;
     ocrPanel.classList.add('hidden');
     ocrToggleBtn.classList.remove('active');
+    ocrOverlays.classList.remove('ocr-overlays-visible');
     clearOCRHighlight();
   }
 

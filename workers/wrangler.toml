@@ -10,9 +10,11 @@ routes = [
   { pattern = "beta.dangerouspress.org", custom_domain = true }
 ]
 
-# Cron: hourly scan of R2 for new OCR files (backstop for webhook)
+# Cron: hourly scan of R2 for new OCR files (backstop for webhook).
+# Disabled 2026-09-30: OCR backfill is done, and each run full-scans pages and blocks D1.
+# To re-enable: crons = ["0 * * * *"]
 [triggers]
-crons = ["0 * * * *"]
+crons = []
 
 [assets]
 directory = "./src/public/"

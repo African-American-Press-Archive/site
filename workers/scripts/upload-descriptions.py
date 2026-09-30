@@ -51,10 +51,10 @@ def md_to_html(md_text):
     paragraphs = re.split(r"\n\n+", md_text.strip())
     html_parts = []
     for p in paragraphs:
+        # Convert [text](url) to <a> tags (before italics, so [*text*](url) works)
+        p = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', p)
         # Convert *text* to <em>text</em>
         p = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", p)
-        # Convert [text](url) to <a> tags
-        p = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2" target="_blank" rel="noopener">\1</a>', p)
         # Convert -- to em dash
         p = p.replace("--", "\u2014")
         # Wrap in <p>
