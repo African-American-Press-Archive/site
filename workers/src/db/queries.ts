@@ -216,21 +216,26 @@ export async function searchOCR(db: D1Database, r2: R2Bucket, query: string, fil
   const unfilteredCount = isFiltered ? baseCount : filteredCount;
 
   const terms = queryTerms(ftsQuery);
-  const results: SearchResult[] = await Promise.all(main.results.map(async ({ image_url, ...r }) => ({
-    ...r,
-    excerpt: buildSnippet(await fetchPageText(r2, image_url).catch(() => ''), terms),
-  })));
+  const facetsCapped = unfilteredCount > SEARCH_COUNT_CAP;
+  // Excerpts (R2 reads) and the facet query (D1) are independent: run them together.
+  const [results, groups] = await Promise.all([
+    Promise.all(main.results.map(async ({ image_url, ...r }): Promise<SearchResult> => ({
+      ...r,
+      excerpt: buildSnippet(await fetchPageText(r2, image_url).catch(() => ''), terms),
+    }))),
+    facetsCapped
+      ? Promise.resolve([])
+      // Paper counts honor the year filter only; the histogram ignores both filters.
+      : db.prepare(
+        `SELECT pg.paper_slug, p.title, pg.year, COUNT(*) as count
+         FROM ocr_search JOIN pages pg ON pg.id = ocr_search.rowid JOIN papers p ON p.slug = pg.paper_slug
+         WHERE ocr_search MATCH ? GROUP BY pg.paper_slug, pg.year`
+      ).bind(baseMatch).all<{ paper_slug: string; title: string; year: number; count: number }>().then((r) => r.results),
+  ]);
 
   const paperCounts = new Map<string, { title: string; count: number }>();
   const yearCounts: { year: number; count: number }[] = [];
-  const facetsCapped = unfilteredCount > SEARCH_COUNT_CAP;
-  if (!facetsCapped) {
-    // Paper counts honor the year filter only; the histogram ignores both filters.
-    const { results: groups } = await db.prepare(
-      `SELECT pg.paper_slug, p.title, pg.year, COUNT(*) as count
-       FROM ocr_search JOIN pages pg ON pg.id = ocr_search.rowid JOIN papers p ON p.slug = pg.paper_slug
-       WHERE ocr_search MATCH ? GROUP BY pg.paper_slug, pg.year`
-    ).bind(baseMatch).all<{ paper_slug: string; title: string; year: number; count: number }>();
+  {
     const yearTotals = new Map<number, number>();
     for (const g of groups) {
       yearTotals.set(g.year, (yearTotals.get(g.year) ?? 0) + g.count);
