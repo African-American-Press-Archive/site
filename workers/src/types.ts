@@ -32,6 +32,7 @@ export interface Issue {
   page_count: number;
   thumbnail_url: string | null;
   ocr_excerpt: string | null;
+  source_url: string | null;
 }
 
 export interface Page {

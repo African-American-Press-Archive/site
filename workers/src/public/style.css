@@ -801,6 +801,12 @@ main {
   font-size: 0.9rem;
 }
 
+.paper-detail-source {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
 .paper-detail-header .paper-detail-search {
   flex-shrink: 0;
   margin-bottom: 0;
@@ -1189,6 +1195,16 @@ main {
 .issue-meta {
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+.issue-source {
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+.issue-source a,
+.paper-detail-source a {
+  color: var(--unc-tile-teal);
+  text-decoration: underline;
 }
 
 .paper-masthead-small {

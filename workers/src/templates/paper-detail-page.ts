@@ -120,11 +120,12 @@ export function paperDetailPage(
         <h1>${escapeHtml(paper.title)}${subheading ? `, <span class="paper-detail-sub">${subheading}</span>` : ''}</h1>
         ${!subheading && paper.location ? `<p class="paper-detail-location">${escapeHtml(paper.location)}</p>` : ''}
         ${!subheading ? `<p class="paper-detail-meta">${dateRange ? `${dateRange} \u00B7 ` : ''}${paper.issue_count.toLocaleString()} issues</p>` : ''}
+        ${!subheading && paper.image_source ? `<p class="paper-detail-source">Digitized pages provided by ${paper.image_source}.</p>` : ''}
       </div>
       <div class="paper-detail-search">${searchBar}</div>
     </div>
     ${showDescription ? `<div class="paper-about">
-      <div class="paper-about-text">${paper.image_source ? paper.description.replace(/<\/p>\s*$/, ` Digitized pages provided by ${paper.image_source}.</p>`) : paper.description}</div>
+      <div class="paper-about-text">${paper.description}</div>
     </div>` : ''}
     ${controlsHtml ? `<div class="paper-detail-controls">${controlsHtml}</div>` : ''}
     <div class="${mode === 'issues' ? 'issue-grid' : 'browse-grid'}">

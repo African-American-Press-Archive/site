@@ -3,6 +3,24 @@ import { layout, escapeHtml, escapeAttr } from './layout';
 import { breadcrumb } from './components/breadcrumb';
 import { formatDateLong, formatDateMedium } from './components/date-fmt';
 
+// Archive names for issues.source_url hosts, used in the "View this issue at" link
+const SOURCE_NAMES: Record<string, string> = {
+  'www.loc.gov': 'the Library of Congress',
+  'gahistoricnewspapers.galileo.usg.edu': 'the Digital Library of Georgia',
+  'newspapers.digitalnc.org': 'DigitalNC',
+};
+
+function sourceLink(url: string | null): string {
+  if (!url) return '';
+  let name: string;
+  try {
+    name = SOURCE_NAMES[new URL(url).hostname] ?? 'the original archive';
+  } catch {
+    return '';
+  }
+  return `<p class="issue-source"><a href="${escapeAttr(url)}" target="_blank" rel="noopener">View this issue at ${name} \u2197</a></p>`;
+}
+
 export function issuePage(
   paper: Paper,
   issue: Issue,
@@ -59,6 +77,7 @@ export function issuePage(
         <p class="issue-date">${displayDate}</p>
         ${paper.location ? `<p class="issue-location">${escapeHtml(paper.location)}</p>` : ''}
         <p class="issue-meta">${issue.page_count} page${issue.page_count !== 1 ? 's' : ''}</p>
+        ${sourceLink(issue.source_url)}
       </div>
     </div>
     <div class="issue-page-grid">

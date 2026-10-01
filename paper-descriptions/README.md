@@ -9,7 +9,6 @@ Each file is a `.md` file with YAML frontmatter. The `slug` field must match the
 ```markdown
 ---
 slug: chicago-whip
-image_source: "[Illinois Digital Newspaper Collection](https://example.com), a project of the University of Illinois"
 ---
 
 One paragraph of prose. Link the first mention of the paper title to the source of the description text, e.g. the [*Chicago Whip*](https://example.com). Use *italics* for newspaper names mentioned after the first linked reference.
@@ -20,7 +19,6 @@ One paragraph of prose. Link the first mention of the paper title to the source 
 | Field | Required | Description |
 |---|---|---|
 | `slug` | Yes | Must match the paper's slug in D1 |
-| `image_source` | No | Credit for the digitized images, as Markdown link. Rendered as "Digitized pages provided by X." at the end of the description. |
 
 ### Writing conventions
 
@@ -57,6 +55,6 @@ python3 scripts/upload-descriptions.py --local
 ## Adding a new paper description
 
 1. Create a `.md` file in this folder (any name works)
-2. Add frontmatter with `slug` and `image_source`
+2. Add frontmatter with `slug`. Image credits are set separately, in `workers/scripts/set-sources.py`
 3. Write one paragraph with the first title mention linked to the source
 4. Run `python3 scripts/upload-descriptions.py --remote`

@@ -3,7 +3,8 @@
 Upload paper descriptions from Markdown files to D1.
 
 Reads ../paper-descriptions/*.md, converts body to HTML, and updates
-the papers table's description, description_source, and image_source columns.
+the papers table's description and description_source columns. Image credits
+(image_source) are set by set-sources.py.
 
 Usage:
     cd workers
@@ -88,13 +89,11 @@ def load_descriptions(slug_filter=None):
 
         description_html = md_to_html(body)
         description_source = md_link_to_html(meta.get("description_source"))
-        image_source = md_link_to_html(meta.get("image_source"))
 
         descriptions.append({
             "slug": slug,
             "description": description_html,
             "description_source": description_source,
-            "image_source": image_source,
             "file": fname,
         })
 
@@ -148,15 +147,12 @@ def main():
             print(f"    description: {preview}")
             if d["description_source"]:
                 print(f"    description_source: {d['description_source']}")
-            if d["image_source"]:
-                print(f"    image_source: {d['image_source']}")
             continue
 
         stmts.append(
             f"UPDATE papers SET "
             f"description = {escape_sql(d['description'])}, "
-            f"description_source = {escape_sql(d['description_source'])}, "
-            f"image_source = {escape_sql(d['image_source'])} "
+            f"description_source = {escape_sql(d['description_source'])} "
             f"WHERE slug = {escape_sql(d['slug'])};"
         )
 

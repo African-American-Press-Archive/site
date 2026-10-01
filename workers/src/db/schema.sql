@@ -25,7 +25,9 @@ CREATE TABLE IF NOT EXISTS issues (
   seq INTEGER NOT NULL,
   page_count INTEGER NOT NULL,
   thumbnail_url TEXT,
-  ocr_excerpt TEXT
+  ocr_excerpt TEXT,
+  -- Link to this issue at the archive the scans came from (set by scripts/set-sources.py)
+  source_url TEXT
 );
 
 -- Pages table. No OCR text here: it is read from R2 when needed.

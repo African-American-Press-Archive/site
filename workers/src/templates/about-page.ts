@@ -43,10 +43,19 @@ export function aboutPage(papers: Paper[], pageCounts: Map<string, number>): str
           The name Dangerous Press honors this legacy and the risks these publications faced. During World War I, federal agents labeled the Chicago Defender \u201cthe most dangerous of all Negro journals\u201d because of its unflinching coverage of lynching, segregation, and northern migration. Its editor, Robert S. Abbott, and other Black journalists were monitored, threatened, and censored for their outspoken defense of racial justice. What made these newspapers \u201cdangerous\u201d was not disloyalty, but their insistence on truth in an age of repression\u2014their power to awaken, mobilize, and connect Black readers across the nation.
         </p>
 
+        <p style="font-size:1.05rem;line-height:1.7;color:var(--text-secondary);margin-bottom:0.5rem;">
+          Most of the page images come from these public digital newspaper collections:
+        </p>
+        <ul style="font-size:1.05rem;line-height:1.7;color:var(--text-secondary);margin:0 0 1rem 1.5rem;list-style:disc;">
+          <li>The Library of Congress\u2019s <a href="https://www.loc.gov/collections/chronicling-america/" target="_blank" rel="noopener">Chronicling America</a>, which supplies most of the archive</li>
+          <li>The <a href="https://gahistoricnewspapers.galileo.usg.edu/" target="_blank" rel="noopener">Digital Library of Georgia</a></li>
+          <li><a href="https://newspapers.digitalnc.org/" target="_blank" rel="noopener">DigitalNC</a>, the North Carolina Digital Heritage Center</li>
+          <li>The Library of Virginia\u2019s <a href="https://virginiachronicle.com/" target="_blank" rel="noopener">Virginia Chronicle</a></li>
+          <li>The <a href="https://texashistory.unt.edu/" target="_blank" rel="noopener">Portal to Texas History</a> at the University of North Texas Libraries</li>
+          <li>The <a href="https://archive.org/" target="_blank" rel="noopener">Internet Archive</a></li>
+        </ul>
         <p style="font-size:1.05rem;line-height:1.7;color:var(--text-secondary);margin-bottom:1rem;">
-          This collection draws primarily from the Library of Congress\u2019s <a href="https://chroniclingamerica.loc.gov/"
-          target="_blank" rel="noopener">Chronicling America</a>
-          digital newspaper archive, supplemented with materials from other sources. The archive is a work in progress,
+          Each paper\u2019s page names its source, and issues from public collections link to the original scans. The archive is a work in progress,
           with new issues and newspapers being added regularly.
         </p>
 
