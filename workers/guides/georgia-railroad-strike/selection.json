@@ -1,0 +1,292 @@
+{
+ "intro": "In May 1909 white firemen on the Georgia Railroad, which ran from Augusta to Atlanta, walked off their engines. Their brotherhood objected that Black firemen, paid less than whites, held some of the best runs by seniority, and its leaders wanted the road to stop hiring Black firemen at all. For about two weeks crowds along the line stoned trains and pulled Black firemen from their cabs, and the mail was delayed. Governor Hoke Smith would not send troops. Federal mediators ended the strike, and in June an arbitration board of three white Southerners heard the case. Its award let the road keep its Black firemen and required that they be paid the same as whites.\n\nBlack papers followed the strike closely and argued over what it meant. Most read it as a test: if a union could drive Black men off Georgia locomotives, no skilled job in the South was safe. They reprinted white Southern editorials that sided with the railroad and praised the arbitrators, and then worried that equal pay would only give roads a reason to hire white men instead. The fight did not end in Georgia. Through the 1910s and 1920s the white railroad brotherhoods worked to push Black firemen, brakemen and porters off the railroads, by strike, by law, and in Mississippi in 1921 by murder. Black railroad men answered by building their own unions.",
+ "periods": [
+  {
+   "key": "strike",
+   "context": "The strike began in mid-May. The road's general manager, Scott, charged that the brotherhood meant to drive Black men off Southern railroads altogether, and Black editors agreed. Reports came of crowds at Thomson and Dearing dragging Black firemen from engines, and of a strikers' mass meeting in Atlanta where speakers called Black men unfit for train service. Federal mediators Martin Knapp and Charles Neill brokered a settlement at the end of May that sent the dispute to arbitration. Black papers blamed President Taft for letting a mob set the terms. They also told the story of an Augusta white woman, Mrs. Sylvester, who hid a Black fireman from a mob.",
+   "entries": [
+    {
+     "id": "chicago-broad-ax/1909-03-20/p2/a6"
+    },
+    {
+     "id": "advocate/1909-05-20/p4/a9"
+    },
+    {
+     "id": "advocate/1909-05-20/p4/a1"
+    },
+    {
+     "id": "nashville-globe/1909-05-21/p4/a4"
+    },
+    {
+     "id": "advocate/1909-05-27/p1/a16"
+    },
+    {
+     "id": "new-york-age/1909-05-27/p4/a6"
+    },
+    {
+     "id": "atlanta-independent/1909-05-29/p4/a5"
+    },
+    {
+     "id": "atlanta-independent/1909-05-29/p4/a6"
+    },
+    {
+     "id": "baltimore-afro-american/1909-05-29/p2/a6"
+    },
+    {
+     "id": "richmond-planet/1909-05-29/p4/a17"
+    },
+    {
+     "id": "richmond-planet/1909-05-29/p8/a13",
+     "region": 49
+    },
+    {
+     "id": "new-york-age/1909-06-03/p1/a14"
+    },
+    {
+     "id": "new-york-age/1909-06-03/p1/a0"
+    },
+    {
+     "id": "new-york-age/1909-06-03/p4/a4"
+    },
+    {
+     "id": "nashville-globe/1909-06-04/p4/a6"
+    },
+    {
+     "id": "plaindealer/1909-06-04/p1/a1"
+    },
+    {
+     "id": "atlanta-independent/1909-06-05/p4/a5"
+    },
+    {
+     "id": "cleveland-gazette/1909-06-05/p2/a1"
+    },
+    {
+     "id": "cleveland-gazette/1909-06-05/p2/a3"
+    },
+    {
+     "id": "richmond-planet/1909-06-05/p1/a15"
+    },
+    {
+     "id": "richmond-planet/1909-06-05/p5/a0"
+    },
+    {
+     "id": "richmond-planet/1909-06-05/p5/a12"
+    },
+    {
+     "id": "washington-bee/1909-06-05/p1/a5"
+    }
+   ]
+  },
+  {
+   "key": "award",
+   "context": "The arbitration board met in Atlanta in June. Its members were Hilary Herbert, a former secretary of the navy; Congressman Thomas Hardwick; and Chancellor David C. Barrow as umpire. The strikers' lawyer, Reuben Arnold, demanded that no Black man fire an engine on the road and warned of bloodshed if the Black firemen stayed. At the end of June the board ruled for the railroad: the Black firemen kept their places, at the same pay as whites, and Hardwick dissented. Black papers celebrated and reprinted Southern white papers praising the ruling, and Booker T. Washington called it the most important recent event for the race. Some editors saw the risk in equal pay. If Black firemen cost as much as white ones, why would a road keep them?",
+   "entries": [
+    {
+     "id": "new-york-age/1909-06-10/p4/a4"
+    },
+    {
+     "id": "colorado-statesman/1909-06-12/p1/a10"
+    },
+    {
+     "id": "richmond-planet/1909-06-12/p4/a6"
+    },
+    {
+     "id": "cleveland-gazette/1909-06-19/p1/a12"
+    },
+    {
+     "id": "savannah-tribune/1909-06-19/p4/a1"
+    },
+    {
+     "id": "advocate/1909-06-24/p1/a6"
+    },
+    {
+     "id": "atlanta-independent/1909-06-26/p4/a4"
+    },
+    {
+     "id": "atlanta-independent/1909-06-26/p8/a1"
+    },
+    {
+     "id": "richmond-planet/1909-06-26/p1/a10"
+    },
+    {
+     "id": "richmond-planet/1909-06-26/p8/a7"
+    },
+    {
+     "id": "washington-bee/1909-06-26/p4/a5"
+    },
+    {
+     "id": "advocate/1909-07-01/p1/a8"
+    },
+    {
+     "id": "new-york-age/1909-07-01/p4/a0"
+    },
+    {
+     "id": "nashville-globe/1909-07-02/p1/a2"
+    },
+    {
+     "id": "atlanta-independent/1909-07-03/p4/a3"
+    },
+    {
+     "id": "richmond-planet/1909-07-03/p1/a9"
+    },
+    {
+     "id": "richmond-planet/1909-07-03/p4/a5"
+    },
+    {
+     "id": "advocate/1909-07-08/p4/a2"
+    },
+    {
+     "id": "plaindealer/1909-07-09/p1/a3"
+    },
+    {
+     "id": "new-york-age/1909-07-15/p1/a0"
+    },
+    {
+     "id": "seattle-republican/1909-07-16/p4/a6"
+    },
+    {
+     "id": "colorado-statesman/1909-07-17/p1/a7"
+    },
+    {
+     "id": "new-york-age/1909-07-29/p1/a7"
+    },
+    {
+     "id": "denver-star/1909-08-28/p1/a8"
+    },
+    {
+     "id": "denver-star/1909-08-28/p9/a3"
+    },
+    {
+     "id": "new-york-age/1909-09-16/p1/a15"
+    },
+    {
+     "id": "wichita-searchlight/1909-10-23/p1/a0"
+    }
+   ]
+  },
+  {
+   "key": "after",
+   "context": "The Georgia award did not settle the larger fight. In 1911 white firemen struck the Queen and Crescent route through Kentucky and Tennessee over Black firemen's seniority, and strike sympathizers fired on trains. The settlement capped the number of Black firemen and barred them from the line north of Oakdale, Tennessee. Georgia legislators pressed bills requiring firemen to read train orders, which Black editors read as a way to eliminate them. In the North and West, full crew bills backed by the trainmen's brotherhood threatened the jobs of Black train porters, and Black lawyers and editors fought them in state capitals.",
+   "entries": [
+    {
+     "id": "richmond-planet/1910-02-19/p8/a11"
+    },
+    {
+     "id": "advocate/1911-03-09/p1/a4"
+    },
+    {
+     "id": "richmond-planet/1911-03-25/p3/a8"
+    },
+    {
+     "id": "advocate/1911-03-30/p4/a2"
+    },
+    {
+     "id": "nashville-globe/1911-03-31/p1/a9"
+    },
+    {
+     "id": "new-york-age/1911-10-05/p1/a18"
+    },
+    {
+     "id": "cleveland-gazette/1911-10-14/p2/a2"
+    },
+    {
+     "id": "savannah-tribune/1912-08-17/p4/a1"
+    },
+    {
+     "id": "chicago-defender/1913-03-01/p1/a17"
+    },
+    {
+     "id": "chicago-defender/1913-05-10/p4/a4"
+    },
+    {
+     "id": "colorado-statesman/1915-01-30/p1/a10"
+    },
+    {
+     "id": "mcdowell-times/1915-02-19/p2/a4"
+    },
+    {
+     "id": "mcdowell-times/1916-07-07/p4/a5"
+    },
+    {
+     "id": "baltimore-afro-american/1916-11-18/p1/a2"
+    },
+    {
+     "id": "nashville-globe/1917-03-16/p1/a10"
+    }
+   ]
+  },
+  {
+   "key": "aftermath",
+   "context": "Under federal control during the war, Director General William McAdoo ordered equal pay for Black and white railroad workers in 1918, and Black leaders and the NAACP pressed him to withdraw a regional order that barred wider Black employment. After the war the white brotherhoods sought contracts and Labor Board rules that would make firemen's and trainmen's jobs white men's jobs. In 1921 a terror campaign in Mississippi, with warning letters and ambushes, killed Black firemen and brakemen on the Illinois Central and the Yazoo and Mississippi Valley. Black railroad men organized their own unions, petitioned the Railroad Labor Board, and in 1928 rallied against the brotherhoods' demand that the Frisco line stop employing Black firemen and trainmen.",
+   "entries": [
+    {
+     "id": "baltimore-afro-american/1918-05-31/p4/a1"
+    },
+    {
+     "id": "new-york-age/1918-06-08/p4/a4"
+    },
+    {
+     "id": "baltimore-afro-american/1918-12-13/p1/a10"
+    },
+    {
+     "id": "cleveland-gazette/1919-02-01/p2/a8"
+    },
+    {
+     "id": "phoenix-tribune/1919-07-05/p1/a10"
+    },
+    {
+     "id": "chicago-defender/1919-11-01/p18/a1"
+    },
+    {
+     "id": "iowa-bystander/1919-12-26/p2/a3"
+    },
+    {
+     "id": "chicago-whip/1920-02-28/p7/a15"
+    },
+    {
+     "id": "phoenix-tribune/1920-03-27/p1/a1"
+    },
+    {
+     "id": "chicago-defender/1920-07-24/p12/a1"
+    },
+    {
+     "id": "savannah-tribune/1920-11-20/p1/a15"
+    },
+    {
+     "id": "negro-star/1921-03-11/p1/a19"
+    },
+    {
+     "id": "chicago-defender/1921-04-23/p13/a8"
+    },
+    {
+     "id": "st-louis-argus/1921-08-05/p6/a12"
+    },
+    {
+     "id": "norfolk-journal-and-guide/1921-09-24/p4/a3"
+    },
+    {
+     "id": "pittsburgh-courier/1924-04-19/p2/a11"
+    },
+    {
+     "id": "baltimore-afro-american/1925-08-22/p15/a9"
+    },
+    {
+     "id": "washington-tribune/1926-03-05/p12/a0"
+    },
+    {
+     "id": "amsterdam-news/1926-07-28/p4/a19"
+    },
+    {
+     "id": "gary-american/1928-05-04/p8/a3"
+    },
+    {
+     "id": "seattle-enterprise/1928-08-23/p1/a16"
+    },
+    {
+     "id": "houston-informer/1929-08-24/p7/a0"
+    }
+   ]
+  }
+ ],
+ "about": "The pieces above are a selection from about 470 articles in the archive. Descriptions come from machine-read text, so follow the link to read the page itself.\n\nMuch of the 1909 news reached Black weeklies as wire copy or as clippings from white dailies such as the Atlanta Constitution, which the descriptions note. A search for \"firemen\" also turns up city fire departments, so pair it with words like \"railroad,\" \"locomotive\" or \"brotherhood.\""
+}
