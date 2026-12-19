@@ -170,6 +170,7 @@ export function issuePage(
     </nav>
     ${ocrHtml}
     <button id="open-viewer" class="open-viewer-btn hidden" data-initial-page="${pageNum}"></button>
+    <script src="/porter.js" defer></script>
     <script src="/viewer.js" defer></script>
   `;
 

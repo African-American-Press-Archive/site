@@ -2184,3 +2184,11 @@ main {
   /* Drop the Pages column on the narrowest screens */
   .about-content th:nth-child(4), .about-content td:nth-child(4) { display: none; }
 }
+
+/* Word-level search hits (viewer.js showWordHits) */
+.word-hit { position: absolute; pointer-events: none; border-radius: 2px; background: rgba(255, 200, 0, 0.35); box-shadow: 0 0 0 1px rgba(200, 140, 0, 0.8); }
+.word-hit-line { background: rgba(255, 200, 0, 0.18); box-shadow: none; }
+.word-hit-active { background: rgba(255, 170, 0, 0.55); box-shadow: 0 0 0 2px #e08a00, 0 0 8px rgba(224, 138, 0, 0.6); }
+.dpv-hits { display: flex; align-items: center; gap: 0.25rem; font-size: 0.8rem; white-space: nowrap; }
+.dpv-hits.hidden { display: none; }
+.dpv-hits button { background: none; border: none; color: #fff; font-size: 1.1rem; cursor: pointer; padding: 0.25rem 0.4rem; }
