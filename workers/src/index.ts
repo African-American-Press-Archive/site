@@ -99,13 +99,15 @@ app.get('/download/*', async (c) => {
 // Proxy OCR JSON from R2 (avoids CORS issues when viewer fetches from workers.dev)
 app.get('/ocr/*', async (c) => {
   const path = c.req.path.replace('/ocr/', '');
-  // Word boxes for search highlights (page_NN.words.json), read through the R2 binding
-  if (path.endsWith('.words.json')) {
-    const obj = await c.env.R2.get(path);
+  // Word boxes for search highlights (page_NN.words.json) and the page's ALTO
+  // (page_NN.alto.xml), read through the R2 binding
+  if (path.endsWith('.words.json') || path.endsWith('.alto.xml')) {
+    const xml = path.endsWith('.alto.xml');
+    const obj = c.req.method === 'HEAD' ? await c.env.R2.head(path) : await c.env.R2.get(path);
     if (!obj) return c.json({ error: 'not found' }, 404);
-    return new Response(obj.body, {
+    return new Response(c.req.method === 'HEAD' ? null : (obj as R2ObjectBody).body, {
       headers: {
-        'Content-Type': 'application/json',
+        'Content-Type': xml ? 'application/xml; charset=utf-8' : 'application/json',
         'Cache-Control': 'public, max-age=86400',
         'Access-Control-Allow-Origin': '*',
       },

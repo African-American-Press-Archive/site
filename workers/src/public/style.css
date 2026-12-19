@@ -2192,3 +2192,6 @@ main {
 .dpv-hits { display: flex; align-items: center; gap: 0.25rem; font-size: 0.8rem; white-space: nowrap; }
 .dpv-hits.hidden { display: none; }
 .dpv-hits button { background: none; border: none; color: #fff; font-size: 1.1rem; cursor: pointer; padding: 0.25rem 0.4rem; }
+.ocr-alto-link { margin-left: auto; margin-right: 0.75rem; font-size: 0.7rem; color: #00737a; text-decoration: none; border: 1px solid #b9d9db; border-radius: 3px; padding: 0.1rem 0.4rem; }
+.ocr-alto-link:hover { background: #e6f3f4; }
+.ocr-alto-link.hidden { display: none; }

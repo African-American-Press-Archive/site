@@ -119,6 +119,7 @@
         '<div id="ocr-panel" class="hidden">',
           '<div id="ocr-panel-header">',
             '<span class="ocr-panel-title">Page Text</span>',
+            '<a id="ocr-alto-link" class="ocr-alto-link hidden" download title="This page\'s text with the position of every word (ALTO XML)">ALTO XML</a>',
             '<button id="ocr-panel-close" title="Close panel">&times;</button>',
           '</div>',
           '<div id="ocr-panel-content"></div>',
@@ -751,7 +752,21 @@
     return false;
   }
 
+  function updateAltoLink(r2Path) {
+    var a = document.getElementById('ocr-alto-link');
+    if (!a) return;
+    var url = '/ocr/' + r2Path.replace(/\.[^.]+$/, '.alto.xml');
+    a.classList.add('hidden');
+    fetch(url, { method: 'HEAD' }).then(function (r) {
+      if (!r.ok) return;
+      a.href = url;
+      a.setAttribute('download', r2Path.replace(/\//g, '_').replace(/\.[^.]+$/, '.alto.xml'));
+      a.classList.remove('hidden');
+    }).catch(function () {});
+  }
+
   function loadWordHits(r2Path) {
+    updateAltoLink(r2Path);
     clearWordHits();
     if (!hitTerms.length) return;
     var url = '/ocr/' + r2Path.replace(/\.[^.]+$/, '.words.json');
