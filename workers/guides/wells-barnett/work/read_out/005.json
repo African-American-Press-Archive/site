@@ -1,0 +1,404 @@
+[
+ {
+  "id": "chicago-broad-ax/1910-10-15/p2/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Mrs. William English Walling"
+  ],
+  "event_date": "1910-10-12",
+  "notes": "Social column; one item on Walling addressing NFL"
+ },
+ {
+  "id": "chicago-defender/1910-11-26/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Rev. E. T. Martin"
+  ],
+  "event_date": "1910-11-27",
+  "notes": "Social column; NFL speaker notice"
+ },
+ {
+  "id": "chicago-defender/1911-01-07/p2/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Frank S. Steavens"
+  ],
+  "event_date": "1911-01-08",
+  "notes": "Social column; NFL speaker notice"
+ },
+ {
+  "id": "chicago-broad-ax/1911-01-28/p2/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Charles Randolph"
+  ],
+  "event_date": "",
+  "notes": "Social column; NFL orchestra thanks"
+ },
+ {
+  "id": "chicago-broad-ax/1911-02-11/p2/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Henry O. Tanner"
+  ],
+  "event_date": "1911-02-05",
+  "notes": "Social column; Tanner addressed NFL"
+ },
+ {
+  "id": "chicago-broad-ax/1911-02-18/p3/a0",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League"
+  ],
+  "event_date": "",
+  "notes": "Only a heading 'The Negro Fellowship League' amid garbled society and ad text; no NFL content"
+ },
+ {
+  "id": "chicago-broad-ax/1911-03-11/p2/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Ferdinand L. Barnett",
+   "Charles E. Merriam"
+  ],
+  "event_date": "1911-03-19",
+  "notes": "Social column; F. L. Barnett opens law office; Merriam to address NFL"
+ },
+ {
+  "id": "chicago-defender/1911-03-11/p2/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Dr. W. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Garbled society column; NFL speaker notice, OCR poor"
+ },
+ {
+  "id": "chicago-defender/1911-03-25/p2/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Notice over Ida B. Wells-Barnett's name as NFL president announcing a Sunday address at the 2830 State Street reading room.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Charles E. Merriam"
+  ],
+  "event_date": "1911-03-26",
+  "notes": "OCR badly garbled; Merriam rendered 'Merrill'; notice embedded in society column"
+ },
+ {
+  "id": "new-york-age/1911-04-06/p2/a4",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Church-news item announcing that Mrs. Ida B. Wells-Barnett of Chicago would address Bethel A.M.E. Church's Sunday evening service.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Bethel A.M.E. Church"
+  ],
+  "event_date": "1911-04-09",
+  "notes": "Headline 'Nail & Parker' is unrelated; single sentence in church column"
+ },
+ {
+  "id": "new-york-age/1911-04-13/p7/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Society note that Mrs. Ida Barnett Wells of Chicago would be guest of Mrs. James L. Curtis in New York for a week.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Mrs. James L. Curtis"
+  ],
+  "event_date": "",
+  "notes": "Name inverted in text; headline taken from page header"
+ },
+ {
+  "id": "indianapolis-freeman/1911-05-13/p1/a14",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Chicago correspondent reports Mrs. Ida Wells Barnett returning to journalism with the Negro Fellowship Herald, organ of the Negro Fellowship League she founded.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Sedgewick Johnson",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1911-05",
+  "notes": "One paragraph within Chicago column; OCR noisy"
+ },
+ {
+  "id": "new-york-age/1911-05-18/p8/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Famous State Street",
+  "description": "Chicago correspondence noting a new weekly edited by Mrs. Ida Wells Barnett, organ of the Negro Fellowship League with employment bureau and real estate department.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Sedgewick Johnson",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1911-05",
+  "notes": "Core content is one paragraph of a long correspondence mainly on State Street businesses; OCR garbled"
+ },
+ {
+  "id": "pioneer-press/1911-05-20/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial note praising Mrs. Ida Wells Barnett for striking blows for political independence while crediting Mayor Harrison with respect for colored supporters.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Carter H. Harrison"
+  ],
+  "event_date": "",
+  "notes": "Her paragraph is one of many in an editorial miscellany; Fellowship Herald welcome follows in next piece"
+ },
+ {
+  "id": "pioneer-press/1911-05-20/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editor welcomes Mrs. Ida Wells Barnett's launch of the Fellowship Herald and says he would trust her in any fight.",
+  "quote": "If he had a fight in progress and needed push, pluck and brains to help win it, he would as soon tie to her as any man he knows.",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1911-05",
+  "notes": "Only the first paragraph is relevant; remainder is Taft commentary; overlaps with end of previous article"
+ },
+ {
+  "id": "chicago-defender/1911-05-27/p4/a11",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Chicago society column announces Ladies' Day at the Negro Fellowship League reading room with an address on Hawthorne's Scarlet Letter.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Mrs. J. Jaffray",
+   "Almeta Sears"
+  ],
+  "event_date": "1911-05-28",
+  "notes": "One paragraph of social column; Wells-Barnett not named"
+ },
+ {
+  "id": "chicago-broad-ax/1911-06-03/p2/a15",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Church notice that Mrs. Ida Wells Barnett will address Wayman A.M.E. Chapel on Sunday evening, June 11.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Wayman Chapel A.M.E."
+  ],
+  "event_date": "1911-06-11",
+  "notes": "Brief item within church column; also carries Watkins appointment item"
+ },
+ {
+  "id": "chicago-broad-ax/1911-06-10/p2/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Wayman Chapel A. M. E. Church",
+  "description": "Church notice listing Mrs. Ida Wells Barnett as special evening address speaker at Wayman Chapel.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Wayman Chapel A.M.E."
+  ],
+  "event_date": "1911-06-11",
+  "notes": "Near-repeat of the previous week's notice; name spelled 'Ide. Wells Barnett'"
+ },
+ {
+  "id": "chicago-defender/1911-06-10/p4/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "William Pickens"
+  ],
+  "event_date": "1911-06-14",
+  "notes": "Social column; NFL sponsors Harriet Beecher Stowe centenary June 14"
+ },
+ {
+  "id": "richmond-planet/1911-06-17/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor notes Mrs. Ida Webs Barnett, 'one of the most brilliant ladies of color,' has re-entered journalism as editor of the Chicago Fellowship Herald.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One paragraph of editor's notes; name garbled in OCR"
+ },
+ {
+  "id": "cleveland-gazette/1911-07-22/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Doings of the Race",
+  "description": "One-line item in race-news roundup reporting that Mrs. Ida Wells Barnett says she will oppose Taft's candidacy next year.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Single line in a column of short items"
+ },
+ {
+  "id": "chicago-broad-ax/1911-08-05/p2/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Williams to Give History of Choking Case at Fellowship League",
+  "description": "Notice that Attorney A. L. Williams will explain the Windermere Hotel choking case at the Negro Fellowship League reading room.",
+  "quote": "",
+  "people": [
+   "A. L. Williams",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1911-08-09",
+  "notes": "Wells-Barnett not named; NFL is venue; rest of piece is unrelated Chips society column; F. L. Barnett Jr. appears at a party"
+ },
+ {
+  "id": "nashville-globe/1911-08-18/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Too Loose Rein",
+  "description": "Brief editorial notice that the Chicago Fellowship Herald, a new journalistic venture, is edited by Mrs. Ida B. Wells-Barnett, a daughter of Tennessee.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Relevant text is one short paragraph after an unrelated editorial about young people"
+ },
+ {
+  "id": "colorado-statesman/1911-08-19/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Race News",
+  "description": "Chicago dispatch: Mrs. Ida Wells-Barnett chosen by the National Independent Political League to organize Illinois and Kentucky auxiliaries.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Independent Political League"
+  ],
+  "event_date": "1911-08-04",
+  "notes": "Short item amid roundup; possibly syndicated"
+ },
+ {
+  "id": "iowa-bystander/1911-08-25/p3/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Report that Mrs. Ida B. Wells-Barnett delivered a lecture on the Negro to a large audience at Calvary Baptist Church, Monmouth; program also lists her talk.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Illinois State Federation of Colored Women's Clubs",
+   "Elizabeth Lindsay Davis"
+  ],
+  "event_date": "1911-08-20",
+  "notes": "Column mixes Federation convention report and program; her name garbled in program as 'Iris Wells-Barnett'; lecture paragraph is brief"
+ }
+]

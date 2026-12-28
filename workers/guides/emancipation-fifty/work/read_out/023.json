@@ -1,0 +1,367 @@
+[
+ {
+  "id": "plaindealer/1915-10-29/p7/a2",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Majors Breaks Record In Chicago",
+  "description": "Interview with hair-culture college president W. L. Majors on his well-received business exhibit and social round at the Chicago Half Century Exposition and Lincoln Jubilee.",
+  "quote": "",
+  "people": [
+   "W. L. Majors",
+   "Mary B. Talbert",
+   "Oxford College of Hair Culture"
+  ],
+  "event_date": "1915-09",
+  "notes": "Mostly promotional; continues in following text"
+ },
+ {
+  "id": "baltimore-afro-american/1915-10-30/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Brief editorial endorsing Du Bois's pageant The Star of Ethiopia as supplying the historical vision Black Americans lack.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Printed headline (Provident Hospital) belongs to the next item; pageant paragraph is short and no performance named; Provident Hospital item follows"
+ },
+ {
+  "id": "springfield-forum/1915-10-30/p1/a4",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored People Fifty Years Freedom",
+  "description": "Advertisement for motion pictures of the Illinois National Half Century Exposition and Lincoln Jubilee, showing state exhibits, inventors, and special days, at the Pekin Theatre.",
+  "quote": "",
+  "people": [
+   "Gov. Dunne"
+  ],
+  "event_date": "1915-11-01",
+  "notes": "Illinois Republican candidate column follows, unrelated; page ad for film screening Nov 1-2"
+ },
+ {
+  "id": "omaha-monitor/1915-11-13/p2/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Colored Man as an Inventor",
+  "description": "Report that the Chicago emancipation exposition includes an exhibit of over a thousand patents granted to Black inventors, assembled by patent examiner Henry E. Baker.",
+  "quote": "",
+  "people": [
+   "Henry E. Baker",
+   "Edward O. Clarke"
+  ],
+  "event_date": "1915-08",
+  "notes": "Credited to Scientific American; also in colorado-statesman, iowa-bystander, kansas-city-sun"
+ },
+ {
+  "id": "iowa-bystander/1915-11-19/p2/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Miscellany column; one item notes Star of Ethiopia pageant in Washington for 50th anniversary of 13th Amendment, funded by Mrs. Quincy Shaw; headline missing"
+ },
+ {
+  "id": "cleveland-gazette/1915-12-18/p1/a15",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Tribute speech after Booker T. Washington's death noting progress since emancipation (3,000,000 homes); no fifty-year framing, headline missing"
+ },
+ {
+  "id": "indianapolis-freeman/1915-12-18/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Exposition Number",
+  "description": "Editor's preview of a special Exposition Number showing Black achievement in music, medicine, law, business and schools, to mark fifty years of freedom.",
+  "quote": "",
+  "people": [
+   "Perry Howard",
+   "Henry Allen Boyd",
+   "Madame C. J. Walker"
+  ],
+  "event_date": "",
+  "notes": "Followed by unrelated Tuskegee memorial service item for Booker T. Washington"
+ },
+ {
+  "id": "philadelphia-tribune/1915-12-18/p1/a10",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Address to the Country",
+  "description": "National Independent Equal Rights League address marking the 13th Amendment's fiftieth anniversary, calling Black Americans to begin freedom's second half-century fighting segregation, disfranchisement and lynching.",
+  "quote": "Colored Americans, begin the second half a century of legal freedom by combining to organize, agitate, and vote.",
+  "people": [
+   "National Independent Equal Rights League",
+   "Thaddeus Stevens",
+   "Woodrow Wilson"
+  ],
+  "event_date": "1915-12-15",
+  "notes": "OCR garbled in places; also in baltimore-afro-american, cleveland-gazette, denver-star, twin-city-star, washington-bee"
+ },
+ {
+  "id": "mcdowell-times/1915-12-24/p1/a11",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Appeal at the close of 1915, the fiftieth year of Negro freedom, urging readers to build Black-owned businesses and industries to employ the young.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Headline missing (fragment 'NCE' before); continues on page 4; unclear if letter or editorial"
+ },
+ {
+  "id": "indianapolis-freeman/1915-12-25/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Celebrating the Fifty Years of Freedom (Exposition Number)",
+  "description": "Editor's statement introducing the paper's Christmas Exposition Number as a commemoration of fifty years of Black progress, supplementing the Chicago and Richmond expositions.",
+  "quote": "",
+  "people": [
+   "Perry Wilson Howard",
+   "Abraham Lincoln",
+   "Frederick Douglass",
+   "Booker T. Washington"
+  ],
+  "event_date": "1915-12-25",
+  "notes": "Printed headline is Perry Howard's essay on the Negro lawyer; only the editor's introductory note is on topic; OCR garbled"
+ },
+ {
+  "id": "indianapolis-freeman/1915-12-25/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Will Commemorate Fiftieth Anniversary of Freedom July 27 to August 12 at Louisville",
+  "description": "Plans for Kentucky's fiftieth-anniversary emancipation exposition at Louisville, with Fisk's John Work leading a 1,500-voice chorus and a mass pilgrimage to Lincoln's Hodgenville birthplace.",
+  "quote": "It will be left for Kentucky to say the last word in the matter of expositions to commemorate the fiftieth anniversary of the freedom of the Negro.",
+  "people": [
+   "James B. McCreary",
+   "James H. Garvin",
+   "John W. Work"
+  ],
+  "event_date": "1915-12-21",
+  "notes": "OCR partly garbled and duplicated; exposition dates July 27-Aug 12 (1916 per headline)"
+ },
+ {
+  "id": "indianapolis-freeman/1915-12-25/p18/a5",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "E. C. Morris"
+  ],
+  "event_date": "",
+  "notes": "Rev. Morris's account of the National Baptist Convention dispute in Chicago; mentions convention adjourning to the jubilee celebration; mostly off topic"
+ },
+ {
+  "id": "kansas-city-sun/1915-12-25/p1/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "unrelated content"
+ },
+ {
+  "id": "kansas-city-sun/1915-12-25/p8/a5",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "unrelated content"
+ },
+ {
+  "id": "new-york-age/1916-01-06/p4/a14",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "new-york-age/1916-01-06/p5/a10",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "new-york-age/1916-01-06/p5/a4",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "new-york-age/1916-01-06/p5/a6",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "baltimore-afro-american/1916-01-08/p1/a17",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "chicago-broad-ax/1916-01-08/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League's Eighth Annual Celebration",
+  "description": "Report of Ida B. Wells-Barnett's Chicago league marking both the Proclamation anniversary and the 13th Amendment's fiftieth, with a history of the amendment and resolutions on lynching.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "F. L. Barnett"
+  ],
+  "event_date": "1916-01-02",
+  "notes": "Resolutions continue in page_text_after (92 lynchings in 1915)"
+ },
+ {
+  "id": "chicago-defender/1916-01-08/p1/a14",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "chicago-defender/1916-01-08/p2/a11",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "chicago-defender/1916-01-08/p2/a9",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "routine Emancipation Day or unrelated content, no fifty-year framing"
+ },
+ {
+  "id": "colorado-statesman/1916-01-08/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial reflecting on the Negro's half century of citizenship, praising the world's growing recognition of Black ability and the race's financial and industrial gains.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Headline missing; continues in following text"
+ },
+ {
+  "id": "colorado-statesman/1916-01-08/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Denounce Race Segregation and Ask Equal Opportunity",
+  "description": "Report on the National Independent Equal Rights League's closing session, a celebration of the 13th Amendment's fiftieth anniversary, issuing an address against segregation and resolutions on Haiti and Wilson.",
+  "quote": "",
+  "people": [
+   "R. C. Ransom",
+   "William Monroe Trotter",
+   "Byron Gunner"
+  ],
+  "event_date": "1915-12-15",
+  "notes": "Companion to the Address to the Country text (item 7)"
+ }
+]

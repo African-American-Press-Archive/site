@@ -17,6 +17,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 
 from d1v2 import day_base, page_id, ocr_text_from_data, set_page_text_sql, mark_duplicate_sql, SLOTS_PER_DAY
 
@@ -94,10 +95,14 @@ def execute_batches(statements: list[str], remote: bool = False) -> None:
 def run_sql_json(sql: str, remote: bool = False) -> list[dict]:
     """Execute a SQL query and return rows as a list of dicts."""
     cmd = _wrangler_d1_args(remote) + ["--command", sql, "--json"]
-    result = subprocess.run(cmd, cwd=WORKERS_DIR, capture_output=True, text=True)
-    if result.returncode != 0:
+    for attempt in range(3):
+        result = subprocess.run(cmd, cwd=WORKERS_DIR, capture_output=True, text=True)
+        if result.returncode == 0:
+            break
+        time.sleep(10 * (attempt + 1))
+    else:
         print("ERROR executing SQL query:", file=sys.stderr)
-        print(result.stderr, file=sys.stderr)
+        print(result.stderr, result.stdout[-2000:], file=sys.stderr)
         sys.exit(1)
     try:
         data = json.loads(result.stdout)
@@ -118,9 +123,11 @@ def cmd_add_paper(args):
     location = args.location or ""
 
     print(f"Inserting paper: {slug!r} ({title!r}) ...")
+    # Upsert, not INSERT OR REPLACE: REPLACE deletes the row, wiping description, credits and stats
     sql = (
-        f"INSERT OR REPLACE INTO papers (slug, title, location) "
-        f"VALUES ({escape_sql(slug)}, {escape_sql(title)}, {escape_sql(location)});"
+        f"INSERT INTO papers (slug, title, location) "
+        f"VALUES ({escape_sql(slug)}, {escape_sql(title)}, {escape_sql(location)}) "
+        f"ON CONFLICT(slug) DO UPDATE SET title = excluded.title, location = excluded.location;"
     )
     run_sql(sql, remote=args.remote)
     print("Done.")
@@ -185,9 +192,10 @@ def cmd_add_issues(args):
             continue
 
         issue_dir = os.path.join(source_dir, dirname)
+        # Pages only: thumb.jpg sits in the same directory but is not a page
         jpg_files = sorted(
             f for f in os.listdir(issue_dir)
-            if f.lower().endswith(".jpg")
+            if f.lower().endswith(".jpg") and f.lower() != "thumb.jpg"
         )
 
         if not jpg_files:
@@ -210,26 +218,35 @@ def cmd_add_issues(args):
 
     # Page ids are date-ordered (see d1v2.py): find the next free slot on each date.
     # Existing pages keep their ids; ON CONFLICT below only refreshes their image URL.
+    # One query for every date in the batch (a query per date is slow and fails on long runs).
+    dates = sorted({d for d, *_ in parsed_issues})
+    lo, hi = day_base(dates[0]), day_base(dates[-1]) + SLOTS_PER_DAY
+    rows = run_sql_json(
+        f"SELECT id / {SLOTS_PER_DAY} AS day, MAX(id) AS m FROM pages "
+        f"WHERE id >= {lo} AND id < {hi} GROUP BY day;",
+        remote=args.remote,
+    )
+    max_by_day = {r["day"]: r["m"] for r in rows}
     next_slot = {}
-    for date_str in sorted({d for d, *_ in parsed_issues}):
+    for date_str in dates:
         base = day_base(date_str)
-        rows = run_sql_json(
-            f"SELECT MAX(id) AS m FROM pages WHERE id >= {base} AND id < {base + SLOTS_PER_DAY};",
-            remote=args.remote,
-        )
-        m = rows[0]["m"] if rows and rows[0]["m"] is not None else None
+        m = max_by_day.get(base // SLOTS_PER_DAY)
         next_slot[date_str] = 0 if m is None else m - base + 1
 
     for seq, (date_str, year, month, page_paths, issue_thumb) in enumerate(parsed_issues, start=1):
         issue_id   = _make_issue_id(paper_slug, date_str)
         page_count = len(page_paths)
 
+        # Upsert, not INSERT OR REPLACE: REPLACE deletes the row, wiping ocr_excerpt/source_url
         issue_statements.append(
-            f"INSERT OR REPLACE INTO issues "
+            f"INSERT INTO issues "
             f"(id, paper_slug, date, year, month, seq, page_count, thumbnail_url) "
             f"VALUES ("
             f"{escape_sql(issue_id)}, {escape_sql(paper_slug)}, {escape_sql(date_str)}, "
-            f"{year}, {month}, {seq}, {page_count}, {escape_sql(issue_thumb)});"
+            f"{year}, {month}, {seq}, {page_count}, {escape_sql(issue_thumb)}) "
+            f"ON CONFLICT(id) DO UPDATE SET paper_slug = excluded.paper_slug, date = excluded.date, "
+            f"year = excluded.year, month = excluded.month, seq = excluded.seq, "
+            f"page_count = excluded.page_count, thumbnail_url = excluded.thumbnail_url;"
         )
 
         for page_num, image_url in enumerate(page_paths, start=1):

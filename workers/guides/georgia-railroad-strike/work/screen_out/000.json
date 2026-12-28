@@ -1,0 +1,1252 @@
+[
+{
+"id": "indianapolis-freeman/1909-01-02/p2/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "indianapolis-freeman/1909-01-02/p3/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-01-02/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-01-07/p3/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-01-09/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1909-01-09/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1909-01-09/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-01-14/p4/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1909-01-16/p2/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1909-01-30/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-01-30/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-02-18/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1909-02-20/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-02-20/p8/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-02-20/p8/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wichita-searchlight/1909-02-20/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1909-02-27/p5/a3",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "savannah-tribune/1909-02-27/p7/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "atlanta-independent/1909-03-13/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1909-03-20/p2/a6",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1909-03-20/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1909-03-20/p2/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1909-03-26/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "indianapolis-freeman/1909-03-27/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-03-27/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-04-01/p3/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-04-01/p4/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-04-08/p3/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-04-15/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-04-15/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-04-17/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-04-29/p4/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-05-01/p8/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-05-06/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-05-06/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-05-08/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-05-13/p3/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1909-05-15/p12/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-05-20/p1/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-05-20/p4/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-05-20/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-05-20/p4/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-05-20/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1909-05-21/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "nashville-globe/1909-05-21/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-05-22/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "savannah-tribune/1909-05-22/p4/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-05-27/p1/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-05-27/p1/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-05-27/p1/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-05-27/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-05-27/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-05-27/p1/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-05-27/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-05-27/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-05-27/p4/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "nashville-globe/1909-05-28/p4/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-05-29/p4/a0",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-05-29/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-05-29/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "baltimore-afro-american/1909-05-29/p2/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1909-05-29/p2/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1909-05-29/p4/a8",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "indianapolis-freeman/1909-05-29/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a16",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a17",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "richmond-planet/1909-05-29/p4/a18",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "richmond-planet/1909-05-29/p8/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1909-05-29/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "wichita-searchlight/1909-05-29/p3/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-06-03/p1/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-06-03/p6/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-06-03/p6/a13",
+"relevance": "mention",
+"genre": "speech_sermon"
+},
+{
+"id": "new-york-age/1909-06-03/p1/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-06-03/p1/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-03/p1/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-06-03/p1/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-03/p1/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-03/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-03/p4/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-06-03/p4/a9",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-03/p4/a10",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-03/p4/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-06-03/p4/a17",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "nashville-globe/1909-06-04/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-06-04/p1/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-06-04/p1/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-06-04/p1/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-06-04/p1/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-06-04/p1/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-05/p1/a7",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "atlanta-independent/1909-06-05/p4/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-05/p4/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-05/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-05/p4/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-05/p4/a8",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-05/p9/a15",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "baltimore-afro-american/1909-06-05/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "baltimore-afro-american/1909-06-05/p4/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1909-06-05/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-06-05/p2/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1909-06-05/p2/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1909-06-05/p2/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1909-06-05/p2/a14",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1909-06-05/p2/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p1/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p1/a15",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p1/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p1/a18",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a1",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a15",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-05/p5/a18",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "washington-bee/1909-06-05/p1/a5",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "wichita-searchlight/1909-06-05/p1/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "wichita-searchlight/1909-06-05/p6/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-06-10/p1/a18",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-06-10/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-10/p4/a12",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-06-10/p4/a15",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "nashville-globe/1909-06-11/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "nashville-globe/1909-06-11/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "baltimore-afro-american/1909-06-12/p6/a9",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1909-06-12/p2/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1909-06-12/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1909-06-12/p1/a10",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "colorado-statesman/1909-06-12/p4/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-12/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-12/p4/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-12/p4/a8",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1909-06-12/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "advocate/1909-06-17/p3/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-06-17/p4/a14",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-19/p4/a6",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-19/p4/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-06-19/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-06-19/p1/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-06-19/p1/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-06-19/p1/a15",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-06-19/p2/a3",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1909-06-19/p2/a21",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1909-06-19/p9/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "indianapolis-freeman/1909-06-19/p6/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-06-19/p4/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "savannah-tribune/1909-06-19/p4/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "savannah-tribune/1909-06-19/p4/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "savannah-tribune/1909-06-19/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1909-06-19/p2/a5",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "advocate/1909-06-24/p1/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-06-24/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-24/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-06-24/p5/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-06-24/p5/a11",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "nashville-globe/1909-06-25/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "seattle-republican/1909-06-25/p5/a7",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "atlanta-independent/1909-06-26/p4/a0",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "atlanta-independent/1909-06-26/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-26/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-26/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-06-26/p8/a1",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "atlanta-independent/1909-06-26/p8/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "atlanta-independent/1909-06-26/p8/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1909-06-26/p2/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "indianapolis-freeman/1909-06-26/p3/a2",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1909-06-26/p7/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "richmond-planet/1909-06-26/p1/a10",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-26/p4/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "richmond-planet/1909-06-26/p4/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-06-26/p8/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-26/p8/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-26/p8/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-26/p8/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-06-26/p8/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1909-06-26/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1909-06-26/p1/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1909-06-26/p3/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1909-06-26/p4/a0",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1909-06-26/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-07-01/p1/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-07-01/p1/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-07-01/p4/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-07-01/p4/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "advocate/1909-07-01/p5/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-07-01/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-07-01/p3/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1909-07-01/p4/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-07-01/p4/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "nashville-globe/1909-07-02/p1/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1909-07-02/p1/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1909-07-02/p1/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1909-07-02/p4/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "nashville-globe/1909-07-02/p4/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-07-03/p4/a0",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "atlanta-independent/1909-07-03/p4/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "atlanta-independent/1909-07-03/p6/a3",
+"relevance": "mention",
+"genre": "letter"
+},
+{
+"id": "baltimore-afro-american/1909-07-03/p1/a1",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1909-07-03/p2/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-07-03/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1909-07-03/p2/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1909-07-03/p1/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "colorado-statesman/1909-07-03/p4/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-07-03/p1/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-07-03/p1/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-07-03/p1/a16",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-07-03/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-07-03/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-07-03/p4/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1909-07-03/p4/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-07-03/p4/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1909-07-03/p4/a17",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1909-07-03/p4/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-07-08/p4/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "advocate/1909-07-08/p4/a14",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-07-08/p1/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-07-08/p1/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-07-08/p1/a17",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-07-08/p1/a18",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-07-08/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-07-09/p1/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-07-09/p1/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-07-09/p1/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1909-07-09/p1/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-07-10/p1/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1909-07-10/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "springfield-forum/1909-07-10/p1/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "washington-bee/1909-07-10/p4/a7",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-07-15/p1/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1909-07-15/p1/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-07-15/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-07-15/p4/a13",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1909-07-15/p4/a14",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-07-15/p4/a17",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1909-07-15/p4/a20",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "muskogee-cimeter/1909-07-16/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "seattle-republican/1909-07-16/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+}
+]

@@ -1,0 +1,396 @@
+[
+ {
+  "id": "baltimore-afro-american/1927-07-02/p3/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "On a Slow Train Through Louisiana Flood Area",
+  "description": "Correspondent rides a Jim Crow train through the flooded Louisiana-Mississippi border country, among returning refugees, mud-filled homes, and ferry crossings.",
+  "quote": "Numerous stations and stoppages came as the train ran through the flood water one to two feet high on either side as far the eye could see.",
+  "people": [],
+  "event_date": "",
+  "notes": "OCR garbled; continues in a5 (High Roots) and the \"Boat Beats Train\" piece; ANP dateline Natchez"
+ },
+ {
+  "id": "baltimore-afro-american/1927-07-02/p3/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "On a Slow Train Through Louisiana Flood Area (continued)",
+  "description": "Continuation of the slow-train report: a woman returns to clean four inches of mud from her flooded home.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Continuation of a3; headline \"High Roots\" is OCR junk"
+ },
+ {
+  "id": "chicago-defender/1927-07-02/p4/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Leaves for Flood Area",
+  "description": "Howard-trained physician leaves Washington to join the American Social Hygiene Association health work in the flood area under Dr. Valeria Parker.",
+  "quote": "",
+  "people": [
+   "Sarah W. Brown",
+   "Valeria Parker",
+   "American Social Hygiene Association"
+  ],
+  "event_date": "1927-07",
+  "notes": "Only first short paragraph is on topic; rest is unrelated veterans/Tuskegee text"
+ },
+ {
+  "id": "chicago-defender/1927-07-02/p7/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Hoover Honored for Flood Relief Work",
+  "description": "Pine Bluff mass meeting of 3,000 Black Arkansans thanks Hoover with a loving cup; also a New Orleans relief conference under the Moton commission.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "R. R. Moton",
+   "R. R. Taylor",
+   "R. E. Jones"
+  ],
+  "event_date": "1927-06-26",
+  "notes": "Two flood items in one text; rest is OCR junk"
+ },
+ {
+  "id": "dallas-express/1927-07-02/p6/a2",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Text is an unrelated Louisiana lynching/schools comment; headline from page_text_before area not matching"
+ },
+ {
+  "id": "new-york-age/1927-07-02/p2/a18",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "National Baptists Pass Resolutions on Flood Relief Agencies South",
+  "description": "National Baptist Convention directors condemn reported mistreatment of Black refugees and discrimination in Red Cross relief distribution.",
+  "quote": "Whereas a most devastating flood has swept over the valley and delta on the Mississippi River in which millions of dollars worth of property were destroyed.",
+  "people": [
+   "National Baptist Convention",
+   "Red Cross"
+  ],
+  "event_date": "1927-06-25",
+  "notes": "OCR noisy; real estate ad follows"
+ },
+ {
+  "id": "omaha-monitor/1927-07-08/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Walter White Submits Flood Peonage Facts to Secretary Hoover",
+  "description": "NAACP's Walter White reports to Hoover that refugees at Vicksburg and Memphis camps were held until landlords \"identified their Negroes.\"",
+  "quote": "At Vicksburg, for example, I was told by General Curtis T. Green that Negroes are to be held in the camps until the landlords for whom they were working at the time of the flood came to the camps and identified their Negroes.",
+  "people": [
+   "Walter White",
+   "Herbert Hoover",
+   "Curtis T. Green",
+   "NAACP"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continues in next article (a9)"
+ },
+ {
+  "id": "omaha-monitor/1927-07-08/p4/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Walter White Submits Flood Peonage Facts to Secretary Hoover (continued)",
+  "description": "Conclusion of White's letter: refugees taken from camps to work, beaten and cursed, and a demand for freedom of movement.",
+  "quote": "",
+  "people": [
+   "Walter White",
+   "Herbert Hoover",
+   "General Green"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a7; \"Doubtful Evidence\" headline is not this piece"
+ },
+ {
+  "id": "chicago-broad-ax/1927-07-09/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Citizens of Pine Bluff Welcome Hoover",
+  "description": "Pine Bluff, Arkansas meeting where Black citizens present Hoover a loving cup and officials praise Black relief work.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Gov. Martineau",
+   "C. C. Neal",
+   "R. E. Malone"
+  ],
+  "event_date": "1927-07-03",
+  "notes": "Very long headline; text fragmentary; includes unrelated Toms River school story after"
+ },
+ {
+  "id": "chicago-broad-ax/1927-07-09/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Governor Praises Negroes",
+  "description": "Governor Martineau praises Black Arkansans' aid during the flood at the Pine Bluff Hoover meeting.",
+  "quote": "",
+  "people": [
+   "Gov. Martineau",
+   "C. C. Neal"
+  ],
+  "event_date": "1927-07-03",
+  "notes": "Text spliced with Toms River school segregation story; continuation of a7"
+ },
+ {
+  "id": "chicago-broad-ax/1927-07-09/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Further Pine Bluff report: Hoover accompanied by Red Cross and flood officials, bands play, mayor praises Black cooperation.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Harvey C. Couch",
+   "W. L. Toney"
+  ],
+  "event_date": "1927-07-03",
+  "notes": "Out-of-order piece of the Pine Bluff story; redundant with a7/a11"
+ },
+ {
+  "id": "houston-informer/1927-07-09/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Hoover Honored by Arkansas Negroes",
+  "description": "ANP report: 3,000 Black Arkansans honor Hoover and he praises the advisory commission of Black leaders.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-07-03",
+  "notes": "OCR garbled; unrelated Boston Bunker Hill item follows; ANP"
+ },
+ {
+  "id": "negro-world/1927-07-09/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Some Lessons from the Mississippi Flood",
+  "description": "Garveyite editorial arguing the flood exposed planter-run peonage and urging federal action against a system of virtual slavery.",
+  "quote": "The flood broke the bonds of these Negro peons and made it possible for thousands of them to escape from their bondage.",
+  "people": [],
+  "event_date": "",
+  "notes": "Beginning of editorial missing in text; four lynchings and two burnings cited"
+ },
+ {
+  "id": "amsterdam-news/1927-07-13/p11/a5",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Broken Levees",
+  "description": "Andrea Razaf's poem on flood-orphaned Delta children and the \"spirit of the South,\" a sentimental, stereotyped response.",
+  "quote": "",
+  "people": [
+   "Andrea Razaf"
+  ],
+  "event_date": "",
+  "notes": "Uses stereotyped language (\"pickaninnies,\" \"mammies\"); reprinted in Seattle Enterprise"
+ },
+ {
+  "id": "amsterdam-news/1927-07-13/p11/a7",
+  "relevance": "mention",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ethel Waters"
+  ],
+  "event_date": "",
+  "notes": "Mostly a duplicate fragment of the Razaf poem plus an Africana review and ads"
+ },
+ {
+  "id": "omaha-monitor/1927-07-15/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Risks His Life Rescuing the Flood Refugees",
+  "description": "White army major flies and boats into Louisiana floodwaters, rescuing 22 Black smallpox victims from a half-submerged house.",
+  "quote": "Major McCoy brought the plane to the surface of the water and entering the house found twenty-two men and women stricken by smallpox.",
+  "people": [
+   "Gordon H. McCoy"
+  ],
+  "event_date": "1927",
+  "notes": "Probably ANP"
+ },
+ {
+  "id": "baltimore-afro-american/1927-07-16/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Brief social-column note that Moton, Taylor, Barnett and others conferred with Hoover on flood rehabilitation.",
+  "quote": "",
+  "people": [
+   "R. R. Moton",
+   "R. R. Taylor",
+   "Claude A. Barnett",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-07",
+  "notes": "Only first sentence on topic; rest is unrelated society column; OCR garbled"
+ },
+ {
+  "id": "baltimore-afro-american/1927-07-16/p10/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "M.E.'s Raised $60,000 for Flood Relief",
+  "description": "Methodist Episcopal official reports the denomination raised money for flood relief, mostly spent on immediate aid.",
+  "quote": "",
+  "people": [
+   "W. A. Hughes"
+  ],
+  "event_date": "",
+  "notes": "Amount garbled in OCR ($80,000 vs. $60,000 in headline)"
+ },
+ {
+  "id": "chicago-defender/1927-07-16/p1/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "National Red Cross All Right",
+  "description": "First part of a Greenville resident's anonymous letter to Mrs. Barnett disputing Hoover's claim that Black committees found no abuses.",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Letter continues in a8, a9; heading may belong to different segment"
+ },
+ {
+  "id": "chicago-defender/1927-07-16/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Ask About Rations",
+  "description": "Critique of Claude Barnett's Red Cross report for glossing over complaints about relief refused unless refugees worked levees for a dollar a day.",
+  "quote": "It is the actions of the local committees of which complaints are made.",
+  "people": [
+   "Claude A. Barnett",
+   "Herbert Hoover",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; headline from layout, paired with a6 letter"
+ },
+ {
+  "id": "chicago-defender/1927-07-16/p4/a9",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "People in Slavery",
+  "description": "Anonymous Greenville letter to Mrs. Barnett: refugees held in levee camps until planters reclaim them, forced to chop cotton for rations.",
+  "quote": "Mrs. Barnett, our people are in slavery.",
+  "people": [
+   "Mrs. Barnett",
+   "W. A. Percy",
+   "E. D. Davis"
+  ],
+  "event_date": "1927-07",
+  "notes": "Anonymous writer; part of Greenville letter series (a6, a8)"
+ },
+ {
+  "id": "chicago-defender/1927-07-16/p4/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Effort Is Seen to Gloss Over Real Facts",
+  "description": "Middle of the Greenville letter: men tagged like cotton bales, marched to the river, denied food, and handled by white-favoring preachers.",
+  "quote": "Made to work like a dog under a gun and club and tagged like a bale of cotton.",
+  "people": [
+   "Mrs. Barnett"
+  ],
+  "event_date": "1927-07",
+  "notes": "Starts mid-sentence; headline possibly from a different segment"
+ },
+ {
+  "id": "negro-world/1927-07-16/p7/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Negro World New Orleans UNIA division thanks other divisions for flood aid distributed to over three hundred people.",
+  "quote": "",
+  "people": [
+   "UNIA New Orleans Division",
+   "S. E. Buchanan"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; short division report"
+ },
+ {
+  "id": "amsterdam-news/1927-07-20/p11/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Commission to Aid in Flood Reconstruction",
+  "description": "ANP: Hoover meets the Colored Advisory Commission, thanks it, and asks a small group to advise on rehabilitation.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-07-15",
+  "notes": "Text cut off; reprinted in Dallas Express and Houston Informer"
+ },
+ {
+  "id": "seattle-enterprise/1927-07-22/p1/a22",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Twelve Are Drowned As Boat Overturns",
+  "description": "Twelve Black refugees drown when a crowded scow carrying them back to plantations capsizes at Port Barre, Louisiana.",
+  "quote": "Huddled together like cattle on a flat-bottom scow which was being towed down the river to take them back to a virtual state of servitude on plantations.",
+  "people": [
+   "Opelousas camp"
+  ],
+  "event_date": "1927-07-15",
+  "notes": "Dateline July 18; unrelated Randolph/porters text spliced after"
+ }
+]

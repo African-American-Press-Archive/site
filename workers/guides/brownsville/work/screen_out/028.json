@@ -1,0 +1,1252 @@
+[
+{
+"id": "chicago-defender/1919-06-21/p9/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1919-06-26/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1919-06-27/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "national-advocate/1919-06-28/p1/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-06-28/p5/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "black-dispatch/1919-07-04/p5/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "black-dispatch/1919-07-04/p5/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1919-07-10/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-07-26/p3/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1919-07-31/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "dayton-forum/1919-08-15/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1919-08-16/p7/a17",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1919-08-16/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-08-16/p5/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1919-08-23/p5/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1919-08-28/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-08-30/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1919-09-06/p6/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1919-09-06/p6/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-09-06/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1919-09-13/p2/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1919-09-20/p5/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1919-09-26/p6/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-09-27/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1919-10-03/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1919-10-04/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1919-10-16/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1919-10-24/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1919-10-25/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1919-10-25/p2/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1919-11-01/p3/a7",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "wisconsin-weekly-blade/1919-11-20/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-whip/1919-11-29/p6/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1919-12-13/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1919-12-27/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1919-12-27/p2/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1919-12-27/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1920-01-08/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1920-01-15/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-01-17/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-01-24/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-01-24/p8/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1920-01-24/p6/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1920-02-06/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1920-02-07/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-02-07/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-02-07/p5/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-02-21/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1920-02-28/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-02-28/p5/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1920-03-06/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1920-03-18/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1920-03-20/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-03-27/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-04-10/p1/a15",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-advocate/1920-04-10/p1/a18",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1920-04-10/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1920-04-10/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-04-24/p8/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1920-05-08/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-05-15/p5/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1920-06-19/p1/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "colorado-statesman/1920-06-19/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-06-19/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1920-07-09/p4/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-07-24/p1/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "washington-bee/1920-07-24/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1920-07-31/p8/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1920-08-07/p5/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1920-08-14/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-08-14/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-advocate/1920-08-20/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1920-08-27/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1920-09-04/p2/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1920-09-11/p4/a3",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1920-09-11/p2/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1920-09-18/p3/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1920-10-23/p12/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1920-10-23/p1/a4",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1920-10-23/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1920-10-23/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1920-11-06/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-11-13/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-11-20/p5/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1920-11-27/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "louisville-leader/1921-01-22/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1921-02-12/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-03-05/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-03-05/p5/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1921-03-12/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "norfolk-journal-and-guide/1921-03-12/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-03-19/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1921-04-02/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-04-30/p4/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1921-05-14/p3/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-05-14/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "black-dispatch/1921-06-10/p6/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1921-06-11/p12/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1921-06-11/p5/a9",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "washington-tribune/1921-06-11/p3/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1921-06-18/p12/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-06-18/p4/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-06-18/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-06-18/p4/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "norfolk-journal-and-guide/1921-06-25/p7/a6",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "washington-bee/1921-06-25/p2/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-06-25/p5/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-06-25/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-06-25/p4/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-07-02/p8/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-tribune/1921-07-02/p8/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-tribune/1921-07-09/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1921-07-22/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-07-30/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-07-30/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-07-30/p4/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-07-30/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-08-06/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-08-27/p6/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-09-03/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1921-09-10/p6/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-09-10/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-09-10/p5/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1921-10-01/p2/a5",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "washington-bee/1921-10-01/p2/a9",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "iowa-bystander/1921-10-13/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1921-10-15/p2/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-10-15/p4/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-10-22/p5/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1921-11-05/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-11-05/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-11-19/p6/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-11-26/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1921-12-03/p2/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-12-03/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-12-03/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-12-10/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1921-12-10/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1922-01-14/p1/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1922-01-27/p1/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "st-louis-argus/1922-02-03/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1922-02-04/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1922-02-17/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1922-02-18/p12/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1922-02-18/p12/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1922-03-02/p2/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "louisville-leader/1922-03-04/p5/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1922-03-18/p3/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-04-01/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-04-01/p10/a20",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-04-01/p19/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-04-15/p12/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-tribune/1922-04-22/p5/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-04-29/p13/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1922-07-01/p14/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1922-07-01/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "northwestern-bulletin/1922-07-08/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1922-07-22/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1922-07-29/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1922-08-05/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1922-08-05/p2/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1922-08-05/p2/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1922-08-05/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1922-08-12/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-08-26/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1922-09-02/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1922-10-07/p6/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-10-14/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1922-10-21/p4/a21",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-whip/1922-10-21/p3/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-whip/1922-10-21/p3/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1922-11-04/p4/a5",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "negro-world/1922-11-04/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "california-eagle/1922-12-23/p2/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1922-12-23/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1923-01-13/p7/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-01-27/p19/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1923-02-03/p2/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "chicago-defender/1923-02-17/p14/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "dallas-express/1923-02-17/p1/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1923-02-24/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1923-03-03/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1923-03-10/p5/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1923-03-10/p5/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1923-03-10/p5/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-03-31/p13/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1923-04-06/p15/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1923-04-13/p16/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-04-14/p15/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-05-05/p13/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1923-05-12/p3/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-05-26/p15/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "louisville-leader/1923-06-23/p4/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1923-06-30/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1923-06-30/p1/a20",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "louisville-leader/1923-07-07/p4/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1923-07-07/p8/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1923-07-07/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1923-07-07/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-07-14/p13/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1923-07-27/p16/a13",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1923-07-28/p11/a38",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-07-28/p19/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1923-08-04/p1/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1923-08-11/p13/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1923-08-25/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1923-08-31/p16/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "northwestern-bulletin/1923-09-15/p3/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1923-09-28/p11/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "pittsburgh-courier/1923-12-01/p13/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "houston-informer/1923-12-08/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1923-12-08/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1923-12-15/p6/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1923-12-15/p3/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "plaindealer/1923-12-21/p7/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1923-12-22/p7/a6",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "new-york-age/1923-12-22/p10/a19",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "norfolk-journal-and-guide/1923-12-29/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1923-12-29/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1924-01-19/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1924-02-02/p5/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1924-02-14/p1/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1924-02-14/p7/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1924-02-16/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "pittsburgh-courier/1924-02-23/p12/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1924-02-23/p4/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1924-02-23/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1924-03-22/p2/a3",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "baltimore-afro-american/1924-03-28/p9/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1924-04-18/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1924-05-17/p6/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1924-06-21/p2/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "norfolk-journal-and-guide/1924-06-28/p6/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1924-07-05/p2/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1924-07-19/p5/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1924-09-05/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "inter-state-tattler/1924-09-28/p5/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1924-10-04/p1/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1924-10-04/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "norfolk-journal-and-guide/1924-10-04/p6/a10",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "washington-tribune/1924-10-04/p8/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1924-10-18/p2/a1",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1924-10-25/p1/a19",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1924-10-31/p15/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1924-11-01/p1/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1924-11-08/p9/a28",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "norfolk-journal-and-guide/1924-11-15/p11/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1924-12-06/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1924-12-06/p3/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "pittsburgh-courier/1924-12-13/p12/a8",
+"relevance": "no",
+"genre": "other"
+}
+]

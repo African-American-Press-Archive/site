@@ -7,16 +7,19 @@ export interface LayoutOptions {
   canonicalUrl?: string;
   jsonLd?: object;
   bodyClass?: string;
+  /** Keep the page out of search engines (unlisted pages). */
+  noindex?: boolean;
 }
 
 export function layout(options: LayoutOptions, content: string): string {
-  const { title, description, ogImage, canonicalUrl, jsonLd, bodyClass } = options;
+  const { title, description, ogImage, canonicalUrl, jsonLd, bodyClass, noindex } = options;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(title)} — Dangerous Press</title>
+  ${noindex ? '<meta name="robots" content="noindex, nofollow">' : ''}
   ${description ? `<meta name="description" content="${escapeAttr(description)}">` : ''}
   <meta property="og:title" content="${escapeAttr(title)}">
   ${description ? `<meta property="og:description" content="${escapeAttr(description)}">` : ''}

@@ -1,0 +1,387 @@
+[
+ {
+  "id": "philadelphia-tribune/1913-06-28/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Emancipation Commission Is Assured of the $75,000 Asked For",
+  "description": "Report that Pennsylvania's legislature backed $75,000 more for the Emancipation Proclamation Commission's Philadelphia exposition, detailing planned building, congresses, prize contests and a 5,000-voice jubilee chorus.",
+  "quote": "Prizes of Fifty dollars each in gold have been arranged for the best Emancipation Ode, the best drama of three or five acts, entitled \"Fifty Years of Freedom.\"",
+  "people": [
+   "Harry W. Bass",
+   "Richard A. Cooper",
+   "R. R. Wright",
+   "Pennsylvania Emancipation Proclamation Commission"
+  ],
+  "event_date": "1913-06-26",
+  "notes": "Text cut off at end; continues in next piece"
+ },
+ {
+  "id": "new-york-age/1913-07-03/p4/a2",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Business League/Wilson editorial; the real Emancipation Commission editorial is the next article (a2)"
+ },
+ {
+  "id": "new-york-age/1913-07-03/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Emancipation Commission",
+  "description": "Editorial blasting New York's all-Black Emancipation commission for Democratic patronage, quarrels and impractical plans for African curios and a sociologists' congress, with Governor Sulzer intervening.",
+  "quote": "The question of fitness is not an issue. If you want a job under the commission the principal requisite is you must be affiliated with the local colored Democratic organization.",
+  "people": [
+   "Gov. William Sulzer",
+   "United Colored Democracy",
+   "New York Emancipation Commission"
+  ],
+  "event_date": "1913-07",
+  "notes": "Text begins with a subscription notice; editorial follows"
+ },
+ {
+  "id": "plaindealer/1913-07-04/p8/a2",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Essay on Negro home life after fifty years of freedom; continuation of a4 (article 4). Not about commemoration"
+ },
+ {
+  "id": "plaindealer/1913-07-04/p8/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Essay on Negro marriage and home life, 'after fifty years of freedom'; a speech or essay, headline missing. Not about commemoration"
+ },
+ {
+  "id": "new-york-age/1913-07-10/p1/a22",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Criticise Commissioners",
+  "description": "Mass meeting of 400 at Salem M. E. Church protests misuse of New York emancipation exposition funds, praises Commissioner J. Hearn Taylor, and adopts resolutions.",
+  "quote": "The Wood-Carr faction was severely censured for the part it is playing in retarding the work of the commission.",
+  "people": [
+   "J. Hearn Taylor",
+   "Rev. F. A. Cullen",
+   "Robert N. Wood",
+   "Fred R. Moore",
+   "Captain H. Herman Blunt"
+  ],
+  "event_date": "1913-07-07",
+  "notes": "OCR garbled in resolutions preamble; text ends at '---'"
+ },
+ {
+  "id": "mcdowell-times/1913-07-11/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Where Convention Will Be Held",
+  "description": "Brief note that Nashville's Ryman Auditorium and Greenwood Park will host the National Baptist Convention's 'Fifty Years of Freedom' exhibitions.",
+  "quote": "",
+  "people": [
+   "National Baptist Convention"
+  ],
+  "event_date": "",
+  "notes": "Only first paragraph relevant; rest is unrelated West Virginia politics"
+ },
+ {
+  "id": "nashville-globe/1913-07-11/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "25,000 to Attend National Baptist Convention",
+  "description": "Nashville report on expected 25,000 visitors, record-low railroad fares and special trains for the National Baptist Convention's Fifty Years of Freedom jubilee.",
+  "quote": "",
+  "people": [
+   "R. B. Hudson",
+   "J. H. May",
+   "National Baptist Convention"
+  ],
+  "event_date": "1913-09",
+  "notes": "Reprinted in McDowell Times and Oklahoma Guide"
+ },
+ {
+  "id": "twin-city-star/1913-07-11/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Exposition to Show Advance",
+  "description": "Describes New York's Emancipation commission appointed by Governor Sulzer, its plans for pageants, congresses, art and invention departments, and a roll of honor of 200 leaders.",
+  "quote": "",
+  "people": [
+   "Gov. William Sulzer",
+   "Robert N. Wood",
+   "Samuel Coleridge-Taylor"
+  ],
+  "event_date": "1913-10",
+  "notes": "Wire-style story run by several papers; text says 'fifteenth anniversary' (OCR/error for fiftieth)"
+ },
+ {
+  "id": "chicago-broad-ax/1913-07-12/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax on Illinois Emancipation commission: Chicago club women protest Governor Dunne's refusal to name a Black woman, while HQ at Institutional Church is sneered at.",
+  "quote": "",
+  "people": [
+   "Governor Edward F. Dunne",
+   "Illinois Emancipation Commission",
+   "Institutional Church"
+  ],
+  "event_date": "1913-07",
+  "notes": "Headline in page_text_before is a different, multi-part editorial fragment; Broad Ax's all-caps editorial style"
+ },
+ {
+  "id": "chicago-defender/1913-07-12/p6/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "News of the Churches",
+  "description": "Church column noting Institutional A.M.E. Church is HQ for the Illinois Commission on the Celebration of the Half-Century of Negro Freedom.",
+  "quote": "",
+  "people": [
+   "Bishop Fallows",
+   "Institutional A.M.E. Church"
+  ],
+  "event_date": "",
+  "notes": "Only one paragraph relevant"
+ },
+ {
+  "id": "savannah-tribune/1913-07-12/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Savannah Tribune editorial urging a fitting nationwide fiftieth-anniversary celebration, citing state appropriations and Negro progress since slavery.",
+  "quote": "Fifty years ago only a very few of us owned ourselves.",
+  "people": [
+   "Savannah Tribune"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; follows editorial on Stiles-Jennings fights; OCR garbled in places"
+ },
+ {
+  "id": "st-paul-appeal/1913-07-12/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Governor Eberhart Appoints Delegates to the Fiftieth Anniversary of Emancipation",
+  "description": "Minnesota governor names delegates to the Philadelphia fiftieth-anniversary emancipation celebration.",
+  "quote": "",
+  "people": [
+   "Governor A. O. Eberhart"
+  ],
+  "event_date": "1913-06-27",
+  "notes": "Short item amid unrelated notices"
+ },
+ {
+  "id": "cleveland-gazette/1913-07-19/p3/a3",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Cleveland column; only mentions Gettysburg 50th anniversary"
+ },
+ {
+  "id": "new-york-age/1913-07-24/p7/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fort Wagner semi-centennial in Boston, not emancipation"
+ },
+ {
+  "id": "twin-city-star/1913-07-25/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "St. Paul"
+  ],
+  "event_date": "",
+  "notes": "Brief notice of a St. Paul fiftieth-anniversary celebration on Sept. 22 amid society notes"
+ },
+ {
+  "id": "philadelphia-tribune/1913-07-26/p6/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Delaware column briefly urging Wilmington to take part in the fiftieth Emancipation Exposition"
+ },
+ {
+  "id": "savannah-tribune/1913-07-26/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Savannah editorial scolding New York's Emancipation Proclamation Commission for bickering and urging the governor to force unity, framed by the fiftieth-anniversary celebration.",
+  "quote": "Continued bickerings on the part of the members of the commission will hardly justify his tolerance much longer.",
+  "people": [
+   "Emancipation Proclamation Commission of New York",
+   "Governor Sulzer"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; commission discussion begins midway through a piece"
+ },
+ {
+  "id": "savannah-tribune/1913-07-26/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Savannah Tribune editorial urging southern states to mark the emancipation semicentennial, proposing a joint Emancipation Association and Business League parade.",
+  "quote": "In this direction the southern states should lead and encourage our people in making a proper showing of their fifty yeas of progress.",
+  "people": [
+   "Negro Business League",
+   "Emancipation Association"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; editorial follows masthead text"
+ },
+ {
+  "id": "st-paul-appeal/1913-07-26/p3/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Celebration",
+  "description": "Report that the St. Paul Appeal is organizing a Sept. 22 fiftieth-anniversary celebration, with patrons' letters of support.",
+  "quote": "",
+  "people": [
+   "The Appeal",
+   "Samuel Brown",
+   "George L. Hoage"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Society notes follow in same article"
+ },
+ {
+  "id": "st-paul-appeal/1913-08-02/p3/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Appeal publisher's appeal to Twin Cities men to return cards pledging support for the Sept. 22 fiftieth-anniversary emancipation celebration.",
+  "quote": "",
+  "people": [
+   "J. Q. Adams",
+   "The Appeal"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Promotional; headline missing"
+ },
+ {
+  "id": "new-york-age/1913-08-07/p7/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Common Sense Address",
+  "description": "Address attacking New York's Emancipation commission for Tammany-style politics, demanding open meetings, local prizes for all classes and no African curios.",
+  "quote": "We want open meetings for the public, and we want their wishes expressed in this celebration.",
+  "people": [
+   "Gov. Sulzer",
+   "New York Emancipation Commission"
+  ],
+  "event_date": "1913",
+  "notes": "Continuation from page 1; speaker not named in this fragment; OCR garbled"
+ },
+ {
+  "id": "new-york-age/1913-08-07/p7/a5",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fraternal lodge news; headline unrelated; 'Common Sense Address' is the next article"
+ },
+ {
+  "id": "mcdowell-times/1913-08-08/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom",
+  "description": "Preview of Greenwood Park exhibits at Nashville's Fifty Years of Freedom observance, including Tuskegee, National Baptist Publishing House and an inventor's railroad device.",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "B. H. Boyd",
+   "B. F. Robinson"
+  ],
+  "event_date": "1913-09",
+  "notes": "Possibly syndicated Nashville copy"
+ },
+ {
+  "id": "chicago-defender/1913-08-09/p2/a11",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Semi-Centennial Emancipation Exposition"
+  ],
+  "event_date": "",
+  "notes": "Defender ad for next issue's features; mentions an open letter by the Semi-Centennial Emancipation Exposition"
+ }
+]

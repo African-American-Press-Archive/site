@@ -1,0 +1,395 @@
+[
+ {
+  "id": "chicago-defender/1915-09-25/p11/a23",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Ready to Be Shown on the Screen",
+  "description": "Advertisement offering bookings and territory rights for a motion picture of the 1915 Chicago Lincoln Jubilee exposition, its state exhibits, inventors and parades.",
+  "quote": "",
+  "people": [
+   "Gov. Dunne",
+   "Peter Film"
+  ],
+  "event_date": "1915-09",
+  "notes": "Ad; headline from page_text_before; repeats in page_text_after"
+ },
+ {
+  "id": "cleveland-advocate/1915-09-25/p5/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Week's News, Local and Personal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Garrett A. Morgan"
+  ],
+  "event_date": "",
+  "notes": "Local column; one item: Morgan demonstrated his smoke helmet at the Lincoln Jubilee; Mt. Zion service marking 1862 proclamation"
+ },
+ {
+  "id": "cleveland-gazette/1915-09-25/p2/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Hale Thompson"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; Mayor Thompson defends Black appointments in an address at the Half Century Exposition; text continues in page_text_after"
+ },
+ {
+  "id": "washington-bee/1915-09-25/p1/a8",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Baptist Women",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mae J. Richards"
+  ],
+  "event_date": "",
+  "notes": "Letter about Baptist women's convention; brief praise of needlework exhibit at Lincoln Jubilee"
+ },
+ {
+  "id": "tulsa-star/1915-10-08/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Prizes for Colored Catholics",
+  "description": "Report that Catholic missions' exhibits from 42 convents and schools won prizes for embroidery at the Chicago Lincoln Jubilee.",
+  "quote": "",
+  "people": [
+   "Mother Katherine Drexel"
+  ],
+  "event_date": "1915-10",
+  "notes": "Short; also in 3 other papers"
+ },
+ {
+  "id": "denver-star/1915-10-09/p7/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Swann to Make Statement",
+  "description": "Report that the Illinois Half Century and Lincoln Jubilee exposition ended without a deficit, amid a dispute over Secretary Swann's conduct.",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann",
+   "Samuel Fallows"
+  ],
+  "event_date": "1915-09",
+  "notes": "Second item (Presbyterians) is unrelated"
+ },
+ {
+  "id": "washington-bee/1915-10-09/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Pageant",
+  "description": "Editorial welcoming Du Bois's Star of Ethiopia pageant in Washington as commemoration of the Thirteenth Amendment, arguing a race must remember its deliverance.",
+  "quote": "The Negro should forget servility, subordination and a sense of racial inferiority.",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1915-10",
+  "notes": "Begins with unrelated political paragraph; text continues in page_text_after"
+ },
+ {
+  "id": "baltimore-afro-american/1915-10-16/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "The Star of Ethiopia Pleases",
+  "description": "Review of Du Bois's pageant in Washington before thousands, with its five scenes ending in the Tower of Light.",
+  "quote": "The one idea that dominates the whole is that the Negro has a past of which he should be proud.",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1915-10-15",
+  "notes": "Headline from page_text_before"
+ },
+ {
+  "id": "pioneer-press/1915-10-16/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Was Presented to the People of Washington, D. C.",
+  "description": "Account of the Star of Ethiopia in Washington as fiftieth-anniversary celebration of the Thirteenth Amendment: funding, patrons, five scenes.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Mrs. Quincy Shaw",
+   "Mrs. Dora Cole Norman"
+  ],
+  "event_date": "1915-10-11",
+  "notes": "Continues in next two articles; headline from page"
+ },
+ {
+  "id": "pioneer-press/1915-10-16/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation of the Washington pageant account: music, dancing, school board sponsorship, long patron list.",
+  "quote": "",
+  "people": [
+   "Dora Cole Norman"
+  ],
+  "event_date": "1915-10",
+  "notes": "Continuation of pioneer-press a0; mostly patron names"
+ },
+ {
+  "id": "pioneer-press/1915-10-16/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation describing the pageant's lighting, 700 costumes, low prices, school-made props, and plans to repeat it for the AME Church.",
+  "quote": "",
+  "people": [
+   "African M. E. Church"
+  ],
+  "event_date": "1915-10",
+  "notes": "Continuation of pioneer-press a0; ends before unrelated item"
+ },
+ {
+  "id": "savannah-tribune/1915-10-16/p3/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Star of Ethiopia in Court",
+  "description": "News that Robert W. Fearing sued Du Bois for $551.53 over a contract for the Washington pageant.",
+  "quote": "",
+  "people": [
+   "Robert W. Fearing",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1915-10",
+  "notes": "Following paragraph about reparations suit is unrelated"
+ },
+ {
+  "id": "new-york-age/1915-10-21/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Fearing Sues Du Bois for $551 on Contract",
+  "description": "Report of Fearing's contract suit against Du Bois over the Washington pageant.",
+  "quote": "",
+  "people": [
+   "Robert W. Fearing",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1915-10-20",
+  "notes": "OCR heavily garbled; same story as Savannah Tribune item"
+ },
+ {
+  "id": "plaindealer/1915-10-22/p3/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Column of short race notes; one line on the Washington pageant"
+ },
+ {
+  "id": "colorado-statesman/1915-10-23/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Star of Ethiopia",
+  "description": "Detailed account of the Washington pageant's scenes, from John Brown and Toussaint to the finale with 200 voices.",
+  "quote": "Washington took off its hat to the Star of Ethiopia and bowed as unrestrainedly to the genius of DuBois.",
+  "people": [
+   "W. E. B. Du Bois",
+   "John Brown",
+   "Nannie Burroughs"
+  ],
+  "event_date": "1915-10",
+  "notes": "One of three fragments of the same Colorado Statesman article; this is the middle"
+ },
+ {
+  "id": "colorado-statesman/1915-10-23/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Star of Ethiopia",
+  "description": "Closing of the Washington pageant review: the Tower of Light, the ghosts of slavery driven out, and the finale.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Nannie Burroughs"
+  ],
+  "event_date": "1915-10",
+  "notes": "End of same article; OCR page-header junk at the end"
+ },
+ {
+  "id": "colorado-statesman/1915-10-23/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Star of Ethiopia",
+  "description": "Opening of a review of the Washington pageant praising Du Bois and its use of a folk-play for race history.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1915-10",
+  "notes": "Opening fragment of the same article"
+ },
+ {
+  "id": "oakland-sunshine/1915-10-23/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "The Star of Ethiopia",
+  "description": "Garbled report of the Washington pageant marking the Thirteenth Amendment before five thousand people.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1915-10",
+  "notes": "OCR badly garbled; body mixed with columns of other text"
+ },
+ {
+  "id": "omaha-monitor/1915-10-23/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "The Star of Ethiopia, a Striking Pageant",
+  "description": "Washington report on Du Bois's pageant: five symbolic scenes, searchlights, 1,000 participants, Horizon Guild sponsorship.",
+  "quote": "With symbolic music and dances, and a brilliant display of costumes, the history of the Negro race was presented in such manner as to bring forth frequent and hearty applause.",
+  "people": [
+   "W. E. B. Du Bois",
+   "Horizon Guild"
+  ],
+  "event_date": "1915-10-22",
+  "notes": "Starts with tail of unrelated Pullman story; continues in page_text_after"
+ },
+ {
+  "id": "philadelphia-tribune/1915-10-23/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "5000 Persons Witness the Much Talked of Pageant",
+  "description": "Washington report on the Star of Ethiopia's three performances, its funding and the local cooperation, urging uplifting entertainment.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "L. M. Hershaw",
+   "E. L. Thurston"
+  ],
+  "event_date": "1915-10-15",
+  "notes": "OCR garbled; same text as Washington Bee cooperation piece"
+ },
+ {
+  "id": "philadelphia-tribune/1915-10-23/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Dr. DuBois Sued",
+  "description": "Report that Robert Fearing sued Du Bois over the Washington pageant; mentions it is scheduled for Philadelphia in May.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Robert W. Fearing"
+  ],
+  "event_date": "1915-10-20",
+  "notes": "Philadelphia production noted"
+ },
+ {
+  "id": "washington-bee/1915-10-23/p1/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Highest Mark of Civilization",
+  "description": "Scene-by-scene description of Du Bois's Star of Ethiopia, praising it as proof of what race achieved fifty years after Emancipation.",
+  "quote": "It is remarkable that fifty years after Emancipation, the recently enslaved race should produce a man who has proposed a dramatic work.",
+  "people": [
+   "W. E. B. Du Bois",
+   "Charles A. Young",
+   "Dora Cole Norman"
+  ],
+  "event_date": "1915-10",
+  "notes": "Part of a long unsigned pageant article; continues in page_text_after"
+ },
+ {
+  "id": "washington-bee/1915-10-23/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Co-operation Made the Pageant Possible",
+  "description": "Account crediting teachers, schools, scouts and volunteers for the Washington pageant, calling cooperation its great lesson.",
+  "quote": "Not less than 1,200 persons co-operated in giving praise for his or her part in the great success.",
+  "people": [
+   "W. E. B. Du Bois",
+   "E. L. Thurston",
+   "L. M. Hershaw"
+  ],
+  "event_date": "1915-10-15",
+  "notes": "Headline from page; text starts mid-article; ends in page_text_after"
+ },
+ {
+  "id": "iowa-bystander/1915-10-29/p2/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Afro-American Cullings",
+  "description": "Bishop Samuel Fallows on the Chicago Lincoln Jubilee exposition: state funding, exhibits and statistics of Black progress since slavery.",
+  "quote": "The exposition demonstrated what the Negro has accomplished in his 50 years of freedom.",
+  "people": [
+   "Samuel Fallows",
+   "Gov. Dunne"
+  ],
+  "event_date": "1915-09",
+  "notes": "Only the first item is on topic; remaining items unrelated; numbers table OCR garbled"
+ },
+ {
+  "id": "plaindealer/1915-10-29/p7/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James Hale Porter"
+  ],
+  "event_date": "",
+  "notes": "Advertorial for Oxford hair system; one line quotes Porter as chief field agent of the Half Century Exposition"
+ }
+]

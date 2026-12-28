@@ -1,0 +1,400 @@
+[
+ {
+  "id": "chicago-broad-ax/1923-07-07/p1/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Why Not Meter Air, With H2O? Ald. Byrne Asks",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Wells-Barnett only in neighboring Williams testimonial list"
+ },
+ {
+  "id": "chicago-broad-ax/1923-07-07/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Testimonial in Honor of Attorney Augustus L. Williams",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Augustus L. Williams",
+   "Ida B. Wells Barnett"
+  ],
+  "event_date": "1923-07-14",
+  "notes": "Name in long guest list for Williams testimonial"
+ },
+ {
+  "id": "chicago-broad-ax/1923-07-21/p2/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Thousand People at Popularity Testimonial to Williams at Joyland",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Augustus L. Williams"
+  ],
+  "event_date": "1923-07-14",
+  "notes": "Continuation; only husband F. L. Barnett on platform, Ida not named"
+ },
+ {
+  "id": "california-eagle/1923-08-31/p4/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alice Harvey Patton",
+   "Ida B. Wells Club"
+  ],
+  "event_date": "",
+  "notes": "Ida B. Wells Club noted only as Mrs. Patton's former secretaryship"
+ },
+ {
+  "id": "chicago-defender/1923-09-01/p5/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Women Close Big Club Meet in St. Louis",
+  "description": "Report of Illinois colored women's clubs convention, with Ida Wells Barnett explaining the lapse of the Woman's Forum over a $500 loan.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Illinois Federation of Colored Women's Clubs",
+   "Eva Monroe"
+  ],
+  "event_date": "1923-08",
+  "notes": "OCR heavily garbled; dateline East St. Louis; Wells-Barnett appears in one paragraph"
+ },
+ {
+  "id": "chicago-defender/1923-09-15/p5/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club",
+   "Alice Harvey Hatton"
+  ],
+  "event_date": "",
+  "notes": "Club-notes column; Ida B. Wells Club meeting at Mrs. Florence Davis's home, Mrs. Hatton guest of honor"
+ },
+ {
+  "id": "chicago-broad-ax/1923-10-27/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Tribute to Judge David",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ferdinand L. Barnett",
+   "Judge David"
+  ],
+  "event_date": "",
+  "notes": "Husband Ferdinand L. Barnett speaks at tribute to Judge David; Ida not named"
+ },
+ {
+  "id": "chicago-defender/1923-11-03/p9/a12",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Appellate Court Judges",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "1923-11-06",
+  "notes": "Ferdinand L. Barnett letter urging votes for Appellate judges; Ida not involved"
+ },
+ {
+  "id": "chicago-defender/1924-01-12/p2/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Make Plans for Sanhedrin Meet",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "George C. Hall"
+  ],
+  "event_date": "1924-01",
+  "notes": "Ferdinand L. Barnett presides at Sanhedrin planning committee; Ida not named"
+ },
+ {
+  "id": "chicago-defender/1924-02-09/p8/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Jane Addams in Speech Before Lyceum Crowd",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Jane Addams",
+   "Ida B. Wells Bartlett"
+  ],
+  "event_date": "1924-02",
+  "notes": "Ida B. Wells (OCR 'Bartlett') only introduces Jane Addams's lecture at Grace Church"
+ },
+ {
+  "id": "pittsburgh-courier/1924-02-16/p8/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sanhedrin Shapes Race Policy",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Kelly Miller"
+  ],
+  "event_date": "1924-02",
+  "notes": "F. L. Barnett only in Sanhedrin commission list"
+ },
+ {
+  "id": "chicago-broad-ax/1924-02-23/p1/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Sanhedrin",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Kelly Miller",
+   "Ferdinand L. Barnett"
+  ],
+  "event_date": "1924-02",
+  "notes": "Broad Ax comment on Sanhedrin; Judge Ferdinand L. Barnett only among invitees"
+ },
+ {
+  "id": "pittsburgh-courier/1924-02-23/p9/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sanhedrin Chicago reception coverage",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "Kelly Miller"
+  ],
+  "event_date": "1924-02",
+  "notes": "Sanhedrin social report; Mrs. Ida Wells-Barnett in a reception receiving line"
+ },
+ {
+  "id": "chicago-broad-ax/1924-03-15/p1/a0",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hon. Charles S. Deneen Continues Far in the Lead",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Charles S. Deneen",
+   "F. L. Barnett"
+  ],
+  "event_date": "1924-04-08",
+  "notes": "Deneen campaign piece citing his 1906 selection of F. L. Barnett; Ida not involved"
+ },
+ {
+  "id": "chicago-broad-ax/1924-04-05/p3/a2",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Endorsements of Albert B. George",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Albert B. George",
+   "Ferdinand L. Barnett"
+  ],
+  "event_date": "1924-04-08",
+  "notes": "Albert B. George endorsements incl. Ferdinand L. Barnett; Ida not involved"
+ },
+ {
+  "id": "chicago-broad-ax/1924-04-05/p3/a0",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Albert B. George Candidate for Municipal Judge",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Albert B. George",
+   "Ida B. Wells Barnett",
+   "J. Gray Lucas"
+  ],
+  "event_date": "1924-04-08",
+  "notes": "Albert B. George candidacy piece; Mrs. Ida B. Wells Barnett spoke at Grace Lyceum meeting"
+ },
+ {
+  "id": "chicago-defender/1924-05-03/p10/a18",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Writes for Journal",
+  "description": "Brief note that Mrs. Ida B. Wells-Barnett wrote a fine article for the Chicago Daily Journal's 90th anniversary edition.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Chicago Daily Journal"
+  ],
+  "event_date": "1924-04-22",
+  "notes": "Very short item inside Elks column; text cut off; name OCR'd 'Ida K.'"
+ },
+ {
+  "id": "chicago-defender/1924-07-12/p10/a9",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chicago society and Elks notes",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only mention is a visitor who is cousin of Ferdinand L. Barnett"
+ },
+ {
+  "id": "chicago-defender/1924-08-02/p4/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mrs. Gillespie Gives Smartest Affair of Year",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Frank L. Gillespie",
+   "Mrs. Booker T. Washington"
+  ],
+  "event_date": "1924-07-26",
+  "notes": "Name in long guest list at Gillespie reception"
+ },
+ {
+  "id": "california-eagle/1924-09-05/p6/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Results of the Election (National Association of Colored Women biennial)",
+  "description": "Biennial NACW convention report noting Ida Wells Barnett, Mary McLeod Bethune's opponent for president, withdrew after a straw ballot.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Mary McLeod Bethune",
+   "Hallie Q. Brown",
+   "NACW"
+  ],
+  "event_date": "1924-08",
+  "notes": "Brief, garbled sentence; item is a continuation of convention report from another page"
+ },
+ {
+  "id": "chicago-broad-ax/1924-09-13/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Memorial service for Attorney W. E. Mollison",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "W. E. Mollison",
+   "Hubert Harrison"
+  ],
+  "event_date": "1924-09",
+  "notes": "Ida Wells Barnett speaks briefly at Anthropological Society memorial for W. E. Mollison"
+ },
+ {
+  "id": "chicago-defender/1924-09-13/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Miss Alfreda Barnett Is Graduated From U. of C.",
+  "description": "Profile of Alfreda M. Barnett, Wells-Barnett's daughter, graduating University of Chicago in three and a half years, athlete, planning law study.",
+  "quote": "",
+  "people": [
+   "Alfreda M. Barnett",
+   "University of Chicago",
+   "Delta Sigma Theta"
+  ],
+  "event_date": "1924-09",
+  "notes": "OCR garbled; text never names Ida B. Wells-Barnett as mother and wrongly says 'late'; page text before is unrelated ad copy"
+ },
+ {
+  "id": "negro-world/1924-09-13/p16/a8",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Southern conditions unreported in press",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Travel account of Southern violence; Wells-Barnett not named"
+ },
+ {
+  "id": "chicago-defender/1924-10-11/p3/a8",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lawyers' opinions on Walter L. Cohen suit",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Walter L. Cohen"
+  ],
+  "event_date": "1924-10",
+  "notes": "Ferdinand L. Barnett one-line comment among lawyers' opinions on suit against Walter Cohen; Ida not involved"
+ },
+ {
+  "id": "louisville-leader/1924-11-01/p1/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Paragraphics: Mrs. Josephine D. Heard",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Josephine D. Heard",
+   "Ida B. Wells",
+   "Mary Church Terrell"
+  ],
+  "event_date": "",
+  "notes": "Ida B. Wells listed among pioneer Black women in tribute to Josephine D. Heard"
+ }
+]

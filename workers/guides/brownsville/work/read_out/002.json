@@ -1,0 +1,421 @@
+[
+ {
+  "id": "new-york-age/1906-10-25/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial arguing that Black people cannot be asked to do police work for Texas, and criticizing Roosevelt's threat to discharge the Brownsville soldiers who will not name comrades.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "25th Infantry",
+   "War Department"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; first part of the editorial is in page_text_before; headline missing; pre-discharge (threat stage)"
+ },
+ {
+  "id": "indianapolis-freeman/1906-10-27/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial doubting that Roosevelt would really threaten to discharge the whole battalion, urging that mitigating provocation by Brownsville 'mobists' warrants dropping the matter.",
+  "quote": "it is the consensus of opinion that the best thing to do would be to let the matter drop.",
+  "people": [
+   "Roosevelt",
+   "25th Infantry",
+   "Fort Reno"
+  ],
+  "event_date": "",
+  "notes": "Only first paragraph is on topic; second paragraph is unrelated (William S. Peyton); written before the Nov. 5 order; headline is '***'"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-10-29/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "UNJUST, SAY NEGRO TROOPS",
+  "description": "Fragment of Fort Reno dispatch: older soldiers near three-fourths-pay retirement protest that dismissal would be unjust since they know nothing of the Brownsville trouble.",
+  "quote": "",
+  "people": [
+   "25th Infantry",
+   "Companies B, C, D"
+  ],
+  "event_date": "1906-10-21",
+  "notes": "Continuation fragment; listed headline is a stove ad; part of story beginning in a1 (see a1); credited to Kansas City Times on page 4"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-10-29/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Fort Reno dispatch: Garlington leaves for Washington having learned nothing, soldiers hold silence and anxiously await the muster-out order.",
+  "quote": "",
+  "people": [
+   "Gen. Garlington",
+   "Companies B, C, D"
+  ],
+  "event_date": "1906-10-21",
+  "notes": "Continuation of 'Gave Them a Limit' (a3); listed headline 'STOVES' is an ad; same story as a1; credited to Kansas City Times"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-10-29/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing fragment of Fort Reno dispatch noting garrison ammunition was used in the raid and soldiers admit a few men could have taken part.",
+  "quote": "",
+  "people": [
+   "Companies B, C, D",
+   "13th Infantry"
+  ],
+  "event_date": "1906-10-21",
+  "notes": "Continues on page 4 (see p4/a14); redundant fragment of same wire story"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-10-29/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "UNJUST, SAY NEGRO TROOPS",
+  "description": "Fort Reno dispatch: men of Companies B, C, D refuse to identify the Brownsville raiders and fear Garlington's threat of dishonorable muster-out.",
+  "quote": "",
+  "people": [
+   "Gen. E. A. Garlington",
+   "Companies B, C, D",
+   "25th Infantry"
+  ],
+  "event_date": "1906-10-21",
+  "notes": "Opening of multi-fragment story (a1, a2, a3, a4, a5, p4/a14); headline taken from text; best entry of the set; credited to Kansas City Times"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-10-29/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "GAVE THEM A LIMIT.",
+  "description": "Fragment reporting Garlington read Roosevelt's order to the three companies and set a Monday 9 a.m. deadline for names.",
+  "quote": "",
+  "people": [
+   "Gen. Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Cut off mid-sentence; continues in a4"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-10-29/p4/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "UNJUST, SAY NEGRO TROOPS (continued)",
+  "description": "Continuation of Fort Reno dispatch: discharged men would receive discharges quietly without parole, and Fort Brown is being stripped of equipment.",
+  "quote": "",
+  "people": [
+   "Maj. Penrose",
+   "Gen. McCloskey",
+   "Gen. Garlington"
+  ],
+  "event_date": "",
+  "notes": "Continuation from page 1; surrounded by liquor ads and OCR garbage; real headline taken from text"
+ },
+ {
+  "id": "richmond-planet/1906-11-03/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "WHAT WILL THE PRESIDENT DO?",
+  "description": "Editorial attacking Garlington's recommendation to dismiss 150-plus men for the acts of a few and predicting Roosevelt will reject it; compares unpunished white mobs.",
+  "quote": "It is a well known principle of law that it is better that ninety nine guilty men should escape than that one innocent man should be punished.",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Written before the Nov. 5 order; first paragraph of page_text_after continues this editorial before the Austin Johnson piece begins"
+ },
+ {
+  "id": "washington-bee/1906-11-03/p1/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Column passage quoting a Post report that Garlington's findings are with the President, after discussion of Republican politics.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Cortelyou",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Mostly unrelated Republican/colored-voter commentary; Brownsville comment completes in a2, use that entry"
+ },
+ {
+  "id": "washington-bee/1906-11-03/p1/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Column reporting Garlington's recommendation to discharge the three companies and asking why any soldier should inform on comrades, defending Black soldiers' courage.",
+  "quote": "Why should any one of these brave negro soldiers inform on his comrades?",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-sentence (see a1); second half is unrelated Republican campaign-book commentary; pre-order"
+ },
+ {
+  "id": "new-york-age/1906-11-08/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dishonorably Discharged Soldiers.",
+  "description": "Editorial calling the discharge a carry-over of Southern mob demands, urging Black men not to re-enlist or fill the vacancies and advising the other regiments to leave the army.",
+  "quote": "If we cannot get justice in the army, we are not compelled to enter it.",
+  "people": [
+   "Roosevelt",
+   "Brig.-Gen. Garlington",
+   "25th Infantry"
+  ],
+  "event_date": "1906-11-05",
+  "notes": "Headline taken from text; OCR garbles 'Brownsville affray' and 'dishonorably'; reprinted in several papers"
+ },
+ {
+  "id": "oklahoma-guide/1906-11-08/p1/a5",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Negro Press Association of Oklahoma resolutions, including a whereas clause denouncing Roosevelt's discharge order and the thinness of Garlington's investigation.",
+  "quote": "",
+  "people": [
+   "Negro Press Association of Oklahoma and Indian Territories",
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Long resolutions covering state constitution, lynching and education; Brownsville part is the latter whereas clause; continues in a7; OCR garbled"
+ },
+ {
+  "id": "oklahoma-guide/1906-11-08/p1/a7",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Closing resolutions condemning Garlington and Roosevelt's action, and thanking the Constitution League of New York for aiding the discharged soldiers.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "Constitution League of New York",
+   "Negro Press Association"
+  ],
+  "event_date": "",
+  "notes": "Preceded by an ad; resolutions continue from a5; the prior text in page_text_before holds the 'denounce the cowardly acts of Gen. Garlington' resolution; OCR garbled"
+ },
+ {
+  "id": "rising-son/1906-11-08/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "THE MUSTERING OUT OF THE NEGRO TROOPS.",
+  "description": "Editorial calling the discharge a calamity for veteran soldiers, citing Article 62 requiring a court martial and asking why the white officers are not discharged too.",
+  "quote": "Even old Mingo Sanders, first sergeant of company B, must go.",
+  "people": [
+   "Roosevelt",
+   "Mingo Sanders",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1906-11-05",
+  "notes": ""
+ },
+ {
+  "id": "iowa-bystander/1906-11-09/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Brief local-column editorial regretting the wholesale discharge of nearly 300 innocent soldiers and asking for a square deal for each man.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "Only one paragraph on topic, embedded in unrelated Des Moines/Iowa social items; refers to a full report elsewhere in the issue"
+ },
+ {
+  "id": "plaindealer/1906-11-09/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "ROOSEVELT TOO HASTY!",
+  "description": "Topeka editorial urging Congress to restore the discharged soldiers, recalling their San Juan Hill service, with an account of appeals to Kansas officials to wire Roosevelt.",
+  "quote": "It seems that since his trip South he has joined hands with the Southern rebels to continue the outrages on the Negro.",
+  "people": [
+   "Roosevelt",
+   "Gov. Hoch",
+   "Congressman Curtis",
+   "Nick Chiles"
+  ],
+  "event_date": "",
+  "notes": "Text wrongly places the soldiers at Ft. Reno; continues in page_text_after with telegram appeal; signed Nick Chiles"
+ },
+ {
+  "id": "atlanta-independent/1906-11-10/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negro Soldiers Dismissed in Disgrace.",
+  "description": "Atlanta editorial that would punish guilty Brownsville soldiers severely but protests punishing the innocent, warning of rowdyism and suspecting race bias.",
+  "quote": "Black criminals must not expect to have the sympathy of black people simply because they are black.",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "25th Infantry"
+  ],
+  "event_date": "1906-11-05",
+  "notes": "Distinct from the preceding more vehement editorial (martyrs, election timing, Hearst) in page_text_before/after, which belongs to an adjacent unheaded piece"
+ },
+ {
+  "id": "chicago-broad-ax/1906-11-10/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "IT IS THE FIRST TIME IN THE HISTORY OF THIS COUNTRY THAT ITS CHIEF EXECUTIVE HAS RESORTED TO SUCH TACTICS TO WREAK VENGEANCE ON INNOCENT SOLDIERS",
+  "description": "Broad Ax denounces Roosevelt as a traitor to the race over the discharge, noting no white man was pursued for assaulting soldiers, and prints the order.",
+  "quote": "it is the first time in the history of this country and possibly in the world in which its chief executive officer has resorted to such damnable tactics, in order to wreak vengeance on innocent soldiers!",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "Companies B, C, D"
+  ],
+  "event_date": "1906-11-05",
+  "notes": "Partisan editorial opening with the text of Roosevelt's Nov. 5 order; order and Garlington's report continue in page_text_after; calls site Fort Brown"
+ },
+ {
+  "id": "colorado-statesman/1906-11-10/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial insisting civil officers, not the President, must find the guilty, and that Black soldiers should not be forced to hand comrades to Southern mobs.",
+  "quote": "We grow sick of this attempt to persecute the many for the crimes of the few.",
+  "people": [
+   "Roosevelt",
+   "Charleston Advocate"
+  ],
+  "event_date": "",
+  "notes": "Continues the Charleston Advocate comment in a3; may be reprinted from Advocate"
+ },
+ {
+  "id": "colorado-statesman/1906-11-10/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Just Duty Asked of the Race (Charleston Advocate)",
+  "description": "Charleston Advocate comment calling Roosevelt's ultimatum to tell on comrades another burden only Black people carry, and wholesale punishment unprecedented.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Charleston Advocate",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "Headline OCR garbled ('SAVED BY PATIOL COLORA'); begins mid-sentence after preceding editorial; continues in a4"
+ },
+ {
+  "id": "richmond-planet/1906-11-10/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "MR. ROOSEVELT'S BLUNDER",
+  "description": "Planet editorial calling the discharge a monumental blunder, noting only about twelve men were involved, withheld until after the election, and urging protests from every state.",
+  "quote": "Pres. Roosevelt has made the most monumental blunder of his administration.",
+  "people": [
+   "Roosevelt",
+   "Companies B, C, D",
+   "25th Infantry"
+  ],
+  "event_date": "1906-11-05",
+  "notes": "Conclusion in page_text_after urges every state with Black citizens to protest to Roosevelt; headline from text; reprinted in New York Age"
+ },
+ {
+  "id": "springfield-forum/1906-11-10/p7/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "President Dishonorably Discharges Negro Soldiers.",
+  "description": "Short item reporting the discharge of three companies of the 25th Infantry and an inquiry into a Fort Sheridan colonel's remarks on Black soldiers.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "Col. Pitcher"
+  ],
+  "event_date": "1906-11-05",
+  "notes": "Brief; says soldiers were in Oklahoma; second item about St. Louis is unrelated"
+ },
+ {
+  "id": "washington-bee/1906-11-10/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial arguing the after-election discharge order will not fool Black voters, defending the soldiers' refusal to name comrades who would be lynched, and dismissing the Pitcher inquiry as a buffer.",
+  "quote": "If this is military discipline, then we say, to h--l with military discipline.",
+  "people": [
+   "Roosevelt",
+   "Col. William Pitcher"
+  ],
+  "event_date": "1906-11-05",
+  "notes": "Begins mid-sentence; earlier part is in page_text_before; reprinted in several papers; following 'I am a Republican' piece is a separate item"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-11-12/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "ALL WILL TAKE DISHONORABLE DISCHARGE FROM PRES. ROOSEVELT RATHER THAN BETRAY FELLOWS TO TEXAS WHITES \u2014 HEROISM ADMITTED.",
+  "description": "Washington dispatch on the proposed dishonorable discharge of all three companies, noting the silent solidarity of the men and the hardship on veteran non-commissioned officers.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "1906-10-30",
+  "notes": "Dated Oct. 30, before the order; continues in page_text_after; headline is editorial framing added by the paper"
+ }
+]

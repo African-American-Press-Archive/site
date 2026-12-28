@@ -16,3 +16,10 @@ web_content/*
 
 # Scripts temp directories
 tmp/
+
+# Local tooling and scratch
+.playwright-mcp/
+.superpowers/
+.claude/settings.local.json
+workers/.wrangler/
+workers/font-comparison.html

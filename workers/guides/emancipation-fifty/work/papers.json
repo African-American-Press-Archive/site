@@ -1,0 +1,94 @@
+{
+ "advocate": {
+  "place": "Charleston, West Virginia",
+  "title": "The Advocate"
+ },
+ "baltimore-afro-american": {
+  "place": "Baltimore, Maryland",
+  "title": "The Afro-American"
+ },
+ "california-eagle": {
+  "place": "Los Angeles, California",
+  "title": "California Eagle"
+ },
+ "chicago-broad-ax": {
+  "place": "Chicago, Illinois",
+  "title": "The Broad Ax"
+ },
+ "chicago-defender": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Defender"
+ },
+ "cleveland-advocate": {
+  "place": "Cleveland, Ohio",
+  "title": "The Cleveland Advocate"
+ },
+ "cleveland-gazette": {
+  "place": "Cleveland, Ohio",
+  "title": "The Gazette"
+ },
+ "denver-star": {
+  "place": "Denver, Colorado",
+  "title": "Denver Star"
+ },
+ "indianapolis-freeman": {
+  "place": "Indianapolis, Indiana",
+  "title": "The Freeman"
+ },
+ "iowa-bystander": {
+  "place": "Des Moines, Iowa",
+  "title": "Iowa State Bystander"
+ },
+ "kansas-city-advocate": {
+  "place": "Kansas City, Kansas",
+  "title": "Kansas City Advocate"
+ },
+ "mcdowell-times": {
+  "place": "Keystone, West Virginia",
+  "title": "McDowell Times"
+ },
+ "nashville-globe": {
+  "place": "Nashville, Tennessee",
+  "title": "Nashville Globe"
+ },
+ "new-york-age": {
+  "place": "New York, New York",
+  "title": "New York Age"
+ },
+ "omaha-monitor": {
+  "place": "Omaha, Nebraska",
+  "title": "The Monitor"
+ },
+ "philadelphia-tribune": {
+  "place": "Philadelphia, Pennsylvania",
+  "title": "The Philadelphia Tribune"
+ },
+ "plaindealer": {
+  "place": "Topeka, Kansas",
+  "title": "Plaindealer"
+ },
+ "richmond-planet": {
+  "place": "Richmond, Virginia",
+  "title": "Richmond Planet"
+ },
+ "savannah-tribune": {
+  "place": "Savannah, Georgia",
+  "title": "Savannah Tribune"
+ },
+ "twin-city-star": {
+  "place": "Minneapolis, Minnesota",
+  "title": "Twin City Star"
+ },
+ "washington-bee": {
+  "place": "Washington, D.C.",
+  "title": "Washington Bee"
+ },
+ "washington-tribune": {
+  "place": "Washington, D.C.",
+  "title": "Washington Tribune"
+ },
+ "wisconsin-weekly-blade": {
+  "place": "Milwaukee, Wisconsin",
+  "title": "Wisconsin Weekly Blade"
+ }
+}

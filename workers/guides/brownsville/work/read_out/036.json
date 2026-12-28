@@ -1,0 +1,419 @@
+[
+ {
+  "id": "chicago-defender/1922-04-15/p12/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Senator Borah's Opportunity",
+  "description": "Editorial faulting Borah for defending Roosevelt's Brownsville action, then urging him to redeem himself by backing the Dyer anti-lynching bill.",
+  "quote": "",
+  "people": [
+   "William E. Borah",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; clean duplicate paragraph follows. Brownsville is one sentence."
+ },
+ {
+  "id": "negro-world/1922-11-04/p4/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Psychology and the N.A.A.C.P.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roy Bundy"
+  ],
+  "event_date": "",
+  "notes": "Foraker's championing of the black soldiers cited as example; continues in next article; no Brownsville name."
+ },
+ {
+  "id": "negro-world/1922-11-04/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Psychology and the N.A.A.C.P. (continued)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continuation of previous item; Foraker and 'the black soldiers' only."
+ },
+ {
+  "id": "cleveland-gazette/1923-02-03/p2/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor's aside condemning 'Negroes' who condone the 'lynch-murder' of the Black Battalion to curry favor; Brownsville as test of racial loyalty.",
+  "quote": "",
+  "people": [
+   "Frederick Douglass",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Brownsville invoked in one sentence only; rest of column is local NAACP politics."
+ },
+ {
+  "id": "baltimore-afro-american/1923-07-27/p16/a13",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Cause of Our Helplessness",
+  "description": "Kelly Miller column using Roosevelt's Brownsville order and Taft's delay as analogy for executive delay over the Tuskegee veterans' hospital Negro staff.",
+  "quote": "",
+  "people": [
+   "Kelly Miller",
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Mary Church Terrell",
+   "Warren G. Harding"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; clean duplicate lower in text. Brownsville is a passing analogy."
+ },
+ {
+  "id": "baltimore-afro-american/1923-09-28/p11/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Rockville, Md.",
+  "description": "Local note that the NAACP branch is gathering signatures asking the President to free the remaining Brownsville prisoners.",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "1923-09",
+  "notes": "Brownsville in one sentence of a local news column; OCR garbled ('President Clinton' = Coolidge)."
+ },
+ {
+  "id": "pittsburgh-courier/1923-12-01/p13/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Column urging clemency for the imprisoned 24th Infantry men of Houston, recalling the hanged thirteen alongside Brownsville under Roosevelt.",
+  "quote": "",
+  "people": [
+   "Judge John W. Willis",
+   "NAACP",
+   "24th Infantry"
+  ],
+  "event_date": "",
+  "notes": "No real headline found; tail of a column on the pardon of imprisoned Houston soldiers. Brownsville is a brief comparison."
+ },
+ {
+  "id": "plaindealer/1923-12-21/p7/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Republicans Face Threat of Revolt",
+  "description": "Report that Black delegations demanded pardon of the Brownsville soldiers, plus an anti-lynching law and Tuskegee staff, warning of lost votes in 1924.",
+  "quote": "",
+  "people": [
+   "Calvin Coolidge",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1923-12-11",
+  "notes": "Washington dispatch; Kansas editor's comment follows in same text."
+ },
+ {
+  "id": "new-york-age/1923-12-22/p10/a19",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Fleet St. A.M.E.Z. Church",
+  "description": "Church note: pastor raised the fifty-four Brownsville soldiers still in Leavenworth and a petition to President Coolidge for their pardon.",
+  "quote": "",
+  "people": [
+   "Calvin Coolidge"
+  ],
+  "event_date": "1923-12",
+  "notes": "One sentence in church news; OCR garbled."
+ },
+ {
+  "id": "richmond-planet/1924-02-23/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Cold Comfort",
+  "description": "Editorial on Coolidge sending the NAACP's 100,000-signature petition to the War Department, likening the Brownsville case to Dreyfus and calling it a blot on Roosevelt.",
+  "quote": "President Theodore Roosevelt went to his grave with this blot upon his memory.",
+  "people": [
+   "Calvin Coolidge",
+   "Theodore Roosevelt",
+   "Theodore Roosevelt Jr.",
+   "NAACP"
+  ],
+  "event_date": "1924-02",
+  "notes": "Editorial continues in next article on page; Brownsville portion is the first two paragraphs."
+ },
+ {
+  "id": "cleveland-gazette/1924-03-22/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "\"Trouble in Ohio\"",
+  "description": "Gazette editor recounts Roosevelt's anger at Foraker over the Black Battalion and says Taft only carried out the discharge order; mentions soldiers who saved Rough Riders in Cuba.",
+  "quote": "Roosevelt was angry with the Senator because he persisted in his fight for \"The Black Battalion\" which he had ordered Secretary of War Taft to \"discharge without honor.\"",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Ralph W. Tyler",
+   "John Mitchell Jr."
+  ],
+  "event_date": "",
+  "notes": "Replies to Richmond Planet editorial; Brownsville is a digression within Ohio politics."
+ },
+ {
+  "id": "cleveland-gazette/1924-06-21/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Coalition Ruled",
+  "description": "Brief Gazette jab that Theodore Roosevelt Jr.'s 'illy-white' ideas came from his father, who kicked the Black Battalion out of the army.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt Jr.",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "One sentence in long political roundup."
+ },
+ {
+  "id": "norfolk-journal-and-guide/1924-06-28/p6/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "The Victory of Perry Howard Ends Long Fight",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Perry W. Howard",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Foraker described as advocating exoneration of Brownsville soldiers; biographical aside. Possibly shared with California Eagle."
+ },
+ {
+  "id": "cleveland-gazette/1924-07-05/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Gazette editorial on Democrats cheering Roosevelt at their convention, calling his discharge of the Black Battalion his greatest mistake and urging Black voters never to forget.",
+  "quote": "Their mistreatment, at the hands of President Theodore Roosevelt, will ever be one of the blackest pages in American history.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1924-06",
+  "notes": "Headline absent; Brownsville is second paragraph of an editorial column. Says one soldier proven innocent (as printed)."
+ },
+ {
+  "id": "cleveland-gazette/1924-10-04/p1/a4",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Opposed Segregation! La Follette's Stand on Issues",
+  "description": "Campaign summary crediting La Follette, with Foraker, for championing the discharged soldiers of Companies B, C and D in 1906, as reason to vote for him.",
+  "quote": "",
+  "people": [
+   "Robert M. La Follette",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Appears supplied by La Follette-Wheeler headquarters; Brownsville is item 2 of nine."
+ },
+ {
+  "id": "norfolk-journal-and-guide/1924-10-04/p6/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Why Negroes Desert Republicans",
+  "description": "Political column listing five reasons Black voters are leaving the GOP, including the long failure to pardon Brownsville soldiers while anti-war radicals were freed.",
+  "quote": "",
+  "people": [
+   "Calvin Coolidge",
+   "Robert M. La Follette"
+  ],
+  "event_date": "",
+  "notes": "Likely syndicated column; Brownsville is item 5 of the list."
+ },
+ {
+  "id": "cleveland-gazette/1924-10-18/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Senator Robert M. La Follette",
+  "description": "Gazette editorial endorsing La Follette, naming his support of Foraker's fight for the Black Battalion, disgraced by Roosevelt and Taft, as chief reason.",
+  "quote": "",
+  "people": [
+   "Robert M. La Follette",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "John W. Davis"
+  ],
+  "event_date": "",
+  "notes": "Editorial continues with Davis; Brownsville is one reference in first paragraph."
+ },
+ {
+  "id": "amsterdam-news/1925-01-21/p9/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Indiana Attorney Out for Register of Treasury",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ernest Tildrington",
+   "Ralph W. Tyler",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Brownsville mentioned only as backdrop to a patronage comparison."
+ },
+ {
+  "id": "washington-tribune/1925-02-28/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Senate Passes Bill to Indemnify Houston Riot Victims",
+  "description": "News that the Senate paid damages for the Houston riot, noting no such compensation followed Brownsville, and one senator called it a dangerous precedent.",
+  "quote": "",
+  "people": [
+   "Reed Smoot",
+   "William H. King",
+   "Morris Sheppard",
+   "Earle Mayfield"
+  ],
+  "event_date": "1925-02-25",
+  "notes": "Headline taken from page_text_before ('Precedent set as Southerners get damages'); Brownsville comparison is one sentence."
+ },
+ {
+  "id": "cleveland-gazette/1925-03-21/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Atmosphere in Washington",
+  "description": "Gazette editorial saying Washington's atmosphere breaks Black people's friends, but Foraker's fight for the Black Battalion killed him politically without weakening his backbone.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "William E. Borah",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continues in page_text_after; reprinted from Northwestern Bulletin-Appeal per reprint metadata; before text mentions Houston bill."
+ },
+ {
+  "id": "amsterdam-news/1926-02-17/p16/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Roosevelt and Foraker Composed Their Differences, Letters Reveal",
+  "description": "News report that Roosevelt and Foraker reconciled after their quarrel over the Brownsville dismissals, based on a privately circulated print of letters.",
+  "quote": "The quarrel broke in 1909 as a direct outcome of Senator Foraker's championship of the cause of the Negro regular troops.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1926-02-15",
+  "notes": "Preston News Service; also in Baltimore Afro-American."
+ },
+ {
+  "id": "cleveland-gazette/1926-02-27/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph in a Gazette column saying Roosevelt 'stabbed Foraker to the heart' over the Black Battalion and that Foraker never forgot it.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Column page 2; no headline; Brownsville is one paragraph among many."
+ },
+ {
+  "id": "new-york-age/1926-07-31/p9/a5",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Roosevelt Recalled: The Brownsville Case",
+  "description": "Reminiscence of Roosevelt claiming he privately learned of the soldiers' guilt from accused troopers, and describing his angry White House clash with Foraker.",
+  "quote": "Through an army officer the President got some of the accused troopers to call at the White House.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Memoir by an unnamed Roosevelt associate (author not shown); the confession claim is unverified and hostile to the soldiers. Opening cut off; OCR garbled."
+ },
+ {
+  "id": "baltimore-afro-american/1926-08-07/p3/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Ted Drank Brandy Didn't Know It",
+  "description": "Valet's reminiscences of Roosevelt, repeating the claim that accused Brownsville soldiers confessed at the White House and noting his anger at Foraker.",
+  "quote": "",
+  "people": [
+   "James Amos",
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; Brownsville is brief aside in item about Roosevelt's drinking."
+ },
+ {
+  "id": "baltimore-afro-american/1926-08-07/p13/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "It's Up To Cal",
+  "description": "Editorial using Brownsville and Houston as warnings that stationing Black troops in hostile Southern towns breeds violence, and holding Coolidge responsible for the Americus murder.",
+  "quote": "Certainly the president knows of Brownsville and Houston, Texas.",
+  "people": [
+   "Calvin Coolidge",
+   "Theodore Roosevelt",
+   "Private Smith",
+   "24th Infantry"
+  ],
+  "event_date": "1926-08",
+  "notes": "OCR garbled; text says 24th at Brownsville (it was the 25th). Later paragraphs are unrelated Baltimore survey notes."
+ }
+]

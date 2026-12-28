@@ -1,0 +1,383 @@
+[
+ {
+  "id": "chicago-broad-ax/1921-12-31/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Broad Ax: Binga Twilight party",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "F. L. Barnett Jr."
+  ],
+  "event_date": "",
+  "notes": "Name in long guest list; headline taken from nearby; story spans articles"
+ },
+ {
+  "id": "chicago-whip/1921-12-31/p5/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A Sketch of Costumes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Name in receiving line/guest list at Watson debut"
+ },
+ {
+  "id": "chicago-whip/1921-12-31/p5/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Miss Zelma M. E. Watson Makes Debut",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Name in guest list"
+ },
+ {
+  "id": "st-louis-argus/1922-01-06/p12/a12",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Fight for the Lives of Colored Farmers in Elaine Riot",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine brief; she is not named"
+ },
+ {
+  "id": "chicago-whip/1922-01-07/p3/a18",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Choral Organizations",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Miss Ida Wells-Barnette (probably daughter) piano solo; passing"
+ },
+ {
+  "id": "phoenix-tribune/1922-01-28/p2/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Phoenix Tribune masthead",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Masthead lists her as contributing editor; OCR of editorial page"
+ },
+ {
+  "id": "chicago-broad-ax/1922-02-11/p2/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Cook County Bar Association banquet",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "J. G. Cotter"
+  ],
+  "event_date": "",
+  "notes": "Barnett named only as 1912 founder; Ida not involved"
+ },
+ {
+  "id": "phoenix-tribune/1922-02-11/p2/a2",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Concentrate Your Buying and Voting Power",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only masthead fragment names her"
+ },
+ {
+  "id": "california-eagle/1922-02-18/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chandler Owen at the Forum Sunday",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Chandler Owen",
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "She entertained Owen at her home (Chicago visit, early 1922)"
+ },
+ {
+  "id": "chicago-whip/1922-02-18/p8/a4",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Political Pot",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "phoenix-tribune/1922-02-25/p2/a4",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "They Knew a Bishop",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Masthead fragment only; garbled"
+ },
+ {
+  "id": "chicago-whip/1922-03-04/p3/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Ida B. Wells Woman's Club",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club"
+  ],
+  "event_date": "",
+  "notes": "Club news; installation of officers 1922-02-15"
+ },
+ {
+  "id": "negro-world/1922-03-04/p4/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Forgotten Heroes (Rev. Byron Gunner)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Byron Gunner"
+  ],
+  "event_date": "",
+  "notes": "One paragraph credits her early anti-lynching lecturing; piece is about Gunner"
+ },
+ {
+  "id": "chicago-defender/1922-03-11/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Chicago society items",
+  "description": "Society note of a visit with F. L. Barnett and daughters at their 3624 Grand Boulevard home.",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Mary K. Branch"
+  ],
+  "event_date": "",
+  "notes": "Garbled OCR; brief item inside a column; Ida not named"
+ },
+ {
+  "id": "chicago-defender/1922-03-11/p17/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Duluth (Max Mason appeal)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Max Mason"
+  ],
+  "event_date": "",
+  "notes": "OCR very garbled; Ferdinand's legal work"
+ },
+ {
+  "id": "northwestern-bulletin/1922-03-18/p1/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "New Trial Sought",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "R. C. McCullough",
+   "Max Mason"
+  ],
+  "event_date": "",
+  "notes": "Ferdinand's legal work, ill with influenza"
+ },
+ {
+  "id": "chicago-defender/1922-03-25/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Wanted to Break Away",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Ferdinand retained to defend a holdup suspect"
+ },
+ {
+  "id": "chicago-whip/1922-03-25/p4/a12",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Chicago Whip club notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club"
+  ],
+  "event_date": "",
+  "notes": "Ida B. Wells Club meeting notice"
+ },
+ {
+  "id": "chicago-defender/1922-04-01/p11/a3",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Community Kitchen Assigned (Brown Food Warmer)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Oscar DePriest"
+  ],
+  "event_date": "",
+  "notes": "Advertisement quoting her testimonial; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1922-04-08/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "White Man Tires of Own Race; Asks Work With Us",
+  "description": "Letter to Wells-Barnett from a white Michigan man asking to work as a servant for a Black family, a striking reversal.",
+  "quote": "Do you think it would make any disturbance for a white man to work for a Colored family?",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1922-04",
+  "notes": "Headline cleaned from OCR"
+ },
+ {
+  "id": "chicago-whip/1922-04-08/p5/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Tavern Cafe dinner parties",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Ida B. Wells-Barnett",
+   "Alfreda Barnett"
+  ],
+  "event_date": "",
+  "notes": "Family listed among dinner guests"
+ },
+ {
+  "id": "minnesota-messenger/1922-04-08/p1/a14",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Duluth Assault Case Before High Court",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "R. C. McCullough",
+   "Max Mason"
+  ],
+  "event_date": "",
+  "notes": "Ferdinand's argument before Minnesota Supreme Court; also in Chicago Whip"
+ },
+ {
+  "id": "minnesota-messenger/1922-04-08/p1/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Duluth Assault Case (continued) / Ministers Endorse Dyer Bill",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "R. C. McCullough"
+  ],
+  "event_date": "",
+  "notes": "Continuation of previous article"
+ },
+ {
+  "id": "northwestern-bulletin/1922-04-08/p3/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "'Round the Two Towns",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Barnett visited cousin in St. Paul; one line"
+ },
+ {
+  "id": "st-paul-appeal/1922-04-08/p3/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "St. Paul Appeal local items",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ferdinand Barnett"
+  ],
+  "event_date": "",
+  "notes": "Dinner in honor of Ferdinand Barnett; one line"
+ }
+]

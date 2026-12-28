@@ -86,7 +86,21 @@ LOC_PAPERS = {
     'dayton-forum': 'sn84024234',
     'state-ledger': 'sn85067106',
     'voice-of-the-people': 'sn89065000',
+    # 2026-10 acquisitions
+    'peoples-recorder': 'sn83025797',
+    'lexington-weekly-news': 'sn86069070',
+    'gary-colored-american': 'sn86058052',
+    'arizona-times': 'sn00060009',
+    'st-paul-negro-world': 'sn86058057',
+    'colored-citizen-topeka': 'sn85067023',
+    'daily-american-citizen': 'sn85066912',
+    'wisconsin-enterprise-blade': 'sn84025843',
+    'oklahoma-city-guide': 'sn83025110',
 }
+
+GATEWAY_CREDIT = '<a href="https://gateway.okhistory.org/">Gateway to Oklahoma History</a>, Oklahoma Historical Society'
+HOWARD_CREDIT = '<a href="https://dh.howard.edu/{coll}/">Digital Howard, Howard University Black Press Archives</a>'
+GNA_CREDIT = '<a href="https://news.google.com/newspapers?nid={nid}">Google News Archive</a>'
 
 # Everything else, as (slug, credit HTML, [(issue URL template, first date, last date)]).
 # {date} in a template is the issue date; None bounds are open-ended.
@@ -111,6 +125,48 @@ OTHER_PAPERS = [
     ('western-outlook', '<a href="https://texashistory.unt.edu/">Portal to Texas History</a>, University of North Texas Libraries', []),
     ('california-eagle', '<a href="https://archive.org/details/caleagle">Internet Archive</a>', []),
     ('st-louis-argus', '<a href="https://archive.org/details/stlouisargus">Internet Archive</a>', []),
+    # 2026-10 acquisitions
+    ('cleveland-advocate', HOWARD_CREDIT.format(coll='cleveland_advocate1915'), []),
+    ('pittsburgh-plain-dealer', HOWARD_CREDIT.format(coll='pittsburgh_plain_dealer1899'), []),
+    ('washington-daily-american', HOWARD_CREDIT.format(coll='washington_dailyamerican1924'), []),
+    ('atlanta-independent', GNA_CREDIT.format(nid='0KrOiVmbFBYC') + ' and '
+     + HOWARD_CREDIT.format(coll='atl_independent1915'), []),
+    # 1910-1930 issues come from a private database
+    ('baltimore-afro-american', GNA_CREDIT.format(nid='UBnQDr5gPskC') + ' (1902–1904)', []),
+    ('colored-citizen-pensacola', '<a href="https://palmm.isle.flvc.org/">PALMM (Florida Virtual Campus)</a>', []),
+    ('black-dispatch', GATEWAY_CREDIT, []),
+    ('ohio-state-monitor', '<a href="https://ohiomemory.org/digital/collection/p16007coll28/search">Ohio Memory</a>, Ohio History Connection', []),
+    ('seattle-enterprise', '<a href="https://washingtondigitalnewspapers.org/">Washington Digital Newspapers</a>, Washington State Library', []),
+    ('oklahoma-guide', GATEWAY_CREDIT, []),
+    ('clearview-patriarch', GATEWAY_CREDIT, []),
+    ('oklahoma-safeguard', GATEWAY_CREDIT, []),
+    ('western-world', GATEWAY_CREDIT, []),
+    ('peoples-elevator', GATEWAY_CREDIT, []),
+    ('paden-press', GATEWAY_CREDIT, []),
+    ('wagoner-echo', GATEWAY_CREDIT, []),
+    ('weekly-progress', GATEWAY_CREDIT, []),
+    ('wewoka-and-lima-courier', GATEWAY_CREDIT, []),
+    ('garvin-pioneer', GATEWAY_CREDIT, []),
+    ('lincoln-tribune', GATEWAY_CREDIT, []),
+    ('clarksville-echo', GATEWAY_CREDIT, []),
+    ('tulsa-weekly-planet', GATEWAY_CREDIT, []),
+    ('bookertee-searchlight', GATEWAY_CREDIT, []),
+    ('paden-times', GATEWAY_CREDIT, []),
+    ('oklahoma-tribune', GATEWAY_CREDIT, []),
+    ('beacon-oklahoma', GATEWAY_CREDIT, []),
+    ('muskogee-lantern', GATEWAY_CREDIT, []),
+    ('tulsa-guide', GATEWAY_CREDIT, []),
+    ('oklahoma-sun', GATEWAY_CREDIT, []),
+    ('boley-progress', GATEWAY_CREDIT, []),
+    ('palmetto-leader', '<a href="https://historicnewspapers.sc.edu/lccn/sn93067919/">Historic South Carolina Newspapers</a>, University of South Carolina Libraries',
+     [('https://historicnewspapers.sc.edu/lccn/sn93067919/{date}/ed-1/', None, None)]),
+    ('twin-city-guardian', '<a href="https://newspapers.mnhs.org/">Minnesota Digital Newspaper Hub</a>, Minnesota Historical Society', []),
+    ('national-advocate', '<a href="https://newspapers.mnhs.org/">Minnesota Digital Newspaper Hub</a>, Minnesota Historical Society', []),
+    ('minnesota-messenger', '<a href="https://newspapers.mnhs.org/">Minnesota Digital Newspaper Hub</a>, Minnesota Historical Society', []),
+    ('northwestern-vine', '<a href="https://newspapers.mnhs.org/">Minnesota Digital Newspaper Hub</a>, Minnesota Historical Society', []),
+    # Louisville item ids use undashed dates (ulua_leader_19171110), which the {date} template can't express
+    ('louisville-leader', '<a href="https://digital.library.louisville.edu/">University of Louisville Libraries Digital Collections</a>', []),
+    ('liberator-los-angeles', '<a href="https://archive.org/details/cl_000001">Internet Archive</a>', []),
 ]
 
 

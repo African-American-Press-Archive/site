@@ -658,11 +658,25 @@
     highlightOCRRegion(next, 'text');
   }
 
-  // ── Search query auto-highlight ──────────────────────────────────────────
-  var searchQuery = new URLSearchParams(window.location.search).get('q');
+  // ── Search query / region auto-highlight ────────────────────────────────
+  var urlParams = new URLSearchParams(window.location.search);
+  var searchQuery = urlParams.get('q');
+  // ?region=N (index into the page's OCR regions) jumps straight to one article,
+  // e.g. from topic guides. It wins over ?q= and applies once, on the first page loaded.
+  var targetRegion = urlParams.has('region') ? parseInt(urlParams.get('region'), 10) : NaN;
 
   function autoHighlightSearchQuery(data) {
-    if (!searchQuery || !data || !data.regions) return;
+    if (!data || !data.regions) return;
+    if (!isNaN(targetRegion)) {
+      var r = targetRegion;
+      targetRegion = NaN;
+      searchQuery = null;
+      if (r >= 0 && r < data.regions.length) {
+        setTimeout(function () { highlightOCRRegion(r, 'text'); }, 300);
+        return;
+      }
+    }
+    if (!searchQuery) return;
     // Strip quotes/punctuation, split into terms
     var terms = searchQuery.toLowerCase().replace(/["'\u201c\u201d\u2018\u2019]/g, '').split(/\s+/).filter(Boolean);
     if (!terms.length) return;
@@ -865,8 +879,9 @@
     });
   });
 
-  // Auto-open if ?q= is present (coming from search results)
-  if (searchQuery) {
+  // Auto-open when a link targets something inside the issue: a search hit (?q=),
+  // a specific page (?page=), or a specific article region (?region=)
+  if (searchQuery || urlParams.has('page') || urlParams.has('region')) {
     openViewer();
   }
 

@@ -4,6 +4,7 @@ import home from './handlers/home';
 import papers from './handlers/papers';
 import dateBrowse from './handlers/date-browse';
 import about from './handlers/about';
+import guides from './handlers/guides';
 import sitemap from './handlers/sitemap';
 import search from './handlers/search';
 import { handleOcrCron } from './handlers/ocr-cron';
@@ -68,6 +69,7 @@ app.route('/', home);
 app.route('/papers', papers);
 app.route('/date', dateBrowse);
 app.route('/about', about);
+app.route('/guides', guides);
 app.route('/search', search);
 app.route('/', sitemap);
 

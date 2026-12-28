@@ -1,0 +1,405 @@
+[
+ {
+  "id": "cleveland-gazette/1909-04-03/p2/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Doings of the Race",
+  "description": "Editor's skeptical comment on the new Brownsville court of inquiry, noting Taft's hostility to Foraker and that 130 of the 167 plan to apply.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Dickinson",
+   "Foraker",
+   "Gen. Young",
+   "Gen. Sanger",
+   "Gen. Schwan",
+   "Gen. Price",
+   "Gen. Wilson",
+   "Capt. Howland"
+  ],
+  "event_date": "1909-03",
+  "notes": "Brownsville material is a few paragraphs within a mixed news-notes column; OCR garbled in places; opening continues from page_text_before ('The Brownsville Court of Inquiry')."
+ },
+ {
+  "id": "new-york-age/1909-04-08/p4/a16",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Exchange column of clippings; one paragraph (Cambridge Advocate) says the soldier-reenlistment bill followed Roosevelt's lines, not Foraker's."
+ },
+ {
+  "id": "new-york-age/1909-04-15/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Race Ghouls Again",
+  "description": "Editorial warning discharged soldiers against pseudo-Negro lawyers in Washington who advance money and take liens on back pay while the Brownsville board sits.",
+  "quote": "We want to warn the Negro soldiers of the discharged battalion of the 25th infantry against those race ghouls seeking to prey upon the back pay and bounty soon to come to them.",
+  "people": [
+   "Brownsville Board",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "OCR prints '28th infantry'; refers back to an earlier 'Race Ghouls' editorial."
+ },
+ {
+  "id": "cleveland-gazette/1909-04-17/p1/a20",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Joseph Benson Foraker",
+  "description": "Poem by Rev. James D. Corrothers hailing Foraker as crusader for the Brownsville soldiers and asking whether they were really cowards or marauders.",
+  "quote": "We hail thee, noble chieftain from the west!",
+  "people": [
+   "Joseph B. Foraker",
+   "James D. Corrothers"
+  ],
+  "event_date": "",
+  "notes": "Subtitle 'A Most Enviable Eulogy from a Negro Poet'; credited to Springfield (Mass.) Republican; OCR garbled in middle stanzas; headline taken from text."
+ },
+ {
+  "id": "cleveland-gazette/1909-05-01/p1/a9",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Foraker Scholarship",
+  "description": "Reader's letter pledging money for a Foraker scholarship at Wilberforce and denouncing Taft's southern policy as a betrayal of Black voters.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Taft",
+   "Mrs. Patricia Robison",
+   "Corrothers"
+  ],
+  "event_date": "1909-04-26",
+  "notes": "Origin of the Foraker scholarship campaign; second half of item (American Inconsistency) is unrelated."
+ },
+ {
+  "id": "advocate/1909-05-06/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing paragraphs of an appeal to Black readers to honor Foraker's fight for justice with a Wilberforce scholarship.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Fragment; begins mid-article (see page_text_before for the scholarship proposal); Tyler, Texas lynching story after it is unrelated."
+ },
+ {
+  "id": "wichita-searchlight/1909-05-15/p6/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "A Boiling Down Process",
+  "description": "Short dispatch: six thousand pages of Senate Brownsville testimony to be condensed to 500 for the army court of inquiry reviewing the 167 men.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1909-05",
+  "notes": "Headline OCR'd as 'A. Boiling Down Process.'"
+ },
+ {
+  "id": "indianapolis-freeman/1909-05-22/p7/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Scholarship at Wilberforce",
+  "description": "Editorial endorsing a Cleveland Gazette reader's proposal for a Foraker scholarship at Wilberforce as thanks for his Brownsville fight.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Cleveland Gazette"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled (dates corrupted); text opens with an unrelated Nashville Baptist congress item; see also companion piece 'That Foraker Scholarship'."
+ },
+ {
+  "id": "indianapolis-freeman/1909-05-22/p7/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "That Foraker Scholarship",
+  "description": "Editorial urging 10,000 Black readers to give a dollar each to a Wilberforce scholarship honoring Foraker's defense of the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "President Scarborough",
+   "Wilberforce University"
+  ],
+  "event_date": "",
+  "notes": "Only the first paragraph concerns Brownsville; rest is on Bishop Coppin and ministers' qualifications."
+ },
+ {
+  "id": "wichita-searchlight/1909-05-29/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Report that the Brownsville Board of Inquiry is reading six thousand pages of testimony while attorneys locate soldiers entitled to re-enlist.",
+  "quote": "",
+  "people": [
+   "Gilchrist Stewart",
+   "N. B. Marshall"
+  ],
+  "event_date": "1909-05",
+  "notes": "Second paragraph (Darien, Ga., postmaster) is unrelated."
+ },
+ {
+  "id": "cleveland-gazette/1909-07-03/p3/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "An Acrostic on Brownsville",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Mixed local-news column; contains a reader's acrostic poem spelling FORAKER, apparently truncated; headline of piece taken from text."
+ },
+ {
+  "id": "wichita-searchlight/1909-07-03/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "White Troops to Ft. Brown",
+  "description": "Dispatch that two companies of white troops will occupy Fort Brown, formerly held by the discharged Black soldiers, the first move to fill their places.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1909-06-28",
+  "notes": "Mixed page-column; item is at end of text and concludes in the next article (a6); same wire text as colorado-statesman 1909-07-10."
+ },
+ {
+  "id": "wichita-searchlight/1909-07-03/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Opening sentence is the tail of the Fort Brown white-troops item (see a5); rest is the AME bishops' ICC complaint."
+ },
+ {
+  "id": "colorado-statesman/1909-07-10/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Brownsville dateline wire item: federal authorities to send white troops to Fort Brown, first step in replacing the discharged Black soldiers.",
+  "quote": "",
+  "people": [],
+  "event_date": "1909-06-28",
+  "notes": "Short paragraph in a mixed news column; same as Wichita Searchlight item; redundant."
+ },
+ {
+  "id": "colorado-statesman/1909-08-21/p1/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Race-news column reporting the army Court of Inquiry under Maj. Gen. Wood expects to finish by late September, with a tribute to Black soldiers' loyalty.",
+  "quote": "",
+  "people": [
+   "Maj. Gen. Wood"
+  ],
+  "event_date": "1909-08-10",
+  "notes": "Brownsville content is two paragraphs (Brooklyn Eye quote on soldiers' valor; Court of Inquiry update) in a mixed column."
+ },
+ {
+  "id": "plaindealer/1909-10-01/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "One-line editorial brief citing the Topeka Capital that it is a good time for Taft to restore the wrongfully discharged soldiers; rest is Kansas politics."
+ },
+ {
+  "id": "indianapolis-freeman/1909-10-16/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial crediting Foraker with Roosevelt's and Taft's softening toward the discharged soldiers and joining Alaska Black citizens in honoring him.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Continuation of an editorial on the Alaska gold-fob testimonial (page_text_before); second paragraph on Auditor Tyler is unrelated."
+ },
+ {
+  "id": "nashville-globe/1909-10-29/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator Foraker's Speech",
+  "description": "Foraker's reply on receiving an Alaska gold fob from Black miners, praising Black soldiers' record and calling the Brownsville fight one for justice.",
+  "quote": "But I prize it because it comes to me from men of your race, as an assurance to me that I have their good will and their confidence and their respect.",
+  "people": [
+   "Joseph B. Foraker",
+   "George L. Knox",
+   "Edward L. Gilliam",
+   "Crispus Attucks"
+  ],
+  "event_date": "1909-10-23",
+  "notes": "Headline from text; headline-and-intro block in page_text_before; speech continues on page 2 and in next article; also ran in Cleveland Gazette."
+ },
+ {
+  "id": "nashville-globe/1909-10-29/p2/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker's Speech (continued)",
+  "description": "Foraker explains why he fought the discharge: men condemned without a hearing, innocent punished with the guilty, and no president should again convict citizens.",
+  "quote": "If I did nothing more, I have at least made it certain that no President of the United States will ever again undertake to convict American citizens of crime.",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1909-10-23",
+  "notes": "Continuation of the Cincinnati speech; printed headline is the page masthead; also ran in Cleveland Gazette and Indianapolis Freeman."
+ },
+ {
+  "id": "indianapolis-freeman/1909-10-30/p1/a5",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Inquiry at Washington",
+  "description": "Foraker recounts the Senate hearings, saying the soldiers were the most truthful witnesses he had examined and none took part in the shooting.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1909-10-23",
+  "notes": "OCR garbled with repeated lines; continues in page_text_after with the 'conspiracy of silence' and detectives' drinking passage."
+ },
+ {
+  "id": "indianapolis-freeman/1909-10-30/p1/a4",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Joseph B. Foraker of Ohio",
+  "description": "Middle of Foraker's Cincinnati speech: at most 15 or 20 men were implicated, so he sought a Senate investigation to separate innocent from guilty.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1909-10-23",
+  "notes": "OCR heavily garbled and overlaps the Nashville Globe text; useful passage on detectives trying to get soldiers drunk is in page_text_after."
+ },
+ {
+  "id": "indianapolis-freeman/1909-10-30/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Testimonial to Senator J. B. Foraker",
+  "description": "Account of Knox and Ohio Black leaders presenting the Alaska gold fob to Foraker in Cincinnati and his speech defending the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "George L. Knox",
+   "Edward L. Gilliam"
+  ],
+  "event_date": "1909-10-23",
+  "notes": "Piece opens with an unrelated Indianapolis school-board election editorial; Brownsville item begins after that."
+ },
+ {
+  "id": "oklahoma-guide/1909-11-04/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial brief that the Brownsville affair is not closed: the examining board is seeking discharged men and will visit Texas, crediting Foraker's efforts.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; masthead text precedes it; remainder of page (wedding, lynchings) unrelated."
+ },
+ {
+  "id": "colorado-statesman/1909-11-06/p5/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Names the Ohio, Indiana and Kentucky Black leaders who gave Foraker an inscribed gold fob from Alaska citizens for his work for the soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "George L. Knox",
+   "Edward L. Gilliam"
+  ],
+  "event_date": "1909-10-23",
+  "notes": "Item sits in the Church of the Redeemer local column; Alaska donor names garbled."
+ },
+ {
+  "id": "indianapolis-freeman/1909-12-04/p3/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Grateful to Mr. Knox",
+  "description": "Letter saying readers approved George Knox's address to Foraker, voicing the race's gratitude for his constant devotion to justice and the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "George L. Knox",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; text continues in page_text_after."
+ }
+]

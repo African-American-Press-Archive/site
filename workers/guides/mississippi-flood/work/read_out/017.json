@@ -1,0 +1,392 @@
+[
+ {
+  "id": "wisconsin-enterprise-blade/1928-09-29/p1/a8",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Text of Count A. J. Cary's Speech",
+  "description": "",
+  "quote": "",
+  "people": [
+   "A. J. Cary",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood a one-line item in a list of Hoover acts"
+ },
+ {
+  "id": "washington-tribune/1928-10-05/p1/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Negroes Forced to Work in Florida",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Florida hurricane story invoking Mississippi flood Red Cross abuses"
+ },
+ {
+  "id": "dallas-express/1928-10-06/p8/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hoover Defended on Flood Relief by Dr. Hawkins",
+  "description": "Report of campaign address in which John R. Hawkins, who was in the flood area, says Hoover allowed no racial discrimination in flood relief.",
+  "quote": "",
+  "people": [
+   "John R. Hawkins",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; headline not present; text sits mid-column in Dallas Express county news"
+ },
+ {
+  "id": "amsterdam-news/1928-10-10/p1/a17",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Leaders Disagree",
+  "description": "",
+  "quote": "",
+  "people": [
+   "George H. Moses",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood only in a question put to Moses"
+ },
+ {
+  "id": "amsterdam-news/1928-10-10/p2/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Red Cross Workers in Florida Accused Of Discrimination by Relief Committee",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Workers' Relief Committee",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "hurricane story comparing to flood relief"
+ },
+ {
+  "id": "gary-american/1928-10-12/p1/a20",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Soldiers To Subdue Florida Rioting",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "hurricane story; compares to Mississippi flood military control"
+ },
+ {
+  "id": "gary-american/1928-10-12/p8/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mary McLeod Bethune",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "editorial on Florida hurricane relief; one paragraph recalls Red Cross failures in the 1927 flood"
+ },
+ {
+  "id": "washington-tribune/1928-10-12/p2/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Red Cross Accused of Discrimination",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Workers Relief Committee",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "hurricane story"
+ },
+ {
+  "id": "washington-tribune/1928-10-12/p8/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Prophet Jones"
+  ],
+  "event_date": "",
+  "notes": "flood only in a one-line item on an evangelist"
+ },
+ {
+  "id": "baltimore-afro-american/1928-10-13/p6/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Eastern G. O. P. Manager",
+  "description": "",
+  "quote": "",
+  "people": [
+   "George H. Moses",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood only in a question put to Moses; OCR garbled composite"
+ },
+ {
+  "id": "dallas-express/1928-10-13/p8/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Dispatches Field Organizer To Scene",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Workers Relief Committee"
+  ],
+  "event_date": "",
+  "notes": "hurricane relief statement; passing reference to Red Cross record in flood"
+ },
+ {
+  "id": "dallas-express/1928-10-13/p8/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Workers Relief Committee"
+  ],
+  "event_date": "",
+  "notes": "hurricane story; OCR garbled; continues in next article"
+ },
+ {
+  "id": "houston-informer/1928-10-13/p1/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Negro Alderman Backing Hoover for Presidency",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood relief named in passing in campaign endorsement"
+ },
+ {
+  "id": "negro-world/1928-10-13/p4/a6",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Florida hurricane commentary; one sentence ('Masters First') recalls the flood"
+ },
+ {
+  "id": "amsterdam-news/1928-10-17/p10/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hoover Movies Drew Many To Dunbar Center Oct. 10",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "campaign film showing Mississippi flood scenes named in passing; OCR garbled"
+ },
+ {
+  "id": "california-eagle/1928-10-19/p6/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mary McLeod Bethune"
+  ],
+  "event_date": "",
+  "notes": "Florida hurricane relief; flood named in passing"
+ },
+ {
+  "id": "amsterdam-news/1928-10-31/p3/a5",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Voters, Cast Your Ballot For Every Republican Candidate!",
+  "description": "Republican campaign advertisement crediting Hoover with equal treatment in flood relief and creating the colored commission of advisers.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Charles Curtis",
+   "Albert Ottinger"
+  ],
+  "event_date": "",
+  "notes": "paid political ad; flood is one paragraph among candidates"
+ },
+ {
+  "id": "amsterdam-news/1928-10-31/p4/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hoover Women Give Bridge-Whist Party",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Carol Bratton"
+  ],
+  "event_date": "",
+  "notes": "flood relief named in passing in society item"
+ },
+ {
+  "id": "seattle-enterprise/1928-11-01/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Al Smith"
+  ],
+  "event_date": "",
+  "notes": "campaign record list; flood is one clause"
+ },
+ {
+  "id": "cleveland-gazette/1928-11-03/p1/a12",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hoover and Smith",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Al Smith"
+  ],
+  "event_date": "",
+  "notes": "flood one clause; text merged with unrelated story"
+ },
+ {
+  "id": "dallas-express/1928-11-03/p4/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "West Virginia Voters Hold Rally for Hoover and Curtis",
+  "description": "",
+  "quote": "",
+  "people": [
+   "West A. Hamilton",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood in a single garbled clause"
+ },
+ {
+  "id": "new-york-age/1928-11-03/p4/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A Diversity of Opinion",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John R. Hawkins",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood relief named in passing"
+ },
+ {
+  "id": "new-york-age/1928-11-03/p5/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Bethel A. M. E. Church",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John W. Schenck",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood in one clause in church-news item"
+ },
+ {
+  "id": "dallas-express/1928-11-24/p4/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Republican Gains in South Not Accident",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Cyril Briggs",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "flood named in one sentence"
+ },
+ {
+  "id": "washington-tribune/1928-11-30/p6/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Miss Burroughs Tells Hoover",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Nannie Helen Burroughs"
+  ],
+  "event_date": "",
+  "notes": "continued from page 1; mentions discrimination in relief work in floods and disasters in a list of demands"
+ }
+]

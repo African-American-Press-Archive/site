@@ -1,0 +1,420 @@
+[
+ {
+  "id": "new-york-age/1909-06-17/p4/a14",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Locomotive Firemen",
+   "T. K. Scott"
+  ],
+  "event_date": "",
+  "notes": "One garbled clipping about the firemen's strike among exchange paragraphs; credited to Norfolk Journal and Guide; OCR garbled"
+ },
+ {
+  "id": "cleveland-gazette/1909-06-19/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "That Georgia Strike",
+  "description": "Explains why the firemen's brotherhood wants Black men out of the cab: seniority gave Black firemen the best runs, and they earned $1.75 against $2.75 to $3.50 for whites.",
+  "quote": "It was brought out during Mr. Neill's investigation of the strike that Negro firemen receive only $1.75 per day for doing work for which white firemen receive $2.75 as a minimum.",
+  "people": [
+   "Brotherhood of Locomotive Firemen",
+   "Charles P. Neill",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Continues in page_text_after (Not Wanted in the Union); OCR somewhat garbled"
+ },
+ {
+  "id": "cleveland-gazette/1909-06-19/p2/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Chicago Journal on the Georgia strike (in Points of the Race)",
+  "description": "Chicago Journal editorial warning that driving Negro firemen off Georgia engines would be a crime, and noting Senator Bacon's claim that Taft favors it.",
+  "quote": "",
+  "people": [
+   "Brotherhood of Locomotive Firemen",
+   "Senator Bacon",
+   "Taft",
+   "Chicago Journal"
+  ],
+  "event_date": "",
+  "notes": "Strike item is one paragraph in a miscellany column; headline is for the column; OCR garbled"
+ },
+ {
+  "id": "denver-star/1909-06-19/p9/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Mr. Taft's Lost Opportunity",
+  "description": "Star of Zion paragraph contrasting Roosevelt with Taft, charging that mails were held up and Black workers rocked from engines by hoodlums in Georgia while Taft did nothing.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Hoke Smith",
+   "Star of Zion"
+  ],
+  "event_date": "",
+  "notes": "Short; credited to Star of Zion"
+ },
+ {
+  "id": "savannah-tribune/1909-06-19/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Fight for Industrial Freedom (continued)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Middle section of the Fight for Industrial Freedom editorial; the headline is on item a1; page_text_before and after hold the surrounding paragraphs; redundant with a1/a2"
+ },
+ {
+  "id": "savannah-tribune/1909-06-19/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Fight for Industrial Freedom (continued)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Second section of the Fight for Industrial Freedom editorial (starts at a1); redundant with a1"
+ },
+ {
+  "id": "savannah-tribune/1909-06-19/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Fight for Industrial Freedom",
+  "description": "Savannah editorial hoping the strike opens the South's eyes to racial discrimination, arguing that denying Black men the right to work leaves them in industrial serfdom and drags white labor down too.",
+  "quote": "The Georgia Railroad strike will not have been in vain if it opens the eyes of the South to the grave dangers of industrial discrimination on account of race, color or previous condition of servitude.",
+  "people": [
+   "Georgia Railroad",
+   "Black firemen"
+  ],
+  "event_date": "",
+  "notes": "Editorial continues in a2 and a3 (this is the opening part)"
+ },
+ {
+  "id": "advocate/1909-06-24/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Is Against Negro Firemen, Says Counsel for Strikers",
+  "description": "Report of attorney Reuben Arnold's opening statement to the arbitration board, warning that violence and bloodshed would follow restoring Black firemen to the engines.",
+  "quote": "",
+  "people": [
+   "Reuben Arnold",
+   "Hardwick",
+   "Georgia Railroad",
+   "arbitration board"
+  ],
+  "event_date": "1909-06-22",
+  "notes": "Dateline Atlanta June 22; unrelated Joe Gans and Pythian items follow in the text and should be ignored; OCR garbled"
+ },
+ {
+  "id": "new-york-age/1909-06-24/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Vital Issues in Georgia",
+  "description": "New York Age editorial on the arbitrators (Herbert, Hardwick, Candler) arguing that excluding Black firemen would encourage idle poor whites and set a precedent for every future Southern strike.",
+  "quote": "To grant this mad demand of the strikers and their rabble sympathizers sets a precedent to be invoked and followed in all future Southern strikes, whenever the cry of \"race\" shall be raised.",
+  "people": [
+   "Hilary A. Herbert",
+   "Hardwick",
+   "Warren A. Candler",
+   "Erdman Act"
+  ],
+  "event_date": "",
+  "notes": "Editorial continues in page_text_after; headline taken from record"
+ },
+ {
+  "id": "nashville-globe/1909-06-25/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Georgia Railroad Case",
+  "description": "Nashville editorial arguing the strikers' lawyer rests his case on prejudice alone and that ruling against Black firemen would endanger any job a Negro holds.",
+  "quote": "",
+  "people": [
+   "arbitrators",
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Also in Indianapolis Freeman"
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "There Is Nothing to Arbitrate",
+  "description": "Atlanta Black editorial insisting the strikers raise no economic issue, only race prejudice, and quoting their demand that no Negro be used as fireman or hostler.",
+  "quote": "They come into court and ask our great government to decree that the opportunity to work and make an honest living shall be denied a certain class of thrifty and industrious citizens simply because their faces are black.",
+  "people": [
+   "Hilary A. Herbert",
+   "Hardwick",
+   "David C. Barrow",
+   "Erdman Act",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "",
+  "notes": "Page header in headline field; continues in a6"
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "There Is Nothing to Arbitrate (continued)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Erdman Act",
+   "arbitration board"
+  ],
+  "event_date": "",
+  "notes": "Continuation of There Is Nothing to Arbitrate; also includes an unrelated paragraph on fraternal order politics; redundant with a4"
+ },
+ {
+  "id": "indianapolis-freeman/1909-06-26/p2/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Negro Firemen (Western Star)",
+  "description": "Quoted editorial lamenting that Negro firemen are asked to give up seniority and long-held places, ending that right should prevail.",
+  "quote": "",
+  "people": [
+   "Negro firemen",
+   "Western Star"
+  ],
+  "event_date": "",
+  "notes": "Strike paragraph follows a garbled poem and an item on manual training; credited to the Western Star; OCR garbled"
+ },
+ {
+  "id": "indianapolis-freeman/1909-06-26/p3/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Georgia Strike Situation",
+  "description": "Column item fearing that if Negroes are shut out in the strike settlement, exclusion from railroad work across the South will follow, and asking what Booker T. Washington can do.",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "Locomotive Firemen and Engineers' Brotherhood"
+  ],
+  "event_date": "",
+  "notes": "Lampton incident item that follows is unrelated; OCR garbled; headline supplied by curator"
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p1/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Orders from the Mob",
+  "description": "Richmond Planet quotes the Richmond News-Leader condemning lawyer Arnold's warning that a mob would overturn an arbitration ruling for Black firemen, and recalling 70 years of white engineers and Black firemen.",
+  "quote": "Lawyer Reuben Arnold warns the arbitration board that the mob will reverse the decisions of the arbitration if it is in favor of the negro firemen.",
+  "people": [
+   "Reuben Arnold",
+   "Richmond News-Leader"
+  ],
+  "event_date": "",
+  "notes": "Strike piece begins after an unrelated funeral notice; credited to News-Leader of June 22"
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Trouble in Georgia",
+  "description": "Richmond editorial charging the striking white firemen with injecting race into the dispute to prejudice the arbitrators, and criticizing Arnold's appeal to public opinion.",
+  "quote": "",
+  "people": [
+   "Reuben Arnold",
+   "Georgia Railroad Arbitration Commission"
+  ],
+  "event_date": "",
+  "notes": "The Inflamed Georgia Mind (NY Sun quote) follows in page_text_after"
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p8/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Barrow Made Umpire",
+  "description": "Wire report that Chancellor David C. Barrow became umpire of the arbitration board, which met at the Piedmont Hotel, and that Arnold intended to offer public-opinion evidence.",
+  "quote": "",
+  "people": [
+   "Hilary A. Herbert",
+   "David C. Barrow",
+   "Reuben Arnold",
+   "Cummins"
+  ],
+  "event_date": "1909-06-21",
+  "notes": "Followed by an unrelated Problem item about Black migration north"
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p8/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Charge Discrimination",
+  "description": "Testimony before the arbitrators from striking firemen and brotherhood officials, who say the road hired Black men because they were cheaper, with an engineer's racist testimony.",
+  "quote": "Gentlemen, there were three reasons why we called off the strike.",
+  "people": [
+   "E. A. Ball",
+   "T. A. Campbell",
+   "Major Cummings",
+   "Kelly"
+  ],
+  "event_date": "1909-06",
+  "notes": "Contains a racist remark by a witness; continues in page_text_after"
+ },
+ {
+  "id": "savannah-tribune/1909-06-26/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "To Act in Dispute Between Georgia Road and Firemen",
+  "description": "Brief item reporting that Chancellor David C. Barrow accepted appointment as third arbitrator after Bishop Candler declined.",
+  "quote": "",
+  "people": [
+   "David C. Barrow",
+   "Bishop Candler"
+  ],
+  "event_date": "1909-06",
+  "notes": "Short wire paragraph buried in a page of unrelated news; headline from text; mostly unrelated"
+ },
+ {
+  "id": "washington-bee/1909-06-26/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mr. Taft's Optimism and the Trouble in Georgia",
+  "description": "Washington Bee contrasts Taft's Howard University speech about Southern goodwill with the Georgia strike, where a white backlash threatens Black firemen on all Southern railroads.",
+  "quote": "It is generally believed that if the firemen win this strike, the movement will grow into a demand for the elimination of Negro firemen on all the Southern railroads.",
+  "people": [
+   "Taft",
+   "Howard University"
+  ],
+  "event_date": "",
+  "notes": "Editorial continues in page_text_after"
+ },
+ {
+  "id": "advocate/1909-07-01/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Firemen Will Be Retained Is Award of Arbitrators",
+  "description": "News of the Georgia Railroad award: Black firemen stay, wages equalized, promotion rules set; Hardwick dissents, and the strikers get several concessions.",
+  "quote": "Negroes will continue fire on Georgia railroad trains.",
+  "people": [
+   "David C. Barrow",
+   "Hilary A. Herbert",
+   "Hardwick",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06-27",
+  "notes": "Also in Richmond Planet and Savannah Tribune; OCR garbled; unrelated West Virginia items at end"
+ },
+ {
+  "id": "advocate/1909-07-01/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Is Asked to Discharge All Colored Railroad Employes",
+  "description": "Texans petition Southern Pacific counsel to dismiss Black employees on the Harriman lines in the wake of the Georgia fight.",
+  "quote": "",
+  "people": [
+   "R. S. Lovett",
+   "Harriman",
+   "J. C. Sexton"
+  ],
+  "event_date": "1909-06",
+  "notes": "From the National Review; poem and Iowa prisoner stories follow in text and are unrelated"
+ },
+ {
+  "id": "advocate/1909-07-01/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Arbitrators' Decision (in A Peddling Principal)",
+  "description": "Editorial rejoicing that the Georgia arbitrators decided for the railroad and the Negro, warning that the opposite would have surrendered to arrogant organized labor.",
+  "quote": "",
+  "people": [
+   "arbitrators",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06-27",
+  "notes": "Headline is for the preceding unrelated item; strike paragraphs are at the end; continues from page_text_before"
+ },
+ {
+  "id": "new-york-age/1909-07-01/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Justice in Georgia",
+  "description": "New York Age editorial praising the arbitrators' decision as courageous but noting it sidesteps race prejudice, warning that the strikers aimed to put Negroes out of Southern cabs.",
+  "quote": "It was the first open attempt of the Negro-hating South to keep the Negro in industrial serfdom.",
+  "people": [
+   "Hardwick",
+   "Erdman Act",
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Also in Springfield Forum; New State for the Negro follows and is unrelated"
+ },
+ {
+  "id": "new-york-age/1909-07-01/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Black Spectre in Georgia",
+  "description": "Age editorial praising the Southern press's critique of the strike's racial issues while blaming Georgia newspapers for stirring up the mob.",
+  "quote": "",
+  "people": [
+   "Governor Brown",
+   "New York Times"
+  ],
+  "event_date": "",
+  "notes": "Also covers incoming Governor Brown; headline from text; OCR some noise"
+ }
+]

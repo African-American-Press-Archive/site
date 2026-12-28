@@ -1,0 +1,93 @@
+{
+  "slug": "mississippi-flood",
+  "title": "The Great Mississippi Flood of 1927",
+  "date_from": "1927-03-01",
+  "date_to": "1928-11-30",
+  "fts_queries": [
+    "\"flood refugees\"",
+    "\"flood sufferers\"",
+    "\"flood victims\"",
+    "\"flood relief\"",
+    "\"flood area\"",
+    "\"flood zone\"",
+    "\"flooded area\"",
+    "\"Red Cross\" flood",
+    "\"Red Cross\" refugees",
+    "refugee camp* flood",
+    "levee* flood",
+    "\"Mississippi flood\"",
+    "\"high water\" Mississippi",
+    "Greenville flood",
+    "\"Colored Advisory\"",
+    "Moton flood",
+    "Hoover flood",
+    "peonage flood",
+    "\"flood control\"",
+    "\"Back Water Blues\"",
+    "\"Backwater Blues\""
+  ],
+  "embed_queries": [
+    "Colored refugees from the Mississippi flood held in Red Cross camps under armed guards",
+    "Negro men forced at the point of a gun to work on the levees without pay during the flood",
+    "Secretary Hoover appoints a commission of colored men headed by Dr. Moton to investigate the flood camps",
+    "Planters refuse to let their colored tenants leave the flood area, holding them in peonage",
+    "The levee broke and the water swept over the Delta, leaving thousands of our people homeless",
+    "Report of the investigation of conditions among Negro flood refugees in Mississippi and Louisiana",
+    "Relief supplies distributed to white refugees while colored refugees were made to work for rations",
+    "Mass meeting raises funds for the flood sufferers in the South",
+    "The flood will send thousands more of our people to the North",
+    "Colored voters asked to remember Hoover's treatment of the flood refugees"
+  ],
+  "anchor_terms": "flood|levee|refugee|red cross|high water|overflow|inundat|back.?water|moton|colored advisory",
+  "tiers": [
+    {
+      "tier": "A",
+      "all": [
+        "flood (refugee|sufferer|relief|area|zone|victim|camp|district|region|stricken|control)|flooded (area|district|section|region)|colored advisory|levee camp|mississippi flood|back.?water blues|refugee camp|high water"
+      ]
+    },
+    {
+      "tier": "B",
+      "all": [
+        "flood|levee|overflow|inundat",
+        "mississippi|arkansas|louisiana|delta|refugee|red cross|camp|greenville|vicksburg|hoover|moton|planter|tenant"
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "key": "rising",
+      "label": "The water rises, spring 1927",
+      "from": "1927-03-01",
+      "to": "1927-05-31"
+    },
+    {
+      "key": "camps",
+      "label": "Camps, levees and investigations, summer 1927",
+      "from": "1927-06-01",
+      "to": "1927-09-30"
+    },
+    {
+      "key": "reports",
+      "label": "Reports and reconstruction, 1927–1928",
+      "from": "1927-10-01",
+      "to": "1928-04-30"
+    },
+    {
+      "key": "campaign",
+      "label": "The flood in the presidential campaign, 1928",
+      "from": "1928-05-01",
+      "to": "1928-11-30"
+    },
+    {
+      "key": "aftermath",
+      "label": "Remembering the flood, 1929–1930",
+      "from": "1928-12-01",
+      "to": "1930-12-31"
+    }
+  ],
+  "period_screen_notes": {
+    "aftermath": "In this period the flood is past. Core items are pieces that recall or invoke the 1927 flood: Hoover's treatment of Black refugees cited in politics, Moton's role remembered, flood songs and records, migrants who came north after the flood, and flood-control work and levee labor that refer back to it. Brief but pointed references count as core."
+  },
+  "triage_context": "In April 1927 the Mississippi River broke through its levees from Illinois to the Gulf. The worst break, at Mounds Landing above Greenville, Mississippi, on April 21, flooded the Yazoo-Mississippi Delta, and water covered parts of Arkansas and Louisiana into the summer. Most of the hundreds of thousands displaced were Black sharecroppers and tenants. Many were held in Red Cross refugee camps under National Guard guard, made to work on the levees, sometimes at gunpoint, and kept from leaving by planters who wanted their labor back. Secretary of Commerce Herbert Hoover ran the relief. Under pressure from the Black press he named a Colored Advisory Commission headed by Robert R. Moton of Tuskegee, with Claude A. Barnett among its members. The NAACP (Walter White) and Ida B. Wells-Barnett ran their own investigations, and the Chicago Defender campaigned on the camps. Hoover's treatment of Black refugees became an issue in his 1928 presidential campaign, and the flood shows up in blues records (\"Back-Water Blues\") and in migration north. Core: pieces about the 1927 flood and its effect on Black people (the break, refugees and camps, levee labor and peonage, Red Cross relief, the Moton commission, investigations, fundraising, migration from the flood area, the flood in the 1928 campaign, flood songs). Mention: the flood named in passing, such as a list of relief donors or a one-line reference in an unrelated story. NOT the topic: other floods (the 1912–13 Ohio and Mississippi floods, the November 1927 New England flood, the 1928 St. Francis Dam collapse in California), the 1928 Florida hurricane, Bible sermons on Noah's flood, and metaphors like a \"flood of migrants\" or a \"flood of letters\"."
+}

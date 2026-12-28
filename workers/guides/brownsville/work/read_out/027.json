@@ -1,0 +1,124 @@
+[
+ {
+  "id": "cleveland-gazette/1912-11-09/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Taft and Roosevelt",
+  "description": "Editorial indictment of Roosevelt's record: the 167 discharged Brownsville soldiers, his persecution of Foraker, and why Black voters split in 1912.",
+  "quote": "It was Roosevelt who hounded our great and good friend, Senator Joseph Benson Foraker, from the U. S. Senate and public life, because of his great battle for \"The Black Battalion.\"",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Joseph B. Foraker",
+   "Woodrow Wilson",
+   "Bishop Alexander Walters"
+  ],
+  "event_date": "",
+  "notes": "Headline from article text; opening 'PETER H.' is OCR/byline residue; begins in page_text_before; Brownsville misspelled 'Brownville'"
+ },
+ {
+  "id": "chicago-broad-ax/1912-11-16/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "More Than Six Hundred Thousand Afro-Americans Assisted to Swell the Great Majorities",
+  "description": "Post-election banner claiming Black voters remembered Roosevelt and Taft's part in the Brownsville discharge and dealt them a knockout blow.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Woodrow Wilson",
+   "Thomas R. Marshall"
+  ],
+  "event_date": "1912-11-05",
+  "notes": "Front-page banner decks; mostly election results; Brownsville in one deck"
+ },
+ {
+  "id": "chicago-broad-ax/1912-11-16/p1/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled duplicate of the masthead and banner decks of broad-ax p1 a1"
+ },
+ {
+  "id": "cleveland-gazette/1912-11-16/p2/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Editorial paragraphs; Brownsville appears only as a nickname 'Col. Theodore Brownsville Roosevelt'"
+ },
+ {
+  "id": "baltimore-afro-american/1912-11-23/p4/a8",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Press Comment",
+  "description": "Reprinted comment listing why Black voters deserted Taft, including his role as war secretary urging Roosevelt's Brownsville discharge order.",
+  "quote": "It was upon his recommendation while Secretary of War that Roosevelt issued the famous order discharging the colored soldiers for the trouble at Brownsville.",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt",
+   "Judge Hook"
+  ],
+  "event_date": "",
+  "notes": "Credited to Journal and Guide, Norfolk, Va. (credit line sits in page_text_after); Brownsville is one point of several"
+ },
+ {
+  "id": "richmond-planet/1912-11-30/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Constitution League's Work on Johnson's Case",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Gilchrist Stewart",
+   "Jack Johnson",
+   "Booker T. Washington",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "About Jack Johnson case; credits Stewart's Brownsville investigation as background; continues in next article"
+ },
+ {
+  "id": "seattle-republican/1912-12-20/p2/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Gilchrist Stewart",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Brief paragraph noting Foraker's 1912 Senate committee testimony and his Brownsville fight; testimony not about soldiers"
+ }
+]

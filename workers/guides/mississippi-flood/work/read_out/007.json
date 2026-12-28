@@ -1,0 +1,406 @@
+[
+ {
+  "id": "amsterdam-news/1927-06-22/p22/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Grotesque Journalism",
+  "description": "Editorial blasting white New York World reporter Harris Dickson's dialect-laden 'Heroism Shown by Negroes in the Southern Flood' as minstrelsy that mocks flood victims.",
+  "quote": "Some time, perhaps, white journalists will realize that Negroes have reached the stage where they rightly resent \"end men\" stuff in printers' ink.",
+  "people": [
+   "Harris Dickson",
+   "Lester A. Walton",
+   "New York World"
+  ],
+  "event_date": "1927-06",
+  "notes": "Headline taken from text; page_text_before holds unrelated column. Text spliced with unrelated in-law item."
+ },
+ {
+  "id": "california-eagle/1927-06-24/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Flood District Aftermath",
+  "description": "ANP dispatch from Natchez: crest has passed, 80 percent of 580,000 refugees were Black, and sharecroppers face ruin after the camps close.",
+  "quote": "Half a million colored people today tremble on the brink of ruin as they bravely turn back from the concentration camps.",
+  "people": [
+   "Red Cross",
+   "Herbert Hoover",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-06-20",
+  "notes": "Continues in next article (a6). Headline FLOOD DISTRICT from OCR header; ANP story also in Houston Informer and Baltimore Afro-American."
+ },
+ {
+  "id": "california-eagle/1927-06-24/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood District Aftermath (continued)",
+  "description": "Second half of ANP Natchez story: planters' advances lost, Hoover and Red Cross plan year-long support for tenants, and most farmers plan to go home.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Red Cross",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-06-20",
+  "notes": "Continuation of a5 on same page; ends before a new unrelated item. Same wire story as Afro-American 'No Crops This Year for Flood Farmer'."
+ },
+ {
+  "id": "california-eagle/1927-06-24/p6/a15",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial column contrasting President Coolidge's praise of Lindbergh with starving, unclothed Black refugees on the levees and relief funds misappropriated by whites.",
+  "quote": "Down on the crumbling levees of the Mississippi River there were hundreds of black refugees of the floods.",
+  "people": [
+   "Calvin Coolidge",
+   "Charles Lindbergh"
+  ],
+  "event_date": "",
+  "notes": "Multi-topic column; flood passages are the third and fourth items. No real headline. Continues into next article (a16)."
+ },
+ {
+  "id": "california-eagle/1927-06-24/p6/a16",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Column on flood-time peonage: Black refugees 'tagged like cattle' and barred from leaving until claimed by whites, faulting Coolidge's silence.",
+  "quote": "",
+  "people": [
+   "Calvin Coolidge"
+  ],
+  "event_date": "",
+  "notes": "Continuation of previous article; begins with Soviet executions vs. lynching comparison, then flood peonage."
+ },
+ {
+  "id": "washington-tribune/1927-06-24/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dr. Sarah W. Brown Visits Flood District",
+  "description": "Howard trustee Dr. Sarah Brown and Dr. Roscoe Brown go to New Orleans to aid the social hygiene emergency program among flood refugees.",
+  "quote": "",
+  "people": [
+   "Sarah W. Brown",
+   "Roscoe C. Brown",
+   "Valeria Parker",
+   "American Social Hygiene Association"
+  ],
+  "event_date": "1927-06",
+  "notes": "Headline from page_text_before; short item also run in Afro-American and New York Age."
+ },
+ {
+  "id": "washington-tribune/1927-06-24/p5/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Flood Sufferers",
+  "description": "Fragmentary appeal to readers to aid Black flood sufferers, in a column beside a Freedmen's nurse-training item.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "OCR badly garbled and interleaved with hair-dressing ad; appeal cuts off."
+ },
+ {
+  "id": "baltimore-afro-american/1927-06-25/p16/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "No Crops This Year for Flood Farmer",
+  "description": "Garbled ANP Natchez story on Black refugees, sharecropper outlook and Colored Advisory Commission staying intact as permanent body.",
+  "quote": "",
+  "people": [
+   "Colored Advisory Commission",
+   "Herbert Hoover",
+   "Robert R. Moton"
+  ],
+  "event_date": "1927-06-20",
+  "notes": "Text is scrambled with several unrelated items; real story begins in page_text_after (headline taken from there). Same as California Eagle piece."
+ },
+ {
+  "id": "chicago-defender/1927-06-25/p1/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hoover Replies on Camp Conditions",
+  "description": "Defender publisher's account of Hoover's reply to charges that Black refugees got rations only if they worked the levee for a dollar a day.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "Page 1 piece; real headline lost; begins with end of Hoover's letter. Continues into next article (a2)."
+ },
+ {
+  "id": "chicago-defender/1927-06-25/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Government Investigation",
+  "description": "Defender rejects Hoover's reliance on 'Colored committees,' citing refugee letters on armed whites, forced levee work, and boats carrying only whites.",
+  "quote": "We have to get away, but there are no trains\u2014only boats, and they carry only whites.",
+  "people": [
+   "Herbert Hoover",
+   "Calvin Coolidge",
+   "Red Cross",
+   "Chicago Defender"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continues piece from a1; refugee letter extracts; calls for resolutions to Coolidge in following section."
+ },
+ {
+  "id": "chicago-defender/1927-06-25/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Migrants Leave South",
+  "description": "Fragment arguing the post-flood exodus north is a weapon against lynching, driven by the wish to live as other men.",
+  "quote": "",
+  "people": [
+   "Urban League"
+  ],
+  "event_date": "1927-06",
+  "notes": "Fragment; headline lost; related story (legislation to stop migration, 25,000 to St. Louis) sits in neighboring text."
+ },
+ {
+  "id": "chicago-defender/1927-06-25/p3/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Defender Exposes Conditions",
+  "description": "Defender claims its Greenville exposes forced Hoover's Black advisory committee; quotes Red Cross reply defending W. A. Percy's rules, and notes troops removed from Greenville.",
+  "quote": "Since the Defender published its Harrington dispatch troops have been removed from Greenville and the city is again under police law.",
+  "people": [
+   "Herbert Hoover",
+   "W. A. Percy",
+   "J. Winston Harrington",
+   "Robert R. Moton",
+   "Bishop R. E. Jones",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continues from a0; commission membership list; trailing unrelated items spliced in."
+ },
+ {
+  "id": "chicago-defender/1927-06-25/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Defender Expose Aids Dixie Sufferers",
+  "description": "Opening of Defender's story crediting its correspondent J. Winston Harrington's flood dispatches with provoking investigation of Red Cross treatment.",
+  "quote": "",
+  "people": [
+   "J. Winston Harrington",
+   "Red Cross",
+   "Chicago Defender"
+  ],
+  "event_date": "1927-06",
+  "notes": "OCR garbled; story continues in a1 under 'Defender Exposes Conditions'."
+ },
+ {
+  "id": "cleveland-gazette/1927-06-25/p2/a6",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Telephone company filler plus unrelated fragments; flood only as telephone-service story."
+ },
+ {
+  "id": "cleveland-gazette/1927-06-25/p2/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Telephone Operators Carry On in the Mississippi Flood Towns",
+  "description": "Telephone company publicity on operators keeping lines running in Louisiana flood towns; nothing on Black people.",
+  "quote": "",
+  "people": [
+   "Ohio Bell Telephone Company"
+  ],
+  "event_date": "",
+  "notes": "Company-sponsored item, no racial content."
+ },
+ {
+  "id": "houston-informer/1927-06-25/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Sufferers Face Aftermath",
+  "description": "Front-page ANP flood story as scrambled in OCR, with text spliced into a Madam Walker building item; same Natchez dispatch.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-06-20",
+  "notes": "Garbled; story continues on another page; see California Eagle 'Flood District' for a clean copy."
+ },
+ {
+  "id": "houston-informer/1927-06-25/p4/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Aftermath and Advisory Commission",
+  "description": "Continuation of ANP Natchez story: Colored Advisory Commission stays intact under Moton, and Hoover recommends 75 Black farm demonstration agents.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Herbert Hoover",
+   "Bishop R. E. Jones",
+   "A. L. Holsey",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "OCR noisy; mostly continuation from Houston Informer page 1."
+ },
+ {
+  "id": "negro-world/1927-06-25/p2/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Lynchings Increase, Notorious Judge Spurs Lawlessness, Negroes Held in Servitude in Flood Area by Order of the Authorities",
+  "description": "Mississippi dispatch on Judge Walter White's tirade and lynchings, plus a New York meeting protesting forcible holding of Black labor in flood camps.",
+  "quote": "Relations between the races in Mississippi have reached a critical point.",
+  "people": [
+   "Walter White (judge)",
+   "American Negro Labor Congress",
+   "Will Coleman"
+  ],
+  "event_date": "1927-06-20",
+  "notes": "Headline taken from text; flood material is the New York protest meeting (Abyssinian Baptist Church); continues on page 6."
+ },
+ {
+  "id": "negro-world/1927-06-25/p4/a11",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Liberia editorial; no flood content."
+ },
+ {
+  "id": "new-york-age/1927-06-25/p4/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "An Unjudicial Judge",
+  "description": "Editorial on Mississippi Judge Walter White's remarks amid lynchings; flood appears only via a Connecticut paper contrasting Black flood conduct with lynching.",
+  "quote": "",
+  "people": [
+   "Walter White (judge)"
+  ],
+  "event_date": "",
+  "notes": "Flood is a one-paragraph reference."
+ },
+ {
+  "id": "new-york-age/1927-06-25/p4/a9",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A New High Water Mark",
+  "description": "Garbled editorial column; a passage on Black relief work in flooded areas and a governor's arrogance is barely legible.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "OCR heavily garbled, mixed with school and press items; flood content uncertain."
+ },
+ {
+  "id": "new-york-age/1927-06-25/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mr. Hoover on the Job",
+  "description": "Second half of Age editorial on the Moton commission's report: Hoover seen as sympathetic, Red Cross policy fair, and readers urged to give.",
+  "quote": "Our people in all sections of the country will do well to contribute to the good work undertaken by the Red Cross.",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Bishop R. E. Jones",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continuation of editorial in a6 (MR. HOOVER ON THE JOB); then unrelated reader letters."
+ },
+ {
+  "id": "new-york-age/1927-06-25/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mr. Hoover on the Job",
+  "description": "Age editorial praising Hoover's auxiliary committee and its finding that unfair camp treatment came from local white Red Cross committees, not national policy.",
+  "quote": "Where unfair treatment of the refugees was reported the blame was put squarely upon the local Red Cross committees composed of white citizens of the community.",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "Text duplicated by OCR; continues in next article (Readers' Forum header)."
+ },
+ {
+  "id": "richmond-planet/1927-06-25/p6/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Flood Relief Session",
+  "description": "Short editorial note that Coolidge will call a special Congress in October on the flood; the rest is about aviators.",
+  "quote": "",
+  "people": [
+   "Calvin Coolidge"
+  ],
+  "event_date": "",
+  "notes": "Column of brief paragraphs."
+ },
+ {
+  "id": "negro-star/1927-07-01/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Agricultural Relief Plans",
+  "description": "Washington report on farm credit for flood-area farmers, many Black, urging race organizations to secure recognition from the new agencies.",
+  "quote": "Now is the time, however, for organizations and associations of the race to see that they cooperate with and are recognized by the new agricultural aid institutions.",
+  "people": [
+   "Herbert Hoover",
+   "Calvin Coolidge",
+   "Federal Farm Loan Board"
+  ],
+  "event_date": "1927-06-30",
+  "notes": "Headline from page_text_before; begins with unrelated Congress committee list."
+ }
+]

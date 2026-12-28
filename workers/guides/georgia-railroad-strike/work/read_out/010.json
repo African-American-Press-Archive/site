@@ -1,0 +1,406 @@
+[
+ {
+  "id": "chicago-defender/1920-08-28/p6/a13",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Railroad Men, Line Up for September First!!",
+  "description": "Appeal urging Black railroad men to organize before federal control ends, naming Black firemen's order and the Chicago convention.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Osie Long",
+   "Railway Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1920-09-28",
+  "notes": "OCR heavily garbled; continues from first page"
+ },
+ {
+  "id": "chicago-defender/1920-09-11/p6/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Association's call for Black railroad men to organize, warning white unions and the AFL aim to eliminate them from skilled railway trades.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Railway Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1920-09-28",
+  "notes": "Headline missing; piece begins mid-article, continuing the item before; mixed with unrelated ads"
+ },
+ {
+  "id": "chicago-defender/1920-09-18/p11/a28",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Brief note that Mays met the Director General of Railways about Black locomotive firemen, switchmen and brakemen.",
+  "quote": "",
+  "people": [
+   "R. L. Mays"
+  ],
+  "event_date": "1920-09-10",
+  "notes": "Fragment within a column of notices and classifieds; OCR garbled"
+ },
+ {
+  "id": "savannah-tribune/1920-11-20/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Railroad Men Hold Interesting Meeting",
+  "description": "Black locomotive firemen of the Southeast form their own International Order of Railroad Colored Firemen, leaving Mays's mixed association, with Savannah headquarters.",
+  "quote": "",
+  "people": [
+   "T. C. Jefferson",
+   "E. F. Roberts",
+   "International Order of Railroad Colored Firemen"
+  ],
+  "event_date": "1920-11-15",
+  "notes": "Unrelated Hiram Johnson poem and Savannah items follow in text"
+ },
+ {
+  "id": "iowa-bystander/1921-01-13/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "National Federation of Railroad Men",
+  "description": "ANP notice that a National Federation of Railway Men, including locomotive firemen and shopmen, was formed in Birmingham.",
+  "quote": "",
+  "people": [
+   "Monroe James"
+  ],
+  "event_date": "1921-01-04",
+  "notes": "Very short; embedded in ads and a legal notice"
+ },
+ {
+  "id": "omaha-monitor/1921-01-20/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Would Exclude Race Men from Membership",
+  "description": "ANP report on Railway Labor Board hearing where the Brotherhood of Railway Trainmen sought rules that would eliminate Black trainmen.",
+  "quote": "",
+  "people": [
+   "J. H. Eiland",
+   "A. D. Long",
+   "Association of Colored Railway Trainmen",
+   "Brotherhood of Railway Trainmen"
+  ],
+  "event_date": "1921-01-20",
+  "notes": "Headline begins in page_text_before; reprinted in several papers"
+ },
+ {
+  "id": "dallas-express/1921-01-22/p5/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Trainmen Would Eliminate Negro Trainmen",
+  "description": "Garbled ANP version of the Labor Board hearing on white trainmen's rule to eliminate Black trainmen.",
+  "quote": "",
+  "people": [
+   "J. H. Eiland",
+   "Association of Colored Railway Trainmen"
+  ],
+  "event_date": "1921-01-20",
+  "notes": "OCR very garbled; same as ANP story in Omaha Monitor"
+ },
+ {
+  "id": "chicago-whip/1921-02-12/p1/a19",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Brews Over Workmen's Discharge",
+  "description": "White men threaten a railroad work-train foreman near Cartersville, Georgia, to dismiss his Black laborers; governor orders deputies.",
+  "quote": "",
+  "people": [
+   "Governor Dorsey"
+  ],
+  "event_date": "1921-02-04",
+  "notes": "Black laborers on a railroad work train; borderline to topic"
+ },
+ {
+  "id": "negro-star/1921-02-18/p2/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Leaders Press Rules Before Railroad Labor Board",
+  "description": "Black union leaders submit rules for shop and mechanical workers and demand open opportunity regardless of race, accusing white unions of discrimination.",
+  "quote": "The plea made by all organizations was for \"open opportunity\" irrespective of Race or color.",
+  "people": [
+   "R. L. Mays",
+   "Osie Long",
+   "J. H. Eiland",
+   "Forrester"
+  ],
+  "event_date": "1921-02",
+  "notes": "Headline missing; story begins in page_text_before; followed by unrelated Chicago crime item"
+ },
+ {
+  "id": "negro-star/1921-03-11/p1/a20",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Letter mourning a Black brakeman killed in Mississippi, demanding why white men do not take farm work instead, and noting brakemen's association support.",
+  "quote": "If the white man wants to work why does he not come out of the city and town, get him 20 or 40 acres of land and a mule and go to work and quit killing the Negro man?",
+  "people": [
+   "Horace Heard",
+   "W. B. Holmes",
+   "Colored Brakemen Association"
+  ],
+  "event_date": "1921-03-02",
+  "notes": "Continuation of next item; opening in following article"
+ },
+ {
+  "id": "negro-star/1921-03-11/p1/a19",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "This Is What Happened in a Southern Town",
+  "description": "Memphis correspondent's account of the shooting of Black brakeman Horace Heard near Lake Cormorant, amid white brakemen's push to remove Black men.",
+  "quote": "He said before he went out on his run, if he got killed he would be on his duty.",
+  "people": [
+   "Horace Heard",
+   "Rabbit"
+  ],
+  "event_date": "1921-03-02",
+  "notes": "Continues in next item"
+ },
+ {
+  "id": "chicago-defender/1921-03-19/p6/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The United States Railroad Labor Board",
+  "description": "Chicago Defender announcement of Black railroad organizations' second Labor Board hearing, listing leaders and urging men to join to protect jobs from discrimination.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Osie Long",
+   "Monroe James",
+   "J. H. Eiland",
+   "L. W. Fairchild"
+  ],
+  "event_date": "1921-03-18",
+  "notes": "Appears to be organizational advertising or announcement"
+ },
+ {
+  "id": "savannah-tribune/1921-04-09/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Locomotive Firemen",
+  "description": "Report on the International Order of Colored Firemen's merger with other Black firemen's orders and bid for Labor Board recognition.",
+  "quote": "",
+  "people": [
+   "Thos. H. Green",
+   "International Order of Colored Locomotive Firemen"
+  ],
+  "event_date": "1921-04",
+  "notes": "Mixed with unrelated Savannah items; headline from Savannah Tribune"
+ },
+ {
+  "id": "chicago-defender/1921-04-23/p13/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The U. S. Labor Board Rules Against Discrimination!",
+  "description": "Black railroad organizations hail Labor Board decision barring discrimination and protecting minority-union members as a victory against white unions' contracts.",
+  "quote": "Colored men win great victory against future discriminatory contracts by the decision of April 14.",
+  "people": [
+   "R. L. Mays",
+   "Railway Men's International Benevolent Industrial Association",
+   "Association of Colored Railway Trainmen"
+  ],
+  "event_date": "1921-04-14",
+  "notes": "Likely a paid announcement by R. M. I. B. I. A."
+ },
+ {
+  "id": "dallas-express/1921-05-07/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Death of Brakeman on Southern Road Stirs Rail Hands",
+  "description": "Black brakeman Arthur Tyler shot seventeen times in Mississippi, second killing on the line; a warning note found on earlier victim.",
+  "quote": "Let this be a warning to all niggers.",
+  "people": [
+   "Arthur Tyler",
+   "Howard Hurd"
+  ],
+  "event_date": "1921-05",
+  "notes": "Following unemployment item is unrelated"
+ },
+ {
+  "id": "st-louis-argus/1921-08-05/p6/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Plot to Drive Negroes from Illinois Central",
+  "description": "Reports an organized plot of letters and killings to drive Black trainmen from the Illinois Central, with arrests in Gus Embry's death.",
+  "quote": "",
+  "people": [
+   "Gus Embry",
+   "Ross Brower",
+   "Ross Cardwell"
+  ],
+  "event_date": "1921-07-19",
+  "notes": "Headline taken from text; title partly missing"
+ },
+ {
+  "id": "cleveland-gazette/1921-08-06/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Want Their Jobs!",
+  "description": "Federal arrest of two whites over a conspiracy to intimidate Black firemen and brakemen from Illinois Central jobs; four firemen killed.",
+  "quote": "",
+  "people": [
+   "Ross Brower",
+   "Ross Cardwell",
+   "Gus Embry"
+  ],
+  "event_date": "1921-08",
+  "notes": "Reprinted in Louisville Leader"
+ },
+ {
+  "id": "new-york-age/1921-08-20/p4/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Heroes of the Railroad",
+  "description": "New York Age editorial praising Black trainmen who keep working under Mississippi terror campaign to drive them off the Illinois Central.",
+  "quote": "",
+  "people": [
+   "Gus Embry"
+  ],
+  "event_date": "1921-08",
+  "notes": "Also contains an unrelated paragraph about prize fighting"
+ },
+ {
+  "id": "washington-bee/1921-08-20/p7/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Charged with Slaying Railway Employees",
+  "description": "Washington Bee report of federal arrests after six Black firemen and brakemen were killed, with notes pinned to bodies and Zulu letters.",
+  "quote": "One note read \"No niggers must work on trains in Mississippi and we'll fix others who attempt it like we did this one.\"",
+  "people": [
+   "Ross Brower",
+   "Jim Cardwell"
+  ],
+  "event_date": "1921-08-17",
+  "notes": ""
+ },
+ {
+  "id": "st-louis-argus/1921-09-02/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Negro Trainmen Are Threatened",
+  "description": "Threatening letter to a Mobile and Ohio fireman and the shooting of Black fireman Kit Mitchell on the Illinois Central.",
+  "quote": "We have organized for the purpose of removing the Negro from the railroad jobs.",
+  "people": [
+   "Burton Blanks",
+   "Kit Mitchell",
+   "George Allen"
+  ],
+  "event_date": "1921-08-24",
+  "notes": "Shooting item reprinted in the Phoenix Tribune"
+ },
+ {
+  "id": "phoenix-tribune/1921-09-10/p1/a11",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-whip/1921-09-24/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Men in Ambush Make Mistake, Kill Wrong Man",
+  "description": "White trainman wounded at Millington when ambushers sought a Black brakeman, part of terror to drive Black brakemen off trains.",
+  "quote": "",
+  "people": [
+   "A. S. McDowell"
+  ],
+  "event_date": "1921-09-24",
+  "notes": "Short"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-09-24/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Intimidating Our Railroad Workers",
+  "description": "Editorial on killings of Black Illinois Central firemen, quoting a white Memphis citizen condemning the intimidation.",
+  "quote": "Is this lofty tradition of right and justice now to be trampled upon by this bunch of law-breakers and murderers?",
+  "people": [
+   "A Citizen"
+  ],
+  "event_date": "1921-08",
+  "notes": "Continues in next item"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-09-24/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Intimidating Our Railroad Workers (continued)",
+  "description": "Editorial tracing the conspiracy to a Newport News worker and urging Black railroaders, backed by Memphis organization, to stand their ground.",
+  "quote": "If we can't work at the occupation we are best fitted for and which is open to us, because of secret conspiracy, we should stand our ground.",
+  "people": [
+   "Memphis railroad workers organization"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding article"
+ },
+ {
+  "id": "dallas-express/1921-10-08/p1/a21",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Ambushers mistake white Illinois Central conductor for Black brakeman at Millington; flagman William Foster arrested; earlier Black brakemen killed.",
+  "quote": "",
+  "people": [
+   "A. S. McDowell",
+   "William E. Foster"
+  ],
+  "event_date": "1921-10-05",
+  "notes": "OCR garbled; headline missing"
+ }
+]

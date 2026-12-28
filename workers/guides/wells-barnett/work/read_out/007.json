@@ -1,0 +1,420 @@
+[
+ {
+  "id": "indianapolis-freeman/1913-01-04/p8/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Chicago society column; one line on Emancipation celebration under her direction"
+ },
+ {
+  "id": "baltimore-afro-american/1913-01-11/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Chicago Women Join Suffragettes",
+  "description": "News of the first colored woman's suffrage club organized in Chicago at 2830 State Street, with Wells-Barnett and Belle Squire addressing the meeting.",
+  "quote": "The first colored woman's suffrage club in the city was organized last night at 2830 State street.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Belle Squire",
+   "No Vote-No Tax League"
+  ],
+  "event_date": "1913-01-09",
+  "notes": "Likely wire/news-service story; Alpha Suffrage Club origin; continues in page_text_after"
+ },
+ {
+  "id": "cleveland-gazette/1913-01-18/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negroes Hiss Jack Johnson",
+  "description": "Gazette editor quotes and politely disputes Wells-Barnett's Fellowship Herald editorial explaining why Chicago Black patrons hissed Jack Johnson and his white wife at a ball.",
+  "quote": "In no single case was the reason because Jack Johnson had married a white woman.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jack Johnson",
+   "Eighth Regiment",
+   "Fellowship Herald"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Headline taken from embedded subhead; article is mixed with unrelated Gazette items"
+ },
+ {
+  "id": "indianapolis-freeman/1913-01-18/p4/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "1913-01",
+  "notes": "Only a two-sentence note that she will organize a Suffragist Club; remainder is unrelated Frankfort, Ky. letter"
+ },
+ {
+  "id": "cleveland-gazette/1913-02-08/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Mrs. Wells-Barnett on the Johnson Hissing",
+  "description": "Wells-Barnett's own Fellowship Herald reply to the Cleveland Gazette, defending her sources and explaining the hissing of Jack Johnson as a rebuke of scandalous conduct.",
+  "quote": "It was an eye opener to Jack Johnson himself, who evidently had the impression that regardless of his scandalous conduct, his money could take him to any function of Colored people.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jack Johnson",
+   "Negro Fellowship League",
+   "Cleveland Gazette"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Reprinted from Chicago Fellowship Herald; Gazette rejoinder follows in next article; OCR garbled in middle; headline from page_text_before is a masthead"
+ },
+ {
+  "id": "cleveland-gazette/1913-02-08/p2/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gazette editor's rejoinder accepting Wells-Barnett's explanation of the Johnson hissing while insisting even she can be misinformed and urging a firm moral standard.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jack Johnson",
+   "Cleveland Gazette"
+  ],
+  "event_date": "",
+  "notes": "Continuation of the exchange begun in the preceding item; Buckeye Letters follows and is unrelated"
+ },
+ {
+  "id": "chicago-broad-ax/1913-02-22/p2/a11",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negro Fellowship League Favors the Hardwick Intermarriage Bill If It Is Amended",
+  "description": "Negro Fellowship League resolutions, signed by Wells-Barnett as president, petitioning the Senate to amend the Hardwick bill so penalties fall equally on both races.",
+  "quote": "Resolved, that the United States Senate be, and it is hereby petitioned to amend said Bill, so that the same penalty shall attach to all miscegenacious cohabitation.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William D. Neighbors",
+   "Negro Fellowship League",
+   "Hardwick Bill"
+  ],
+  "event_date": "1913-02-16",
+  "notes": "Preceded by inaugural-week schedule list; resolutions offered by William D. Neighbors at Quinn Chapel"
+ },
+ {
+  "id": "chicago-defender/1913-03-08/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Defender praise for Wells-Barnett's refusal to be put in the Jim Crow section of the Washington suffrage parade, describing her as a fighter on the firing line.",
+  "quote": "All praise to Mrs. Barnett for her firm stand against the bitter prejudice of the women of the South.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Virginia Brooks",
+   "Fellowship League"
+  ],
+  "event_date": "1913-03-03",
+  "notes": "Tail of a longer front-page story; headline not in neighbors"
+ },
+ {
+  "id": "chicago-defender/1913-03-08/p8/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Defender editorial paragraph warning that suffragists' failure to lift the color line against Wells-Barnett shows colored women cannot expect fair treatment from them.",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "National Association of Equal Suffrage Leagues"
+  ],
+  "event_date": "1913-03-03",
+  "notes": "One paragraph in a column of unrelated editorial and social items; headline is for another item"
+ },
+ {
+  "id": "cleveland-gazette/1913-03-15/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Cleveland Gazette notes reprinting a Defender account of Wells-Barnett braving Southern white suffragists to march with the Illinois delegation in the inaugural suffrage parade.",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "Virginia Brooks"
+  ],
+  "event_date": "1913-03-03",
+  "notes": "Only one paragraph, cut off, in a column of notes; completed in next item; credited Chicago Defender"
+ },
+ {
+  "id": "cleveland-gazette/1913-03-15/p2/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "Virginia Brooks"
+  ],
+  "event_date": "1913-03-03",
+  "notes": "Continuation of previous item; ends with Defender reprint saying she marched with Illinois delegation; rest unrelated"
+ },
+ {
+  "id": "richmond-planet/1913-03-15/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Washington correspondent's account of the 1913 suffrage parade, crediting Wells-Barnett with defeating segregation orders by marching with the Illinois delegation in the front rank.",
+  "quote": "So Mrs. Barnett marched with her proper state and in the front rank.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Fellowship Herald",
+   "Illinois delegation"
+  ],
+  "event_date": "1913-03-03",
+  "notes": "Washington letter; story starts after an unrelated railway item; continues in page_text_after"
+ },
+ {
+  "id": "washington-bee/1913-03-15/p8/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Society report of a brilliant reception given for Wells-Barnett in Washington by the Sociology Study Club at Emma Merritt's home.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Anna J. Cooper",
+   "Imogene Wormley",
+   "Sociology Study Club"
+  ],
+  "event_date": "1913-03-12",
+  "notes": "Society column; item is a single paragraph"
+ },
+ {
+  "id": "chicago-defender/1913-03-22/p8/a0",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Poem hailing a heroine as Queen of the race, inspired by Wells-Barnett's refusal to be Jim Crowed in the Washington suffrage parade.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jennie L. Scruggs"
+  ],
+  "event_date": "1913-03-03",
+  "notes": "OCR garbled; poem title and author not visible; editor's note names her; headline is for another item"
+ },
+ {
+  "id": "cleveland-gazette/1913-03-22/p2/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Gazette reprints a letter from a Southern Black domestic worker to Wells-Barnett describing white employers' sexual advances, used to argue against separate-marriage laws.",
+  "quote": "a Colored woman's virtue in this part of the country has no protection.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Fellowship Herald"
+  ],
+  "event_date": "",
+  "notes": "Letter apparently first printed in her Fellowship Herald; Gazette comments on Ohio separate-marriage bill; truncated"
+ },
+ {
+  "id": "chicago-broad-ax/1913-03-29/p2/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Alpha Suffrage Club Will Give a Big Entertainment in Honor of Misses Belle Squire, Virginia Brooks and Mrs. Ida Wells-Barnett",
+  "description": "Announcement that the Alpha Suffrage Club, which paid her expenses to the Washington parade, will honor Wells-Barnett, Squire and Brooks at Quinn Chapel.",
+  "quote": "The club made itself personally responsible for Mrs. Barnett's expenses.",
+  "people": [
+   "Ida Wells-Barnett",
+   "Belle Squire",
+   "Virginia Brooks",
+   "Alpha Suffrage Club",
+   "Quinn Chapel"
+  ],
+  "event_date": "1913-04-07",
+  "notes": "Item follows unrelated Institutional Church notes; continues in page_text_after"
+ },
+ {
+  "id": "chicago-defender/1913-04-05/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Defender report on the Hotel La Salle color-line affair, quoting club women who defended the colored delegates and urging the manager to apologize.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ernest J. Stevens",
+   "Hotel La Salle",
+   "Cook County League of Clubs"
+  ],
+  "event_date": "1913-03-29",
+  "notes": "OCR badly garbled; headline missing; begins mid-article"
+ },
+ {
+  "id": "denver-star/1913-04-05/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Wire dispatch that 200 Chicago clubwomen withdrew from a Hotel La Salle meeting after it refused to admit Wells Barnett.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Hotel La Salle"
+  ],
+  "event_date": "1913-03-29",
+  "notes": "Only the first paragraph is relevant; headline belongs to another item; also in Tulsa Star"
+ },
+ {
+  "id": "indianapolis-freeman/1913-04-05/p4/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One garbled line praising her parade stand in a University Club item; rest ads and society"
+ },
+ {
+  "id": "new-york-age/1913-04-10/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Take Up Hotel Incident",
+  "description": "Correspondent reports a meeting of white and Black Chicago leaders on the Hotel La Salle discrimination and hints at separate action planned by Wells-Barnett.",
+  "quote": "It seems Mrs. Barnett has plans of her own which she is going to put in operation against the hotel people.",
+  "people": [
+   "Ida Wells Barnett",
+   "George C. Hall",
+   "Hotel La Salle"
+  ],
+  "event_date": "1913-04-08",
+  "notes": "Special to the New York Age"
+ },
+ {
+  "id": "iowa-bystander/1913-04-11/p1/a5",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Aid society resolutions commending Chicago clubwomen for resenting the Hotel La Salle's refusal to serve Wells Barnett.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett",
+   "S. Joe Brown",
+   "Victoria Clay Haley",
+   "Richard Allen Aid Society"
+  ],
+  "event_date": "1913-04",
+  "notes": "Short item preceded and followed by unrelated church notices"
+ },
+ {
+  "id": "plaindealer/1913-04-11/p1/a11",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Burnett"
+  ],
+  "event_date": "1913-03-29",
+  "notes": "Brief approval of Chicago workers defending her; OCR renders name as Burnett; mostly suffrage opinion"
+ },
+ {
+  "id": "plaindealer/1913-04-11/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Refused Negroes; Whites Leave!",
+  "description": "Report that Chicago club women walked out of the Hotel La Salle after its manager refused to seat Black delegates, including Wells-Barnett, with manager's defense.",
+  "quote": "No Negroes or no luncheons in the Hotel La Salle.",
+  "people": [
+   "Ida Wells-Barnett",
+   "Ernest J. Stevens",
+   "Mrs. Chas. H. Betts",
+   "League of Cook County Clubs"
+  ],
+  "event_date": "1913-03-29",
+  "notes": "Date line says April 1 but refers to Saturday luncheon; OCR garbled; truncated"
+ },
+ {
+  "id": "chicago-defender/1913-04-12/p4/a8",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Suffragists' Loyalty",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Victoria Clay Haley",
+   "D. W. Knefler"
+  ],
+  "event_date": "",
+  "notes": "About St. Louis suffrage conference; Wells-Barnett not named"
+ },
+ {
+  "id": "cleveland-gazette/1913-04-26/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Our Newspapers Entitled to It!",
+  "description": "Gazette credits Wells-Barnett's Fellowship Herald with leading the Illinois fight that killed Jim Crow car and separate-marriage bills, urging support for Black papers.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Chicago Fellowship Herald"
+  ],
+  "event_date": "1913-04",
+  "notes": "Headline at start of text and before; she appears in one sentence"
+ }
+]

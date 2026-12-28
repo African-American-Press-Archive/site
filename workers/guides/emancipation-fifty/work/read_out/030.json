@@ -1,0 +1,379 @@
+[
+ {
+  "id": "california-eagle/1925-04-24/p5/a11",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Who's Who in the Production of The Star of Ethiopia",
+  "description": "Profile of a young volunteer at the Los Angeles Junior NAACP's pageant headquarters, showing the local labor behind the 1925 staging of Du Bois's pageant.",
+  "quote": "",
+  "people": [
+   "Juanita Ellsworth",
+   "Junior N.A.A.C.P."
+  ],
+  "event_date": "1925-04",
+  "notes": "Headline from page_text_before area; OCR garbled; ad fragments mixed in"
+ },
+ {
+  "id": "california-eagle/1925-04-24/p5/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "'May Dance' to Be Colorful Ensemble",
+  "description": "Announces a May Dance as the first fundraiser for the Los Angeles Junior NAACP's 1925 production of Du Bois's Star of Ethiopia pageant.",
+  "quote": "",
+  "people": [
+   "Junior N.A.A.C.P."
+  ],
+  "event_date": "1925-05-11",
+  "notes": "Date in text given as Friday May 11"
+ },
+ {
+  "id": "california-eagle/1925-04-24/p5/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Orchestra and Chorus of 2000 for Pageant",
+  "description": "Reports plans for a 50-piece orchestra and 2,000-voice church chorus for the 1925 Los Angeles Star of Ethiopia pageant.",
+  "quote": "",
+  "people": [
+   "Nisa McCulough"
+  ],
+  "event_date": "1925-04",
+  "notes": "Starts mid-article; first part of text is an ad; headline from page_text_before fragment (music for big pageant arrives)"
+ },
+ {
+  "id": "california-eagle/1925-04-24/p6/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "To Close Fund For Patrons Of Coming Pageant",
+  "description": "Over 1,700 subscribers to the guarantor's fund secure the 1925 Los Angeles staging of The Star of Ethiopia at Hollywood Bowl.",
+  "quote": "",
+  "people": [
+   "Y.W.C.A."
+  ],
+  "event_date": "1925-06",
+  "notes": ""
+ },
+ {
+  "id": "chicago-broad-ax/1925-04-25/p2/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Ex-Governor Sulzer Addresses Harlem Audience",
+  "description": "Ex-Governor Sulzer recalls signing the law creating a Negro Commission and appropriation to celebrate the Emancipation Proclamation's 50th anniversary, alongside the Civil Rights Law and Black regiment.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "John R. White"
+  ],
+  "event_date": "",
+  "notes": "Headline absent; jubilee reference is one paragraph of a longer speech continuing in page_text_after; speaker identified from page_text_before"
+ },
+ {
+  "id": "california-eagle/1925-05-15/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Director for Star of Ethiopia on the Job",
+  "description": "Director Charles Burroughs arrives in Los Angeles to cast the 1925 Star of Ethiopia, billed as the biggest Black undertaking on the Pacific Coast.",
+  "quote": "",
+  "people": [
+   "Charles Burroughs",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1925-05-18",
+  "notes": "Headline from page_text_before; he has staged it three earlier times"
+ },
+ {
+  "id": "california-eagle/1925-05-22/p5/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sparks",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Noah M. Thompson"
+  ],
+  "event_date": "",
+  "notes": "Classified ads plus Sparks column; brief joke about cast roles in the Star of Ethiopia"
+ },
+ {
+  "id": "california-eagle/1925-05-22/p5/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Pageant Headquarters Moved",
+  "description": "Lists local donors of rooms, furniture and auditorium space for the 1925 Los Angeles Star of Ethiopia pageant headquarters.",
+  "quote": "",
+  "people": [
+   "F. Burton Ceruti",
+   "Emma Robinson"
+  ],
+  "event_date": "1925-05",
+  "notes": ""
+ },
+ {
+  "id": "california-eagle/1925-05-22/p9/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Seven Hundred Volunteers For Pageant Cast",
+  "description": "Seven hundred Los Angeles volunteers sign up for Star of Ethiopia; rehearsals begin for the June Hollywood Bowl performance.",
+  "quote": "",
+  "people": [
+   "Charles Burroughs"
+  ],
+  "event_date": "1925-05-18",
+  "notes": "Contains unrelated social item at end"
+ },
+ {
+  "id": "baltimore-afro-american/1925-05-23/p4/a15",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Whitney and Tutt",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Florence Cole Talbert"
+  ],
+  "event_date": "",
+  "notes": "One sentence suggests singer Talbert may appear in the Star of Ethiopia pageant"
+ },
+ {
+  "id": "california-eagle/1925-05-29/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Second Episode of Star of Ethiopia",
+  "description": "Describes Egypt episode of Du Bois's pageant and casting needs for the June 1925 Hollywood Bowl staging with 500 participants.",
+  "quote": "",
+  "people": [
+   "Du Bois"
+  ],
+  "event_date": "1925-06-15",
+  "notes": "Headline absent; second half is unrelated Shrine item"
+ },
+ {
+  "id": "california-eagle/1925-05-29/p6/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "N.A.A.C.P. Dinner to Rev. Bagnall a Big Success",
+  "description": "Du Bois, in Los Angeles to direct The Star of Ethiopia, speaks at church and NAACP dinner and asks support for the pageant.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Robert W. Bagnall",
+   "C. H. Hudson"
+  ],
+  "event_date": "1925-05-26",
+  "notes": "Text begins mid-article with unrelated items; pageant material is partial"
+ },
+ {
+  "id": "california-eagle/1925-06-05/p2/a12",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Church notices",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Notice that Du Bois, author of Star of Ethiopia, will speak at A.M.E. Zion Church"
+ },
+ {
+  "id": "california-eagle/1925-06-05/p4/a11",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Masthead and ticket ad for Star of Ethiopia, June 15 and 18"
+ },
+ {
+  "id": "baltimore-afro-american/1925-06-06/p5/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Los Angeles",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Brief note on volunteers and rehearsals for Star of Ethiopia under Du Bois"
+ },
+ {
+  "id": "california-eagle/1925-06-12/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Star of Ethiopia",
+  "description": "Promotional preview of Du Bois's pageant tracing Africa and American slavery, urging Los Angeles readers to see it at Hollywood Bowl.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1925-06-15",
+  "notes": "Headline absent; promotional tone"
+ },
+ {
+  "id": "california-eagle/1925-06-12/p4/a12",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Star of Ethiopia advertisement",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Masthead with Star of Ethiopia ad; no real article"
+ },
+ {
+  "id": "california-eagle/1925-06-12/p6/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorial paragraphs",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One sentence urging support of Star of Ethiopia; rest unrelated; OCR garbled"
+ },
+ {
+  "id": "california-eagle/1925-06-19/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Star of Ethiopia at Hollywood Bowl",
+  "description": "Review of the 1925 Los Angeles staging, tracing its six episodes and presenting it as proof the race is 'comin' back'.",
+  "quote": "The onward march of a new civilization in 1925 places the Afro-American on a par with other peoples of the earth, and clearly demonstrates that this people is comin' back.",
+  "people": [
+   "W. E. B. Du Bois",
+   "Charles Burroughs"
+  ],
+  "event_date": "1925-06-15",
+  "notes": "Starts with unrelated gossip paragraph; headline missing; says third public presentation"
+ },
+ {
+  "id": "california-eagle/1925-06-19/p1/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Urban League Officials Arrive",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "One sentence calls Star of Ethiopia the soul of Du Bois; rest is Urban League visit"
+ },
+ {
+  "id": "california-eagle/1925-06-19/p5/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sparks",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Charles Burroughs"
+  ],
+  "event_date": "",
+  "notes": "Short paragraph reporting the Hollywood Bowl opening, about 10,000 attendees"
+ },
+ {
+  "id": "california-eagle/1925-06-19/p5/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Social notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Bertha Turner"
+  ],
+  "event_date": "",
+  "notes": "Dinner for Du Bois, directing the Star of Ethiopia, in Pasadena"
+ },
+ {
+  "id": "california-eagle/1925-07-10/p5/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A Rare Treat in Store for Music Lovers",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Thomas L. Johnson"
+  ],
+  "event_date": "",
+  "notes": "Singer Thomas L. Johnson recalled as Shango in the Star of Ethiopia"
+ },
+ {
+  "id": "baltimore-afro-american/1925-07-11/p9/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "With William N. Jones",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Ten Years Ago column lists Richmond exposition opening, one line, OCR garbled; main piece is Harlem Hospital column"
+ },
+ {
+  "id": "california-eagle/1925-07-31/p6/a4",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Popular Baritone in Recital at Wesley",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Thomas L. Johnson",
+   "Charles Burroughs"
+  ],
+  "event_date": "",
+  "notes": "Burroughs endorsement of singer Johnson's Shango role in the Star of Ethiopia; text begins with garbled editorial fragment"
+ }
+]

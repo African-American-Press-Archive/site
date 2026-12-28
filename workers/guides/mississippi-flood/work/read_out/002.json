@@ -1,0 +1,377 @@
+[
+ {
+  "id": "st-paul-echo/1927-05-07/p1/a19",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Pilgrim Baptist Church Sends Hoover Telegram",
+  "description": "St. Paul church's telegram begging Hoover to stop white planters from refusing to let 2,000 Black Mississippians leave the flood zone.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Pilgrim Baptist Church"
+  ],
+  "event_date": "1927-05-02",
+  "notes": "Article headline and first part concern an Illinois hanging case; the flood telegram is a separate item at the end."
+ },
+ {
+  "id": "st-paul-echo/1927-05-07/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial reading the flood as proof Black Mississippians get the worst of it, blaming peonage for planters keeping rescuers from marooned tenants and condemning the Little Rock mob.",
+  "quote": "We don't know all the facts in the case, but we have every reason to believe that this incident occurred for no other reason than that many of these Negroes were peons",
+  "people": [],
+  "event_date": "",
+  "notes": "Headline in text is an NAACP membership slogan; flood is the subject of the body. Mentions Little Rock mob."
+ },
+ {
+  "id": "amsterdam-news/1927-05-11/p8/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Victims in Dire Need",
+  "description": "Statement from a church-federation observer that 187,000 are in refugee camps, 80 percent Black, with disease and food shortages ahead and a call for national aid.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Continuation from page 1; opening missing. Same text as cleveland-gazette/1927-05-14/p1/a11."
+ },
+ {
+  "id": "amsterdam-news/1927-05-11/p23/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Mississippi Delta",
+  "description": "New York Evening Post piece on the delta cotton economy after the flood, predicting Black tenants who lost everything will drift to cities, and noting Hoover's rehabilitation plan.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Credited to the New York Evening Post; followed by unrelated music column."
+ },
+ {
+  "id": "amsterdam-news/1927-05-11/p23/a4",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Out of the Flood",
+  "description": "Syndicated columnist argues the flood showed misery does not respect race and that bigotry survived it, citing the Little Rock mob.",
+  "quote": "Biggory and intolerance have survived the flood.",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood is only the first of several topics in this column; Preston News Service."
+ },
+ {
+  "id": "california-eagle/1927-05-13/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Ask President Coolidge for Square Deal for Black Flood Sufferers",
+  "description": "ANP report that Pickens urged Coolidge to name a Black official to relief work, amid fears relief money will serve planters and indebt Black refugees.",
+  "quote": "Perhaps the majority of the real sufferers from the flood in the lower Mississippi Valley will be colored people",
+  "people": [
+   "William Pickens",
+   "Calvin Coolidge"
+  ],
+  "event_date": "1927-05-10",
+  "notes": "Text is split by another item; the Pickens letter continues in page_text_after. A precursor to the Moton commission."
+ },
+ {
+  "id": "omaha-monitor/1927-05-13/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "5,000 at Vicksburg",
+  "description": "One-sentence report that over 5,000 Black refugees at Vicksburg are held in a camp under military control.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Very short; rest of text is an unrelated item about Sgt. Isaac Bailey."
+ },
+ {
+  "id": "omaha-monitor/1927-05-13/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Governor's Aid Asked",
+  "description": "Details of the Mississippi guard commander reporting refugees housed in box cars while planters refused to release them to launches.",
+  "quote": "",
+  "people": [
+   "Curtis Green",
+   "Gov. Murphree",
+   "Captain McClure"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continuation of omaha-monitor/1927-05-13/p1/a0; headline repeated."
+ },
+ {
+  "id": "omaha-monitor/1927-05-13/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Governor's Help Is Asked",
+  "description": "Report that over 2,000 Black plantation workers near Greenwood were in peril because planters refused to let the National Guard move them out.",
+  "quote": "The report went on to state that the plantation owners refused to permit the national guard to move these refugees out of the flood zone to a point of safety.",
+  "people": [
+   "Captain McClure",
+   "National Guard"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continues in omaha-monitor/1927-05-13/p1/a1."
+ },
+ {
+  "id": "omaha-monitor/1927-05-13/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Common Danger, But-",
+  "description": "Short editorial on reports of willful neglect of Black flood sufferers, lamenting that prejudice persists in the face of death.",
+  "quote": "Prejudice and tradition are stubborn things even in the face of danger and death.",
+  "people": [],
+  "event_date": "",
+  "notes": "Short; OCR typos."
+ },
+ {
+  "id": "seattle-enterprise/1927-05-13/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial urging readers to give to flood relief while noting Black people were hit hardest and rejecting the view that the flood is divine punishment.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Continues into seattle-enterprise/1927-05-13/p4/a1; no headline."
+ },
+ {
+  "id": "seattle-enterprise/1927-05-13/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Guard Flood Victims to Stop Migration",
+  "description": "Correspondent finds camps are 'virtual prisons,' sharecroppers leaving plantations for the first time, planters fearing northward migration and the Red Cross serving whites first.",
+  "quote": "Camps Are Virtual Prisons",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continuation from page one; unrelated Elks story at the end. The quote is a subhead."
+ },
+ {
+  "id": "seattle-enterprise/1927-05-13/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial on twenty-five Black worshippers swept away praying in a church near Greenville, drawing a sharp self-help lesson.",
+  "quote": "We know of no instance in which He ever helped anyone else.",
+  "people": [],
+  "event_date": "",
+  "notes": "Continues the flood editorial in seattle-enterprise/1927-05-13/p4/a0; first part attacks the South's lawlessness. No headline."
+ },
+ {
+  "id": "washington-tribune/1927-05-13/p4/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "\"Ready to Eat Dog Meat,\" Refugee Says",
+  "description": "First-person account by a Black woman evacuated from Greenville, describing levee pandemonium and the tent camp.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-05",
+  "notes": "Continued from page 1; the narrative continues in washington-tribune/1927-05-13/p4/a9. Headline taken from this article's continuation."
+ },
+ {
+  "id": "washington-tribune/1927-05-13/p4/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "\"Ready to Eat Dog Meat,\" Refugee Says",
+  "description": "Eyewitness refugee account of the steamer from Greenville to Vicksburg, with hungry men, a planter shot over his mules.",
+  "quote": "One old soul, bareheaded and barefooted, said she had always liked the song \"Roll, Jordan; roll,\" but if the Jordan was anything like the Mississippi is now, she had rather fly over the Jordan in an aeroplane.",
+  "people": [],
+  "event_date": "1927-05",
+  "notes": "Second half of the refugee account begun in washington-tribune/1927-05-13/p4/a7; headline taken from that piece. Unrelated items interrupt."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-14/p1/a17",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "AME church official's tour of Vicksburg, Jackson and Helena camps finds them guarded by militia and refugees convinced the guarding keeps them from leaving.",
+  "quote": "All of these camps are closely guarded by militia.",
+  "people": [
+   "John R. Hawkins",
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "OCR garbled in places; headline not in text."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-14/p1/a19",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Afro Flood Fund Still Open",
+  "description": "Paper's flood fund and church collections, with a report of 85 percent Black refugees at Vicksburg sleeping on the ground while whites got cots.",
+  "quote": "",
+  "people": [
+   "S. J. Johnson",
+   "John R. Hawkins"
+  ],
+  "event_date": "1927-05",
+  "notes": "OCR garbled."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-14/p9/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Joe Simms Arranges Benefit to Help Dad in Aiding Mississippi Delta Flood Victims",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joe Simms",
+   "David Simms"
+  ],
+  "event_date": "",
+  "notes": "Flood relief in the headline and lead only; body is a comedian's biography."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-14/p12/a16",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Flood Sufferers Benefit",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05-15",
+  "notes": "Advertisement fragment for a Red Cross benefit at Maryland Black theaters amid unrelated ads."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-14/p16/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Respectfully Referred",
+  "description": "Editorial scorning Coolidge for passing Pickens's request for a Black relief official to the Red Cross, calling the administration a 'reference bureau.'",
+  "quote": "Eagerness to shirk responsibility is one of the notable marks of the Coolidge administration.",
+  "people": [
+   "William Pickens",
+   "Calvin Coolidge",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-05",
+  "notes": "Short editorial with strong voice."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-14/p20/a12",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Benefit Performance for the Flood Sufferers",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05-15",
+  "notes": "Flood benefit advertisement embedded in a Mother's Day article."
+ },
+ {
+  "id": "chicago-broad-ax/1927-05-14/p2/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mr. Sandy W. Trice",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Sandy W. Trice"
+  ],
+  "event_date": "",
+  "notes": "Red Cap Club president raised about $100 for flood sufferers; one paragraph in a profile among book notes."
+ },
+ {
+  "id": "chicago-defender/1927-05-14/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "New Orleans N.A.A.C.P. Is to Handle Flood Funds",
+  "description": "NAACP announces the New Orleans branch will take flood contributions and offers to administer relief funds.",
+  "quote": "",
+  "people": [
+   "George W. Lucas",
+   "Robert J. Church",
+   "NAACP"
+  ],
+  "event_date": "1927-05-13",
+  "notes": "Press-release style; hair product ad follows."
+ },
+ {
+  "id": "chicago-defender/1927-05-14/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Pilgrim Church Aids Flood Sufferers",
+  "description": "Headline reports a Chicago church aiding flood sufferers; list of Black relief stations in Vicksburg, Helena and Greenville follows.",
+  "quote": "",
+  "people": [
+   "A. A. Cosey",
+   "H. W. Douglas"
+  ],
+  "event_date": "",
+  "notes": "Text is a society column; the flood item appears to be mis-split into page_text_after. Needs checking on the page."
+ },
+ {
+  "id": "cleveland-gazette/1927-05-14/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Federation of Churches observer reports on Memphis, with a Memphis pastors' resolution urging churches to back the Red Cross.",
+  "quote": "",
+  "people": [
+   "Dr. Tippy",
+   "Red Cross"
+  ],
+  "event_date": "1927-04-28",
+  "notes": "Same text as amsterdam-news/1927-05-11/p8/a11; headline not shown; unrelated Alliance, Ohio items follow."
+ }
+]

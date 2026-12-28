@@ -1,0 +1,394 @@
+[
+ {
+  "id": "amsterdam-news/1928-07-18/p12/a17",
+  "relevance": "mention",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "",
+  "notes": "NAACP convention resolution; one line says Black people were treated like slaves and criminals in the Mississippi flood; OCR garbled"
+ },
+ {
+  "id": "houston-informer/1928-07-21/p4/a15",
+  "relevance": "mention",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "",
+  "notes": "Same NAACP resolution text as Amsterdam News item; flood line only; headline missing, OCR garbled"
+ },
+ {
+  "id": "baltimore-afro-american/1928-07-28/p2/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Farmers Flee Flood",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "July 1928 Natchez high water, not the 1927 flood"
+ },
+ {
+  "id": "houston-informer/1928-07-28/p1/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Flood Imperils Negro Farmers",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Walter L. Cohen"
+  ],
+  "event_date": "",
+  "notes": "July 1928 Natchez high water; piece on page is mostly Cohen/New Orleans item"
+ },
+ {
+  "id": "louisville-leader/1928-07-28/p1/a3",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "800 Farmers Imperilled by Flood",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "July 1928 Natchez high water, not 1927"
+ },
+ {
+  "id": "omaha-monitor/1928-08-10/p2/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Ovation to Dr. Hawkins",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John R. Hawkins",
+   "Franklin Fort",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-08",
+  "notes": "Fort cites Hoover's 1927 Mississippi flood relief in passing at Republican colored women's meeting"
+ },
+ {
+  "id": "baltimore-afro-american/1928-08-11/p2/a22",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "1928 Floods Drove Out 120,000",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert E. Bondy",
+   "American Red Cross"
+  ],
+  "event_date": "",
+  "notes": "About 1928 Red Cross relief in Mississippi Valley; 1927 rise only a comparison; OCR garbled"
+ },
+ {
+  "id": "dallas-express/1928-08-11/p1/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Efficiency for Hoover Is Slogan for G.O.P.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Franklin Fort",
+   "John R. Hawkins",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-08",
+  "notes": "Headline taken from text; Fort's remark on Hoover flood relief is repeated from other ANP story; OCR badly garbled"
+ },
+ {
+  "id": "dallas-express/1928-08-11/p5/a7",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John R. Hawkins"
+  ],
+  "event_date": "",
+  "notes": "Continuation of Republican campaign profiles; OCR garbled, flood reference unreadable"
+ },
+ {
+  "id": "palmetto-leader/1928-08-11/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Race Women to Take Active Part in Coming Election",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Franklin Fort",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-08-04",
+  "notes": "Fort refers in passing to flood relief work with Hoover last year"
+ },
+ {
+  "id": "baltimore-afro-american/1928-08-18/p20/a14",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Laura Wheatley"
+  ],
+  "event_date": "",
+  "notes": "Man-in-the-street reactions to Hoover's acceptance speech; one speaker cites flood sufferers who dealt with Hoover; headline missing"
+ },
+ {
+  "id": "houston-informer/1928-08-18/p2/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Large Numbers Made Homeless in Valley Flood",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert E. Bondy",
+   "American Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Same ANP story as Afro item; about 1928 flood relief, 1927 only a comparison; OCR garbled"
+ },
+ {
+  "id": "amsterdam-news/1928-08-22/p16/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Listen to Herbert Hoover",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Pro-Hoover editorial; one sentence on his competence in the Mississippi overflow"
+ },
+ {
+  "id": "seattle-enterprise/1928-08-23/p2/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A White Man's Quarrel",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Al Smith"
+  ],
+  "event_date": "",
+  "notes": "Editorial on Prohibition and religion; asks if Hoover gave Black people a square deal 'during the flood in Arkansas'"
+ },
+ {
+  "id": "houston-informer/1928-08-25/p2/a2",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hoover and Hawkins campaign profiles",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John R. Hawkins",
+   "Robert R. Moton",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Mostly ads; profile of Hawkins notes a colleague served on Moton's colored advisory committee on the flood; OCR garbled; headline invented from content"
+ },
+ {
+  "id": "chicago-defender/1928-09-01/p10/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Elks convention society notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Edwina K. Thomas"
+  ],
+  "event_date": "1928-08",
+  "notes": "Society notes; one woman noted as a volunteer flood relief worker; OCR garbled"
+ },
+ {
+  "id": "omaha-monitor/1928-09-07/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Tuskegee Principal Commends Hoover",
+  "description": "Moton endorses Hoover, citing their joint work on the Mississippi flood relief committee as proof of his sincerity toward all classes.",
+  "quote": "\"Associated with him on the work of the Mississippi flood relief committee I had ample opportunity to know the earnestness and sincerity of his efforts in behalf of all classes.\"",
+  "people": [
+   "Robert R. Moton",
+   "Herbert Hoover",
+   "A. L. Holsey"
+  ],
+  "event_date": "1928-09",
+  "notes": "Same statement as Dallas Express item"
+ },
+ {
+  "id": "washington-tribune/1928-09-07/p2/a17",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Mencken Roasts Hoover and Negro Leaders",
+  "description": "",
+  "quote": "",
+  "people": [
+   "H. L. Mencken",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Mencken dismisses Hoover's flood relief talk as balderdash in one line; reprint from Baltimore Sun"
+ },
+ {
+  "id": "baltimore-afro-american/1928-09-08/p6/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Not Yet--But Soon",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "John R. Hawkins"
+  ],
+  "event_date": "",
+  "notes": "Brief editorial paragraph on resignations from Hoover colored committee; flood feeding noted in passing; page headline 'Good For Dixie' belongs to the preceding item"
+ },
+ {
+  "id": "dallas-express/1928-09-08/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Dr. R. R. Moton Commends Herbert Hoover",
+  "description": "Moton endorses Hoover, citing their joint work on the Mississippi flood relief committee as proof of his sincerity toward all classes.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Herbert Hoover",
+   "A. L. Holsey"
+  ],
+  "event_date": "1928-09",
+  "notes": "OCR garbled; same statement as Omaha Monitor item; headline OCR-cleaned"
+ },
+ {
+  "id": "new-york-age/1928-09-08/p4/a8",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Starting a Campaign Right",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hubert Work",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-09",
+  "notes": "Reports Work's claim that Hoover's flood relief record showed freedom from race bias; text duplicated in OCR"
+ },
+ {
+  "id": "richmond-planet/1928-09-15/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Al Smith"
+  ],
+  "event_date": "",
+  "notes": "Column on Southern Democrats and the 1928 campaign; one sentence credits Hoover's Mississippi flood efforts; headline missing"
+ },
+ {
+  "id": "houston-informer/1928-09-22/p8/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Listen to Herbert Hoover!",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Same editorial as Amsterdam News; one sentence on the Mississippi overflow"
+ },
+ {
+  "id": "california-eagle/1928-09-28/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Noted African Missionary Sees Hoover as World Saver",
+  "description": "Baptist missionary Louis Jordan praises Hoover for feeding the flood-marooned, 'black and white alike,' as a reason to back him in 1928.",
+  "quote": "\"Herbert Hoover was called to this task and rescued black and white alike.\"",
+  "people": [
+   "Louis G. Jordan",
+   "Herbert Hoover",
+   "Adelbert Roberts"
+  ],
+  "event_date": "1928-09-26",
+  "notes": "Flood is one of two main arguments"
+ },
+ {
+  "id": "houston-informer/1928-09-29/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "N.A.A.C.P. Reports Defense Fund for Last Sixteen Years",
+  "description": "",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "1928-09-26",
+  "notes": "Lists 'Flood and peonage investigation case' at $872.34 among legal expenditures"
+ }
+]

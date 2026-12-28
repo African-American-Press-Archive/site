@@ -1,0 +1,398 @@
+[
+ {
+  "id": "philadelphia-tribune/1913-02-01/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Colored Soldier",
+  "description": "Editorial on protests against Black regiments as garrisons; calls Brownsville a 'black spot' on a clean record and suspects someone spilled the ink.",
+  "quote": "",
+  "people": [
+   "Army"
+  ],
+  "event_date": "",
+  "notes": "headline from text; Fanny Jackson-Coppin heading is a neighbor"
+ },
+ {
+  "id": "richmond-planet/1913-05-24/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial arguing that Roosevelt, who 'deserted us at Brownsville,' cannot be trusted again, alongside Hayes and Taft as betrayers of the race.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Kelly Miller",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "headline missing"
+ },
+ {
+  "id": "baltimore-afro-american/1913-06-07/p7/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "New York's Governor as Humanitarian",
+  "description": "Item explaining that Gov. Sulzer's friendship with a Brooklyn editor began when Sulzer defended the Brownsville soldiers in Congress and demanded a hearing.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "Editor Lark"
+  ],
+  "event_date": "",
+  "notes": "short item following unrelated medical society news"
+ },
+ {
+  "id": "washington-bee/1913-06-14/p6/a8",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Poem by James Conway Jackson praising Black soldiers and denouncing Brownsville as a 'Negro-hating town' that jim-crowed them despite their loyalty.",
+  "quote": "",
+  "people": [
+   "James Conway Jackson"
+  ],
+  "event_date": "",
+  "notes": "OCR interleaved with ads; poem lines scrambled"
+ },
+ {
+  "id": "washington-bee/1913-06-14/p8/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Letter from a Spanish-American War veteran refusing to urge Black men to fight again, citing pension refusal and Roosevelt's Brownsville discharge, which 'should never be forgotten.'",
+  "quote": "The treatment accorded the four companies by Ex-President Roosevelt in that most drastic order of dishonorable discharge of colored troopers in that Brownsville, Texas, incident, should never be forgotten.",
+  "people": [
+   "Pierre L. Carmouche",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "begins mid-letter; continues in page_text_after; headline missing"
+ },
+ {
+  "id": "mcdowell-times/1913-07-04/p2/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "New York Colored National Guard",
+  "description": "Editorial praising Gov. Sulzer for signing a Black National Guard bill, recalling he spoke in Congress against the Brownsville discharge without trial.",
+  "quote": "",
+  "people": [
+   "William Sulzer"
+  ],
+  "event_date": "",
+  "notes": "Brownsville in second item after a subscription letter"
+ },
+ {
+  "id": "new-york-age/1913-07-10/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Gov. Hadley of Missouri and 'The Black Joshua'",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Herbert Hadley"
+  ],
+  "event_date": "",
+  "notes": "Brownsville only an aside that Roosevelt 'threw the Negro down at Brownsville'"
+ },
+ {
+  "id": "new-york-age/1913-07-24/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Shall Mother Zion Split",
+  "description": "Editorial using Guardsmen's defense of a colonel to note they backed Roosevelt's discharge of the soldiers without legal process; 'chickens come home to roost.'",
+  "quote": "Chickens, even of the mongrel breed, come home to roost.",
+  "people": [
+   "Theodore Roosevelt",
+   "Gov. Sulzer"
+  ],
+  "event_date": "",
+  "notes": "Brownsville in a middle section; garbled start"
+ },
+ {
+  "id": "new-york-age/1913-07-24/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Jew Wins",
+  "description": "Garbled duplicate of the New York Age passage tying Sulzer's Guard ruling to Roosevelt's Brownsville discharge without legal process.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; same passage as previous item"
+ },
+ {
+  "id": "washington-bee/1913-08-16/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Armond W. Scott",
+  "description": "Profile of a Washington lawyer who aided Senator Foraker for the soldiers and made the loving-cup presentation speech to him.",
+  "quote": "",
+  "people": [
+   "Armond W. Scott",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "reprinted in Baltimore Afro-American; Brownsville in a single paragraph"
+ },
+ {
+  "id": "washington-bee/1913-08-16/p6/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Valor of the Colored Soldiers Praised at Fiftieth Anniversary of Battle of Fort Wagner",
+  "description": "Boston Fort Wagner anniversary speech listing 'the memory of Brownsville' with jim crow, disfranchisement and lynching as present wrongs.",
+  "quote": "Today the Negro finds in the South the jim crow car, disfranchisement, the segregation law, death by mob law and the memory of Brownsville.",
+  "people": [
+   "Albert E. Pillsbury"
+  ],
+  "event_date": "1913-07-18",
+  "notes": "credited to Boston Globe, July 19, 1913"
+ },
+ {
+  "id": "indianapolis-freeman/1913-08-23/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Petitioning the President",
+  "description": "Editorial on federal segregation arguing that the Roosevelt-Brownsville affair and Taft's policy helped give Black Americans a 'black eye' and cleared the way for Democrats.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "pioneer-press/1913-09-06/p2/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial charging Villard, DuBois and Trotter with stressing Brownsville over peonage and lynching, while Pioneer Press still backs Roosevelt.",
+  "quote": "The others above referred to placed more stress upon the Brownsville than the greater evils of peonage, lynching, and disfranchisement.",
+  "people": [
+   "Theodore Roosevelt",
+   "Woodrow Wilson",
+   "William Monroe Trotter",
+   "Oswald Garrison Villard"
+  ],
+  "event_date": "",
+  "notes": "headline missing; Brownsville in a single sentence"
+ },
+ {
+  "id": "new-york-age/1913-10-09/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial answering Trotter by claiming the Age denounced Brownsville until Congress disposed of it, then dropped it as no longer a live issue.",
+  "quote": "As to the Brownsville outrage, THE Age denounced it, and fought it until the congress finally disposed of it.",
+  "people": [
+   "William Monroe Trotter"
+  ],
+  "event_date": "",
+  "notes": "headline missing; OCR garbled start"
+ },
+ {
+  "id": "new-york-age/1913-10-16/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A Kentucky Estimate of President Wilson",
+  "description": "Editorial noting Roosevelt contradicted himself on race, as in the Brownsville discharge order and a letter to Julian Harris.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Woodrow Wilson"
+  ],
+  "event_date": "",
+  "notes": "Brief mention inside a long omnibus editorial"
+ },
+ {
+  "id": "philadelphia-tribune/1914-01-03/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial warning readers against Roosevelt, listing Brownsville with San Juan Hill and the Chicago convention as proof of his unfriendliness.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "headline missing"
+ },
+ {
+  "id": "new-york-age/1914-04-16/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator Foraker Wants to 'Come Back'",
+  "description": "Editorial backing Foraker's 1914 Ohio Senate bid, saying Roosevelt's Brownsville order drove him from public life and he deserves Black support.",
+  "quote": "Foraker, who was driven from public life by his long fight against President Roosevelt and his outrageous order",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Theodore Burton",
+   "Ralph Cole"
+  ],
+  "event_date": "1914-04",
+  "notes": ""
+ },
+ {
+  "id": "philadelphia-tribune/1914-04-25/p1/a1",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Negro Protective League resolution endorsing Senator Penrose for re-election, crediting his defense of the soldiers unjustly discharged at Brownsville.",
+  "quote": "",
+  "people": [
+   "Boies Penrose",
+   "Negro Protective League of Pennsylvania"
+  ],
+  "event_date": "1914-04",
+  "notes": "text also contains an unrelated Maine sheriff item"
+ },
+ {
+  "id": "philadelphia-tribune/1914-05-02/p1/a2",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Foraker's own statement recalling his Dec. 2, 1906 Senate resolution demanding information on the discharge order, and his admiration for Black soldiers.",
+  "quote": "It voiced my determination to have the arbitrary action of the War Department fully investigated.",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1906-12-02",
+  "notes": "Headline 'Jag Cure' belongs to another article; fragment begins mid-sentence; likely Foraker campaign material"
+ },
+ {
+  "id": "chicago-defender/1914-05-30/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Santa Fe Steward Abuses Dining Car Waiter; Entire Crew Leaves Car",
+  "description": "Dining car crew walks out in support of a fired waiter, pledging to stand together 'as did the soldiers of Brownsville fame.'",
+  "quote": "",
+  "people": [
+   "Brooks"
+  ],
+  "event_date": "",
+  "notes": "Only the deck is in text; story continues in next item; headline OCR error corrected"
+ },
+ {
+  "id": "chicago-defender/1914-05-30/p2/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Take White Man's Word",
+  "description": "Continuation of the dining-car crew story, saying the waiters 'got the worst of it, same as the soldiers did at Brownsville.'",
+  "quote": "The boys got the worst of it, same as the soldiers did at Brownsville.",
+  "people": [
+   "Harvey system"
+  ],
+  "event_date": "",
+  "notes": "continuation of previous item; headline is a subheading"
+ },
+ {
+  "id": "cleveland-gazette/1914-06-06/p2/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker for Senator",
+  "description": "Editorial urging Black support for Foraker's 1914 Senate campaign because he lost his seat for the cause during the Brownsville investigation.",
+  "quote": "If he sacrificed his seat for our cause we can well afford to sacrifice a few hundred dollars.",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1914-06",
+  "notes": "masthead line erroneously used as headline"
+ },
+ {
+  "id": "washington-bee/1914-06-06/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial arguing Brownsville should not bar Republicans from backing Roosevelt in 1916, saying his treatment of Black delegates shows no race hatred.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "headline missing; Brownsville late in a long political editorial"
+ },
+ {
+  "id": "cleveland-gazette/1914-08-01/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker, Cole and Harding",
+  "description": "Cleveland Gazette editor urges Black Ohioans to vote for Foraker, contrasting his fight for 'The Black Battalion' with silence from rivals Cole and Harding.",
+  "quote": "It would be ingratitude, amounting almost to a crime, for a member of the race in this state to fail to vote at the primaries on August 11, and for Senator Foraker.",
+  "people": [
+   "Joseph B. Foraker",
+   "Ralph D. Cole",
+   "Warren G. Harding",
+   "Harry C. Smith"
+  ],
+  "event_date": "1914-08-11",
+  "notes": ""
+ },
+ {
+  "id": "cleveland-gazette/1914-08-08/p1/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator Joseph Benson Foraker",
+  "description": "Cleveland Gazette appeal to Ohio Black voters to nominate Foraker with a big majority, 'Never Forget Brownsville,' with a letter to editor Smith.",
+  "quote": "Never Forget 'Brownsville.'",
+  "people": [
+   "Joseph B. Foraker",
+   "Harry C. Smith"
+  ],
+  "event_date": "1914-08-11",
+  "notes": ""
+ }
+]

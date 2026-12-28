@@ -1,0 +1,396 @@
+[
+ {
+  "id": "atlanta-independent/1914-01-10/p4/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Colored Citizens Hold Anniversary Meeting",
+  "description": "Report of Baltimore mass meeting marking the Emancipation Proclamation anniversary, with Mayor Preston and Henry Lincoln Johnson speaking and race-progress resolutions adopted.",
+  "quote": "",
+  "people": [
+   "Harry C. Cummins",
+   "Ernest Lyon",
+   "Henry Lincoln Johnson",
+   "J. O. Spencer"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Real headline taken from text; page headline 'Honor Memory of Emancipator' is a different item; same meeting as resolution printed in Afro-American 1914-01-31"
+ },
+ {
+  "id": "atlanta-independent/1914-01-10/p8/a7",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Austell local news column"
+ },
+ {
+  "id": "atlanta-independent/1914-01-10/p8/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Lithia Springs routine local emancipation celebration; headline field is a neighboring ad"
+ },
+ {
+  "id": "savannah-tribune/1914-01-10/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Keynote of Rev. J. L. Taylor's Emancipation Address",
+  "description": "Full text of Rev. James L. Taylor's Savannah emancipation address, hailing a people who 'fifty years ago' left slavery and urging race pride and family cohesion.",
+  "quote": "Fifty years ago to-day, shook off the chains of slavery, walked out of the house of bondage into the glorious fields of freedom and liberty.",
+  "people": [
+   "James L. Taylor"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Continuation of article that starts with headline in a1; address continues in later article"
+ },
+ {
+  "id": "savannah-tribune/1914-01-10/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Keynote of Rev. J. L. Taylor's Emancipation Address",
+  "description": "Introduction to Rev. James L. Taylor's Savannah emancipation address, praised as wholesome advice that the regeneration of the race must come from within.",
+  "quote": "",
+  "people": [
+   "James L. Taylor"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Intro only; address text is in the following article"
+ },
+ {
+  "id": "savannah-tribune/1914-01-10/p2/a5",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation of an emancipation address cataloguing fifty years of Black progress, including sixty-two banks, church giving, the National Business League and Negro soldiers.",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "Crispus Attucks"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Continuation of Taylor address; headline absent; speaker identification inferred from page layout, verify"
+ },
+ {
+  "id": "plaindealer/1914-01-16/p7/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom",
+  "description": "Winfield, Kansas, program at Second Baptist Church celebrating fifty years of freedom, with former slaves advising youth and talks on the Negro's progress.",
+  "quote": "",
+  "people": [
+   "J. W. Jackson",
+   "John Nichola",
+   "H. G. Holden"
+  ],
+  "event_date": "1914-01",
+  "notes": "Headline from text; item sits under Winfield column; OCR garbled in places"
+ },
+ {
+  "id": "twin-city-star/1914-01-16/p3/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Dr. Frissell Makes Optimistic Address at Hampton Institute Celebration",
+  "description": "Hampton Institute principal Frissell tells a union gathering marking fifty years of freedom that Virginia Black people have the best chance to improve.",
+  "quote": "Here in Virginia colored people have a better chance than anywhere else in the world to live and improve.",
+  "people": [
+   "Hollis B. Frissell",
+   "A. A. Graham"
+  ],
+  "event_date": "1914-01",
+  "notes": "Reprinted in other papers; likely Hampton press release"
+ },
+ {
+  "id": "atlanta-independent/1914-01-17/p1/a0",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A Great Occasion at Greenville, Georgia",
+  "description": "",
+  "quote": "",
+  "people": [
+   "M. F. Brinson",
+   "R. B. Butts"
+  ],
+  "event_date": "1914-01",
+  "notes": "Emancipation oration synopsis noting freedom 'nearly fifty years'; no explicit jubilee framing; continues in next column"
+ },
+ {
+  "id": "baltimore-afro-american/1914-01-17/p1/a5",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Joel Spingarn's emancipation-day address in Chicago listing disfranchisement, jim crow, lynching and segregation, and declaring that Lincoln's unfinished business must be completed.",
+  "quote": "The truth is so far as rights are concerned the race is in the most serious crisis since the civil war.",
+  "people": [
+   "Joel Spingarn",
+   "Jenkin Lloyd Jones",
+   "Julian Mack",
+   "S. Laing Williams"
+  ],
+  "event_date": "1914-01",
+  "notes": "Starts mid-speech; headline missing; fifty-year framing not stated in this fragment"
+ },
+ {
+  "id": "richmond-planet/1914-01-24/p8/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Notable Emancipation Meeting",
+  "description": "Richmond Y.M.C.A. emancipation meeting where Oswald Garrison Villard described NAACP work and urged Black unity, with Harry T. Burleigh singing.",
+  "quote": "",
+  "people": [
+   "Oswald Garrison Villard",
+   "Harry T. Burleigh",
+   "Cleveland O. Allen"
+  ],
+  "event_date": "1914-01-18",
+  "notes": "OCR says 'fifteenth anniversary', evidently fiftieth; Villard misidentified as grandson in text"
+ },
+ {
+  "id": "baltimore-afro-american/1914-01-31/p6/a4",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Declaration of Principles",
+  "description": "Baltimore resolution adopted at the fiftieth anniversary of emancipation, restating the race's claim to full citizenship and pledging peaceful, legal struggle against injustice.",
+  "quote": "We affirm that we are entitled, although often denied, to all the rights and privileges of American citizens guaranteed by the Constitution.",
+  "people": [
+   "Ernest Lyon"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Same meeting as Baltimore news item of 1914-01-10"
+ },
+ {
+  "id": "chicago-defender/1914-01-31/p7/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Entire Race Should Help",
+  "description": "Appeal that every Illinois Black citizen back the state commission planning the national half-century anniversary, noting Black Illinoisans own $25,000,000 in property.",
+  "quote": "",
+  "people": [
+   "Illinois Emancipation commission"
+  ],
+  "event_date": "",
+  "notes": "Lecture schedule at end is garbled OCR"
+ },
+ {
+  "id": "cleveland-gazette/1914-02-28/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Large Audience Present",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alexander Walters",
+   "J. S. Caldwell",
+   "Bishop G. L. Blackwell"
+  ],
+  "event_date": "1914-02",
+  "notes": "Lincoln Day oration at Mother Zion tied to Livingstone College fundraising; no fifty-year framing in visible text"
+ },
+ {
+  "id": "washington-bee/1914-03-14/p3/a5",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Negro Year Book",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Monroe N. Work"
+  ],
+  "event_date": "",
+  "notes": "Advertisement for the 'fiftieth anniversary edition' of the Negro Year Book"
+ },
+ {
+  "id": "washington-bee/1914-04-11/p1/a9",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Washington emancipation day notices, April 16, no fifty-year framing visible"
+ },
+ {
+  "id": "new-york-age/1914-04-30/p1/a13",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brooklyn restaurant jim crow story, unrelated"
+ },
+ {
+  "id": "chicago-defender/1914-05-02/p8/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph noting Congressman Martin Madden's bill for $150,000 to aid the August 1915 Chicago half-century freedom exposition, praising him as a friend.",
+  "quote": "",
+  "people": [
+   "Martin B. Madden"
+  ],
+  "event_date": "1914-05",
+  "notes": "Item is one paragraph in a column of editorial notes; no headline"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-20/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Carey and Swann Seek $150,000 for Fifty-Years Celebration",
+  "description": "Broad Ax attack accusing Rev. A. J. Carey and Thomas Swann of grabbing federal and state money for the 1915 fifty-years celebration to enrich themselves.",
+  "quote": "They claim that they want the money to assist to celebrate the fifty years of freedom in 1915.",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann"
+  ],
+  "event_date": "1914-06",
+  "notes": "All caps OCR; headline reconstructed from text, original is garbled"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Wind and Oratory for the Commission",
+  "description": "Broad Ax itemizes payments to Illinois commission officials, including secretary Swann, field agent James Hale Porter and Carey's daughter, to show waste.",
+  "quote": "",
+  "people": [
+   "Thomas W. Swann",
+   "James H. Porter",
+   "Archibald J. Carey"
+  ],
+  "event_date": "1914-06",
+  "notes": "OCR garbled headline and table; hostile partisan tone"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Illinois Commission Has Spent $7,827 of $25,000",
+  "description": "Broad Ax charges the Illinois Fifty Years of Freedom commission spent $7,827.07 of its $25,000 appropriation with nothing accomplished, naming salaried officers.",
+  "quote": "Nothing has been accomplished by the Commission in that direction.",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "Julius F. Taylor"
+  ],
+  "event_date": "1914-06",
+  "notes": "Headline is very long; all-caps body; partisan"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p2/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William L. Martin",
+   "Thomas W. Swann",
+   "Archibald J. Carey"
+  ],
+  "event_date": "1914-06",
+  "notes": "Martin's praise of Swann; mentions the $25,000 for fifty years celebration; mostly other politics"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p2/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Archibald J. Carey",
+   "William Lorimer",
+   "Thomas W. Swann"
+  ],
+  "event_date": "1914-06",
+  "notes": "Mostly Carey and Lorimer bank gossip; headline is a caps fragment about Swann and the $25,000"
+ },
+ {
+  "id": "cleveland-gazette/1914-06-27/p2/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mayor Urges Celebration",
+  "description": "Chicago Mayor Harrison issues a proclamation urging attention to the August 1915 half-century freedom exposition as the movement turns national.",
+  "quote": "",
+  "people": [
+   "Carter H. Harrison"
+  ],
+  "event_date": "1914-06",
+  "notes": "Short item"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-11/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax demands Governor Dunne remove Carey and Swann from the Illinois commission after Rev. E. J. Fisher attacked them from the Olivet pulpit.",
+  "quote": "",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "E. J. Fisher",
+   "Edward F. Dunne"
+  ],
+  "event_date": "1914-07-05",
+  "notes": "Headline in field is the date line; continues; partisan"
+ }
+]

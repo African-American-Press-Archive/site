@@ -1,0 +1,105 @@
+{
+  "slug": "emancipation-fifty",
+  "title": "Emancipation at Fifty",
+  "date_from": "1911-01-01",
+  "date_to": "1916-12-31",
+  "fts_queries": [
+    "\"Star of Ethiopia\"",
+    "\"Emancipation Exposition\"",
+    "\"Emancipation Proclamation\" exposition",
+    "\"Emancipation Proclamation\" anniversary",
+    "\"fiftieth anniversary\" emancipation",
+    "\"fiftieth anniversary\" freedom",
+    "semi-centennial emancipation",
+    "semicentennial emancipation",
+    "\"half century\" freedom",
+    "\"half-century\" exposition",
+    "\"half century\" exposition",
+    "\"Lincoln Jubilee\"",
+    "\"emancipation commission\"",
+    "\"Negro Historical and Industrial\"",
+    "\"fifty years of freedom\"",
+    "\"fifty years\" emancipation celebration"
+  ],
+  "embed_queries": [
+    "Celebration of the fiftieth anniversary of the Emancipation Proclamation",
+    "The National Emancipation Exposition opens in New York with exhibits of fifty years of Negro progress",
+    "Dr. Du Bois's pageant The Star of Ethiopia with hundreds of colored performers",
+    "Legislature appropriates money for a semi-centennial celebration of the freedom of the Negro",
+    "Commission appointed to arrange the exposition celebrating fifty years of freedom",
+    "Lincoln Jubilee and Half-Century Anniversary Exposition at the Coliseum in Chicago",
+    "Emancipation Day sermon on what the race has accomplished in fifty years",
+    "Exhibits of Negro inventions, art, schools and business at the exposition",
+    "Congress asked to fund a national celebration of fifty years of emancipation",
+    "Pageant depicting the history of the Negro race from Africa to the present"
+  ],
+  "anchor_terms": "star of ethiop|emancipation|exposition|semi.?centennial|fiftieth anniversary|half.?century|fifty years|jubilee|pageant|proclamation",
+  "tiers": [
+    {
+      "tier": "A",
+      "all": [
+        "star of ethiop|emancipation (proclamation )?exposition|semi.?centennial|fiftieth anniversary|half.?century (of freedom|anniversary|exposition|celebration)|lincoln jubilee|emancipation commission|negro historical and industrial|fifty years of freedom"
+      ]
+    },
+    {
+      "tier": "B",
+      "all": [
+        "exposition|jubilee|pageant|celebration|anniversary",
+        "emancipation|freedom|proclamation|fifty years|half.?century"
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "key": "planning",
+      "label": "Planning a national jubilee, 1911–1912",
+      "from": "1911-01-01",
+      "to": "1912-12-31"
+    },
+    {
+      "key": "anniversary",
+      "label": "The anniversary year opens, 1913",
+      "from": "1913-01-01",
+      "to": "1913-08-31"
+    },
+    {
+      "key": "expositions",
+      "label": "The 1913 expositions",
+      "from": "1913-09-01",
+      "to": "1914-06-30"
+    },
+    {
+      "key": "jubilee1915",
+      "label": "Richmond, Chicago and The Star of Ethiopia, 1914–1915",
+      "from": "1914-07-01",
+      "to": "1915-12-31"
+    },
+    {
+      "key": "afterlife",
+      "label": "Winding down, 1916",
+      "from": "1916-01-01",
+      "to": "1916-12-31"
+    },
+    {
+      "key": "aftermath",
+      "label": "Remembering the jubilee, 1917–1930",
+      "from": "1917-01-01",
+      "to": "1930-12-31"
+    }
+  ],
+  "extensions": [
+    {
+      "key": "pageant-later",
+      "date_from": "1917-01-01",
+      "date_to": "1930-12-31",
+      "fts_queries": [
+        "\"Star of Ethiopia\"",
+        "\"Emancipation Exposition\""
+      ]
+    }
+  ],
+  "triage_context": "January 1, 1913 marked fifty years since the Emancipation Proclamation, and Black communities spent roughly 1912 to 1916 commemorating it. There were Emancipation Day sermons and mass meetings; campaigns for state and federal money; official commissions; and expositions displaying 'fifty years of progress' in business, education, invention and art. These included shows in Philadelphia and Atlantic City and the National Emancipation Exposition in New York in October 1913, where W. E. B. Du Bois staged his historical pageant The Star of Ethiopia (revived in Washington in 1915, Philadelphia in 1916 and Los Angeles in 1925). In 1915 Chicago held the Lincoln Jubilee and Half-Century Anniversary Exposition and Richmond held a Negro Historical and Industrial Exposition (the 1865 Thirteenth Amendment made 1915 a second fiftieth anniversary). Relevant: plans, funding fights, commissions, the events themselves, exhibits, the pageant, reviews and reactions, local celebrations framed around the fiftieth anniversary. Not the topic: routine annual Emancipation Day picnics with no fifty-year framing, unrelated expositions (e.g. the 1915 Panama-Pacific fair unless about a Negro exhibit or the anniversary), other jubilees, other pageants.",
+  "period_screen_notes": {
+    "aftermath": "Items dated 1917 or later: the topic is how the 1913–1916 fiftieth-anniversary commemorations were remembered, revived or measured against later milestones (later stagings of The Star of Ethiopia, the 1923 sixtieth anniversary or other later anniversaries compared with 1913, retrospective accounts of the expositions, their records, art or people). Routine annual Emancipation Day items with no reference back to the jubilee years are 'no'."
+  }
+}

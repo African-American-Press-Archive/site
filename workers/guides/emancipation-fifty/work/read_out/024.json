@@ -1,0 +1,378 @@
+[
+ {
+  "id": "indianapolis-freeman/1916-01-08/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One sentence: Emancipation day observed more widely in 1916 owing to fifty-years-of-freedom commemoration"
+ },
+ {
+  "id": "kansas-city-sun/1916-01-08/p1/a5",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local Emancipation Day celebration, no fifty-year framing"
+ },
+ {
+  "id": "kansas-city-sun/1916-01-08/p1/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Emancipation Celebration",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Emancipation celebration, no fifty-year framing"
+ },
+ {
+  "id": "savannah-tribune/1916-01-08/p1/a14",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local notes; routine Emancipation day parade"
+ },
+ {
+  "id": "savannah-tribune/1916-01-08/p1/a1",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Fine Celebration Held Saturday",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine 53rd anniversary celebration; headline from page_text_before"
+ },
+ {
+  "id": "washington-bee/1916-01-08/p2/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "National News Notes",
+  "description": "Notes column reporting Boston Black community's mass meeting at Faneuil Hall marking the fiftieth anniversary of the Thirteenth Amendment, with William D. Brigham's address.",
+  "quote": "",
+  "people": [
+   "William D. Brigham",
+   "National Independent Equal Rights League",
+   "Wendell Phillips Association"
+  ],
+  "event_date": "1915-12",
+  "notes": "Fiftieth-anniversary item is one paragraph of a mixed news-notes column; continues in page_text_after"
+ },
+ {
+  "id": "washington-bee/1916-01-08/p2/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "National Independent Equal Rights League convention",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Rev. Byron Gunner",
+   "William Monroe Trotter",
+   "Rev. H. Y. Arnett"
+  ],
+  "event_date": "1915-12",
+  "notes": "League convention report; last day was a jubilee observance of the semi-centennial of the 13th Amendment (one sentence)"
+ },
+ {
+  "id": "iowa-bystander/1916-01-14/p1/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. A. Joiner",
+   "Curtis W. Reese"
+  ],
+  "event_date": "",
+  "notes": "Local column; one line on Ohio book for the Lincoln jubilee by W. A. Joiner"
+ },
+ {
+  "id": "denver-star/1916-01-15/p4/a7",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hampton Institute's Big Celebration",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "53rd anniversary program; not fifty-year framing"
+ },
+ {
+  "id": "denver-star/1916-01-15/p8/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Celebration at Bethel Church",
+  "description": "Report of a Chicago Fellowship League celebration of the fiftieth anniversary of Negro freedom, with Ida B. Wells and orator A. H. Roberts urging race cooperation.",
+  "quote": "Out of the bondage of slavery has sprung the brilliant Race to today, of which we should all be proud.",
+  "people": [
+   "Ida B. Wells",
+   "A. H. Roberts",
+   "Fellowship League"
+  ],
+  "event_date": "1916-01-02",
+  "notes": "Headline taken from text; text continues in page_text_after (mentions Oklahoma mob, 13th and 14th amendments)"
+ },
+ {
+  "id": "washington-bee/1916-01-15/p1/a12",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Moses E. Clapp",
+   "Martin B. Madden"
+  ],
+  "event_date": "1916-01-03",
+  "notes": "Routine 'sixty-third' [sic] anniversary celebration; no fifty-year framing"
+ },
+ {
+  "id": "kansas-city-advocate/1916-01-21/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. M. Marquess"
+  ],
+  "event_date": "",
+  "notes": "Forum program including a student paper 'Fifty Years of Freedom'; headline missing"
+ },
+ {
+  "id": "indianapolis-freeman/1916-02-05/p3/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Freeman's Exposition Number: congratulations",
+  "description": "Readers' and editors' letters praising the Freeman's Christmas 1915 'Exposition Number' on fifty years of freedom, including Madame Hackley and Tuskegee's Emmett Scott.",
+  "quote": "",
+  "people": [
+   "Azalia Hackley",
+   "Emmett J. Scott",
+   "Henry A. Boyd",
+   "George L. Knox"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled and duplicated; continues in page_text_after"
+ },
+ {
+  "id": "indianapolis-freeman/1916-02-05/p3/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A Credit to the General Race",
+  "description": "Press comments from other Black papers congratulating the Freeman on its Christmas Exposition Number reviewing fifty years of progress, with Douglass and Lincoln photographs.",
+  "quote": "",
+  "people": [
+   "George L. Knox",
+   "Frederick Douglass"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; text duplicated; redundant with neighboring items"
+ },
+ {
+  "id": "indianapolis-freeman/1916-02-05/p3/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A Fitting Cap-Stone",
+  "description": "Fragmentary reassembly of praise letters for the Freeman's fifty-years-of-freedom Exposition Number.",
+  "quote": "",
+  "people": [
+   "Azalia Hackley"
+  ],
+  "event_date": "",
+  "notes": "Severely garbled column-merge; redundant with other items; headline from text"
+ },
+ {
+  "id": "savannah-tribune/1916-02-05/p1/a12",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "School On Wheels Here Next Week",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Agricultural demonstration car; unrelated"
+ },
+ {
+  "id": "iowa-bystander/1916-02-11/p1/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Iowa Boy Won a Prize",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Stephen Leon Sheets"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; item about Iowa boy winning prize at Semi-Centennial Lincoln Jubilee exhibition, Chicago, August 1915"
+ },
+ {
+  "id": "washington-bee/1916-02-12/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Congressman Dyer to Fight Segregation",
+  "description": "Report of a Lincoln-birthday meeting where William Pickens spoke on Lincoln and Rep. L. C. Dyer on the progress of the Negro in fifty years of freedom.",
+  "quote": "In religion, education, the accumulation of property and in the world of commerce, industry and agriculture the advancement of the emancipated millions was the wonder of modern times.",
+  "people": [
+   "William Pickens",
+   "L. C. Dyer",
+   "Alonzo T. Jones",
+   "Bethel Literary and Historical Association"
+  ],
+  "event_date": "1916-02",
+  "notes": "Headline presumably from the article's lead; text begins mid-piece; Dyer was campaigning against St. Louis segregation ballot"
+ },
+ {
+  "id": "new-york-age/1916-02-17/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Rev. J. Henry Taylor Died February 15",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. Henry Taylor",
+   "Gov. William Sulzer"
+  ],
+  "event_date": "1916-02-15",
+  "notes": "Obituary; Taylor was vice-chairman of the 1913 New York Emancipation Exposition Commission"
+ },
+ {
+  "id": "indianapolis-freeman/1916-02-19/p2/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Not Told in Material Things",
+  "description": "Exposition Number essay by William M. Lewis on the Moses-like Black leaders of the half century since emancipation, including Douglass and John Mercer Langston.",
+  "quote": "",
+  "people": [
+   "William M. Lewis",
+   "Frederick Douglass",
+   "John Mercer Langston",
+   "Milton J. Turner",
+   "Richard T. Greener"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; biographical sketches continue in page_text_after; reprints an Exposition Number piece"
+ },
+ {
+  "id": "savannah-tribune/1916-02-19/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Eureka Lodge Observes Its Golden Anniversary",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fifty-year Masonic lodge anniversary; other jubilee"
+ },
+ {
+  "id": "chicago-defender/1916-02-26/p2/a11",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Michigan local notes; Y.W.C.A. fiftieth anniversary is unrelated"
+ },
+ {
+  "id": "twin-city-star/1916-03-25/p1/a10",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. Rosamond Johnson",
+   "Azalia Hackley"
+  ],
+  "event_date": "",
+  "notes": "Folk song festival in Washington; unrelated"
+ },
+ {
+  "id": "indianapolis-freeman/1916-04-01/p4/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Featuring Negro Progress in Moving Pictures",
+  "description": "Review of Peter P. Jones's film record of the Chicago Lincoln Jubilee Exposition, Tuskegee and the Eighth Illinois, billed as 'The Re-Birth of a Nation'.",
+  "quote": "",
+  "people": [
+   "Peter P. Jones"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; headline from text start; continues in page_text_after"
+ },
+ {
+  "id": "cleveland-advocate/1916-04-08/p5/a16",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Alpha Theatre",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Theater ad for film 'The Re-Birth of a Nation' showing Lincoln Jubilee Exposition footage"
+ }
+]

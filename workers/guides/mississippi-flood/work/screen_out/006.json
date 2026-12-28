@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "baltimore-afro-american/1929-04-13/p9/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-04-13/p42/a18",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-04-13/p47/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p1/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p3/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p3/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p5/a15",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p7/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p7/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-13/p12/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-04-13/p2/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-04-13/p5/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-04-13/p9/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-04-17/p3/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-04-19/p10/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-04-19/p11/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-04-19/p12/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-04-20/p9/a9",
+  "relevance": "core",
+  "genre": "column"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p3/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p13/a17",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p14/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p14/a12",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1929-04-20/p1/a17",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-04-20/p1/a19",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-20/p13/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-20/p13/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-20/p13/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-04-20/p4/a8",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-04-20/p4/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-04-20/p8/a0",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1929-04-20/p4/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "richmond-planet/1929-04-20/p7/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-04-20/p4/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-04-20/p8/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-04-20/p11/a8",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-04-24/p3/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-04-24/p13/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "amsterdam-news/1929-04-24/p14/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-04-24/p20/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-04-24/p20/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "gary-american/1929-04-26/p1/a18",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-04-26/p1/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-04-27/p4/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-04-27/p8/a8",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-04-27/p1/a21",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-04-27/p3/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-04-27/p2/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-04-27/p6/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-04-27/p1/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "afro-american-courier/1929-05-01/p3/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "phoenix-tribune/1929-05-01/p6/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-05-03/p10/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-04/p3/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-04/p24/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-04/p2/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-05-04/p5/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-05-04/p8/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-05-10/p8/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-10/p1/a8",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-10/p2/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-10/p4/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-11/p5/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "houston-informer/1929-05-11/p3/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-11/p8/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-11/p12/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-11/p12/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-05-11/p3/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-05-11/p4/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-05-15/p13/a3",
+  "relevance": "core",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-05-17/p1/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-17/p1/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-18/p1/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-18/p6/a20",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-18/p8/a15",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-18/p15/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-05-18/p2/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-05-18/p1/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-18/p7/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-18/p8/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-18/p8/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-18/p16/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-05-18/p6/a14",
+  "relevance": "core",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-05-24/p10/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-24/p1/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-25/p1/a22",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-25/p1/a23",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-25/p6/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-25/p13/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-05-25/p1/a19",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-05-25/p1/a20",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-05-25/p1/a22",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-05-25/p3/a19",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-05-25/p4/a15",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-05-25/p1/a18",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-25/p2/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-25/p3/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-25/p3/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-05-25/p7/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "negro-world/1929-05-25/p3/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-05-25/p4/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-05-25/p1/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-05-25/p4/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "richmond-planet/1929-05-25/p1/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-25/p7/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-25/p8/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-25/p11/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-05-29/p10/a17",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-05-31/p4/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-05-31/p6/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1929-05-31/p9/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-05-31/p8/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-01/p1/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-01/p6/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-01/p11/a23",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-01/p10/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-06-01/p2/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-06-01/p2/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-06-05/p2/a15",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1929-06-07/p4/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "gary-american/1929-06-07/p1/a22",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "gary-american/1929-06-07/p2/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-08/p6/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-08/p6/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-08/p9/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-08/p4/a24",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-08/p12/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-08/p12/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-06-08/p8/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-08/p2/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-08/p4/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-08/p4/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-08/p10/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-06-08/p6/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-15/p6/a18",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-15/p2/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-15/p4/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-15/p4/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-06-21/p1/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-06-21/p10/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-22/p4/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "houston-informer/1929-06-22/p7/a15",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-06-22/p7/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-06-22/p8/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-22/p3/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-22/p6/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-22/p8/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-06-26/p1/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-06-26/p18/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-06-26/p20/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-06-28/p8/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-06-28/p1/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-06-28/p1/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-06-28/p4/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-29/p2/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-29/p2/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-29/p5/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-29/p6/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-29/p6/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-06-29/p12/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-29/p2/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-06-29/p10/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-06-29/p2/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-29/p3/a8",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-06-29/p4/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p3/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p3/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p3/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p3/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p4/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p8/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-07-03/p20/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-07-05/p1/a22",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-06/p1/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-06/p6/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-07-06/p11/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-07-06/p1/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-07-06/p2/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-06/p1/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-06/p4/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-06/p6/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-07-06/p2/a8",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-07-06/p3/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-07-06/p8/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "richmond-planet/1929-07-06/p4/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-13/p9/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-07-13/p3/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-07-13/p4/a23",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-07-13/p1/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-07-13/p2/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-07-13/p2/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-13/p8/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-07-13/p2/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-07-17/p4/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-07-17/p20/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-07-19/p8/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-07-19/p4/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-07-19/p6/a17",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-07-19/p8/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-20/p1/a25",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-07-20/p2/a6",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-07-20/p4/a23",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "cleveland-gazette/1929-07-20/p2/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-20/p5/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-20/p10/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-20/p10/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-20/p10/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-20/p10/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-07-24/p20/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-07-26/p4/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-07-26/p2/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-07-26/p7/a12",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-27/p1/a17",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-27/p6/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-07-27/p18/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-07-27/p2/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-27/p1/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-07-27/p6/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-07-27/p2/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-27/p1/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-27/p1/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-27/p1/a16",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-27/p4/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-07-27/p4/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-08-02/p4/a9",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-03/p4/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-03/p4/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-03/p6/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-03/p9/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-03/p11/a0",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-03/p11/a3",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-08-03/p3/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-08-03/p6/a18",
+  "relevance": "core",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-08-03/p7/a14",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-08-03/p6/a1",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1929-08-03/p2/a10",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-08-07/p4/a25",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-10/p3/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-10/p3/a8",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-10/p12/a19",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-08-10/p3/a4",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-world/1929-08-10/p7/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "california-eagle/1929-08-16/p8/a2",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-08-16/p1/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-17/p6/a26",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-08-17/p4/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "chicago-defender/1929-08-17/p4/a19",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "houston-informer/1929-08-17/p7/a15",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "amsterdam-news/1929-08-21/p10/a13",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "negro-star/1929-08-23/p1/a11",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "washington-tribune/1929-08-23/p1/a25",
+  "relevance": "no",
+  "genre": "other"
+ }
+]

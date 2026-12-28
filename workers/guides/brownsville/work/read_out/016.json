@@ -1,0 +1,425 @@
+[
+ {
+  "id": "springfield-forum/1908-05-02/p7/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker's Great Effort",
+  "description": "Editorial praising Foraker's Senate speech defending the Brownsville soldiers as a masterpiece of legal argument, comparing him to Sumner.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Charles Sumner"
+  ],
+  "event_date": "1908-04",
+  "notes": "Speech dated roughly mid-April 1908 ('week before last'); headline from page_text_before"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-02/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Brownsville Up to Date (continued)",
+  "description": "Summary of the Brownsville affair: Roosevelt's discharge, Taft's 'conspiracy of silence' charge, Foraker's hearings and bill, and the Warner administration bill.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker",
+   "Warner"
+  ],
+  "event_date": "1908-04",
+  "notes": "Continuation of article begun in a4; likely reprinted from a general paper; sympathetic to Foraker"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-02/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "\"Brownsville\" Up to Date",
+  "description": "Background account of the Brownsville riot, with Senator Warner defending Roosevelt in a three-day Senate speech against Foraker.",
+  "quote": "",
+  "people": [
+   "Warner",
+   "Roosevelt",
+   "Foraker",
+   "Taft"
+  ],
+  "event_date": "1908-04",
+  "notes": "Continues in a5 and a6; text begins with unrelated Warner opening; same story as a5/a6"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-02/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "\"Brownsville\" Up to Date (conclusion)",
+  "description": "Conclusion: Foraker's bill to re-enlist men on oath versus Warner's administration bill requiring proof of innocence to Roosevelt.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Warner",
+   "Roosevelt"
+  ],
+  "event_date": "1908-04",
+  "notes": "Third part of a4/a5/a6 story; headline from a4"
+ },
+ {
+  "id": "atlanta-independent/1908-05-09/p8/a5",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Resolutions of Louisiana Republicans",
+  "description": "District Republican convention resolutions in Louisiana thanking Foraker for defending the dismissed 25th Infantry soldiers while endorsing Roosevelt.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Walter L. Cohen"
+  ],
+  "event_date": "1908-05",
+  "notes": "OCR garbled; Brownsville paragraph embedded in longer platform; headline missing"
+ },
+ {
+  "id": "new-york-age/1908-05-14/p8/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Justice for the Soldiers",
+  "description": "Editorial calling Senate delay on the Foraker bill moral and political cowardice and arguing the innocent should not be punished for failure to find the guilty.",
+  "quote": "No Senator can offend us as that of punishing innocent men simply because of the utter failure of both civil and military legal machinery to detect the guilty.",
+  "people": [
+   "Foraker",
+   "Senator Fulton",
+   "Roosevelt"
+  ],
+  "event_date": "1908-05",
+  "notes": "OCR garbled; possibly reprinted from Colorado Statesman or elsewhere"
+ },
+ {
+  "id": "oklahoma-guide/1908-05-14/p2/a4",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor's paragraphs warning that Black editors visiting Washington turn pro-Taft, and predicting the discharged soldiers will be avenged at the polls.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "No real headline; surrounded by ad fragments"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Postponement of the Vote",
+  "description": "Editorial defending Foraker's agreement to postpone the vote on his bill, describing the Culberson maneuver and the 42-27 vote to table.",
+  "quote": "Senator Foraker moved to table the amendment and it was carried by a vote of 42 to 27.",
+  "people": [
+   "Foraker",
+   "Culberson",
+   "Lodge"
+  ],
+  "event_date": "1908-05-13",
+  "notes": "Headline from text; continues into next article"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Resolutions (Afro-American League of Topeka)",
+  "description": "Afro-American League of Topeka resolutions condemning Roosevelt and Taft over Brownsville, praising Foraker, and opposing Taft's nomination.",
+  "quote": "Resolved, That the nomination and election of Wm. H. Taft as president of the United States is a menace.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker",
+   "Nick Chiles",
+   "W. T. Vernon"
+  ],
+  "event_date": "1908-05",
+  "notes": "Continues in a1 and a5; OCR garbled in places"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a4",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Ald. Peter Reinberg",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Peter Reinberg"
+  ],
+  "event_date": "",
+  "notes": "Silver wedding story; interleaved with Topeka resolutions text from a different article (OCR column mixing)"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Who Are the Murderers?",
+  "description": "Reprints Boston Herald asking who the murderers are, rebuking Roosevelt for comparing Brownsville sympathizers to those backing Harry Thaw.",
+  "quote": "Have any of the Negro soldiers stationed at Brownsville been convicted of murder?",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Borah",
+   "Harry Thaw"
+  ],
+  "event_date": "",
+  "notes": "Credited to Boston Herald; Broad Ax comment before it"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "William T. Vernon Slapped in the Face",
+  "description": "Report of Kansas Black voters' convention revolt against Roosevelt and Taft and endorsing Foraker, attacking Nick Chiles and Register Vernon as Taft servants.",
+  "quote": "Senator J. B. Foraker commended for standing by the discharged members of the 25th Regiment.",
+  "people": [
+   "Foraker",
+   "Nick Chiles",
+   "W. T. Vernon",
+   "Taft"
+  ],
+  "event_date": "1908-05",
+  "notes": "Headline from page_text_before; resolutions in a2/a5"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a5",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Resolutions (continued)",
+  "description": "Final resolutions of Topeka Afro-American League urging Kansas delegation to back Foraker's bill and calling mass meetings.",
+  "quote": "",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "1908-05",
+  "notes": "Fragment; continuation of Topeka resolutions in a2"
+ },
+ {
+  "id": "springfield-forum/1908-05-23/p7/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "What Manner of Man Is This W. J. Butler?",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Hughes",
+   "W. J. Butler"
+  ],
+  "event_date": "1908-05",
+  "notes": "Brownsville is only in the second paragraph"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-23/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "All Honor to Foraker and a Distinction to Bulkeley",
+  "description": "Praise for Foraker for doing his utmost for the soldiers though no vote was reached before Congress adjourned.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Bulkeley"
+  ],
+  "event_date": "",
+  "notes": "Likely from a Boston Guardian piece; masthead/ad fragments at start; heading in text"
+ },
+ {
+  "id": "oklahoma-guide/1908-05-28/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Lost a Good Thing",
+  "description": "Short item: Foraker will bring Brownsville to the Republican national convention and urge Black voters to make candidates go on record.",
+  "quote": "",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "1908-05",
+  "notes": "Headline may belong to adjacent article; this short news item has no clear headline"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-30/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brownsville Up to Date",
+  "description": "Unusual Black editorial urging caution: guilt is not proven either way, and Black opinion has been too partisan; Warner not justified in 'knowing'.",
+  "quote": "Nothing is proven until it is proven.",
+  "people": [
+   "Senator Warner"
+  ],
+  "event_date": "",
+  "notes": "Continues with proposal to restore the innocent; headline from text"
+ },
+ {
+  "id": "cleveland-gazette/1908-06-13/p2/a5",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Cincinnati Foraker Constitutional League resolutions",
+  "description": "Cincinnati league resolutions commending Foraker, regretting Roosevelt's Atlanta silence and veto threat on the Foraker bill, and opposing Taft.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Taft",
+   "John S. Fielding"
+  ],
+  "event_date": "1908-06",
+  "notes": "Headline is the paper dateline; some OCR errors ('1980' for 1908)"
+ },
+ {
+  "id": "washington-bee/1908-06-13/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Speech urging Black voters to oppose Taft, saying Brownsville would not have happened to white soldiers.",
+  "quote": "",
+  "people": [
+   "Senator Chandler",
+   "Taft",
+   "Frank Hitchcock"
+  ],
+  "event_date": "1908-06",
+  "notes": "Speaker apparently a Black leader answering Sen. Chandler; start of speech missing; headline missing"
+ },
+ {
+  "id": "plaindealer/1908-06-19/p1/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Western Negro Press Association Resolutions",
+  "description": "Western Negro Press Association resolutions commending Foraker and demanding that the dismissed soldiers be restored with back pay.",
+  "quote": "We urge Congress to take such steps that will restore the company to their original standing in the army.",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Nick Chiles"
+  ],
+  "event_date": "1908-06-12",
+  "notes": "Continuation; ending is on same page; ran also in Indianapolis Freeman, Iowa Bystander"
+ },
+ {
+  "id": "plaindealer/1908-06-19/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Colored Editors Meet at Des Moines",
+  "description": "Report of the Western Negro Press Association meeting at Des Moines, noting its resolutions commending Foraker over Brownsville.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Taft",
+   "John L. Thompson"
+  ],
+  "event_date": "1908-06-11",
+  "notes": "Brownsville is only a paragraph quoted from the Register-Leader"
+ },
+ {
+  "id": "richmond-planet/1908-06-20/p8/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Deprived of Rights in the Convention",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "1908-06",
+  "notes": "Brownsville passage is a significant part of the appeal"
+ },
+ {
+  "id": "advocate/1908-06-25/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "DuBois, the Prophet",
+  "description": "Pro-Taft editorial defending Taft's role in Brownsville and arguing he risked Roosevelt's displeasure by holding up the discharge order.",
+  "quote": "He risked the displeasure of his chief in holding up the famous discharge order.",
+  "people": [
+   "Taft",
+   "W. E. B. DuBois",
+   "Booker T. Washington",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline from text; unusual defense of Taft"
+ },
+ {
+  "id": "colorado-statesman/1908-06-27/p4/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Polly Pry's Brownsville play",
+  "description": "Editorial note on Polly Pry's new play dramatizing Brownsville with white soldiers; also a sentence on Roosevelt's African hunt and the 'conspiracy of silence'.",
+  "quote": "",
+  "people": [
+   "Polly Pry",
+   "Roosevelt"
+  ],
+  "event_date": "1908-06-28",
+  "notes": "Masthead text and duplicated paragraphs; headline missing; Brownsville is in the play item"
+ },
+ {
+  "id": "cleveland-gazette/1908-07-04/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Perilous Negro Vote",
+  "description": "Reprints a Philadelphia Record editorial on Foraker's call for Black voters to hold candidates to his bill, with the Gazette praising Cleveland's defeat of Burton.",
+  "quote": "That is a measure of reparation which the Negro is fairly entitled to insist upon.",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Theodore Burton",
+   "Philadelphia Record"
+  ],
+  "event_date": "",
+  "notes": "Gazette comment follows reprint; continues on next page"
+ }
+]

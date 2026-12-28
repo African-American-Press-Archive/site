@@ -1,0 +1,1252 @@
+[
+{
+"id": "cleveland-gazette/1903-11-07/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "indianapolis-freeman/1903-11-07/p4/a1",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1903-11-21/p3/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "indianapolis-freeman/1903-11-21/p7/a2",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "iowa-bystander/1903-12-04/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1903-12-19/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1903-12-19/p1/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1903-12-19/p3/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1904-01-02/p1/a12",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1904-01-02/p3/a5",
+"relevance": "mention",
+"genre": "speech_sermon"
+},
+{
+"id": "chicago-broad-ax/1904-01-02/p7/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colored-american/1904-01-09/p8/a7",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "iowa-bystander/1904-01-15/p4/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "rising-son/1904-01-15/p5/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colored-american/1904-01-23/p8/a3",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1904-02-27/p4/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1904-02-27/p3/a5",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "plaindealer/1904-03-11/p1/a8",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "st-louis-palladium/1904-03-12/p2/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1904-03-19/p1/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1904-03-19/p4/a0",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "baltimore-afro-american/1904-04-02/p1/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1904-04-09/p1/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1904-04-09/p6/a3",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1904-04-16/p2/a2",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1904-04-22/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1904-04-30/p2/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1904-04-30/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1904-05-21/p1/a9",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1904-06-04/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wichita-searchlight/1904-06-11/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1904-07-01/p1/a13",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "st-louis-palladium/1904-07-16/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-palladium/1904-07-16/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-palladium/1904-07-16/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wichita-searchlight/1904-07-16/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1904-07-23/p4/a0",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "st-paul-appeal/1904-07-23/p4/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-louis-palladium/1904-08-06/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1904-08-19/p4/a9",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1904-08-20/p1/a10",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "st-paul-appeal/1904-08-20/p4/a0",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "plaindealer/1904-09-02/p4/a8",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "seattle-republican/1904-09-02/p6/a5",
+"relevance": "mention",
+"genre": "letter"
+},
+{
+"id": "st-paul-appeal/1904-09-03/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1904-09-10/p1/a11",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1904-09-16/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1904-09-17/p4/a1",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "rising-son/1904-09-23/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wichita-searchlight/1904-09-24/p1/a6",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "wisconsin-weekly-advocate/1904-10-13/p1/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-advocate/1904-10-13/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1904-10-14/p1/a0",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1904-10-21/p1/a1",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "baltimore-afro-american/1904-10-29/p1/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1904-10-29/p1/a9",
+"relevance": "mention",
+"genre": "letter"
+},
+{
+"id": "chicago-broad-ax/1904-10-29/p4/a2",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1904-10-29/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "plaindealer/1904-11-04/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1904-11-05/p4/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "indianapolis-freeman/1904-11-12/p4/a9",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "iowa-bystander/1904-11-18/p1/a17",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1904-11-19/p7/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "plaindealer/1904-12-09/p4/a4",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1904-12-31/p8/a0",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "st-paul-appeal/1904-12-31/p4/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "st-paul-appeal/1904-12-31/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-01-21/p4/a0",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-01-21/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1905-02-17/p1/a14",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-02-18/p2/a3",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1905-02-25/p1/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-advocate/1905-03-02/p1/a13",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1905-03-04/p4/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-03-04/p4/a1",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1905-03-10/p4/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1905-03-11/p2/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1905-03-11/p2/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1905-03-18/p4/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1905-04-01/p1/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "washington-bee/1905-04-01/p1/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "washington-bee/1905-04-01/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1905-04-08/p8/a1",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-04-29/p1/a10",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1905-05-13/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1905-05-13/p4/a1",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "st-louis-palladium/1905-05-13/p4/a14",
+"relevance": "no",
+"genre": "editorial"
+},
+{
+"id": "denver-star/1905-05-19/p16/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1905-05-20/p1/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1905-06-03/p1/a17",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1905-07-22/p2/a6",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "new-york-age/1905-07-27/p1/a12",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "colorado-statesman/1905-07-29/p1/a8",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-advocate/1905-08-12/p4/a10",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-09-02/p2/a0",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1905-09-09/p1/a7",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "new-york-age/1905-09-14/p4/a13",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "st-paul-appeal/1905-09-16/p4/a2",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "new-york-age/1905-09-21/p5/a4",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "plaindealer/1905-09-22/p1/a9",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1905-09-23/p1/a4",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "indianapolis-freeman/1905-09-30/p4/a10",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "st-paul-appeal/1905-10-07/p4/a1",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-10-14/p1/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1905-10-14/p1/a17",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1905-10-14/p4/a5",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1905-10-21/p3/a5",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "new-york-age/1905-11-02/p7/a2",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "denver-star/1905-11-03/p5/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-11-11/p3/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1905-11-18/p1/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1905-11-18/p1/a14",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "new-york-age/1905-11-23/p1/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1905-11-23/p1/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1905-11-25/p1/a4",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "plaindealer/1905-12-01/p1/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "plaindealer/1905-12-01/p1/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1905-12-02/p1/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1905-12-02/p3/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "washington-bee/1905-12-02/p1/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-12-09/p2/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-12-09/p2/a11",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-12-23/p1/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1905-12-23/p2/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-12-30/p2/a7",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1905-12-30/p2/a10",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1906-01-13/p2/a12",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "denver-star/1906-01-19/p2/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-01-20/p2/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-01-20/p4/a8",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-01-27/p2/a8",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-02-03/p4/a9",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-02-17/p2/a3",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-02-24/p1/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-02-24/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-02-24/p1/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "springfield-forum/1906-02-24/p8/a0",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-03-03/p1/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-03-03/p1/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1906-03-09/p5/a0",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "plaindealer/1906-03-09/p2/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "iowa-bystander/1906-03-16/p1/a4",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-03-31/p1/a5",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "st-paul-appeal/1906-03-31/p1/a20",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1906-04-05/p1/a3",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "denver-star/1906-04-06/p11/a1",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-04-07/p2/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "savannah-tribune/1906-04-21/p1/a11",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "rising-son/1906-04-26/p1/a1",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-04-28/p2/a8",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "indianapolis-freeman/1906-04-28/p4/a11",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "springfield-forum/1906-04-28/p7/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1906-05-05/p1/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-05-12/p2/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-05-12/p2/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "plaindealer/1906-05-18/p2/a7",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-05-19/p2/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "springfield-forum/1906-05-19/p10/a0",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "new-york-age/1906-05-24/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1906-05-26/p1/a1",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-05-26/p2/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-05-26/p2/a7",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1906-05-26/p3/a6",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "denver-star/1906-06-01/p16/a2",
+"relevance": "no",
+"genre": "editorial"
+},
+{
+"id": "springfield-forum/1906-06-09/p1/a0",
+"relevance": "mention",
+"genre": "speech_sermon"
+},
+{
+"id": "iowa-bystander/1906-06-15/p4/a2",
+"relevance": "mention",
+"genre": "letter"
+},
+{
+"id": "chicago-broad-ax/1906-06-16/p1/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-06-16/p1/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-06-23/p2/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "denver-star/1906-07-06/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "springfield-forum/1906-07-07/p6/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1906-07-12/p2/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-advocate/1906-08-02/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1906-08-03/p4/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "seattle-republican/1906-08-10/p4/a0",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-08-11/p1/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1906-08-16/p2/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1906-08-16/p2/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-08-18/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-08-18/p2/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-08-18/p2/a12",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "portland-new-age/1906-08-18/p5/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "springfield-forum/1906-08-18/p7/a7",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1906-08-25/p2/a0",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "st-louis-palladium/1906-09-01/p1/a4",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "st-louis-palladium/1906-09-01/p1/a5",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "baltimore-afro-american/1906-09-08/p2/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1906-09-08/p5/a1",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "springfield-forum/1906-09-08/p7/a1",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "st-paul-appeal/1906-09-15/p3/a17",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "new-york-age/1906-09-27/p1/a17",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "denver-star/1906-10-05/p15/a1",
+"relevance": "no",
+"genre": "editorial"
+},
+{
+"id": "new-york-age/1906-10-11/p2/a1",
+"relevance": "mention",
+"genre": "speech_sermon"
+},
+{
+"id": "new-york-age/1906-10-11/p2/a8",
+"relevance": "no",
+"genre": "speech_sermon"
+},
+{
+"id": "cleveland-gazette/1906-10-13/p1/a17",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "wisconsin-weekly-advocate/1906-10-18/p1/a4",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-10-20/p2/a5",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "richmond-planet/1906-10-20/p1/a10",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "st-louis-palladium/1906-10-20/p5/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1906-10-27/p1/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-10-27/p3/a5",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "indianapolis-freeman/1906-10-27/p7/a7",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1906-11-01/p2/a5",
+"relevance": "no",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-11-03/p2/a6",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "colorado-statesman/1906-11-03/p1/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "oklahoma-guide/1906-11-08/p2/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-advocate/1906-11-08/p1/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-11-10/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-11-10/p1/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-11-10/p2/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-11-10/p2/a3",
+"relevance": "mention",
+"genre": "letter"
+},
+{
+"id": "chicago-broad-ax/1906-11-10/p2/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-11-10/p2/a8",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "savannah-tribune/1906-11-10/p4/a0",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "springfield-forum/1906-11-10/p7/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-louis-palladium/1906-11-10/p1/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-louis-palladium/1906-11-10/p5/a7",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "st-paul-appeal/1906-11-10/p2/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1906-11-15/p1/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "plaindealer/1906-11-16/p5/a2",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1906-11-17/p2/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-11-17/p2/a9",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1906-11-17/p2/a12",
+"relevance": "no",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1906-11-17/p3/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1906-11-17/p2/a0",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1906-11-17/p2/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "colorado-statesman/1906-11-17/p1/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1906-11-17/p4/a7",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "portland-new-age/1906-11-17/p5/a1",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "richmond-planet/1906-11-17/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1906-11-17/p4/a1",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "springfield-forum/1906-11-17/p2/a2",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "washington-bee/1906-11-17/p1/a16",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "wichita-searchlight/1906-11-17/p1/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "sedalia-weekly-conservator/1906-11-19/p1/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1906-11-22/p2/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1906-11-22/p2/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1906-11-22/p2/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "iowa-bystander/1906-11-23/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "iowa-bystander/1906-11-23/p1/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1906-11-23/p1/a5",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "montana-plaindealer/1906-11-23/p1/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "seattle-republican/1906-11-23/p4/a0",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1906-11-24/p3/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1906-11-24/p3/a9",
+"relevance": "mention",
+"genre": "editorial"
+},
+{
+"id": "cleveland-gazette/1906-11-24/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1906-11-24/p1/a15",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1906-11-24/p5/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1906-11-24/p7/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-louis-palladium/1906-11-24/p1/a9",
+"relevance": "mention",
+"genre": "news"
+}
+]

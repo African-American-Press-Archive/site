@@ -1,0 +1,401 @@
+[
+ {
+  "id": "richmond-planet/1906-09-01/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Trouble in Texas",
+  "description": "Editorial charging Texas authorities with seeking to seize unarmed Black soldiers for lynching, blaming race feeling, and demanding a backbone from the War Department.",
+  "quote": "Oh, for a good strong backbone in the War Department at Washington!",
+  "people": [
+   "Roosevelt",
+   "25th Infantry",
+   "War Department"
+  ],
+  "event_date": "1906-08",
+  "notes": "Headline correct; text says Twenty-fourth Infantry in error. Reprinted in New York Age."
+ },
+ {
+  "id": "richmond-planet/1906-09-01/p8/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Rushing Troops to Border",
+  "description": "Wire dispatches on Ranger arrests of Company C men, the hold on removal to Fort Reno, and Texas fears the soldiers would be spirited out of state.",
+  "quote": "",
+  "people": [
+   "Maj. Penrose",
+   "Capt. McDonald",
+   "Gen. McCaskey",
+   "Gov. Lanham"
+  ],
+  "event_date": "1906-08-24",
+  "notes": "Composite of several dispatches; headline from the article itself; trailing items bleed into next story."
+ },
+ {
+  "id": "savannah-tribune/1906-09-01/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Dozen Held for Trial",
+  "description": "Brief wire note that twelve soldiers charged in the Brownsville trouble reached Fort Sam Houston.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1906-08",
+  "notes": "Very short; headline taken as in input."
+ },
+ {
+  "id": "savannah-tribune/1906-09-01/p8/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Battalion Is Finally Sent Away",
+  "description": "Short wire item reporting the battalion left Brownsville for Fort Reno and that Penrose said nothing about reported arrests.",
+  "quote": "",
+  "people": [
+   "Maj. Penrose"
+  ],
+  "event_date": "1906-08-25",
+  "notes": "Column of unrelated items; only the final paragraph is relevant. Headline taken from text."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-09-06/p2/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Troublesome Troops Removed",
+  "description": "Local brief noting the 25th Infantry was moved to Fort Reno after the Brownsville trouble.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1906-08",
+  "notes": "OCR badly garbled; only first sentences relevant; rest is unrelated Oklahoma news."
+ },
+ {
+  "id": "baltimore-afro-american/1906-09-08/p1/a10",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Speaker's remarks warning that he will lose all respect for Roosevelt if Brownsville soldiers are punished while white offenders go free.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "L. G. Jordan"
+  ],
+  "event_date": "",
+  "notes": "Speaker unidentified in text (travel account, possibly a letter or address); Brownsville is a portion of a longer piece. Printed headline 'Price Three Cents' is a masthead."
+ },
+ {
+  "id": "colorado-statesman/1906-09-08/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Globe-Democrat editorial arguing the government must defend Black soldiers from insult, since the white assault on a uniformed man was an attack on the nation.",
+  "quote": "",
+  "people": [
+   "Globe-Democrat",
+   "54th Massachusetts"
+  ],
+  "event_date": "",
+  "notes": "Credited to Globe-Democrat; reprinted in four other papers; headline absent."
+ },
+ {
+  "id": "colorado-statesman/1906-09-08/p4/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Defends Negro Soldiers",
+  "description": "Letter from a chaplain's wife defending Black regiments, calling Brownsville hostile to all troops and suggesting great provocation if soldiers acted at all.",
+  "quote": "No man, no race, no country has ever been found with fortitude enough to endure persecution forever without resisting it.",
+  "people": [
+   "Ethel G. Prioleau",
+   "Maj. Penrose",
+   "Chaplain Prioleau"
+  ],
+  "event_date": "1906-08-24",
+  "notes": "Originally a letter to the St. Louis Globe-Democrat; letter continues in next block."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-09-08/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Shame on Roosevelt",
+  "description": "Short editorial calling the discharge of Fort Reno companies a national shame and outrage on the race.",
+  "quote": "This is a national shame, a disgrace upon civilization and an outrage on the Negro race.",
+  "people": [
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Dated September, before the November discharge; the editor evidently reacts to rumor or the removal to Fort Reno. Election-results item follows."
+ },
+ {
+  "id": "savannah-tribune/1906-09-08/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "25th Infantry",
+   "24th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; one Exchange paragraph on the four Black regiments, mostly about Savannah jim-crow ordinances."
+ },
+ {
+  "id": "new-york-age/1906-09-13/p6/a13",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mostly real-estate ad and church notices; one paragraph on Tennessee militia firing on Black residents, mentioning Brownsville only in passing."
+ },
+ {
+  "id": "new-york-age/1906-09-13/p6/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Outrage of White Soldiers",
+  "description": "Nashville Globe editorial contrasting the outcry over Brownsville with silence about Tennessee militia firing on Black residents, and demanding an investigation.",
+  "quote": "",
+  "people": [
+   "Nashville Globe"
+  ],
+  "event_date": "1906-09",
+  "notes": "Credited to Nashville Globe; text interleaved with a Plainfield real-estate ad; article truncated by OCR."
+ },
+ {
+  "id": "cleveland-gazette/1906-09-15/p5/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Will Have a Military Trial",
+  "description": "Brief news note that soldiers will get a military trial rather than go to Texas civil authorities; editor adds 'Good!'",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1906-09",
+  "notes": "Column of unrelated items; only one short paragraph relevant."
+ },
+ {
+  "id": "plaindealer/1906-09-21/p7/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Citizens Appeal",
+  "description": "Brownsville citizens' telegram to Senator Culberson pleading for troops, claiming terrified residents and soldiers threatening to burn the town.",
+  "quote": "",
+  "people": [
+   "Charles A. Culberson"
+  ],
+  "event_date": "1906-09",
+  "notes": "OCR garbled; wire text also run elsewhere; useful as white-town view."
+ },
+ {
+  "id": "indianapolis-freeman/1906-09-22/p6/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial essay on Black soldiers' record in war, their friction in the South, and why Brownsville-type clashes arise.",
+  "quote": "",
+  "people": [
+   "25th Infantry",
+   "24th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Starts mid-article after an unrelated story; text cut off; continued in colorado-statesman text; headline absent."
+ },
+ {
+  "id": "colorado-statesman/1906-09-29/p1/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation of editorial urging that Black regiments be stationed in North and West rather than abolished, citing Penrose's report on Brownsville indignities.",
+  "quote": "",
+  "people": [
+   "Maj. Penrose"
+  ],
+  "event_date": "",
+  "notes": "Article begins in page_text_before; same text as Indianapolis Freeman piece."
+ },
+ {
+  "id": "plaindealer/1906-10-19/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "To Report to the President",
+  "description": "Report that Inspector General Garlington gave the three companies at Fort Reno an ultimatum to name the Brownsville shooters.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "25th Infantry"
+  ],
+  "event_date": "1906-10-13",
+  "notes": "Mixed text: begins with Garlington report, then an unrelated Nick Sullis letter urging arson against mobs; headline from page_text_after."
+ },
+ {
+  "id": "plaindealer/1906-10-19/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Report on restless soldiers at Fort Reno, officers' confidence in them, and older men fearing dishonorable discharge as Garlington goes to Washington.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Maj. Penrose",
+   "Taft"
+  ],
+  "event_date": "1906-10",
+  "notes": "Continuation of 'To Report to the President'; ends with unrelated Kansas City item; OCR garbled."
+ },
+ {
+  "id": "plaindealer/1906-10-19/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Wire report that Roosevelt ordered the men to name the Brownsville shooters or face dishonorable discharge, with background on the clash.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "1906-10-16",
+  "notes": "Begins with unrelated Seneca, S.C. fire story and an editorial snippet; Brownsville piece follows; headline missing."
+ },
+ {
+  "id": "chicago-broad-ax/1906-10-20/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "President Roosevelt Threatens to Dishonorably Discharge Colored Soldiers",
+  "description": "Fierce Chicago editorial blaming a white drunken loafer and Brownsville whites, charging Roosevelt yields to them and has never pursued the white instigator.",
+  "quote": "President Roosevelt ... has not raised his little finger to bring to the bar of justice the white scoundrel who was the cause of all the trouble.",
+  "people": [
+   "Roosevelt",
+   "Town Marshal of Brownsville"
+  ],
+  "event_date": "",
+  "notes": "Second half of article begun in the previous block; followed by unrelated Chicago election items; claims of deaths and events are the editor's account."
+ },
+ {
+  "id": "chicago-broad-ax/1906-10-20/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "President Roosevelt Threatens to Dishonorably Discharge Colored Soldiers",
+  "description": "Opening of Broad Ax editorial on Roosevelt's discharge ultimatum and the alleged assault on two soldiers that began the trouble.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Starts with unrelated August Miller bio; the Brownsville piece continues in the next block (broad-ax a5)."
+ },
+ {
+  "id": "wichita-searchlight/1906-10-20/p1/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Keep Your Mouth Shut",
+  "description": "Editorial begging Roosevelt to rescind the discharge order and urging the soldiers to stand pat rather than betray a comrade to Texas.",
+  "quote": "It will be more honorable for them to be 'dishonorably discharged' than to turn up one of their number to be ultimately inhumanly butchered by the Texans.",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Starts after an unrelated church story; heading 'Keep Your Mouth Shut' is a separate sentence after the editorial."
+ },
+ {
+  "id": "new-york-age/1906-10-25/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Garbled wire story on Garlington reading Roosevelt's order to the 25th at Fort Reno: name the Brownsville men or be discharged.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "1906-10",
+  "notes": "OCR very garbled (names and words corrupted); same wire as Plaindealer; mixed with Cuba and Seneca fire items."
+ },
+ {
+  "id": "new-york-age/1906-10-25/p3/a4",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Preachers Declare Roosevelt Has Changed for Worse",
+  "description": "Report of Union A.M.E. conference ministers denouncing Roosevelt over the Brownsville order, warning of lynching and noting white Atlanta troops went unpunished.",
+  "quote": "To send the Negro soldier back to Texas as the President has ordered is to send them to sure death.",
+  "people": [
+   "J. C. Fernandes",
+   "J. R. White",
+   "Roosevelt",
+   "Bishop Rinley"
+  ],
+  "event_date": "1906-10-23",
+  "notes": "Headline from the text; trailing unrelated Memphis insurance item; the 'return to Texas' order is called 'alleged'; the name is spelled Fernanders in the OCR."
+ },
+ {
+  "id": "new-york-age/1906-10-25/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Soldiers Ordered to Be Spies and Informers",
+  "description": "Editorial attacking Roosevelt's order that soldiers inform on comrades, calling it unlawful police duty demanded of no other people.",
+  "quote": "This demand upon the Afro-American people that they should do police duty without warrant in or of law is not made upon any other people.",
+  "people": [
+   "Roosevelt",
+   "24th Infantry",
+   "25th Infantry"
+  ],
+  "event_date": "1906-10",
+  "notes": "Brownsville section follows a paragraph on the Clansman; OCR garbled (Brownsville rendered 'British Frames'; Twenty-fourth for Twenty-fifth); reprinted in Portland New Age."
+ }
+]

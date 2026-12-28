@@ -1,0 +1,1252 @@
+[
+{
+"id": "chicago-defender/1918-06-08/p6/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-06-08/p12/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1918-06-15/p3/a2",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1918-06-15/p3/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1918-06-15/p3/a8",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-06-15/p6/a5",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "kansas-city-sun/1918-06-15/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1918-06-15/p5/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "metropolis-weekly-gazette/1918-06-21/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-06-22/p2/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-06-22/p1/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-06-22/p1/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-06-22/p8/a24",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-06-22/p10/a6",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-06-22/p10/a8",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "colorado-statesman/1918-06-22/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-06-29/p3/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-06-29/p9/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "cleveland-gazette/1918-06-29/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-07-06/p10/a13",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "mcdowell-times/1918-07-12/p2/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-07-13/p8/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-07-13/p8/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1918-07-13/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1918-07-13/p1/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1918-07-13/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1918-07-13/p1/a6",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1918-07-19/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1918-07-19/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-advocate/1918-07-19/p3/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-07-20/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-07-20/p8/a17",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-07-20/p10/a9",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "new-york-age/1918-07-20/p7/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1918-07-20/p7/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-07-27/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-07-27/p3/a7",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1918-07-27/p4/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-07-27/p7/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-07-27/p10/a12",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-07-27/p12/a9",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-07-27/p12/a12",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-07-27/p13/a9",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-07-27/p13/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-07-27/p13/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-07-27/p14/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1918-07-27/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1918-07-27/p8/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "seattle-caytons-weekly/1918-07-27/p3/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "nashville-globe/1918-08-02/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-03/p3/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-03/p12/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1918-08-03/p3/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "iowa-bystander/1918-08-09/p1/a7",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "kansas-city-advocate/1918-08-09/p3/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-10/p15/a31",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1918-08-10/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "phoenix-tribune/1918-08-10/p4/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-advocate/1918-08-16/p3/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-08-17/p2/a2",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1918-08-17/p3/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-08-17/p11/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-08-17/p12/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-17/p12/a10",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1918-08-17/p13/a19",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1918-08-23/p1/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1918-08-24/p4/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-08-24/p5/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-24/p7/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-08-24/p12/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-24/p15/a31",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1918-08-31/p6/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-08-31/p4/a8",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-31/p1/a22",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-08-31/p10/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1918-08-31/p3/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1918-09-05/p1/a4",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-07/p1/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-07/p5/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-07/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-07/p8/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-07/p14/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-09-07/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1918-09-13/p4/a18",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "st-louis-argus/1918-09-13/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-14/p2/a3",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-09-14/p2/a4",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-09-14/p11/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "omaha-monitor/1918-09-14/p4/a15",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1918-09-20/p5/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-09-21/p13/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-09-21/p13/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1918-09-21/p2/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "seattle-caytons-weekly/1918-09-21/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1918-09-21/p2/a16",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "kansas-city-advocate/1918-09-27/p1/a18",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1918-09-28/p4/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-09-28/p10/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-09-28/p12/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "cleveland-advocate/1918-09-28/p5/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "tulsa-star/1918-09-28/p2/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1918-10-05/p2/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1918-10-05/p2/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-10-05/p12/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-05/p12/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "kansas-city-sun/1918-10-05/p7/a20",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1918-10-05/p2/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "savannah-tribune/1918-10-05/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-12/p6/a4",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "new-york-age/1918-10-12/p2/a12",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1918-10-12/p4/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1918-10-12/p2/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1918-10-18/p1/a19",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1918-10-18/p1/a20",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "california-eagle/1918-10-19/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1918-10-19/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-19/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-10-19/p11/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-19/p12/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-19/p14/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1918-10-19/p2/a4",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "washington-bee/1918-10-19/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-26/p5/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-10-26/p11/a16",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-11-02/p12/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-11-02/p12/a3",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1918-11-16/p5/a12",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "wisconsin-weekly-blade/1918-11-21/p3/a8",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1918-11-23/p5/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-11-23/p12/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-11-30/p1/a23",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1918-11-30/p11/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1918-12-07/p2/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1918-12-07/p3/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1918-12-13/p8/a10",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1918-12-14/p5/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1918-12-14/p5/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-paul-appeal/1918-12-14/p2/a5",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "california-eagle/1918-12-21/p1/a12",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1918-12-21/p11/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1918-12-21/p5/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1918-12-21/p5/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1918-12-21/p6/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1918-12-28/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "ohio-state-monitor/1918-12-28/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "omaha-monitor/1918-12-28/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-paul-appeal/1918-12-28/p2/a8",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1918-12-28/p2/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-paul-appeal/1918-12-28/p2/a12",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-01-04/p4/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1919-01-04/p1/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-paul-appeal/1919-01-11/p2/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-01-25/p5/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1919-02-01/p6/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1919-02-08/p2/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1919-02-08/p5/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-02-22/p18/a1",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1919-02-22/p18/a28",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1919-02-22/p3/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1919-02-22/p4/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1919-02-22/p5/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-03-01/p11/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1919-03-01/p5/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-03-08/p4/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "national-advocate/1919-03-08/p4/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-03-15/p1/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-03-15/p8/a15",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "kansas-city-sun/1919-03-15/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1919-03-22/p6/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-03-29/p8/a4",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "plaindealer/1919-04-04/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-04-05/p20/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1919-04-05/p3/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1919-04-11/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1919-04-11/p4/a5",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "cleveland-advocate/1919-04-12/p4/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "metropolis-weekly-gazette/1919-04-18/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-04-19/p7/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-04-19/p18/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1919-04-19/p2/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "plaindealer/1919-04-25/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-04-26/p1/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-05-03/p4/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-05-03/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-05-03/p1/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-05-17/p16/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1919-05-23/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-05-24/p15/a9",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1919-05-24/p16/a21",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-05-31/p5/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-05-31/p14/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "plaindealer/1919-06-06/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-06-07/p1/a6",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "chicago-broad-ax/1919-06-07/p4/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-06-07/p4/a5",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "cleveland-advocate/1919-06-07/p2/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1919-06-07/p14/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-06-14/p1/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-06-14/p19/a31",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1919-06-14/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1919-06-14/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-paul-appeal/1919-06-14/p3/a18",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1919-06-20/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-06-21/p19/a42",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1919-06-21/p6/a2",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "chicago-whip/1919-06-24/p4/a14",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-06-28/p12/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-06-28/p15/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1919-06-28/p2/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "plaindealer/1919-07-04/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-07-05/p12/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-07-05/p15/a30",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-07-12/p12/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-07-12/p14/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-07-12/p19/a28",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "richmond-planet/1919-07-12/p6/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-07-19/p5/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-07-19/p5/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-whip/1919-07-19/p1/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-08-02/p2/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1919-08-02/p7/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1919-08-02/p6/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1919-08-07/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1919-08-08/p8/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1919-08-22/p4/a8",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "chicago-broad-ax/1919-08-23/p4/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-08-23/p4/a12",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "cleveland-advocate/1919-08-23/p7/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1919-08-28/p4/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-08-30/p16/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-08-30/p19/a38",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1919-08-30/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1919-09-05/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-09-06/p1/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1919-09-06/p16/a0",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1919-09-06/p16/a15",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "savannah-tribune/1919-09-06/p7/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1919-09-12/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-09-13/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-whip/1919-09-20/p4/a3",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "new-york-age/1919-09-20/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1919-09-27/p12/a1",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "kansas-city-sun/1919-09-27/p5/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1919-10-04/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-10-04/p2/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-10-04/p2/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1919-10-11/p2/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "richmond-planet/1919-10-11/p7/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1919-10-17/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "metropolis-weekly-gazette/1919-10-17/p1/a0",
+"relevance": "no",
+"genre": "other"
+}
+]

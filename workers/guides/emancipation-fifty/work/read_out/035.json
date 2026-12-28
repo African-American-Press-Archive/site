@@ -1,0 +1,413 @@
+[
+ {
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Emancipation Day editorial on 48th anniversary; no fifty-year framing",
+  "id": "nashville-globe/1911-01-06/p4/a2"
+ },
+ {
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Proposed Fiftieth Anniversary Exposition of Negro Progress",
+  "description": "Bishop's detailed proposal for a Negro-planned, financed and staffed exposition of race progress, plus a local observance day and a Lincoln or Grant monument.",
+  "quote": "Such an exposition ought to be planned, manned and directed by Negroes, thus showing by that fact capability in management of large enterprises.",
+  "people": [
+   "Bishop A. Grant",
+   "H. O. Tanner",
+   "S. Coleridge-Taylor"
+  ],
+  "event_date": "",
+  "notes": "Headline taken from byline 'By Bishop A. Grant'; text says 'fifteenth' for fiftieth; followed by unrelated filler paragraphs; start of piece is in page_text_before",
+  "id": "savannah-tribune/1911-01-21/p2/a9"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Emancipation Commemorative Society Formed in Washington",
+  "description": "Plans adopted by the Washington commemorative society for a 1913 national jubilee: a permanent building with library, museum, art studio and hall of fame.",
+  "quote": "",
+  "people": [
+   "Jesse Lawson",
+   "W. W. Mayle",
+   "Abraham Lincoln",
+   "Frederick Douglass"
+  ],
+  "event_date": "1911-03",
+  "notes": "Continuation of the article in a12 (same paper and date); OCR garbled ('fifteenth anniversary' for fiftieth); ends with unrelated Tuskegee item",
+  "id": "iowa-bystander/1911-03-10/p2/a14"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Emancipation Commemorative Society Formed in Washington",
+  "description": "Report that Washington citizens organized a society under Prof. Jesse Lawson to plan a national celebration of the proclamation's fiftieth anniversary.",
+  "quote": "",
+  "people": [
+   "Jesse Lawson",
+   "Edward L. Scott",
+   "W. W. Mayle",
+   "Oliver Randolph"
+  ],
+  "event_date": "1911-03",
+  "notes": "Opening of the article whose plans continue in a14 (headline OCR 'HEV. W. W. MAYLE'); 'Fifth Anniversary' means Fiftieth",
+  "id": "iowa-bystander/1911-03-10/p2/a12"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Plans for Fiftieth Anniversary Week Celebration",
+  "description": "League's plan for local observances during Fiftieth Anniversary Week, Congress funds apportioned by state, and a model celebration in Washington in 1913 backed by Booker T. Washington.",
+  "quote": "",
+  "people": [
+   "Jesse Lawson",
+   "Booker T. Washington",
+   "William H. Taft"
+  ],
+  "event_date": "1911-05",
+  "notes": "Piece begins mid-sentence; heavily garbled OCR; true headline not visible; later paragraphs (Taft at YMCA, Mu-So-Lit Club Dunbar tribute) are unrelated; 'League' not clearly identified",
+  "id": "indianapolis-freeman/1911-05-20/p1/a1"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Negro Exposition to Celebrate the Semi-Centennial of the Emancipation Proclamation",
+  "description": "Teachers' convention hears Inman Page urge a 1913 exposition of Negro progress to answer Thomas Dixon and win favorable opinion from other races.",
+  "quote": "It will answer in a most emphatic manner the question put by that arch enemy of the race, Thomas E. Dixon, \"what has the Negro done for civilization.\"",
+  "people": [
+   "Inman E. Page",
+   "Booker T. Washington",
+   "Thomas Dixon",
+   "W. T. B. Williams"
+  ],
+  "event_date": "1911-08-02",
+  "notes": "Also ran in Baltimore Afro-American; only first part about exposition; rest lists officers elected",
+  "id": "advocate/1911-08-03/p1/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Notable Debate Over Bill",
+  "description": "Senate debate on the Bradley bill for $250,000 for the Semi-Centennial Emancipation Exposition, with Root praising the proclamation and Hitchcock opposing.",
+  "quote": "The emancipation proclamation was the most magnificent act that the nation ever made, and it is fitting that it should be commemorated unto those people by an exposition.",
+  "people": [
+   "Elihu Root",
+   "Gilbert Hitchcock",
+   "Francis Newlands",
+   "Joseph Bradley",
+   "R. R. Wright"
+  ],
+  "event_date": "1912-04",
+  "notes": "Reprinted in Cleveland Gazette and Savannah Tribune; story continues in page_text_after ('Sharp Thrust at Root'); beginning of story is lost",
+  "id": "iowa-bystander/1912-04-26/p3/a3"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Philadelphians Organize",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Dr. A. B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "About reviving the Philadelphia National Negro Business League branch; mentions meeting at rooms of the Emancipation Celebration Commission only in passing",
+  "id": "iowa-bystander/1912-04-26/p3/a7"
+ },
+ {
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Gazette local items; Emancipation Celebration at Forest City park advertised with no fifty-year framing",
+  "id": "cleveland-gazette/1912-09-21/p3/a7"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Exposition as Object Lesson",
+  "description": "Philadelphia committee outlines plans for the 1913 semicentennial exposition: live demonstrations of trades, a 5,000-voice chorus, a play, national congresses, and the case for Philadelphia.",
+  "quote": "It is proposed to build a house, construct an engine, paint a picture and serve a dinner, all in the presence of those who come.",
+  "people": [
+   "Whittier H. Wright",
+   "Benjamin Franklin",
+   "Rudolph Blankenburg"
+  ],
+  "event_date": "1912-11",
+  "notes": "Also ran in Baltimore Afro-American and Chicago Broad Ax; headline 'Exposition as Object Lesson' from page_text_before position; subheaded 'Progress Made In Plans For Holding Big Celebration'",
+  "id": "denver-star/1912-11-16/p2/a0"
+ },
+ {
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "1913-02",
+  "notes": "Speech by Dr. Frick praising the proclamation and Negro progress in 'first fifty years of its liberty'; occasion unclear; speaker's name OCR'd",
+  "id": "new-york-age/1913-02-27/p4/a16"
+ },
+ {
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Fiftieth Anniversary of Lincoln's Emancipation Proclamation",
+  "description": "Commemorative poem by a Black consular officer marking fifty years since Lincoln struck off the bonds, proposing a monument and thanksgiving.",
+  "quote": "Just fifty years\u2014a Winter's day\u2014As runs the history of a race",
+  "people": [
+   "Mr. Johnson (consul at Corinto)",
+   "Abraham Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Poem 'Fifty Years' continues in page_text_after; author identified only as Mr. Johnson, Atlanta University graduate and consul at Corinto, brother of Rosamond Johnson; headline is a header above the author bio",
+  "id": "twin-city-star/1913-04-11/p4/a2"
+ },
+ {
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Fifty Years",
+  "description": "Lucian Watkins's anniversary poem, 'A Song of Emancipation, 1863-1913,' a refrain-by-stanza survey of fifty years of gains, losses and hope.",
+  "quote": "Our palsied limbs have grown and strengthened, Fifty years.",
+  "people": [
+   "Lucian B. Watkins",
+   "Frederick Douglass",
+   "John Brown"
+  ],
+  "event_date": "",
+  "notes": "Poem continues in page_text_after",
+  "id": "richmond-planet/1913-05-17/p1/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Resolutions backing Gov. Sulzer and protesting factional politics that stalled New York's Emancipation Exposition commission, with news of its frozen funds and an assault on vice-chairman Taylor.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "J. Henry Taylor",
+   "Wood-Carr faction",
+   "Herman Blunt"
+  ],
+  "event_date": "1913-07",
+  "notes": "Real headline lost (shown headline is for unrelated obituary); opening garbled; article followed by unrelated news items",
+  "id": "new-york-age/1913-07-10/p2/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Why Not a National Negro Exposition?",
+  "description": "Birmingham Wide-Awake editorial calling for a national Negro exposition for the fiftieth year of freedom, answered by Broad Ax's editor, who looks to 1915.",
+  "quote": "",
+  "people": [
+   "Howzer"
+  ],
+  "event_date": "1913-07",
+  "notes": "Credited to The Wide-Awake, Birmingham, Ala., July 12, 1913; Broad Ax editor's reply at end",
+  "id": "chicago-broad-ax/1913-07-19/p2/a3"
+ },
+ {
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Fearless Gov. Hatfield Praises Negro Progress",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Gov. Hatfield",
+   "Lincoln"
+  ],
+  "event_date": "1913-09",
+  "notes": "Governor's speech unveiling a Lincoln bust at the West Virginia Colored Institute; refers to 'past fifty years' only briefly",
+  "id": "new-york-age/1913-10-02/p1/a3"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Convention of Business League",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "A. B. Jackson",
+   "Charles H. Brooks"
+  ],
+  "event_date": "1913",
+  "notes": "National Negro Business League meeting in Philadelphia; Washington reviewed the fifty years of freedom; mostly convention program",
+  "id": "iowa-bystander/1913-11-28/p6/a0"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "An Exposition to Show the Race Advancement",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James Reese Europe",
+   "J. Rosamond Johnson",
+   "W. J. Price"
+  ],
+  "event_date": "1914-09",
+  "notes": "Beginning lost; commercial and entertainment exposition in New York, no fifty-year framing in this text; unrelated local items follow",
+  "id": "new-york-age/1914-09-10/p7/a4"
+ },
+ {
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Oklahoma Pays High Tribute",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "O. A. Lambert"
+  ],
+  "event_date": "",
+  "notes": "White physician's welcome address at Okmulgee citing progress since 'fifty years ago'; not about a commemoration",
+  "id": "twin-city-star/1914-10-16/p2/a3"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Emancipation Day in the Metropolis",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. W. Johnson",
+   "T. J. Bell"
+  ],
+  "event_date": "1915-01",
+  "notes": "Emancipation Day services at a YMCA; includes a poem called 'Fifty Years' read; otherwise routine; also ran in Richmond Planet",
+  "id": "indianapolis-freeman/1915-01-09/p1/a14"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Letter to President Wilson urging a $55,000 federal appropriation for the Richmond Negro Historical and Industrial Exposition marking the fiftieth anniversary, with Congress granting it.",
+  "quote": "I believe that the administration owes this much to the Negro",
+  "people": [
+   "Giles B. Jackson",
+   "Woodrow Wilson"
+  ],
+  "event_date": "1915",
+  "notes": "Also in Oakland Sunshine; beginning lost under advertisement; letter writer unnamed; OCR garbled dollar figures ($55,000 per final paragraph)",
+  "id": "denver-star/1915-03-13/p5/a18"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Virginia Exposition",
+  "description": "Governor Stuart's and former Governor Mann's backing for the Richmond state and national Negro exposition opening July 4, 1915, under Giles B. Jackson.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "H. C. Stuart",
+   "William Hodges Mann"
+  ],
+  "event_date": "1915-07",
+  "notes": "Also in Oakland Sunshine; article cut off, continues in a18 (the Wilson letter)",
+  "id": "denver-star/1915-03-13/p5/a16"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Didn't Get Together",
+  "description": "Editorial regretting that divided Indiana Negro leaders failed to win a legislative appropriation for an Indiana exhibit at the Chicago fiftieth-anniversary exposition.",
+  "quote": "",
+  "people": [
+   "Indiana legislature"
+  ],
+  "event_date": "1915",
+  "notes": "Continues in page_text_after",
+  "id": "indianapolis-freeman/1915-03-13/p4/a2"
+ },
+ {
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Special Negro Exposition, Richmond, Va.",
+  "description": "Notice inviting New York exhibits for the Richmond Negro exposition, July 1915.",
+  "quote": "",
+  "people": [
+   "Henry A. Spencer",
+   "Rufus L. Ferry"
+  ],
+  "event_date": "1915-07",
+  "notes": "Garbled, duplicate of a6 notice; ad notice among classifieds",
+  "id": "new-york-age/1915-06-17/p8/a9"
+ },
+ {
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The National Negro Exposition at Richmond, Va. July 5th to 27th 1915",
+  "description": "Official New York State commission notice soliciting exhibits of Black achievement over the last fifty years for the Richmond exposition.",
+  "quote": "",
+  "people": [
+   "Henry A. Spencer",
+   "Rufus L. Ferry",
+   "Joseph Hawkins",
+   "J. Wesley Johnson",
+   "Edward A. Warren"
+  ],
+  "event_date": "1915-07",
+  "notes": "Paid notice; ends with unrelated dance advertisement",
+  "id": "new-york-age/1915-06-17/p8/a6"
+ }
+]

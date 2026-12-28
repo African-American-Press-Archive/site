@@ -1,0 +1,1252 @@
+[
+{
+"id": "washington-tribune/1930-02-21/p3/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1930-02-21/p13/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1930-02-21/p16/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1930-02-21/p16/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-02-22/p4/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-02-22/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-02-22/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-02-22/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-02-22/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-02-22/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-02-22/p8/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-02-22/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-02-28/p15/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1930-02-28/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1930-02-28/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-tribune/1930-02-28/p2/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "washington-tribune/1930-02-28/p13/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-03-01/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-03-01/p2/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-03-01/p3/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-03-01/p6/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-03-01/p7/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-01/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-03-08/p3/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-03-08/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-03-08/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-03-08/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-03-08/p7/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-03-08/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-03-08/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-03-08/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-08/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-08/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-08/p1/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-08/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-08/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "amsterdam-news/1930-03-12/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-03-14/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-03-14/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-03-14/p12/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-star/1930-03-14/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-03-15/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-15/p1/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-15/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-15/p4/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-15/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-03-21/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-03-21/p7/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-03-21/p13/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-03-22/p3/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-03-22/p17/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-03-22/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-03-22/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-22/p4/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-22/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-22/p3/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-03-29/p7/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-03-29/p1/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-03-29/p1/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "negro-world/1930-03-29/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-03-29/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-03-29/p3/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-03-29/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-29/p5/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-03-29/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-04-01/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-04-01/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-04-01/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-04-01/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "afro-american-courier/1930-04-01/p2/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-04-05/p9/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-04-05/p11/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-04-05/p3/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "negro-world/1930-04-05/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-05/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-star/1930-04-11/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-04-12/p7/a12",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-12/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-12/p2/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-12/p3/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-12/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-12/p7/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-04-12/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-04-12/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-04-12/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-04-12/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "amsterdam-news/1930-04-16/p11/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "amsterdam-news/1930-04-16/p17/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-04-19/p5/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-04-19/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-04-19/p21/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-04-19/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-04-19/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-04-19/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "amsterdam-news/1930-04-23/p10/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "amsterdam-news/1930-04-23/p10/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-04-25/p10/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-04-26/p6/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-04-26/p9/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-04-26/p7/a11",
+"relevance": "mention",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-04-26/p7/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-04-26/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-04-26/p3/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-04-26/p8/a0",
+"relevance": "core",
+"genre": "editorial"
+},
+{
+"id": "negro-world/1930-04-26/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-04-26/p4/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-05-02/p12/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-05-03/p12/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-05-03/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-05-03/p6/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-03/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-03/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-03/p5/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-05-09/p8/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-05-10/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-10/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-10/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-10/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-10/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-05-16/p6/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-05-16/p6/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-05-17/p16/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-05-17/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-05-17/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-05-17/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-05-17/p1/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-05-17/p8/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-17/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-17/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-05-17/p2/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-05-24/p2/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-05-24/p3/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-05-24/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-05-24/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-05-24/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-05-24/p8/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-24/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-24/p5/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-24/p5/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-24/p10/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-05-30/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-05-31/p19/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-05-31/p12/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-05-31/p17/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-05-31/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-05-31/p7/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-05-31/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-05-31/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-06-06/p9/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-06-07/p3/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-07/p9/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-07/p10/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-07/p10/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-06-14/p6/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-06-14/p6/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-06-14/p18/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-06-14/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-14/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-14/p3/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-14/p7/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-06-14/p1/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-06-14/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-06-21/p6/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-06-21/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-21/p7/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-21/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-21/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-06-21/p5/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-06-21/p6/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-28/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-06-28/p8/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-28/p1/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-28/p1/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-28/p7/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-06-28/p8/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "palmetto-leader/1930-06-28/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-06-28/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-06-28/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "amsterdam-news/1930-07-02/p14/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-04/p5/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-07-05/p10/a23",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "negro-world/1930-07-05/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-05/p3/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-05/p6/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-05/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-05/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-05/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-11/p11/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-11/p11/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-12/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-12/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-12/p7/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-12/p1/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-12/p9/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-18/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-18/p6/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-07-19/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-19/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-19/p2/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-19/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-19/p8/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-19/p8/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-19/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-19/p9/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-19/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-19/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-19/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-19/p3/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-25/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-07-25/p21/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-07-26/p3/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-07-26/p3/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-26/p1/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-26/p7/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-07-26/p7/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-07-26/p6/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-08-01/p3/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1930-08-02/p7/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1930-08-02/p3/a24",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-08-02/p2/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-08-02/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-08-02/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-08-02/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "houston-informer/1930-08-02/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-08-02/p3/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-02/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-02/p8/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-star/1930-08-08/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-08-09/p1/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "gary-american/1930-08-09/p6/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-08-09/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-09/p4/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-09/p4/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-09/p7/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-08-09/p2/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-08-09/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1930-08-09/p6/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-08-15/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-08-15/p3/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-08-15/p3/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-star/1930-08-15/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1930-08-16/p3/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-08-16/p3/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-08-16/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-08-16/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "negro-world/1930-08-16/p8/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-16/p10/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-08-22/p7/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "california-eagle/1930-08-22/p8/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1930-08-23/p1/a7",
+"relevance": "no",
+"genre": "other"
+}
+]

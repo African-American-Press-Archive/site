@@ -1,0 +1,417 @@
+[
+ {
+  "id": "dallas-express/1927-12-24/p7/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Flood Commission Protests Conditions at Melville",
+  "description": "Brief ANP item: Colored Advisory Commission, via Dr. J. S. Clark, protests to Hoover and the Red Cross over the official at Melville, La.",
+  "quote": "",
+  "people": [
+   "J. S. Clark",
+   "Herbert Hoover",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-12",
+  "notes": "OCR badly garbled; flood item is the last part of a mixed block of unrelated stories"
+ },
+ {
+  "id": "houston-informer/1927-12-24/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Colored Commission Bares Mean Situation; Hoover To Investigate",
+  "description": "ANP report on the Colored Advisory Commission findings of inequity in Red Cross relief and its recommendations for more colored workers.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Herbert Hoover",
+   "James L. Fieser",
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "1927-12",
+  "notes": "Headline from page_text_before fragments; text begins with an unrelated business-men item; story continues on p. 11"
+ },
+ {
+  "id": "houston-informer/1927-12-24/p11/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Black Refugees Given Dirty Deal Commission Avers",
+  "description": "Continuation of the commission report: recommendations for colored Red Cross inspectors, and a verdict that planters undermined relief policy.",
+  "quote": "\"The Red Cross could furnish the machinery and the plan for relief, but overcoming the Southern planter's determination to prevent interference with the vicious plantation system ... frequent breakdowns in the policy.\"",
+  "people": [
+   "Robert R. Moton",
+   "Red Cross",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-12",
+  "notes": "Continuation from page one"
+ },
+ {
+  "id": "houston-informer/1927-12-24/p11/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negro Sufferers Helpless",
+  "description": "Commission statement asking whether rehabilitation would merely restore tenants to an unfair plantation credit system that gave no accounting for their labor.",
+  "quote": "",
+  "people": [
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "1927-12",
+  "notes": "OCR garbled; continuation of previous piece"
+ },
+ {
+  "id": "houston-informer/1927-12-24/p11/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Rehabilitation Program Suggested",
+  "description": "Commission says the Red Cross could not change the plantation system, only restore tenants to pre-flood status; notes 400,000 colored people affected.",
+  "quote": "",
+  "people": [
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "1927-12",
+  "notes": "Continuation of commission report"
+ },
+ {
+  "id": "houston-informer/1927-12-24/p11/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Hoover To Investigate",
+  "description": "Hoover and Red Cross officials head to the flood district; Melville director Cordelia Townsend removed for neglecting colored refugees.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "James L. Fieser",
+   "Cordelia Townsend",
+   "Robert R. Moton"
+  ],
+  "event_date": "1927-12",
+  "notes": "Short; end of same commission report"
+ },
+ {
+  "id": "gary-colored-american/1927-12-29/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Brutality In Refugee Areas Exposed; Officials Admits Many Cases",
+  "description": "Preston News Service report, drawing on the NAACP and The Crisis, of National Guard whippings and forced labor in Red Cross refugee camps.",
+  "quote": "\"On numerous occasions, Negroes were taken down the hill and loaded on trucks and sent on their days' labor.\"",
+  "people": [
+   "F. L. Wright",
+   "NAACP",
+   "The Crisis",
+   "Red Cross",
+   "Mississippi National Guard"
+  ],
+  "event_date": "1927-12-25",
+  "notes": "Same story as dallas-express 1927-12-31 p7 a5; surrounding items unrelated"
+ },
+ {
+  "id": "california-eagle/1927-12-30/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Discharge Red Cross Head",
+  "description": "ANP: Red Cross removes Melville, La., rehabilitation head Cordelia Townsend after the commission found discrimination, including seven houses for Negroes versus many for whites.",
+  "quote": "",
+  "people": [
+   "Cordelia Townsend",
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-25",
+  "notes": "Headline is for the item at the end of text; text begins with an unrelated film notice; same story as other papers"
+ },
+ {
+  "id": "baltimore-afro-american/1927-12-31/p3/a20",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Hoover Back From Flood Area",
+  "description": "Hoover reports after his final survey that the flood rehabilitation program is funded and sufferers should be \"on their feet\" by April 1.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-12",
+  "notes": "Text mislabels Hoover as Secretary of State (OCR/ANP error); mixed with unrelated ANP briefs"
+ },
+ {
+  "id": "dallas-express/1927-12-31/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Flood Commission Notes Melville Official Removed",
+  "description": "ANP item on removal of Cordelia Townsend at Melville, La.; badly garbled and mixed with unrelated Kentucky libel story.",
+  "quote": "",
+  "people": [
+   "Cordelia Townsend",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-12-31",
+  "notes": "OCR garbled; no headline; same story as 1927-12-25 and 12-30"
+ },
+ {
+  "id": "houston-informer/1927-12-31/p3/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Red Cross Head In Flood Area Is Discharged",
+  "description": "ANP report that the Red Cross removed Melville, La., relief director Cordelia Townsend after investigators found prejudice against Negro sufferers.",
+  "quote": "",
+  "people": [
+   "Cordelia Townsend",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-25",
+  "notes": "OCR garbled; recipes follow in text"
+ },
+ {
+  "id": "california-eagle/1928-01-06/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Landlords Benefit Instead of Tenants",
+  "description": "Commission finds relief supplies often went through landlords despite Red Cross instructions, perpetuating the plantation system and half-peonage fears.",
+  "quote": "",
+  "people": [
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "1927-12",
+  "notes": "Continuation of the commission report; later text is unrelated"
+ },
+ {
+  "id": "california-eagle/1928-01-06/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Colored Flood Commission Reports To Red Cross",
+  "description": "ANP: the commission urges more colored relief workers, investigation of unequal distribution, and an end to plantation supervision of relief.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "James L. Fieser",
+   "Colored Advisory Commission"
+  ],
+  "event_date": "1927-12",
+  "notes": "Opening paragraph only; story continues in the next article"
+ },
+ {
+  "id": "baltimore-afro-american/1928-01-07/p2/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Red Cross To Feed 100,000 Flood Victims",
+  "description": "One-paragraph ANP note that the Red Cross will feed 100,000 people in the flooded area this winter after a Hoover tour.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "James L. Fieser"
+  ],
+  "event_date": "",
+  "notes": "Followed by unrelated news briefs"
+ },
+ {
+  "id": "dallas-express/1928-01-07/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Red Cross To Feed 10,000 During Winter Months In Flood Area",
+  "description": "Fragment of a story on Hoover and Fieser providing winter food and clothing in the flood area; badly garbled.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "James L. Fieser",
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "OCR extremely garbled; text mixes unrelated stories; headline from garbled text"
+ },
+ {
+  "id": "dallas-express/1928-01-07/p1/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Text is OCR garbage about Chandler Owen and Madden seat; the flood headline sits in page_text_before but does not match this text"
+ },
+ {
+  "id": "dallas-express/1928-01-07/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Another Sign Of Changing Times",
+  "description": "Editorial praising the Moton commission's frank reports on beatings, peonage and forced labor in the flood camps; second half turns to children lynching.",
+  "quote": "\"It has been proven that Negro men and women have been beaten; women have been raped, the peonage system has been aided by the officials themselves and forced labor has been the lot of the Negro and not of the white sufferer.\"",
+  "people": [
+   "Robert R. Moton",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Only the first paragraph is about the flood; the rest concerns children imitating a lynching"
+ },
+ {
+  "id": "dallas-express/1928-01-07/p7/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Heat Negroes In Refugee Camps, Averred",
+  "description": "NAACP/Crisis exposure: Mississippi National Guard whipped and shot Negro refugees; guardsmen policed camps while the Red Cross issued passes.",
+  "quote": "",
+  "people": [
+   "F. L. Wright",
+   "NAACP",
+   "The Crisis",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-31",
+  "notes": "OCR garbled; same Preston News Service story as Gary Colored American 1927-12-29"
+ },
+ {
+  "id": "gary-colored-american/1928-01-12/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Victims To Be Given Relief",
+  "description": "Hoover and Fieser announce the Red Cross will feed about 100,000 this winter, following the Moton commission report attacking the plantation system.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "James L. Fieser",
+   "Robert R. Moton"
+  ],
+  "event_date": "1928-01-12",
+  "notes": "Reprinted in Houston Informer"
+ },
+ {
+  "id": "houston-informer/1928-01-14/p3/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Flood Sufferers To Be Fed This Winter",
+  "description": "Fragment of Fieser and Hoover report: credit corporations continue another year, disease low, and ample winter provisions.",
+  "quote": "",
+  "people": [
+   "James L. Fieser",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Partial garbled headline; text starts mid-story; the neighbor ad is unrelated"
+ },
+ {
+  "id": "houston-informer/1928-01-14/p5/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Hoover's Decree Will Add Negroes To Relief Board In Flooded Area",
+  "description": "Hoover answers the Moton commission by ordering one colored Red Cross worker for each white worker and naming commission members to supervise relief.",
+  "quote": "\"a new program for relief work which provides for the appointment of one colored worker for each white worker in the service of the Red Cross\"",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "J. S. Clark",
+   "L. M. McCoy",
+   "H. C. Ray",
+   "Cordelia Townsend"
+  ],
+  "event_date": "1928-01-01",
+  "notes": "Text repeats garbled then clean version of the story; continues in next article; wide reprints"
+ },
+ {
+  "id": "houston-informer/1928-01-14/p5/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation fragment of Hoover relief decree story; Moton says the Red Cross rendered a wonderful service to 400,000 Negro flood sufferers.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Headline in data is an ad; continuation of previous article; OCR garbled"
+ },
+ {
+  "id": "palmetto-leader/1928-01-14/p4/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood-control mention is only in fragmentary text at end; full column is in next article"
+ },
+ {
+  "id": "palmetto-leader/1928-01-14/p4/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Great Opportunity",
+  "description": "Singleton column urging Black readers to back Mississippi Valley flood control, noting 80 percent of sufferers are Black and that voters hold the balance of power.",
+  "quote": "",
+  "people": [
+   "George A. Singleton"
+  ],
+  "event_date": "",
+  "notes": "Part of Singleton's Pointed Points column; flood paragraph follows unrelated church notes"
+ },
+ {
+  "id": "gary-colored-american/1928-01-19/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Expose Flood Relief In So.",
+  "description": "February Crisis reveals the Red Cross agreed with planters to return tenants to plantations and to coerce those unwilling, with National Guard camp control.",
+  "quote": "\"the Red Cross made an agreement with them, pledging themselves to return the tenants to the plantations from which they came.\"",
+  "people": [
+   "The Crisis",
+   "Red Cross",
+   "National Guard",
+   "Miss Wagner",
+   "Pauline Marshall"
+  ],
+  "event_date": "",
+  "notes": "Copyright Gary American; also ran in California Eagle; starts after an unrelated photo caption"
+ }
+]

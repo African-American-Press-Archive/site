@@ -1,0 +1,411 @@
+[
+ {
+  "id": "chicago-broad-ax/1909-03-06/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker Finishes His Imperishable Work in the Senate by Having His Brownsville Bill Passed",
+  "description": "Gushing account of Foraker's Brownsville bill passing the Senate 56 to 26 and the House, framed as a defeat for Roosevelt and Taft.",
+  "quote": "Joseph Benson Foraker, who will go down into history as one of the greatest statesmen that this nation has ever produced, after more than two years of hard fighting against the powerfully combined forces of MESSRS Roosevelt and Taft, finally triumphed over them last week",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt",
+   "Taft",
+   "Ben Tillman",
+   "Henry M. Teller",
+   "William Cochran",
+   "R. P. Hobson"
+  ],
+  "event_date": "1909-03",
+  "notes": "Headline taken from page_text_before/fragments; continues in next item; Broad Ax is Chicago"
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-06/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Finishes His Imperishable Work in the Senate",
+  "description": "Continues the report: Sulzer's work in House Military Affairs, then the Brownsville bill passing the House under suspension of the rules.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "Foraker"
+  ],
+  "event_date": "1909-03",
+  "notes": "Continuation of previous item; OCR includes garbled sidebar headline fragments"
+ },
+ {
+  "id": "advocate/1909-03-11/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Honor to Whom Honor Is Due",
+  "description": "Editorial praising Washington Negroes for presenting a loving cup to Foraker, calling his near-solitary championship of the black battalion beyond repayment.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Continues in next item"
+ },
+ {
+  "id": "advocate/1909-03-11/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Honor to Whom Honor Is Due",
+  "description": "Closing of editorial on the Foraker loving cup, saying gratitude shown now encourages others to defend the race.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continuation; short; followed by unrelated Liberian Commission editorial"
+ },
+ {
+  "id": "boley-progress/1909-03-11/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Token to Foraker",
+  "description": "Short wire item inside an unrelated Boley crime story: Washington Negroes present Foraker a silver loving cup for his Brownsville fight.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Mostly about arrest of the Coffees in Boley; Foraker item is a fragment"
+ },
+ {
+  "id": "muskogee-cimeter/1909-03-12/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Loving Cup To Foraker",
+  "description": "Kansas City Journal report of the 100-ounce silver cup given Foraker, engraved with his line on justice, plus a sharp editorial answer to a hostile local paper.",
+  "quote": "They ask for justice, not because they are negroes, but because they are men.",
+  "people": [
+   "Joseph B. Foraker",
+   "Kansas City Journal"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Credited to Kansas City Journal; editor's comment on the Phoenix follows"
+ },
+ {
+  "id": "baltimore-afro-american/1909-03-13/p3/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negroes Proud of Part Taken in Great Parade; Honor for Senator Foraker",
+  "description": "Report on Black participation in Taft's inaugural, noting the Foraker loving cup presentation as a leading event of the week.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Taft"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Only a passing reference to Foraker cup; continues past text"
+ },
+ {
+  "id": "baltimore-afro-american/1909-03-13/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Afro-American editorial naming Foraker the man most deserving the race's gratitude for standing by the Brownsville soldiers against Roosevelt and the South.",
+  "quote": "If there is any living man today in this country that deserves the gratitude of the Negro race that man is Joseph Benson Foraker, of Ohio.",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; editorial paragraph within editorial column; continues in after text"
+ },
+ {
+  "id": "cleveland-gazette/1909-03-13/p1/a13",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker's Reply at the Loving Cup Presentation",
+  "description": "Foraker's reply on receiving the cup: swears to the soldiers' innocence, brands the government detectives' testimony false, and reflects on political cost.",
+  "quote": "It was the plain, honest truth they were telling, these men.",
+  "people": [
+   "Joseph B. Foraker",
+   "Armond W. Scott",
+   "John W. Cromwell",
+   "Roosevelt"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Also in Washington Bee; includes program of the evening; headline missing"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p1/a2",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Honored",
+  "description": "Foraker's speech saying he was warned he would be politically 'eliminated' for taking up the soldiers' cause and does not regret it.",
+  "quote": "I did not calculate nor care who it struck nor who it embarrassed.",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Beginning of speech runs from page 1; continues in next item"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p4/a9",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker Honored: Presentation Address",
+  "description": "Armond Scott's cup presentation address retelling Brownsville from the Texas protest to the 'conspiracy of silence' discharge of 167 men, with Foraker as lone defender.",
+  "quote": "one hundred and sixty-seven black soldiers, some of whom had spent nearly thirty years of their lives in fighting for this government, were dishonorably discharged from the Army.",
+  "people": [
+   "Armond W. Scott",
+   "Foraker",
+   "Roosevelt",
+   "Ben Tillman",
+   "Gen. Garlington"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Address continues in later items; start of speech is in earlier text"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Testimonial",
+  "description": "Editor Chase on the Foraker testimonial, noting Foraker told Black people to support Taft and denouncing pot-house politicians who stayed away.",
+  "quote": "",
+  "people": [
+   "W. Calvin Chase",
+   "Foraker",
+   "Armond W. Scott",
+   "Taft"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Editorial; mixed with masthead boilerplate at start; continues in next item"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p4/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Honored (continued)",
+  "description": "Presentation address praising Foraker's fight against the discharge and degradation of the 167 soldiers and the presumption of innocence.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Armond W. Scott"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Continued from page 1; part of Scott address"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p4/a10",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Honored (continued)",
+  "description": "Presentation address insisting no reliable evidence ever connected the soldiers to the shooting despite detectives paid from the Treasury.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Continuation of Scott address"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Foraker Testimonial (continued)",
+  "description": "Bee editorial remarking enough Black men existed to give Foraker a solid gold cup, and praising Scott's presentation speech.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Armond W. Scott",
+   "W. Calvin Chase"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Continuation of editorial; short"
+ },
+ {
+  "id": "washington-bee/1909-03-13/p5/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Happy Home",
+  "description": "Closing words of Scott's presentation speech: the cup is given for Foraker's fight for the discharged soldiers, with Congress having vindicated him.",
+  "quote": "",
+  "people": [
+   "Armond W. Scott",
+   "Foraker"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Headline is a furniture ad; speech fragments are embedded in ad text; OCR scrambled"
+ },
+ {
+  "id": "advocate/1909-03-18/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Good Movement",
+  "description": "Editorial urging Charleston, W.Va., Negroes to join the movement to give former Senator Foraker a testimonial of gratitude.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-03-16",
+  "notes": "Other topics (city charter) and ad text mixed in; only first paragraph relevant"
+ },
+ {
+  "id": "nashville-globe/1909-03-19/p8/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Senator Foraker, the Negro and Harmony",
+  "description": "New York Age editorial (May 1908) arguing Foraker is letting the soldiers' bill wait until after the election to preserve party harmony, and that Black voters will follow.",
+  "quote": "with election day in sight he deems it opportune to let Brownsville slumber until after November.",
+  "people": [
+   "Joseph B. Foraker",
+   "Culberson",
+   "Taft"
+  ],
+  "event_date": "1908-05",
+  "notes": "Reprint from NY Age, May 28, 1908; bulk of article continues past text; Globe printed in 1909"
+ },
+ {
+  "id": "nashville-globe/1909-03-19/p8/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Brownsville Ghouls",
+  "description": "Pro-administration New York Age editorial (Oct. 1907) attacking Black agitators who it says exploited Brownsville and raised the color question for profit.",
+  "quote": "The raising of this color question in the Brownsville affair has proved a stone about our necks.",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1907-10-17",
+  "notes": "Reprint from NY Age, Oct. 17, 1907; very hostile to agitators; sets up 'Too Much Brownsville' that follows"
+ },
+ {
+  "id": "oklahoma-guide/1909-03-25/p2/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "It Will Be Hard to Set Court for Brownsville",
+  "description": "Wire report that Taft is hampered in naming the Foraker-act court of inquiry because retired officers' pay is not provided for.",
+  "quote": "",
+  "people": [
+   "Taft"
+  ],
+  "event_date": "1909-03-20",
+  "notes": "OCR very garbled; headline reconstructed from text; belongs after Georgia-court editorial, page_text_before is a different item"
+ },
+ {
+  "id": "advocate/1909-04-01/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Washington column paragraph naming the five retired officers on the Brownsville court of inquiry and predicting most of the black battalion will be restored.",
+  "quote": "",
+  "people": [
+   "Lt. Gen. S. B. M. Young",
+   "Foraker",
+   "Taft"
+  ],
+  "event_date": "1909-04",
+  "notes": "Mostly patronage news about postmasters; reprinted in Afro-American and Freeman; only one paragraph relevant"
+ },
+ {
+  "id": "new-york-age/1909-04-01/p1/a12",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Praised in St. Paul",
+  "description": "Resolution of a St. Paul A.M.E. men's club thanking Foraker for two years of unselfish effort for the discharged soldiers of the 25th Infantry.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "F. L. McGhee"
+  ],
+  "event_date": "1909-03-31",
+  "notes": "Followed by an unrelated Turkish-bath item"
+ },
+ {
+  "id": "new-york-age/1909-04-01/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Brownsville Board",
+  "description": "New York Age editorial welcoming the retired-officer court of inquiry and assuring Black readers it will give the discharged battalion justice.",
+  "quote": "The Negroes of this country may rest assured that the Black Battalion will get absolute justice from this court of seasoned veterans.",
+  "people": [
+   "Lt. Gen. S. B. M. Young",
+   "Maj. Gen. J. P. Sanger",
+   "Theodore Schwan",
+   "Secretary Dickinson"
+  ],
+  "event_date": "1909-03",
+  "notes": "Followed by unrelated editorial afterthoughts"
+ },
+ {
+  "id": "chicago-broad-ax/1909-04-03/p1/a4",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Alderman Geo. F. Harding",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Chicago alderman profile; headline 'Brownsville Board Appointed' appears at the end and belongs to next item"
+ },
+ {
+  "id": "chicago-broad-ax/1909-04-03/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Brownsville Board Appointed",
+  "description": "Wire dispatch naming the five retired officers and the recorder of the court of inquiry on reenlistment of the discharged 25th Infantry soldiers.",
+  "quote": "",
+  "people": [
+   "Secretary Dickinson",
+   "Lt. Gen. S. B. M. Young",
+   "Capt. Charles H. Howland"
+  ],
+  "event_date": "1909-03-29",
+  "notes": "Headline taken from page_text_before"
+ }
+]

@@ -1,0 +1,418 @@
+[
+ {
+  "id": "indianapolis-freeman/1906-12-01/p1/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "An Account of the Trouble at Brownsville: Not Justice but Prejudice",
+  "description": "A soldier's wife narrates the 25th Infantry's move from Nebraska to Texas, Jim Crow at Brownsville, and the events before the raid, defending the men.",
+  "quote": "Guilty party not found and all must suffer.",
+  "people": [
+   "Major Penrose",
+   "Col. Hoyt",
+   "Capt. S. P. Lyons",
+   "25th Infantry"
+  ],
+  "event_date": "1906-08",
+  "notes": "Headline from article text; page_text_before headline 'CONSIDER THE OTHER SIDE' is a different heading. Continues on page 7 (a5). First-hand perspective of an army wife."
+ },
+ {
+  "id": "indianapolis-freeman/1906-12-01/p7/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Consider the Other Side (continued): Separation in Self-Defense",
+  "description": "Continuation of a soldier's wife's account: the night of Aug. 13, Major Penrose's lack of extra guards, 13 men jailed, praise for Capt. Lyons.",
+  "quote": "",
+  "people": [
+   "Major Penrose",
+   "Capt. S. P. Lyons",
+   "Company D"
+  ],
+  "event_date": "1906-08-13",
+  "notes": "Continuation of p1/a6; ends before the 'Separation in Self-Defense' section."
+ },
+ {
+  "id": "liberator-los-angeles/1906-12-01/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Their Race Provides Help for All Discharged",
+  "description": "Dispatch on the formal discharge of the soldiers at Fort Sam Houston and a plan to exhibit the three companies in Chicago, Philadelphia and New York.",
+  "quote": "",
+  "people": [
+   "Col. George Leroy",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-22",
+  "notes": "Headline taken from text; continues into following 'Assistance Is Offered' item; wire-style dateline stories."
+ },
+ {
+  "id": "liberator-los-angeles/1906-12-01/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Scathing editorial comparing Roosevelt's dismissal of the battalion to the czar's rule and charging he has clasped hands with the treacherous South, abandoning Lincoln's party.",
+  "quote": "He has by this act dethroned himself from the pedestal of statesmanship to which popular sentiment had elevated him.",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "Tillman",
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "No headline; possibly reprinted from another paper (preceded by a Chicago Public credit for a different item)."
+ },
+ {
+  "id": "liberator-los-angeles/1906-12-01/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "For the Colored Troops",
+  "description": "Brief dispatch announcing a Cooper Union mass meeting in New York demanding a congressional investigation and a ministers and lawyers delegation to Roosevelt.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1906-11",
+  "notes": "Headline from page_text_before; very short, dateline Nov. 25."
+ },
+ {
+  "id": "portland-new-age/1906-12-01/p5/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1906-11",
+  "notes": "Local Portland social column; one paragraph reports a mass meeting at AME Zion church resolving against the discharge."
+ },
+ {
+  "id": "st-louis-palladium/1906-12-01/p1/a0",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Central Protective League",
+  "description": "Report of a St. Louis league's debate over the discharge, with differing views on whether it was a race issue, followed by a protest resolution committee.",
+  "quote": "",
+  "people": [
+   "C. H. Tandy",
+   "Central Protective League",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-25",
+  "notes": "OCR page layout garbled with church ads; resolution text is in p1/a2."
+ },
+ {
+  "id": "st-louis-palladium/1906-12-01/p1/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Resolution of Central Protective League",
+  "description": "St. Louis league's resolution protesting the discharge without court-martial and loss of suffrage and civil employment, quoting Roosevelt's own 'door of hope' remark.",
+  "quote": "Not only has he closed the door, but he has barred it forever.",
+  "people": [
+   "C. H. Tandy",
+   "Jas. W. Hutt",
+   "Roosevelt",
+   "Central Protective League"
+  ],
+  "event_date": "1906-11-25",
+  "notes": "Headline 'CHURCH FAIR' is wrong; the real item is the resolution. Beginning is tangled with church fair ad text."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-12-03/p1/a5",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "A Painful Coincidence",
+  "description": "Short item noting that Congress was striking medals for Cuba and Philippines service when the discharge came, with some 70 percent of the men eligible.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Credited 'Ex.'; item ends with stray 'FOR' fragment."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-12-03/p2/a0",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Letter from J. H. Sykes to Roosevelt",
+  "description": "Arkansas veteran of the Spanish-American War writes Roosevelt asking that the guilty be tried and the innocent restored rather than collectively disgraced.",
+  "quote": "",
+  "people": [
+   "J. H. Sykes",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-29",
+  "notes": "Item combines unrelated editorial about Inter-State Literary Association; Sykes letter begins after dateline. Headline is masthead."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-12-03/p2/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "New York Negroes Denounce Roosevelt",
+  "description": "Report of a union Thanksgiving service in New York where Rev. W. H. Brooks denounced Roosevelt's order and a collection was raised for the dismissed soldiers.",
+  "quote": "Let him of the 'square deal' deal square; him of a 'fair-play' play fair.",
+  "people": [
+   "Rev. W. H. Brooks",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-29",
+  "notes": "Dateline story, probably wire."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-12-06/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "A Shame on the President",
+  "description": "Reprinted editorial calling the discharge a brand of Cain on soldiers who bled at San Juan, and contrasting it with Roosevelt's son refusing to inform on a schoolmate.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Tenth Cavalry"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; credited to a paper ('...American Leader'). Headline precedes text in this record."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-12-06/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "The Ohio Senator Proposes to Require Secretary of War to Furnish Data",
+  "description": "Dispatch on the Senate's Dec. 1 session where Penrose and Foraker introduced resolutions of inquiry about the discharge of the three companies.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Fairbanks",
+   "Warren"
+  ],
+  "event_date": "1906-12-03",
+  "notes": "OCR garbled; credited 'Ex.'; the date in the text (Dec. 1) is likely wrong; the opening of Congress was Dec. 3."
+ },
+ {
+  "id": "wisconsin-weekly-advocate/1906-12-06/p1/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "St. Mark's A.M.E. Church (editorial notes)",
+  "description": "Milwaukee paper argues Black ministers err in claiming Roosevelt's discharge was race-based, quoting the sermons it criticizes.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Milwaukee Sentinel"
+  ],
+  "event_date": "",
+  "notes": "Item begins as a church bulletin; editorial starts partway through and continues in a9."
+ },
+ {
+  "id": "wisconsin-weekly-advocate/1906-12-06/p1/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Milwaukee Sentinel editorial, endorsed by the Advocate, says Roosevelt would have discharged white troops likewise and urges Black leaders to stop arguing he punished color.",
+  "quote": "We believe that the president would have acted as he did if a similar case had occurred with white troops.",
+  "people": [
+   "Roosevelt",
+   "Milwaukee Sentinel"
+  ],
+  "event_date": "",
+  "notes": "Continuation of p1/a8; rare pro-Roosevelt dissent in the Black press; Sentinel reprint with the paper's own endorsement."
+ },
+ {
+  "id": "iowa-bystander/1906-12-07/p2/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Short Session Begun",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Penrose",
+   "Foraker"
+  ],
+  "event_date": "1906-12-03",
+  "notes": "Wire roundup of Congress opening day; only one sentence mentions the resolutions of inquiry on the discharge."
+ },
+ {
+  "id": "montana-plaindealer/1906-12-07/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Penrose and Foraker to the Front",
+  "description": "Montana editorial praises Senators Penrose and Foraker as friends of the race for seeking justice for the innocent among the discharged soldiers.",
+  "quote": "",
+  "people": [
+   "Penrose",
+   "Foraker",
+   "Tillman"
+  ],
+  "event_date": "1906-12-03",
+  "notes": "Short paragraph among unrelated editorial matter (Elks); item continues with 'Sore Texan Hellholes' text."
+ },
+ {
+  "id": "muskogee-cimeter/1906-12-07/p5/a1",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Resolution of Indian Territory Convention",
+  "description": "Indian Territory Black convention resolution calling for an impartial investigation of the 25th Infantry discharge and thanking Foraker and Penrose.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Roosevelt"
+  ],
+  "event_date": "1906-12",
+  "notes": "Item begins mid Jim Crow resolution; the Brownsville portion continues in the next article."
+ },
+ {
+  "id": "muskogee-cimeter/1906-12-07/p5/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Closing resolution thanking Senators Foraker and Penrose and urging prompt passage of their inquiry resolutions into the discharge.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Roosevelt"
+  ],
+  "event_date": "1906-12",
+  "notes": "Continuation of previous article; short."
+ },
+ {
+  "id": "seattle-republican/1906-12-07/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Seattle editorial on the opening of Congress predicts hot debates over the dismissal and loss of Roosevelt's popularity as a square dealer.",
+  "quote": "",
+  "people": [
+   "Penrose",
+   "Foraker",
+   "Roosevelt",
+   "Fairbanks"
+  ],
+  "event_date": "1906-12-03",
+  "notes": "Short paragraph; page header OCR at start."
+ },
+ {
+  "id": "colorado-statesman/1906-12-08/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Will the President Be Sustained?",
+  "description": "Account of the Senate's opening day, quoting Foraker's resolution and his statement that the inquiry concerns constitutional power, not race.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Fairbanks"
+  ],
+  "event_date": "1906-12-03",
+  "notes": "OCR garbled, text duplicated in columns; headline from page_text_before."
+ },
+ {
+  "id": "indianapolis-freeman/1906-12-08/p1/a1",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Bishop Walters, long a Roosevelt supporter, says the discharge stirred the race as nothing since Emancipation and attacks the Garlington report as evasive.",
+  "quote": "99 per cent. of them would be absolutely incapable of conniving at anything like the shooting up of a town.",
+  "people": [
+   "Bishop Alexander Walters",
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "1906-12",
+  "notes": "Headline absent; continues on after text; item opens with other matter at Walters's home."
+ },
+ {
+  "id": "indianapolis-freeman/1906-12-08/p3/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Column surveys the national outcry: Taft's short-lived suspension of the order, Garlington, mass meetings across cities, and the Negro press's near-unanimous condemnation.",
+  "quote": "The Negro press, without exception, has condemned the visitation of wholesale punishment.",
+  "people": [
+   "Taft",
+   "Garlington",
+   "Roosevelt",
+   "Afro-American Council"
+  ],
+  "event_date": "1906-12",
+  "notes": "Headline is a stray mark; text continues beyond cut-off; vivid political read of Taft's role."
+ },
+ {
+  "id": "springfield-forum/1906-12-08/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Editorial (the 25th and North Dakota)",
+  "description": "Brief editorial mocking a claim that the 25th Infantry shot up a North Dakota town in 1885 and noting Penrose's resolution.",
+  "quote": "",
+  "people": [
+   "Penrose",
+   "25th Infantry"
+  ],
+  "event_date": "1906-12-03",
+  "notes": "Short paragraph items inside a general editorial column."
+ },
+ {
+  "id": "springfield-forum/1906-12-08/p7/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Too Many and Too Severe Attacks on the President",
+  "description": "Springfield editorial urges Black papers and ministers to use temperate language toward Roosevelt over the discharge, citing Rev. Brooks's reported arrest.",
+  "quote": "Negro papers and men are making themselves ridiculous.",
+  "people": [
+   "Roosevelt",
+   "Rev. Brooks"
+  ],
+  "event_date": "1906-12",
+  "notes": "Conservative minority view; the later part of the item turns to unrelated critic discussion."
+ }
+]

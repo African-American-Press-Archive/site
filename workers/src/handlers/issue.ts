@@ -1,6 +1,6 @@
 import type { Context } from 'hono';
 import type { Env } from '../types';
-import { getPaper, getIssue, getPages, getAdjacentIssues } from '../db/queries';
+import { getPaper, getIssue, getIssueNotes, getIssueRedirect, getPages, getAdjacentIssues } from '../db/queries';
 import { issuePage } from '../templates/issue-page';
 import { fetchPageText } from '../lib/ocr-text';
 import { notFoundPage, errorPage } from '../templates/error-page';
@@ -18,11 +18,20 @@ export async function issuePageHandler(
     ]);
 
     if (!paper) return c.html(notFoundPage(), 404);
-    if (!issue) return c.html(notFoundPage(), 404);
+    if (!issue) {
+      // Issues moved to a corrected date keep their old URL working
+      const moved = await getIssueRedirect(c.env.DB, slug, date);
+      if (moved) {
+        const page = pageNum > 1 ? `?page=${pageNum}` : '';
+        return c.redirect(`/papers/${slug}/${moved}${page}`, 301);
+      }
+      return c.html(notFoundPage(), 404);
+    }
 
-    const [pages, adjacent] = await Promise.all([
+    const [pages, adjacent, notes] = await Promise.all([
       getPages(c.env.DB, issue.id),
       getAdjacentIssues(c.env.DB, slug, issue.seq),
+      getIssueNotes(c.env.DB, slug, issue.date),
     ]);
 
     // Page text lives in R2; the issue page embeds it for crawlers
@@ -35,7 +44,7 @@ export async function issuePageHandler(
     const safePageNum = Math.max(1, Math.min(pageNum, issue.page_count || 1));
 
     return c.html(
-      issuePage(paper, issue, pages, adjacent.prev, adjacent.next, safePageNum),
+      issuePage(paper, issue, pages, adjacent.prev, adjacent.next, safePageNum, notes),
       200,
       { 'Cache-Control': 'public, max-age=604800' },
     );

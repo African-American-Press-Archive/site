@@ -1,0 +1,121 @@
+{
+  "slug": "brownsville",
+  "title": "The Brownsville Affair",
+  "date_from": "1906-08-01",
+  "date_to": "1930-12-31",
+  "fts_queries": [
+    "brownsv*",
+    "Foraker",
+    "\"twenty-fifth infantry\"",
+    "\"25th infantry\"",
+    "\"Mingo Sanders\"",
+    "\"Mingo Saunders\"",
+    "\"Constitutional League\"",
+    "\"discharged soldiers\"",
+    "\"Fort Reno\"",
+    "Garlington",
+    "Penrose soldiers",
+    "\"colored soldiers\" Roosevelt discharge"
+  ],
+  "embed_queries": [
+    "President Roosevelt dismisses the colored soldiers of the Twenty-fifth Infantry without honor",
+    "Negro soldiers discharged without trial for shooting up a Texas town",
+    "Senator Foraker defends the discharged colored troops in the Senate",
+    "Senate investigation of the shooting affray at Brownsville, Texas",
+    "Colored voters will not forget the President's treatment of the black battalion",
+    "Mass meeting of colored citizens protests the dismissal of the soldiers",
+    "Sergeant Mingo Sanders, veteran of twenty-five years, dismissed from the army",
+    "Taft's nomination and the Negro vote after the soldiers' discharge",
+    "Court of inquiry to decide which discharged soldiers may re-enlist",
+    "The soldiers stood mute and would not betray their comrades"
+  ],
+  "article_terms": "brownsv|foraker|twenty.fifth|25th|mingo|sanders|saunders|constitutional league|battalion|discharged|dismiss|fort reno|fort brown|garlington|penrose|soldier|troops?|colored regiment",
+  "anchor_terms": "brownsv|foraker|twenty.fifth infantry|25th infantry|mingo|constitutional league|fort reno|fort brown|garlington|penrose|discharged (?:colored |negro |black )?soldiers|dismissed (?:colored |negro |black )?soldiers|black battalion|colored battalion",
+  "periods": [
+    {
+      "key": "incident",
+      "label": "The shooting and the first reports",
+      "from": "1906-08-01",
+      "to": "1906-11-03"
+    },
+    {
+      "key": "discharge",
+      "label": "Roosevelt's order and the outcry",
+      "from": "1906-11-04",
+      "to": "1907-01-31"
+    },
+    {
+      "key": "senate",
+      "label": "Foraker and the Senate investigation",
+      "from": "1907-02-01",
+      "to": "1908-05-31"
+    },
+    {
+      "key": "election",
+      "label": "Brownsville and the 1908 election",
+      "from": "1908-06-01",
+      "to": "1909-02-28"
+    },
+    {
+      "key": "inquiry",
+      "label": "The Court of Inquiry",
+      "from": "1909-03-01",
+      "to": "1910-12-31"
+    },
+    {
+      "key": "memory",
+      "label": "Brownsville in the 1912 campaign",
+      "from": "1911-01-01",
+      "to": "1912-12-31"
+    },
+    {
+      "key": "legacy",
+      "label": "Brownsville remembered, 1913–1930",
+      "from": "1913-01-01",
+      "to": "1930-12-31"
+    }
+  ],
+  "triage_context": "In August 1906, soldiers of Companies B, C and D of the 25th Infantry (Black regulars) were accused of a shooting raid on Brownsville, Texas, that killed one white man. No soldier was indicted. On Nov. 5, 1906, just after the midterm elections, President Roosevelt ordered all 167 men discharged without honor. The Black press erupted; Senator Joseph B. Foraker of Ohio forced a Senate investigation (1907-08) and became a hero to Black readers; Taft, Roosevelt's war secretary and successor, carried the stigma into 1908; a 1909-10 Court of Inquiry allowed only 14 men to re-enlist. Related but not the topic: other places named Brownsville (Tenn., Pa., Brooklyn), unrelated Army news, general Foraker/Ohio politics with no link to the soldiers.",
+  "tiers": [
+    {
+      "tier": "A",
+      "all": [
+        "twenty.fifth infantry|25th infantry|mingo|constitutional league|fort reno|garlington|discharged (colored |negro |black )?soldiers|dismissed (colored |negro |black )?soldiers|black battalion|colored battalion|brownsville (affair|raid|matter|outrage|incident|soldiers|troops|case|affray|episode|question|order|investigation|shooting|riot|discharge|men|victims)"
+      ]
+    },
+    {
+      "tier": "B",
+      "all": [
+        "brownsv",
+        "soldier|troops|battalion|regiment|infantry|discharg|dismiss|army|roosevelt|foraker|penrose|taft|enlist"
+      ]
+    },
+    {
+      "tier": "C",
+      "all": [
+        "foraker",
+        "soldier|troops|battalion|negro|colored|discharg"
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "key": "legacy",
+      "date_from": "1913-01-01",
+      "date_to": "1930-12-31",
+      "fts_queries": [
+        "brownsv*",
+        "Foraker",
+        "\"Mingo Sanders\"",
+        "\"Mingo Saunders\"",
+        "\"twenty-fifth infantry\" Roosevelt",
+        "\"25th infantry\" Roosevelt",
+        "\"discharged soldiers\" Roosevelt",
+        "\"black battalion\""
+      ]
+    }
+  ],
+  "period_screen_notes": {
+    "legacy": "For pieces dated 1913 or later, the topic is how Brownsville was remembered and used: invoked as precedent or grievance (e.g. after the 1917 Houston riot, in debates over Black enlistment in the World War, in obituaries of Foraker (1917) or Roosevelt (1919), in election appeals, in stories about Mingo Sanders or other discharged men, in demands for redress). In this period a brief but pointed invocation of Brownsville counts as 'core'; use 'mention' only for a bare reference that does no work in the argument."
+  }
+}

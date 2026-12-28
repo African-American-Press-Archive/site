@@ -1,0 +1,365 @@
+[
+ {
+  "id": "omaha-monitor/1920-07-29/p1/a15",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Exodus from Elaine",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage, Wells absent"
+ },
+ {
+  "id": "chicago-whip/1920-08-07/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "1920-07",
+  "notes": "Ferdinand Barnett defending Duluth lynching-case prisoners; she is not involved"
+ },
+ {
+  "id": "cleveland-gazette/1920-08-28/p2/a6",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Attorneys and Campaign Expense Funds",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells"
+  ],
+  "event_date": "",
+  "notes": "Ida B. Wells listed as $1 contributor in Cleveland campaign fund; identity uncertain"
+ },
+ {
+  "id": "chicago-defender/1920-10-02/p9/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Page is a Defender social column with an ad; passing reference to a visit at Wells-Barnett's on Grand Boulevard"
+ },
+ {
+  "id": "chicago-broad-ax/1920-10-09/p1/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "James A. Scott"
+  ],
+  "event_date": "",
+  "notes": "Passing reference to F. L. Barnett's 1918 municipal judge nomination; headline not found"
+ },
+ {
+  "id": "chicago-broad-ax/1920-10-09/p2/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chicago notables tribute",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett"
+  ],
+  "event_date": "",
+  "notes": "Brief tribute naming her among Chicago notables; headline in text is a caption for Mayor Thompson photo"
+ },
+ {
+  "id": "chicago-defender/1920-10-16/p6/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Chicago Woman Speaks in Rochester",
+  "description": "Report that Mrs. Wells-Barnett spoke in Rochester after being left off the Republican women's officers list, brought by local citizens disgusted with the party's women's division.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "J. W. Johnson"
+  ],
+  "event_date": "1920-10",
+  "notes": "Name garbled as Burnett; embedded in ad-filled text"
+ },
+ {
+  "id": "negro-star/1920-10-22/p4/a1",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Supreme Court Offers No Justice",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine editorial, Wells absent"
+ },
+ {
+  "id": "chicago-whip/1920-10-23/p6/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "New Post Mortem",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Atty. F. L. Barnett retained in Indiana Harbor killings; she is not involved"
+ },
+ {
+  "id": "new-york-age/1920-10-23/p1/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "U. S. Supreme Court Affirms Arkansas Court Death Verdict",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage, Wells absent"
+ },
+ {
+  "id": "chicago-broad-ax/1920-10-30/p2/a15",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hon. Francis Borrelli",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett named as a supporter in a campaign profile"
+ },
+ {
+  "id": "chicago-broad-ax/1920-10-30/p3/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Column naming F. L. Barnett among early Chicago lawyers; headline missing; Opha Wells is another person"
+ },
+ {
+  "id": "chicago-defender/1920-11-13/p7/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Local-news item noting Mrs. Ida Wells Barnett attended the Conference of Charities and Corrections in Jacksonville, Ill., and gave a lecture at Bethel church.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett"
+  ],
+  "event_date": "1920-11-12",
+  "notes": "One sentence in a Jacksonville correspondent column; OCR noisy"
+ },
+ {
+  "id": "omaha-monitor/1920-11-18/p1/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "No Clemency for Men Charged with Murder",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine, Wells absent"
+ },
+ {
+  "id": "omaha-monitor/1920-11-18/p8/a0",
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A Self-Explanatory Letter",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "NAACP Elaine appeal; text truncated; Wells absent"
+ },
+ {
+  "id": "plaindealer/1920-11-19/p1/a6",
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editor Chiles Makes Appeal to the Chief Executive of Arkansas",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine letter, Wells absent"
+ },
+ {
+  "id": "chicago-whip/1920-12-11/p1/a21",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Physicians Find No Evidence",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Barnett in charge of Duluth defense; she is not involved"
+ },
+ {
+  "id": "chicago-whip/1920-12-11/p5/a11",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Y. M. C. A. News",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett"
+  ],
+  "event_date": "",
+  "notes": "Named on a Y.W.C.A. committee list"
+ },
+ {
+  "id": "st-paul-appeal/1920-12-11/p3/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Under Auspices of Local Branch of N. A. A. C. P.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "1920-12",
+  "notes": "F. L. Barnett speaks in St. Paul on Duluth trials; she is not involved"
+ },
+ {
+  "id": "st-paul-appeal/1920-12-11/p4/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Minneapolis column",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Society notes on F. L. Barnett's Minneapolis visit"
+ },
+ {
+  "id": "baltimore-afro-american/1920-12-17/p8/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Contest winners",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells"
+  ],
+  "event_date": "",
+  "notes": "Named only as a wrong contest answer"
+ },
+ {
+  "id": "metropolis-weekly-gazette/1920-12-17/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Supreme Court Gives Six Negroes of Elaine New Trial",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine, Wells absent"
+ },
+ {
+  "id": "chicago-whip/1920-12-18/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "See New Hope for Chambliss Freedom",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only"
+ },
+ {
+  "id": "st-paul-appeal/1920-12-18/p2/a10",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett"
+  ],
+  "event_date": "",
+  "notes": "Named as Press Agent in a list of club officers (probably NACW)"
+ },
+ {
+  "id": "chicago-whip/1920-12-25/p3/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Society note that Mrs. Ida Wells-Barnett of 3624 Grand Boulevard was recovering from an operation, with sympathy sent by friends nationwide.",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "1920-12",
+  "notes": "One item in a Whip social column; page header lost"
+ }
+]

@@ -1,0 +1,403 @@
+[
+ {
+  "id": "savannah-tribune/1906-08-18/p8/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Colored Troops in Texas: Raid Town of Brownsville",
+  "description": "Early white-slanted wire account of the night raid: bartender Frank Natus killed, policeman wounded, soldiers blamed after being refused service at white bars.",
+  "quote": "",
+  "people": [
+   "Frank Natus",
+   "Joseph Dominge",
+   "Gov. Lanham"
+  ],
+  "event_date": "1906-08-13",
+  "notes": "Shares column with unrelated Greenwood, S.C. assault story; company numbering garbled (twenty-first infantry)."
+ },
+ {
+  "id": "plaindealer/1906-08-24/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor defends the 25th Infantry, mocks Texas Rangers who want to clean up the troops, and calls the town's white toughs the cause of the trouble.",
+  "quote": "",
+  "people": [
+   "Texas Rangers",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Continuation of editorial begun in a0/a2; headline in a0 is the masthead."
+ },
+ {
+  "id": "plaindealer/1906-08-24/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Twenty-fifth Infantry Resented Insults With a Few Shots",
+  "description": "Topeka editorial arguing the Brownsville whites provoked the soldiers and that the Twenty-fifth gave hoodlums a good lesson.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Opens with masthead/volume line; headline from subhead. Continues in a1 and a3."
+ },
+ {
+  "id": "plaindealer/1906-08-24/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor says Texas Negro-haters want colored troops barred from Austin maneuvers, and that Black soldiers do more good in the South than schools and Bibles.",
+  "quote": "",
+  "people": [
+   "Texas attorney general"
+  ],
+  "event_date": "",
+  "notes": "Continuation of Plaindealer editorial (a0, a1)."
+ },
+ {
+  "id": "cleveland-gazette/1906-08-25/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Brownsville Troops Moved",
+  "description": "Ohio editor says the roughs who mistreated the soldiers got them transferred, yet the troops taught the South a needed lesson.",
+  "quote": "",
+  "people": [
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Short paragraph inside Gazette editorial column; masthead text precedes it."
+ },
+ {
+  "id": "richmond-planet/1906-08-25/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "President Roosevelt Grants Request of the Citizens",
+  "description": "Reports the War Department ordering Black troops out of Fort Brown at Texas senators' urging, with Major Penrose's account of the shooting and insults.",
+  "quote": "Maj. Penrose says there is no doubt the soldiers have been subjected to some indignities by the people of Brownsville.",
+  "people": [
+   "Roosevelt",
+   "Gen. Ainsworth",
+   "Maj. Penrose",
+   "Sen. Culberson",
+   "Sen. Bailey"
+  ],
+  "event_date": "1906-08-21",
+  "notes": "Text interleaved with unrelated local items; Penrose report continues in a11."
+ },
+ {
+  "id": "richmond-planet/1906-08-25/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Story of the Trouble",
+  "description": "Major Penrose's report: Tate pistol-whipped Private Newton on the sidewalk, and soldiers were thought to have slipped out with rifles.",
+  "quote": "Tate knocked Newton down with the butt of a revolver.",
+  "people": [
+   "Maj. Penrose",
+   "Pvt. Newton",
+   "Pvt. Lipscomb",
+   "Tate",
+   "Dr. Combe"
+  ],
+  "event_date": "1906-08-05",
+  "notes": "Also reprinted in Plaindealer per metadata."
+ },
+ {
+  "id": "richmond-planet/1906-08-25/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Colored Troops Removed",
+  "description": "Editorial on the Texas senators' demand and the quick removal order, saying agitation came from Negro-haters and Black soldiers are fighters.",
+  "quote": "If the War Department is looking for sheep in soldier clothes, it had better recruit its ranks from some other of the many races.",
+  "people": [
+   "Sen. Culberson",
+   "Roosevelt",
+   "Washington Post"
+  ],
+  "event_date": "",
+  "notes": "Spans a4 and a5; headline from a4."
+ },
+ {
+  "id": "richmond-planet/1906-08-25/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Continuation of Planet editorial: Texas Negro-haters, not all whites, made the agitation, and the Washington Post is wrong to call for removing Black troops from the Army.",
+  "quote": "Colored men are fighters in uniform and all of the white folks in Texas know it by this time.",
+  "people": [
+   "Washington Post"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a4 'Colored Troops Removed'; split by OCR."
+ },
+ {
+  "id": "savannah-tribune/1906-08-25/p8/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "No Let Up in Appeals to Have Negro Troops Removed",
+  "description": "Senator Culberson's telegram to the War Department demanding removal of Black troops, plus General McCaskey's recommendation.",
+  "quote": "",
+  "people": [
+   "Sen. Culberson",
+   "Gen. Ainsworth",
+   "Gen. McCaskey"
+  ],
+  "event_date": "1906-08-19",
+  "notes": "Headline from p8 heading; sub-headline CULBERSON TAKES HAND."
+ },
+ {
+  "id": "washington-bee/1906-08-25/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Troopers",
+  "description": "Editor notes Tate's admitted assault yet troops were removed, and says the administration should have prosecuted the white man.",
+  "quote": "",
+  "people": [
+   "Tate",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline 'PUBLISHED AT' is OCR junk."
+ },
+ {
+  "id": "wichita-searchlight/1906-08-25/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Real Facts About Texas Riot",
+  "description": "Letter from a 25th Infantry soldier at Fort Bliss giving the soldiers' side: a white man's assault on a soldier, then a fight.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1906-08-16",
+  "notes": "OCR garbled and column-split; continues in a3; headline from page_text_before."
+ },
+ {
+  "id": "wichita-searchlight/1906-08-25/p1/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation of soldier's letter: the bleeding soldier, the whites who met 'a warm reception', and the claim Brownsville was left in need of repair.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Continuation of a1 letter; the writer was not at Brownsville and seems secondhand."
+ },
+ {
+  "id": "wichita-searchlight/1906-08-25/p1/a0",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Duplicate masthead fragment of Searchlight front-page headline."
+ },
+ {
+  "id": "wichita-searchlight/1906-08-25/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Removed the Negroes",
+  "description": "Brief wire report that the Black troops were ordered from Fort Brown to Fort Ringgold, replaced by white infantry, after Penrose's report.",
+  "quote": "",
+  "people": [
+   "Gen. Ainsworth",
+   "Maj. Penrose",
+   "Sen. Culberson"
+  ],
+  "event_date": "1906-08-22",
+  "notes": "Sits beside unrelated Denver election item."
+ },
+ {
+  "id": "new-york-age/1906-08-30/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Afro-American Troops Ordered Out; Disarmament to Turn Them Over to Civil Authorities",
+  "description": "Detailed account of the Washington response: Gen. Bell sent to see Roosevelt, a citizens' committee joining the inquiry, and the Penrose report.",
+  "quote": "It is a foregone conclusion impatient to result would be death to the",
+  "people": [
+   "Gen. J. Franklin Bell",
+   "Maj. Penrose",
+   "Tate",
+   "Mayor Combe"
+  ],
+  "event_date": "1906-08-24",
+  "notes": "OCR heavily garbled; headline reconstructed from fragments."
+ },
+ {
+  "id": "new-york-age/1906-08-30/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Troopers in Texas",
+  "description": "T. Thomas Fortune's paper urges troops stay in Texas, expects the soldiers acted defensively, and prints his telegram to Roosevelt.",
+  "quote": "The insolence of Southern communities in this matter of black troops should not be countenanced for a moment.",
+  "people": [
+   "T. Thomas Fortune",
+   "Roosevelt",
+   "New York Sun"
+  ],
+  "event_date": "",
+  "notes": "Article also includes unrelated Niagara Movement paragraphs."
+ },
+ {
+  "id": "plaindealer/1906-08-31/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "A Square Deal for the Twenty-fifth Boys!",
+  "description": "Thirteen soldiers reach San Antonio under guard; the paper welcomes a promised fair trial and defense counsel.",
+  "quote": "",
+  "people": [
+   "C. C. Boynton"
+  ],
+  "event_date": "1906-08-25",
+  "notes": "Unrelated Civil War reminiscence precedes it; the editorial comment is cut off."
+ },
+ {
+  "id": "chicago-broad-ax/1906-09-01/p1/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax prints Chicago Chronicle's defense of the soldier's right to the sidewalk, then attacks Roosevelt for yielding on 'no men down'.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Maj. Penrose",
+   "Chicago Chronicle"
+  ],
+  "event_date": "",
+  "notes": "Continuation of Broad Ax package; credited to Chicago Chronicle for first part."
+ },
+ {
+  "id": "chicago-broad-ax/1906-09-01/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Reprinted Chronicle text summarizing Penrose's report and noting white townsmen bought 400 Winchesters and refused ordinary justice.",
+  "quote": "",
+  "people": [
+   "Maj. Penrose"
+  ],
+  "event_date": "",
+  "notes": "Middle of three-piece Broad Ax package."
+ },
+ {
+  "id": "chicago-broad-ax/1906-09-01/p1/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Rough Riding President Ingloriously Backs Down From His Grand Stand Position",
+  "description": "Broad Ax charges Roosevelt with yielding to Texas race prejudice and betraying 'all men up' by removing the troops.",
+  "quote": "He Has Put His Foot In His Own Mouth and Yielded to the Clamors of the Race Prejudiced 'Crackerjacks' of the South.",
+  "people": [
+   "Roosevelt",
+   "Maj. Penrose"
+  ],
+  "event_date": "",
+  "notes": "Opening of Broad Ax package; continues in a10, a12."
+ },
+ {
+  "id": "cleveland-gazette/1906-09-01/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Colored Troops in the South",
+  "description": "Reprinted Cleveland Plain Dealer comment that the uniform did not shield Black soldiers from insult and that they resented it.",
+  "quote": "",
+  "people": [
+   "Cleveland Plain Dealer"
+  ],
+  "event_date": "",
+  "notes": "Credited to Cleveland Plain Dealer; also in New York Age."
+ },
+ {
+  "id": "indianapolis-freeman/1906-09-01/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Freeman quotes a Louisville paper's jibe about removing the troops from the earth and answers that the Black soldiers' crack shots would have proved otherwise.",
+  "quote": "",
+  "people": [
+   "Louisville Evening Post",
+   "Washington Post"
+  ],
+  "event_date": "",
+  "notes": "Headline absent; follows a0 piece."
+ },
+ {
+  "id": "indianapolis-freeman/1906-09-01/p1/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Soldiers Subject Only to Department Order",
+  "description": "Staff correspondent says whites were the aggressors, calls the removal a dangerous precedent, and welcomes plans to abandon Fort Brown.",
+  "quote": "Southerners have yet to learn, perhaps, that lynching strange, defenseless blacks in the backwoods is one thing, but firing on the flower of Uncle Sam's army is quite a different thing.",
+  "people": [
+   "Sen. Bailey",
+   "Sen. Culberson"
+  ],
+  "event_date": "",
+  "notes": "Headline appears from a different item header; subhead material in first line about Bethel association is unrelated."
+ },
+ {
+  "id": "richmond-planet/1906-09-01/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Orders Will Be Carried Out",
+  "description": "Wire dispatch: Gen. Bell confers with Roosevelt at Sagamore Hill, Fort Brown to be abandoned, and the Army's wider 'Negro problem' emerges.",
+  "quote": "",
+  "people": [
+   "Gen. J. Franklin Bell",
+   "Roosevelt",
+   "Gen. Ainsworth"
+  ],
+  "event_date": "1906-08-23",
+  "notes": ""
+ }
+]

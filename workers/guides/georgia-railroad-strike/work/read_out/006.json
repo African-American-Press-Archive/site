@@ -1,0 +1,379 @@
+[
+ {
+  "id": "atlanta-independent/1909-12-04/p4/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Compulsory Education",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Atlanta Independent"
+  ],
+  "event_date": "1909-12",
+  "notes": "Editorial on compulsory education opens by recalling the Independent's stance on the Georgia railroad strike settlement; strike only a passing reference. Headline is masthead OCR; real subject compulsory education."
+ },
+ {
+  "id": "richmond-planet/1910-02-19/p4/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Reply on Northern Negroes and Southern Opportunity",
+  "description": "Editor's column rebutting Mr. Stemons, dismissing his alarm over Georgia's discharged Black firemen, switchmen and brakemen as unfounded; says they are still employed.",
+  "quote": "",
+  "people": [
+   "Stemons"
+  ],
+  "event_date": "",
+  "notes": "Strike discussion is one paragraph in a longer column on thrift and migration; headline invented from page_text_before context; continues on next article."
+ },
+ {
+  "id": "richmond-planet/1910-02-19/p8/a10",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Open letter answering a Southern Negro writer that displacement of Black railroad workers like firemen and switchmen would be an economic disaster for the race.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Letter fragment; start and addressee lost; continues in next item (a11). Headline absent."
+ },
+ {
+  "id": "richmond-planet/1910-02-19/p8/a11",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Time Will Never Come",
+  "description": "Letter arguing the Georgia strikers, failing to exclude Black firemen, forced equal pay so the company would hire white men instead; each displacement edges toward industrial submergence.",
+  "quote": "when wages were equalized the company would invariably employ white firemen in preference to Negroes.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding item; headline from page text; likely a letter to Richmond Planet editor; OCR garbled in places."
+ },
+ {
+  "id": "baltimore-afro-american/1910-07-09/p7/a6",
+  "relevance": "mention",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 1,
+  "headline": "New England Baptist Missionary Convention Report",
+  "description": "",
+  "quote": "",
+  "people": [
+   "New England Baptist Missionary Convention",
+   "W. B. Johnson",
+   "Taft"
+  ],
+  "event_date": "1910-06",
+  "notes": "Committee report with one passage on the Georgia strike (garbled) where white firemen wanted color to promote them; headline in record is the wrong one (from adjacent article)."
+ },
+ {
+  "id": "colorado-statesman/1910-07-09/p1/a1",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Judge Callaway on Mob Law in Georgia",
+  "description": "",
+  "quote": "",
+  "people": [
+   "E. H. Callaway"
+  ],
+  "event_date": "",
+  "notes": "Speech on lawlessness; one passage says mobs in Augusta and Atlanta stopped trains and attacked Negro firemen while state neutral and federal government intervened; mainly lynching."
+ },
+ {
+  "id": "advocate/1911-03-09/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Q. and C. Firemen Resent Square Deal Given Negroes",
+  "description": "Wire report on conditions of the Queen and Crescent firemen's dispute: quotes Article 18 seniority rule, white firemen claim Negroes should not hold preferred runs; Finley sustains management.",
+  "quote": "",
+  "people": [
+   "T. C. Powell",
+   "W. W. Finley",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1911-03",
+  "notes": "Middle of a three-part story; headline from a08; continues in a07."
+ },
+ {
+  "id": "advocate/1911-03-09/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Q. and C. Firemen Resent Square Deal Given Negroes",
+  "description": "Final part of the Queen and Crescent strike report: threatened strike compared to Georgia strike, officials say road could not do without Black firemen; white firemen call these white men's jobs.",
+  "quote": "We feel that these are white men's positions, as it is best for the traveling public that two competent white men are on the engines.",
+  "people": [
+   "T. C. Powell"
+  ],
+  "event_date": "1911-03",
+  "notes": "Part 3 of story begun in a08; unrelated segregation article follows."
+ },
+ {
+  "id": "advocate/1911-03-09/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Queen and Crescent Firemen Resent Square Deal Given Negroes",
+  "description": "Lead report that a strike vote of white firemen over seniority of Black firemen threatens every Southern railroad, naming brotherhood committee conferring with Vice President Powell.",
+  "quote": "",
+  "people": [
+   "T. C. Powell",
+   "H. O. Teat",
+   "W. W. Finley",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1911-03-05",
+  "notes": "Story continues in a06 and a07; headline 'May Call a Strike' also appears as subhead."
+ },
+ {
+  "id": "nashville-globe/1911-03-10/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Editorial Paragraphs",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1911-03",
+  "notes": "Short editorial paragraph saying Queen & Crescent white firemen are jackasses and Black men are entitled to work as firemen; rest of column is unrelated."
+ },
+ {
+  "id": "richmond-planet/1911-03-11/p3/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Strike Threatened: A Question of Colored Firemen",
+  "description": "Short wire dispatch reporting a strike ballot of white Queen and Crescent firemen, understood to aim at eliminating Black firemen.",
+  "quote": "",
+  "people": [
+   "T. C. Powell"
+  ],
+  "event_date": "1911-03-05",
+  "notes": "Story is dateline March 5; Cleveland Gazette reprint; OCR of road name garbled."
+ },
+ {
+  "id": "wichita-searchlight/1911-03-18/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Object to Negroes",
+  "description": "Brief wire report on the strike order to white firemen of the Cincinnati, New Orleans and Texas Pacific, who want Negro firemen off fast and passenger trains.",
+  "quote": "",
+  "people": [
+   "T. C. Powell"
+  ],
+  "event_date": "1911-03-17",
+  "notes": "Very short."
+ },
+ {
+  "id": "richmond-planet/1911-03-25/p3/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Kentucky Strike War",
+  "description": "Washington Post editorial on ambushes of Queen and Crescent trains by strikers' mountain sympathizers who shoot Black firemen and white guards.",
+  "quote": "The ambushing of trains and picking off of negro firemen and their white bodyguards by strike sympathizers is a resort to violence.",
+  "people": [
+   "Queen and Crescent"
+  ],
+  "event_date": "1911-03",
+  "notes": "Credited to Washington Post."
+ },
+ {
+  "id": "advocate/1911-03-30/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Queen and Crescent Strike Settlement",
+  "description": "Editorial calling the Queen and Crescent settlement a victory, listing its terms, then warning the strike harmed Black economic progress and hardened white opposition.",
+  "quote": "The terms of settlement of the firemen's strike on the Queen & Crescent Railroad are a distinct victory for right and the Negro.",
+  "people": [
+   "Martin A. Knapp"
+  ],
+  "event_date": "1911-03-25",
+  "notes": "Headline missing; continues in a14; reprinted from Cleveland Gazette."
+ },
+ {
+  "id": "advocate/1911-03-30/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Queen and Crescent Strike Settlement",
+  "description": "Second half of editorial arguing the strikers aimed to confine Black firemen to slow freight and yards, and that industrial education provoked white resentment.",
+  "quote": "industrial education, one of the President's factors in the solution of the South's problem caused it.",
+  "people": [
+   "Taft"
+  ],
+  "event_date": "1911-03",
+  "notes": "Continuation of a13; editorial ends then unrelated 'No Separation'."
+ },
+ {
+  "id": "nashville-globe/1911-03-31/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Strike Settlement Terms",
+  "description": "Terms 6 of the settlement of the Queen and Crescent strike plus editorial comment that white firemen's pretext of keeping Southern jobs did not work.",
+  "quote": "The South is and always has been kindly disposed toward the Negro as a workman.",
+  "people": [
+   "Martin A. Knapp"
+  ],
+  "event_date": "1911-03-25",
+  "notes": "Fragment starting at term 6; continues from a16."
+ },
+ {
+  "id": "nashville-globe/1911-03-31/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Agree to Return to Work With Old Agreement Modified",
+  "description": "Wire report on the signed agreement ending the Queen and Crescent strike, capping Black firemen's numbers, barring them north of Oakdale and limiting them to half of passenger runs.",
+  "quote": "Negro firemen cannot be employed north of Oakdale, Tenn.",
+  "people": [
+   "Horace Baker",
+   "Martin A. Knapp"
+  ],
+  "event_date": "1911-03-25",
+  "notes": "Full text of agreement; terms 6 on next item. Cincinnati, New Orleans & Texas Pacific."
+ },
+ {
+  "id": "nashville-globe/1911-03-31/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Firemen's Strike",
+  "description": "Closing lines of a Globe editorial on the Queen and Crescent strike, praising Southern whites as the Negro's best friend.",
+  "quote": "",
+  "people": [],
+  "event_date": "1911-03",
+  "notes": "Only the last paragraph; remainder in a18; rest is unrelated editorial paragraphs."
+ },
+ {
+  "id": "nashville-globe/1911-03-31/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Firemen's Strike",
+  "description": "Editorial condemning the Q. and C. white firemen's failed effort to oust Black firemen, praising the road's officials.",
+  "quote": "It was a mean and unprincipled attempt to throw these men out of their jobs simply because they are black.",
+  "people": [],
+  "event_date": "1911-03",
+  "notes": "Continues in a17."
+ },
+ {
+  "id": "liberator-los-angeles/1911-04-07/p5/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Unions Opposing Promotion of Negroes",
+  "description": "Report on the Cincinnati, New Orleans and Texas Pacific white firemen's strike and Powell's request for Erdman Act mediation, alongside a Black union man's letter.",
+  "quote": "",
+  "people": [
+   "T. C. Powell",
+   "J. L. Means"
+  ],
+  "event_date": "1911-03",
+  "notes": "Strike story intermixed with a letter from J. L. Means on union discrimination; continues in a20."
+ },
+ {
+  "id": "liberator-los-angeles/1911-04-07/p6/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Unions Opposing Promotion of Negroes",
+  "description": "Continuation noting the Q. and C. strike is a continuation of the Georgia strike and that eleven men died in the disorder.",
+  "quote": "The whole movement is simply a continuation of the Georgia strike of two years ago.",
+  "people": [],
+  "event_date": "1911-03",
+  "notes": "Fragment; continuation of a19."
+ },
+ {
+  "id": "richmond-planet/1911-04-08/p7/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Appealed to President Finley",
+  "description": "White firemen's statement on the Q. and C. strike claiming Black firemen displaced them and seeking jobs for young Southern whites.",
+  "quote": "",
+  "people": [
+   "W. W. Finley",
+   "T. C. Powell",
+   "Horace Baker"
+  ],
+  "event_date": "1911-03-09",
+  "notes": "Strike statement mixed with unrelated letters; headline from item beginning."
+ },
+ {
+  "id": "advocate/1911-05-04/p5/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment noting the Q. and C. settlement limits Black firemen to half of best runs, from the May Crisis.",
+  "quote": "",
+  "people": [
+   "The Crisis"
+  ],
+  "event_date": "1911-05",
+  "notes": "Mostly ads; tiny relevant fragment."
+ },
+ {
+  "id": "baltimore-afro-american/1911-05-13/p6/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Cause of Railroad Firemen's Strike",
+  "description": "Brief column item blaming the Q. and C. strike on promotion of Black firemen and arguing skill knows no color.",
+  "quote": "Brain knows no color, nor should the capacity to do skilled labor be judged by the color of a person's skin.",
+  "people": [
+   "N. Barnett Dodson"
+  ],
+  "event_date": "1911-05",
+  "notes": "Short paragraph within unrelated Dodson column."
+ },
+ {
+  "id": "colorado-statesman/1911-05-27/p1/a10",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Black railroad man's letter urging mass meetings against state laws replacing Black train porters with white brakemen.",
+  "quote": "",
+  "people": [
+   "C. A. Fox",
+   "Santa Fe"
+  ],
+  "event_date": "1911-05",
+  "notes": "Headline not captured; letter signed by Santa Fe train porter."
+ }
+]

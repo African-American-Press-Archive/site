@@ -1,0 +1,395 @@
+[
+ {
+  "id": "washington-tribune/1927-07-22/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Bidders Whist Club Reports on Benefit",
+  "description": "Washington women's club reports raising $198 through theatre benefits and tag sales for Southern flood sufferers, sending money to the NAACP in New Orleans and the Salvation Army in Vicksburg.",
+  "quote": "",
+  "people": [
+   "Laura G. Arnold",
+   "George W. Lucas",
+   "NAACP",
+   "Salvation Army"
+  ],
+  "event_date": "1927-06-04",
+  "notes": "Short local fundraising report."
+ },
+ {
+  "id": "chicago-defender/1927-07-23/p1/a14",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hundreds Still on Levee",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Greenville"
+  ],
+  "event_date": "",
+  "notes": "Garbled; text is mostly unrelated Chicago items. Opening line claims hundreds dying from flood waters; neighbor mentions whites in Greenville attacking Black people."
+ },
+ {
+  "id": "chicago-defender/1927-07-23/p1/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Text is a Milwaukee juvenile court story; headline in metadata belongs to another article."
+ },
+ {
+  "id": "chicago-defender/1927-07-23/p3/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood Refugee Is Killed by Officer",
+  "description": "Greenville correspondent charges that Black relief committee leaders favored the well-to-do, pushed refugees back to farm work, and misled Hoover during his visit.",
+  "quote": "Members of our Race at the head of the Red Cross relief agencies are responsible for this condition.",
+  "people": [
+   "Lizzie W. Coleman",
+   "John K. McMiller",
+   "Herbert Hoover",
+   "A. H. Bolden"
+  ],
+  "event_date": "1927-07",
+  "notes": "Headline in metadata likely belongs to another story on the page; text is the Greenville relief committee piece. OCR noisy."
+ },
+ {
+  "id": "cleveland-gazette/1927-07-23/p1/a15",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Self-Imposed Political Leaders",
+  "description": "Neval Thomas's letter to the Boston Herald arguing that Mississippi whites divided flood relief by the same injustice they apply to Black residents, and condemning compliant Black leaders.",
+  "quote": "the whites have simply increased their sins against us.",
+  "people": [
+   "Neval Thomas",
+   "J. L. Taylor",
+   "Boston Herald"
+  ],
+  "event_date": "1927-07-11",
+  "notes": "Letter dated July 11; continues in following text."
+ },
+ {
+  "id": "houston-informer/1927-07-23/p7/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Hoover Meets with Colored Commission",
+  "description": "Report of Hoover's meeting with the Colored Advisory Commission under R. R. Moton, covering Red Cross rehabilitation plans, colored advisory committees, and health units.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "R. R. Moton",
+   "Red Cross",
+   "Rockefeller Foundation"
+  ],
+  "event_date": "1927-07",
+  "notes": "OCR badly garbled and interleaved with ads; no headline in text. Probably ANP wire."
+ },
+ {
+  "id": "louisville-leader/1927-07-23/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Race Flood Victims Herded into Virtual Slavery; Have Woeful Tale to Tell",
+  "description": "Opelousas dispatch describing Black tenants rescued last, held in camps, and hunted down by planters, sinking deeper into peonage from flood debts.",
+  "quote": "The plantation owners hunted down their Negro tenants and seized them.",
+  "people": [
+   "planters",
+   "tenant farmers"
+  ],
+  "event_date": "1927-07-12",
+  "notes": "Syndicated dateline story; also appears as a fragment in Houston Informer 1927-08-06."
+ },
+ {
+  "id": "baltimore-afro-american/1927-07-30/p5/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "New Cabins for Flood Victims",
+  "description": "ANP report that the Red Cross is supplying five thousand or more new houses in Louisiana and Mississippi, mostly for Black homeless families.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Text starts mid-sentence and is interleaved with unrelated items. Reprinted in Houston Informer and Seattle Enterprise."
+ },
+ {
+  "id": "new-york-age/1927-07-30/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood Rehabilitation",
+  "description": "Age editorial welcoming the Colored Advisory Commission and arguing that the flood exposed peonage and sharecropping and should lead to land for Black tenants.",
+  "quote": "The refusal of the Red Cross officials to recognize the claims of the plantation owners to the exclusive services of these workers helped to weaken the whole structure of latterday slavery.",
+  "people": [
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Text duplicated, first copy garbled; continues in next article (a9)."
+ },
+ {
+  "id": "new-york-age/1927-07-30/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Flood Rehabilitation",
+  "description": "Second half of an editorial urging land for Black tenants, an end to peonage and the cropper system, and warning that denying them land will speed migration north.",
+  "quote": "If it is decided to keep him as a serf and a peon ... it will only hasten the process of migration.",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Continuation of New York Age 1927-07-30 a6; no headline in the split."
+ },
+ {
+  "id": "palmetto-leader/1927-07-30/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "N.A.A.C.P. Makes Suggestions to Red Cross",
+  "description": "NAACP, through Walter White, urges the Red Cross to remove armed guards from Black camps and stop holding refugees for landlords' identification.",
+  "quote": "That orders be given to all camps ... that no Negroes be held for identification by landlords.",
+  "people": [
+   "Walter White",
+   "James L. Fieser",
+   "NAACP",
+   "Red Cross"
+  ],
+  "event_date": "1927-07-22",
+  "notes": "Headline taken from page header; unrelated Goodwin item follows in text."
+ },
+ {
+  "id": "california-eagle/1927-08-05/p8/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Mississippi Delta Region Faces New Menace",
+  "description": "ANP: state health officer warns of Delta pellagra from lost cows, and the Red Cross assigns the Moton commission to investigate discrimination complaints.",
+  "quote": "",
+  "people": [
+   "R. R. Moton",
+   "F. L. Underwood",
+   "Joseph S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-08-03",
+  "notes": "Headline from text opening. Unrelated Masonic text in before."
+ },
+ {
+  "id": "seattle-enterprise/1927-08-05/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Babies Die of Starvation in Flood Region",
+  "description": "Yazoo City dispatch reporting nine Black babies dead and 104 starving in the Delta for lack of milk, with some fed molasses.",
+  "quote": "Race babies were being fed on molasses as a substitute for milk which is almost unobtainable.",
+  "people": [
+   "American Legion Auxiliary"
+  ],
+  "event_date": "1927-08-04",
+  "notes": "Likely ANP; no credit line."
+ },
+ {
+  "id": "houston-informer/1927-08-06/p6/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fragment of the Opelousas dispatch (same as Louisville Leader 1927-07-23 a9) with no headline; heavy ad interleaving."
+ },
+ {
+  "id": "california-eagle/1927-08-19/p1/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Los Angeles Examiner"
+  ],
+  "event_date": "",
+  "notes": "White-supremacist circular quoted in Eagle; mentions flood-district migrants coming to Los Angeles."
+ },
+ {
+  "id": "negro-star/1927-08-19/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Arkansas Negroes Honor Secretary of Commerce",
+  "description": "Washington report that Arkansas Black residents presented Hoover a loving cup in gratitude for his flood relief work.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-06-26",
+  "notes": "Shared page with colored contractors item."
+ },
+ {
+  "id": "new-york-age/1927-08-20/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "Bishop Walls: church has no program of reconstructive cooperation for flood victims.",
+  "people": [
+   "W. J. Walls",
+   "H. L. Mencken"
+  ],
+  "event_date": "",
+  "notes": "Text is mostly a Congaree Sketches piece and Bishop Walls on the Negro church; flood appears in passing."
+ },
+ {
+  "id": "seattle-enterprise/1927-08-26/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "2,000 Kept Homeless; Flood",
+  "description": "ANP report that Red Cross camps house about 2,000 people, 129,491 are aided outside camps, and all but four of 138 camps have closed.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-08",
+  "notes": "Headline truncated at 'Flood'."
+ },
+ {
+  "id": "washington-tribune/1927-08-26/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Rosenwald Gives $35,000 for Flood Area Schools",
+  "description": "Arkansas announcement that the Rosenwald Fund and General Education Board gave $35,000 to repair flood-damaged schools.",
+  "quote": "",
+  "people": [
+   "Julius Rosenwald Fund",
+   "General Education Board",
+   "J. P. Womack"
+  ],
+  "event_date": "1927-08-26",
+  "notes": "Headline OCR shows $30000; text says $35,000 total. Reprinted elsewhere."
+ },
+ {
+  "id": "amsterdam-news/1927-08-31/p21/a11",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "God and the Preachers",
+  "description": "Closing portion of William Pickens's column rejecting the claim that God sent the flood to punish whites, and predicting relief for Black victims will lag.",
+  "quote": "Certainly if God meant to hit white people of the South by this flood, he made a wide miss on one of his biggest throws.",
+  "people": [
+   "William Pickens"
+  ],
+  "event_date": "",
+  "notes": "Continuation of Pickens column (a6); filed under LETTERS in text. Contains Miami hurricane comparison."
+ },
+ {
+  "id": "amsterdam-news/1927-08-31/p21/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "God and the Preachers",
+  "description": "William Pickens attacks a Chicago preacher's claim that God sent the flood to punish whites, noting eight in ten sufferers were Black.",
+  "quote": "the foolish idea that God has any love for Mississippi Negroes which he does not have for Mississippi white people.",
+  "people": [
+   "William Pickens"
+  ],
+  "event_date": "",
+  "notes": "Text truncated; continues in a11."
+ },
+ {
+  "id": "negro-star/1927-09-09/p1/a17",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Farm Survey of Flood Districts",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Glen F. Wallace"
+  ],
+  "event_date": "",
+  "notes": "Railroad agent's crop survey of flood districts; no Black angle."
+ },
+ {
+  "id": "negro-world/1927-09-10/p5/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Big Flood Loss on Farms",
+  "description": "Agriculture Department tally of flood losses: 225,000 livestock, 1.3 million poultry, 4.4 million acres in 124 counties.",
+  "quote": "",
+  "people": [
+   "Department of Agriculture"
+  ],
+  "event_date": "",
+  "notes": "Statistics only; no Black angle. Followed by unrelated ad and UNIA item."
+ },
+ {
+  "id": "negro-world/1927-09-17/p5/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Mississippi Flood Losses",
+  "description": "Agriculture Department estimates of livestock and crop losses across 4.4 million flooded acres.",
+  "quote": "",
+  "people": [
+   "Department of Agriculture"
+  ],
+  "event_date": "",
+  "notes": "Preceded by unrelated play cast list; same statistics as Negro World 1927-09-10."
+ },
+ {
+  "id": "negro-star/1927-09-23/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "This City's Opportunities",
+  "description": "Wichita appeal for money, shoes and clothing for Arkansas flood sufferers, brought by Dr. S. C. Coleman of Pine Bluff.",
+  "quote": "",
+  "people": [
+   "S. C. Coleman"
+  ],
+  "event_date": "1927-09",
+  "notes": "Text breaks off; continues in following text. Headline may belong to the page section."
+ }
+]

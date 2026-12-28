@@ -1,0 +1,423 @@
+[
+ {
+  "id": "richmond-planet/1908-07-04/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Dr. Washington and the Presidency",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Brownsville only in one rhetorical question asking if Companies B, C, D will be reinstated under Taft"
+ },
+ {
+  "id": "advocate/1908-07-09/p1/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "All Eyes Turned Toward Denver",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William J. Bryan"
+  ],
+  "event_date": "",
+  "notes": "Washington column on Democratic convention; one passing Brownsville line about Democrats opposing restoration"
+ },
+ {
+  "id": "iowa-bystander/1908-07-10/p1/a11",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Afro-American Council Held Its 7th Annual State Meeting",
+  "description": "Iowa Afro-American Council resolution thanking Foraker and urging Congress to pass his bill restoring soldiers not proven guilty.",
+  "quote": "",
+  "people": [
+   "J. B. Foraker",
+   "Iowa State Afro-American Council"
+  ],
+  "event_date": "1908-07-04",
+  "notes": "Brownsville only in the final resolution; rest is meeting report"
+ },
+ {
+  "id": "chicago-broad-ax/1908-07-11/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Negro Voters and Brownsville",
+  "description": "Indianapolis Star editorial arguing Black voters should stay Republican despite Brownsville, run by the Broad-Ax to be rebutted.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Reprint from Indianapolis Star; Broad-Ax rebuttal continues in next item; includes unrelated 'whitest convention' excerpt; headline from page_text_before and text"
+ },
+ {
+  "id": "chicago-broad-ax/1908-07-11/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad-Ax rebuttal to the Indianapolis Star, noting the soldiers were never found guilty and a Brownsville grand jury released those arrested.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding item (Star editorial plus Broad-Ax reply); tail has unrelated personal item"
+ },
+ {
+  "id": "cleveland-gazette/1908-07-11/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Taft and Our Issues",
+  "description": "Editorial attacking Taft and Roosevelt over the Brownsville discharge, Wright's War Department appointment and disfranchisement, urging voters to weigh Debs.",
+  "quote": "Taft, as secretary of war, out-Roosevelt Roosevelt in his effort to help justify the president's outrageous discharge of \"The Black Battalion.\"",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Foraker",
+   "Luke E. Wright",
+   "Eugene V. Debs"
+  ],
+  "event_date": "",
+  "notes": "Text includes unrelated items (McGhee Pullman case, Rev. Winters)"
+ },
+ {
+  "id": "new-york-age/1908-07-16/p1/a5",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Bryan's True Position",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William J. Bryan",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Springfield Republican reprint; one sentence on Bryan siding against Roosevelt on Brownsville; second paragraph on Heflin unrelated"
+ },
+ {
+  "id": "richmond-planet/1908-07-18/p1/a1",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Will Not Quit",
+  "description": "Rev. J. Milton Waldron says the National Negro American Political League will fight Taft because Republicans refused to pledge restoration of the discharged soldiers.",
+  "quote": "",
+  "people": [
+   "J. Milton Waldron",
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Part of Associated Press interview; continues in following items; reprinted in Indianapolis Freeman"
+ },
+ {
+  "id": "new-york-age/1908-07-23/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Bishop Walters vs. Bryan",
+  "description": "Sarcastic editorial reading Bryan's denial of Bishop Walters's account as proof he backs removing Black troops and wants no Black vote.",
+  "quote": "",
+  "people": [
+   "Bryan",
+   "Bishop Alexander Walters"
+  ],
+  "event_date": "",
+  "notes": "Second half (Black and White South) is garbled OCR and unrelated"
+ },
+ {
+  "id": "cleveland-gazette/1908-07-25/p1/a9",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Condemns Roosevelt and 'Disfranchisement' Taft",
+  "description": "Rev. R. C. Ransom tells his New York congregation to resent Brownsville and vote against Taft, denouncing Roosevelt's patronage control.",
+  "quote": "",
+  "people": [
+   "R. C. Ransom",
+   "Roosevelt",
+   "Taft",
+   "Booker T. Washington",
+   "J. Milton Waldron"
+  ],
+  "event_date": "1908-07",
+  "notes": "OCR partly garbled; trailing Lillian Watkins text is separate"
+ },
+ {
+  "id": "colorado-statesman/1908-07-25/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial on Republican plans to oust Foraker from Ohio politics for defending the discharged soldiers, urging Black Ohioans to stand by him.",
+  "quote": "If there is a Negro in the United States who has not a heart full of the deepest gratitude for Senator Foraker because of his bold, honest and self-sacrificing course, that Negro is either pitifully ignorant or morally monstrous.",
+  "people": [
+   "J. B. Foraker",
+   "Theodore Burton"
+  ],
+  "event_date": "",
+  "notes": "No headline in text; unrelated colony editorial precedes it"
+ },
+ {
+  "id": "richmond-planet/1908-07-25/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial on Bryan's reversal of the Walters interview over Brownsville and the reinstatement of the soldiers, and what it means for Black voters.",
+  "quote": "",
+  "people": [
+   "Bryan",
+   "Bishop Alexander Walters",
+   "Hearst",
+   "Vardaman"
+  ],
+  "event_date": "",
+  "notes": "Headline is the paper masthead; piece begins in page_text_before; Hearst letter tangential"
+ },
+ {
+  "id": "washington-bee/1908-07-25/p4/a7",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Attorney Scott to Mr. Taft",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Emmett J. Scott",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Open letter on campaign strategy and a Jim Crow headquarters; Brownsville only as cause of resentment; signer not visible in text"
+ },
+ {
+  "id": "washington-bee/1908-07-25/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Colored Vote",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Bryan",
+   "Bishop Alexander Walters",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Pro-Republican editorial urging loyalty; Brownsville only as Bryan question"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-07-27/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Brownsville Incident and the Coming Election",
+  "description": "Editorial insisting the discharged soldiers were innocent and that Roosevelt sought Southern favor, driving Black voters from the Republicans.",
+  "quote": "It is the motive that actuated the President and his evident desire to become the idol of the South though it cost the lives and honor of every Negro in the country.",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Middle portion of one editorial split across a4, a6, a7; starts with circus ad text; headline from a4"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-07-27/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Brownsville Incident and the Coming Election",
+  "description": "Opening of editorial warning that Brownsville resentment may cost Taft and Sherman Black votes in pivotal states.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Opening of editorial; continues in a6 and a7; OCR has stray markdown"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-07-27/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Closing of editorial noting Republican senators backed Foraker, Democrats the President, and Taft held up the order, demanding restoration.",
+  "quote": "Let them frankly and candidly admit that the President's action was an outrage, let a Republican Senate give assurances that the black soldiers will be restored.",
+  "people": [
+   "Taft",
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Ending of same editorial as a4 and a6"
+ },
+ {
+  "id": "advocate/1908-07-31/p3/a4",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Why Negroes Oppose Taft",
+  "description": "George C. Clement of the Star of Zion explains how the Brownsville discharge and Taft's silence turned Black voters against him.",
+  "quote": "To have this record shattered by one blow without due process of law, and to have our honored soldiers disgraced before their alleged crime was proven, was more than we could stand.",
+  "people": [
+   "George C. Clement",
+   "Roosevelt",
+   "Taft",
+   "Bryan"
+  ],
+  "event_date": "1908-07-25",
+  "notes": "Letter to the Charlotte Observer; headline from deck; continues on next item boundary"
+ },
+ {
+  "id": "cleveland-gazette/1908-08-01/p2/a16",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Yes, Foraker 'Salutes' Taft!",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Fragment: Springfield Republican note on Foraker's Cincinnati speech; preceding Butler quote is another item"
+ },
+ {
+  "id": "indianapolis-freeman/1908-08-01/p3/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Unprecedented Case",
+  "description": "Editorial on Foraker's Senate speech for the soldiers, arguing Brownsville is unprecedented because race shaped the verdict.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Boston Guardian"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; headline taken from text; ends in page_text_after"
+ },
+ {
+  "id": "richmond-planet/1908-08-01/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mr. Taft's Deliverances",
+  "description": "Editorial on Taft's acceptance speech, wondering if its equal justice promise reaches the dismissed Companies B, C and D.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "J. Milton Waldron"
+  ],
+  "event_date": "",
+  "notes": "Mostly about Taft acceptance speech; Brownsville in one paragraph"
+ },
+ {
+  "id": "richmond-planet/1908-08-08/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial contrasting Roosevelt's reinstatement of eight West Point hazing cadets with his dismissal of the Black soldiers.",
+  "quote": "He is first an ardent advocate of discipline in Negroes' cases and then he becomes the devoted champion of laxity of discipline in white men's cases.",
+  "people": [
+   "Roosevelt",
+   "Luke E. Wright",
+   "Taft",
+   "Hugh L. Scott"
+  ],
+  "event_date": "1908-08-01",
+  "notes": "Headline is 'And again:' (follows earlier piece); quotes AP dispatch"
+ },
+ {
+  "id": "new-york-age/1908-08-13/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "They Have Their Price",
+  "description": "Editorial defending Taft, citing Gen. Corbin that Roosevelt's cable forced the Brownsville order and accusing critics of taking money.",
+  "quote": "Secretary Taft was but a subordinate, and like a soldier, expected to and must obey the orders and commands of his superior officer.",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "H. C. Corbin"
+  ],
+  "event_date": "",
+  "notes": "Pro-Taft Washington-wing view; second editorial on Emancipation celebration is unrelated"
+ },
+ {
+  "id": "nashville-globe/1908-08-14/p4/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Political Situation",
+  "description": "Letter signed JADECEE arguing the Brownsville blunder justifies Black voters in doubtful states helping elect Bryan.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Bryan"
+  ],
+  "event_date": "",
+  "notes": "Headline from preceding communication; signed JADECEE; possibly separate letter"
+ },
+ {
+  "id": "chicago-broad-ax/1908-08-15/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Broad-Ax charges Taft and Roosevelt both responsible for Brownsville, calling Taft a cringing subordinate who could have resigned.",
+  "quote": "Taft and Roosevelt are one and the same thing and that no Negro can vote for one without voting for the other.",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Garlington"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-article; ends with Taft disfranchisement remarks continuing in next item"
+ }
+]

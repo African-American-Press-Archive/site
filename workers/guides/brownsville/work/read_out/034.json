@@ -1,0 +1,405 @@
+[
+ {
+  "id": "philadelphia-tribune/1918-01-19/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Captain Bill",
+  "description": "Obituary editorial gloating over Texas Ranger Bill McDonald's death, faulting his role against the Brownsville soldiers and his threat to shoot Senator Foraker.",
+  "quote": "",
+  "people": [
+   "Bill McDonald",
+   "Joseph B. Foraker",
+   "A. P. Blocksom"
+  ],
+  "event_date": "",
+  "notes": "Brownsville item is one section of a multi-topic editorial column; headline from text"
+ },
+ {
+  "id": "new-york-age/1918-05-04/p2/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial praising General Ballou's handling of Black troops, claiming that under such command neither Brownsville nor the 1917 Houston riot would have happened.",
+  "quote": "",
+  "people": [
+   "Gen. Charles Ballou"
+  ],
+  "event_date": "",
+  "notes": "Fragment; headline missing; continues from page_text_before"
+ },
+ {
+  "id": "chicago-broad-ax/1918-06-22/p2/a9",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Governor Sulzer on the Negro Soldiers",
+  "description": "Reprints Congressman Sulzer's 1909 House speech urging justice for the discharged Brownsville soldiers, offered in 1918 as proof of his friendship to the race.",
+  "quote": "",
+  "people": [
+   "William Sulzer"
+  ],
+  "event_date": "1909-02-27",
+  "notes": "Speech text continues in page_text_after"
+ },
+ {
+  "id": "baltimore-afro-american/1918-07-26/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Emmett J. Scott"
+  ],
+  "event_date": "",
+  "notes": "Brownsville only noted as an earlier DuBois criticism; about his army commission"
+ },
+ {
+  "id": "chicago-broad-ax/1918-08-10/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Martin B. Madden"
+  ],
+  "event_date": "",
+  "notes": "Brownsville not named; lists Madden's 1909 speech date only"
+ },
+ {
+  "id": "philadelphia-tribune/1918-08-17/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "We Do Not Forget Brownsville",
+  "description": "Letter-editorial using the 1918 Philadelphia beatings by white sailors to contrast the treatment of Brownsville and Houston soldiers with unpunished white mobs.",
+  "quote": "If it is wrong for black soldiers to resort to mob violence, it is equally wrong for white sailors to violate the law.",
+  "people": [
+   "President Wilson"
+  ],
+  "event_date": "1918-08",
+  "notes": "OCR garbled at start; headline and opening in page_text_before"
+ },
+ {
+  "id": "new-york-age/1918-08-31/p8/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Andrew B. Humphrey for Congress",
+  "description": "Campaign profile crediting Humphrey and the Constitution League with restoring the rights of soldiers discharged after Brownsville.",
+  "quote": "",
+  "people": [
+   "Andrew B. Humphrey",
+   "Constitution League"
+  ],
+  "event_date": "",
+  "notes": "Short; text begins mid-sentence, headline in page_text_before"
+ },
+ {
+  "id": "nashville-globe/1918-09-13/p4/a18",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Chicago Ready for Colored World Democracy Convention",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Equal Rights League",
+   "Ida B. Wells-Barnett",
+   "Byron Gunner"
+  ],
+  "event_date": "1918-09-17",
+  "notes": "Brownsville only as a past NERL protest; reprinted in other papers"
+ },
+ {
+  "id": "kansas-city-advocate/1918-11-22/p1/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "He Found There Was an Election in Texas",
+  "description": "Traveler's column on Dallas after Houston, treating Brownsville as the start of a pattern showing white Texans that armed Black soldiers are dangerous.",
+  "quote": "",
+  "people": [
+   "J. O. Midnight"
+  ],
+  "event_date": "",
+  "notes": "Rambling column; Brownsville in a single passage"
+ },
+ {
+  "id": "washington-bee/1918-12-21/p1/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negro Deserves Pity",
+  "description": "Letter attacking Roosevelt's Black admirers, naming Brownsville among three reasons no Black voter should trust him, alongside lily-whiteism and patronage.",
+  "quote": "Third, the Brownsville affair.",
+  "people": [
+   "Theodore Roosevelt",
+   "Prof. Thomas"
+  ],
+  "event_date": "",
+  "notes": "Continues on page 7; part of same letter as next item"
+ },
+ {
+  "id": "washington-bee/1918-12-21/p7/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Letter arguing Roosevelt's Brownsville discharge was lynch law and, unsettled, led directly to Houston; rebukes Black Roosevelt admirers.",
+  "quote": "Had the Brownsville affair been properly settled there never would have been a Houston affair.",
+  "people": [
+   "Theodore Roosevelt",
+   "Prof. Thomas"
+  ],
+  "event_date": "",
+  "notes": "Continuation of the Dec. 21 p1 letter; headline missing"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-11/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor's paragraph denying Roosevelt was a great man because he never restored the Black Battalion after its innocence was shown.",
+  "quote": "Theodore Roosevelt was a great figure in American life, but was not a GREAT MAN!",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Column of short paragraphs; headline taken from nameplate junk"
+ },
+ {
+  "id": "new-york-age/1919-01-11/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Roosevelt obituary editorial crediting his racial record but noting the bitter contempt his Brownsville discharge of the soldiers aroused, guilt never proved.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Says 24th Infantry (actually 25th); headline missing; reprinted in Seattle Cayton's Weekly"
+ },
+ {
+  "id": "baltimore-afro-american/1919-01-17/p4/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "What They Tell",
+  "description": "Roosevelt retrospective noting that his discharge of the 167 soldiers provoked debate and Foraker's fight, set among tributes.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Booker T. Washington",
+   "Charles W. Anderson"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; Brownsville is one paragraph"
+ },
+ {
+  "id": "cleveland-advocate/1919-01-18/p8/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Reprinted Cleveland Gazette paragraph in a Roosevelt-tribute column: Roosevelt was not great for never reinstating the discharged Black Battalion.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Column of fillers; credited to Cleveland Gazette"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-18/p1/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gazette editor's note citing a Foraker letter and denying Roosevelt made amends, restating that he never restored the Black Battalion.",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; part of a local news column"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-18/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph rejecting Emmett Scott's claim to speak for the race on Roosevelt's death, since many still remember the Black Battalion and Foraker.",
+  "quote": "There are thousands of members of this race of ours who have not forgotten The Black Battalion.",
+  "people": [
+   "Emmett J. Scott",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Paragraph in editorial column"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-18/p3/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Brief social-column paragraph saying Roosevelt was not a great man since he never reinstated the innocent Black Battalion.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Same sentence repeated across issues; OCR garbled; redundant"
+ },
+ {
+  "id": "philadelphia-tribune/1919-01-18/p4/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Tribute to Roosevelt that concedes many thought him hasty in discharging the soldiers, blaming Taft's advice, while praising his stand for Crum.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "W. D. Crum"
+  ],
+  "event_date": "",
+  "notes": "Heavily garbled; headline missing"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-25/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Sergeant Mingo Sanders, Nearly 30-Year Soldier, and Taft's Victim",
+  "description": "Opens a piece on Mingo Sanders, blaming Roosevelt and Taft for discharging him and over 160 innocent men, later proven innocent by Senate.",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; fragment, continues in a15 and a11; headline from page_text"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-25/p1/a15",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Roosevelt and Taft's Victims",
+  "description": "Concluding editorial note that neither Roosevelt nor Taft reinstated the Black Battalion despite Foraker's investigation; ingratitude called the worst crime.",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Ending of Mingo Sanders piece; headline from neighboring item"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-25/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Veteran Sergeant Mingo Sanders",
+  "description": "Tribute to Sanders, a 25-year veteran who saved Roosevelt's Rough Riders and was discharged anyway, with Foraker's account of Major Penrose.",
+  "quote": "Sergeant Mingo Sanders served in the west against the Indians, many, many years ago.",
+  "people": [
+   "Mingo Sanders",
+   "Joseph B. Foraker",
+   "Major Penrose",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; continues across a9 and a11; mixed with other text"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-25/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Veteran Sergeant Mingo Sanders / Roosevelt and Taft",
+  "description": "Foraker's recollection that the Fort Brown commander conceded no soldier had ever served 25 years with a clean record like Sanders.",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "Joseph B. Foraker",
+   "Major Penrose"
+  ],
+  "event_date": "",
+  "notes": "Middle section of the Mingo Sanders story; garbled"
+ },
+ {
+  "id": "cleveland-gazette/1919-01-25/p3/a7",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Standing paragraph in an ad-filled column saying Roosevelt was not great because he never returned the innocent Black Battalion.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Same sentence repeated; mostly ads"
+ },
+ {
+  "id": "cleveland-gazette/1919-02-01/p3/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Paragraph saying thousands have not forgotten the Black Battalion and Foraker, rejecting Emmett Scott's speaking for the race at Roosevelt's death.",
+  "quote": "",
+  "people": [
+   "Emmett J. Scott",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Repeats the Jan. 18 paragraph; extract is a miscellaneous column"
+ }
+]

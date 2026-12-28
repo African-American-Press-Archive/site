@@ -1,0 +1,375 @@
+[
+ {
+  "id": "cleveland-gazette/1916-04-08/p1/a7",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Baptist reunion appeal",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mentions 1915 Chicago convention and 'next fifty years' only"
+ },
+ {
+  "id": "indianapolis-freeman/1916-04-08/p4/a13",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Dawn of Truth / Re-Birth of a Nation film advertisement",
+  "description": "Advertisement for Peter P. Jones's film of the 1915 Chicago Half Century Anniversary Exposition and Lincoln Jubilee, showing in Cleveland April 10-11, 1916.",
+  "quote": "",
+  "people": [
+   "Peter P. Jones",
+   "Peter P. Jones Film Co."
+  ],
+  "event_date": "1916-04-10",
+  "notes": "Ad text follows a garbled unrelated article; also reels on Tuskegee and Mound Bayou"
+ },
+ {
+  "id": "st-paul-appeal/1916-04-08/p2/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Basis of Social Strike",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Woodrow Wilson",
+   "Thomas R. Marshall"
+  ],
+  "event_date": "",
+  "notes": "Only one paragraph: fifty years after Lincoln, Wilson treats Black people as lepers; rest unrelated"
+ },
+ {
+  "id": "philadelphia-tribune/1916-04-15/p3/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Pageant",
+  "description": "Philadelphia Tribune progress report on preparations for Du Bois's Star of Ethiopia pageant: local committee, Elks' support, meetings in churches, temple scenery.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Richard L. Brown",
+   "A. R. Robinson",
+   "R. R. Wright Jr."
+  ],
+  "event_date": "",
+  "notes": "OCR garbled in places; committee names unreliable"
+ },
+ {
+  "id": "chicago-defender/1916-04-29/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Jones Slips One Over",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Peter P. Jones"
+  ],
+  "event_date": "",
+  "notes": "Garbled; Columbus censor dispute over Peter P. Jones's Lincoln Jubilee film"
+ },
+ {
+  "id": "st-louis-argus/1916-05-12/p1/a7",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Notice to Emancipation Proclamation celebration",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine annual Sept 22 celebration, no fifty-year framing"
+ },
+ {
+  "id": "philadelphia-tribune/1916-05-13/p5/a13",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Souvenir program ads for Star of Ethiopia",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Brief ad solicitation inside a social column"
+ },
+ {
+  "id": "kansas-city-advocate/1916-05-19/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Report that Du Bois's Star of Ethiopia, with 1,000 participants, drew thousands over three nights at A.M.E. General Conference in Philadelphia.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "J. R. Ransom"
+  ],
+  "event_date": "1916-05",
+  "notes": "Pageant passage is a short part of a conference report; no headline"
+ },
+ {
+  "id": "philadelphia-tribune/1916-05-20/p3/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Camden Briefs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Star of Ethiopia"
+  ],
+  "event_date": "",
+  "notes": "Camden parties attended pageant"
+ },
+ {
+  "id": "philadelphia-tribune/1916-05-20/p5/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Philadelphia (social column)",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One line on attendance at opening of Star of Ethiopia"
+ },
+ {
+  "id": "indianapolis-freeman/1916-05-27/p6/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Star of Ethiopia (scene-by-scene description)",
+  "description": "Scene-by-scene account of Du Bois's Star of Ethiopia pageant: 1,078 participants, 27 musical numbers, Africa to slavery to freedom, urging staging in every city.",
+  "quote": "Scene 4 shows the slaves on the slave ships surrounded by the ghosts of Slavery.",
+  "people": [
+   "W. E. B. Du Bois",
+   "Will Marion Cook",
+   "John Brown",
+   "Nat Turner",
+   "Toussaint L'Ouverture"
+  ],
+  "event_date": "",
+  "notes": "Headline absent (page_text shows 'Chorus.' from poem); end of article cut off"
+ },
+ {
+  "id": "philadelphia-tribune/1916-05-27/p2/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Pensauken Briefs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Star of Ethiopia"
+  ],
+  "event_date": "",
+  "notes": "Local residents attended the Star of Ethiopia play; otherwise church and social news"
+ },
+ {
+  "id": "chicago-broad-ax/1916-06-10/p4/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Rev. A. J. Carey Was Not In It",
+  "description": "",
+  "quote": "",
+  "people": [
+   "A. J. Carey"
+  ],
+  "event_date": "",
+  "notes": "Credited to Los Angeles Post; mentions Carey in 'Fifty Years of Freedom Celebration last year' in Chicago"
+ },
+ {
+  "id": "cleveland-gazette/1916-06-10/p2/a7",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Doings of the Race",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Column of briefs; Robert T. Lincoln gift of Baltimore Emancipation Proclamation bible to Fisk, not fifty-year framed"
+ },
+ {
+  "id": "kansas-city-sun/1916-07-15/p1/a8",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Eastern Star carnival advertisement",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "st-louis-argus/1916-07-21/p1/a2",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Shakespearian Ter-Centennial and Pageant",
+  "description": "Announcement of St. Louis Coliseum Julius Caesar pageant combined with a half-century exposition of Negro progress, inviting exhibits in inventions, art, business and education.",
+  "quote": "",
+  "people": [
+   "Richard B. Harrison",
+   "B. Garland Shaw"
+  ],
+  "event_date": "1916-08-28",
+  "notes": ""
+ },
+ {
+  "id": "kansas-city-sun/1916-07-29/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Splendid Week's Program Prepared",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Kansas City Golden Jubilee week begins with Emancipation Day Aug 4, 1916; mostly Grand Chapter OES news and a poem"
+ },
+ {
+  "id": "kansas-city-sun/1916-07-29/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Golden Jubilee Week: A Great Emancipation Day Celebration",
+  "description": "Kansas City announcement of Golden Jubilee Week opening with a 'fifty years of freedom' Emancipation Day celebration at Lincoln Electric Park, with Knights Templar.",
+  "quote": "",
+  "people": [
+   "Knights Templar",
+   "Grand Lodge of Masons"
+  ],
+  "event_date": "1916-08-04",
+  "notes": "Headline taken from text start; article truncated, continues in neighboring piece"
+ },
+ {
+  "id": "kansas-city-sun/1916-07-29/p3/a9",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Chapter 43 (Masonic history serial)",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1916-08-05/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Does Baltimore Want the Star of Ethiopia",
+  "description": "Editorial relaying Du Bois's warning that Star of Ethiopia is out of money and may end, asking Baltimore to finance a fall staging.",
+  "quote": "Do we want the \"Star of Ethiopia\" next fall?",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Part of larger editorial page; OCR printed 'State of Ethiopia' once; cites 35,000 total audiences in NY, Washington, Philadelphia"
+ },
+ {
+  "id": "california-eagle/1916-08-12/p6/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom (Los Angeles rehearsal notes)",
+  "description": "Rehearsal and ticket details for the Los Angeles 'Fifty Years of Freedom' pageant, with chorus, Knights of Pythias, ticket prices, and appeal for banners.",
+  "quote": "",
+  "people": [
+   "Anna Strode Mills",
+   "Capt. Bratton"
+  ],
+  "event_date": "",
+  "notes": "Content dates to May 1915 despite 1916 date; no headline; page mixes ads"
+ },
+ {
+  "id": "st-louis-argus/1916-08-25/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Presentation of Julius Caesar and Negro Folk Song Festival Showing Half Century of Negro Development",
+  "description": "St. Louis Coliseum festival promising stars, Fisk Jubilee Singers, and a half century of Negro development.",
+  "quote": "",
+  "people": [
+   "Richard B. Harrison",
+   "Fisk Jubilee Singers",
+   "B. G. Shaw"
+  ],
+  "event_date": "1916-09-04",
+  "notes": "Second half is unrelated Booker Washington Theatre film item; similar to Argus July 21 and Omaha Monitor Sept 9"
+ },
+ {
+  "id": "omaha-monitor/1916-09-09/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Shakespearean Celebration",
+  "description": "Short item on St. Louis Coliseum Julius Caesar and folk song festival showing half century of Negro development.",
+  "quote": "",
+  "people": [
+   "Richard B. Harrison",
+   "Fisk Jubilee Singers"
+  ],
+  "event_date": "1916-09-04",
+  "notes": "Redundant with Argus pieces; brief"
+ },
+ {
+  "id": "baltimore-afro-american/1916-09-16/p1/a16",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Will Repair at Hospital",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Briefs; Springfield 53rd anniversary celebration lacks fifty-year framing"
+ },
+ {
+  "id": "twin-city-star/1916-09-23/p1/a6",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Big Historical Event",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Pittsburgh Emancipation celebration notice, no fifty-year framing"
+ }
+]

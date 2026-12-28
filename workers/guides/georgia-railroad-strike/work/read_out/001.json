@@ -1,0 +1,408 @@
+[
+ {
+  "id": "richmond-planet/1909-05-29/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Strike in Georgia",
+  "description": "Editorial concluding that the strike is a war on industrious Black workers, quoting the Times-Dispatch that shoveling coal is suitable work for a Negro.",
+  "quote": "",
+  "people": [
+   "Richmond Times-Dispatch",
+   "E. A. Ball"
+  ],
+  "event_date": "",
+  "notes": "Third fragment of the Planet's 'The Strike in Georgia' editorial (headline in a3); continues from a4; page_text_before holds Times-Dispatch quotation"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Strike in Georgia",
+  "description": "Middle fragment of editorial arguing the race issue was injected only as a convenience in a dispute over wages and who manages the railroad.",
+  "quote": "",
+  "people": [
+   "Richmond Times-Dispatch"
+  ],
+  "event_date": "",
+  "notes": "Fragment of a3/a5 editorial; redundant with a3 and a5"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Strike in Georgia",
+  "description": "Richmond editorial quoting the Times-Dispatch, a Democratic paper, that the strike is a labor dispute dressed in race prejudice and aims to bar Negro firemen.",
+  "quote": "Unions are supposed to represent \"all labor,\" not simply white labor.",
+  "people": [
+   "Richmond Times-Dispatch",
+   "E. A. Ball"
+  ],
+  "event_date": "1909-05",
+  "notes": "Opening of the editorial; continues in a4 and a5; OCR garbled in places (a union leader from Toronto)"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a16",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Georgia Railroad manager's statement on the firemen's demands",
+  "description": "Manager Scott's closing argument that the real aim of the firemen's leaders is to drive Black men out of railroad employment altogether.",
+  "quote": "",
+  "people": [
+   "T. K. Scott",
+   "E. A. Ball"
+  ],
+  "event_date": "1909-05",
+  "notes": "End of the Scott card published in a14; starts with a letter-like paragraph; no headline of its own"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Conditions May Change",
+  "description": "Atlanta report on brotherhood leaders gathering, with Scott's public card explaining why the road refused seniority clauses that would strip Black firemen of earned runs.",
+  "quote": "",
+  "people": [
+   "T. K. Scott",
+   "E. A. Ball",
+   "F. E. Burgess",
+   "A. P. Kelly"
+  ],
+  "event_date": "1909-05-17",
+  "notes": "Headline is a subhead; continues on to a16; card dated May 17; contains Scott's statement of seniority rights of negro firemen"
+ },
+ {
+  "id": "savannah-tribune/1909-05-29/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Georgia Road Tied Up",
+  "description": "Wire report that the line is paralyzed, mail diverted, strikebreakers refusing to work, and strikers' mass meeting dwelling on white supremacy.",
+  "quote": "",
+  "people": [
+   "T. K. Scott",
+   "E. A. Ball",
+   "Charles P. Neill",
+   "F. A. Burgess",
+   "Hoke Smith"
+  ],
+  "event_date": "1909-05",
+  "notes": "Also run in Richmond Planet; ends before Governor's proposal of six-man conference"
+ },
+ {
+  "id": "advocate/1909-06-03/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Against Colored Fireman Retards Settlement",
+  "description": "Dispatch explaining why the race question blocks settlement: the Georgia road employs only local white men who reject working beside Black firemen.",
+  "quote": "",
+  "people": [
+   "Charles P. Neill",
+   "Judson Knapp",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-05-30",
+  "notes": "Headline taken from start of text; page_text_before is unrelated"
+ },
+ {
+  "id": "advocate/1909-06-03/p6/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Georgia Strike Unsettled",
+  "description": "Short dispatch that talks failed over retaining Negroes and arbitration under the Erdman law was invoked.",
+  "quote": "",
+  "people": [
+   "Charles P. Neill",
+   "Judson Knapp"
+  ],
+  "event_date": "1909-05-31",
+  "notes": "Also in Wichita Searchlight; page_text_before ends with a separate mob story from another event"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The New Right to Work",
+  "description": "Press roundup of Northern and Southern editorials, including the New York Globe's sarcasm that whippings will make Black firemen resign.",
+  "quote": "",
+  "people": [
+   "New York Globe",
+   "Hoke Smith",
+   "New Orleans Times-Democrat"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a2 and a1; OCR garbled; headline from fragments; Savannah Tribune reprint"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Where Does the Negro Come In?",
+  "description": "New York Sun's argument that the strike is a symptom of a union aim to push Black workers out of Southern industry.",
+  "quote": "",
+  "people": [
+   "New York Sun",
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "Garbled OCR; Atlanta Independent reprint; continues in a2 and a3"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "The New Right to Work",
+  "description": "Opening of a press roundup on Southern newspapers defending the Negro's right to work.",
+  "quote": "",
+  "people": [
+   "Robinson Times Despatch"
+  ],
+  "event_date": "",
+  "notes": "Garbled OCR; continuation fragment of a3"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p4/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Negro's Right to Work",
+  "description": "New York World editorial calling the strike a labor struggle that raises a race issue and welcoming federal mediation by Commissioner Neill.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "Charles P. Neill",
+   "New York World"
+  ],
+  "event_date": "",
+  "notes": "Credited to New York World; OCR garbled; Oklahoma Guide and Wichita Searchlight reprints"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Compromise",
+  "description": "Editorial warning that a federally brokered compromise on seniority and terminals would eliminate Black firemen from Georgia and then every Southern railroad.",
+  "quote": "It means the eventual elimination of the Negro from every railroad in the South.",
+  "people": [
+   "Hoke Smith",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-06",
+  "notes": "Nashville Globe reprint; well readable"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p4/a17",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Booker T. Washington's South Carolina tour; nothing on railroads"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p4/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Southern Papers on the Negro's Right to Work",
+  "description": "Press roundup quoting the Augusta Chronicle and New York Times on the strike as a blow to Southern prosperity.",
+  "quote": "",
+  "people": [
+   "Augusta Chronicle",
+   "New York Times",
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "Headline is OCR garbage ('South Bridgeland Polley'); title reconstructed; mixed with other items"
+ },
+ {
+  "id": "nashville-globe/1909-06-04/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Georgia Railroad Case",
+  "description": "Nashville editorial praising Black firemen for going to work under threat and condemning the settlement that lets a foreign union dictate their gradual removal.",
+  "quote": "The final test came, and the Negroes, true to the blood that is in them, went to their posts of duty as fearlessly as lions.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Complete; first sentence of text is the opening"
+ },
+ {
+  "id": "plaindealer/1909-06-04/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Georgia Firemen's Strike",
+  "description": "Topeka editor sets out the strikers' demands, per the Greenville News, and answers that the road fired ten white firemen for poor service.",
+  "quote": "",
+  "people": [
+   "T. K. Scott",
+   "J. D. Patterson",
+   "E. A. Ball",
+   "Greenville Daily News"
+  ],
+  "event_date": "1909-05",
+  "notes": "Section of the Plaindealer editorial that begins in a1; contract details quoted; ends mid-sentence into a5"
+ },
+ {
+  "id": "plaindealer/1909-06-04/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Georgia Firemen's Strike",
+  "description": "Topeka editor mocks white men who would take a fireman's job and reminds Georgia of its promises to Taft at the possum supper.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Greenville Daily News"
+  ],
+  "event_date": "",
+  "notes": "Headline is page masthead OCR; final section of the a1 editorial; strong voice; ends before the Wichita column"
+ },
+ {
+  "id": "plaindealer/1909-06-04/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Georgia Firemen's Strike",
+  "description": "Section of the Plaindealer editorial quoting the Greenville News on Governor Smith's failure to stop the mobs.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "Greenville Daily News"
+  ],
+  "event_date": "",
+  "notes": "Fragment of a1 editorial; redundant"
+ },
+ {
+  "id": "plaindealer/1909-06-04/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Georgia Firemen's Strike",
+  "description": "Fragment of the Plaindealer editorial: unionism is acceptable only when its members respect law.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "Greenville Daily News"
+  ],
+  "event_date": "",
+  "notes": "Fragment of a1 editorial; redundant"
+ },
+ {
+  "id": "plaindealer/1909-06-04/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Firemen's Strike",
+  "description": "Kansas editorial calling the strike treason against Georgia's good name and blaming Governor Smith for not stopping it.",
+  "quote": "The strike on the Georgia railroad by white firemen to compel the company to discharge colored firemen ... is high treason and an insult to what is left of the good name of Georgia.",
+  "people": [
+   "Hoke Smith",
+   "Greenville Daily News"
+  ],
+  "event_date": "",
+  "notes": "Opening of the editorial; continues in a2, a3, a4, a5; first text also in masthead"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Georgia Arbitration Questions",
+  "description": "Atlanta editorial calling the arbitration questions a race question in disguise and attacking Hardwick as arbiter.",
+  "quote": "The only thing up for consideration is, \"Shall the Negro be allowed to work?\"",
+  "people": [
+   "Thomas Hardwick",
+   "Hoke Smith"
+  ],
+  "event_date": "1909-06",
+  "notes": "Beginning of the item sits in page_text_before; headline missing; Atlanta Independent"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Settlement of the Georgia Railroad Strike",
+  "description": "Atlanta editorial faulting Governor Smith for leaving Taft to send a federal commissioner to end the strike.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "William H. Taft",
+   "Judson Knapp",
+   "T. K. Scott"
+  ],
+  "event_date": "1909-06",
+  "notes": "Text begins with unrelated sanitation paragraphs and a Broyles item; strike editorial starts at 'If there is anything distasteful'"
+ },
+ {
+  "id": "baltimore-afro-american/1909-06-05/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "What Shall the Negro Do?",
+  "description": "Reprinted New York Evening Post editorial: the railroad fought for long-serving Black firemen, and arbitration over seniority and percentage could set a precedent.",
+  "quote": "The railroad had absolute justice on its side, and fought tenaciously for employees of proved worth and of long service, whose sole offending was the color of their skins.",
+  "people": [
+   "Judson Knapp",
+   "Evening Post"
+  ],
+  "event_date": "1909-06",
+  "notes": "Credited to the Evening Post (N.Y.); headline from page_text_after; adjacent to a6"
+ },
+ {
+  "id": "baltimore-afro-american/1909-06-05/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Press Comments",
+  "description": "Philadelphia Inquirer's irony: Black men excluded from politics are now barred from firing locomotives.",
+  "quote": "Truly, the colored brother has a hard row to hoe.",
+  "people": [
+   "Philadelphia Inquirer"
+  ],
+  "event_date": "",
+  "notes": "Credited to Philadelphia Inquirer; headline is Press Comments"
+ }
+]

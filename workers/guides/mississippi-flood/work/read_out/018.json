@@ -1,0 +1,352 @@
+[
+ {
+  "id": "california-eagle/1929-02-15/p6/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Comments",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Columnist recalls visiting flooded Mississippi districts in passing"
+ },
+ {
+  "id": "houston-informer/1929-02-16/p3/a10",
+  "relevance": "mention",
+  "genre": "interview",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Melvin Chisum Talks Politics; Moton Boosted",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Melvin Chisum",
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Moton cited as leader in flood catastrophe, one line"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p14/a12",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Embarrassing Moments",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Anecdote about white rider dismissing Negro flood sufferers; \"recent high waters\" likely 1929, not clearly 1927"
+ },
+ {
+  "id": "negro-world/1929-04-20/p8/a0",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood control forced labor named in passing in a letter on another subject"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-04/p3/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Many Seek Refuge From Flood",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "1929 high water news; says it will be as disastrous as flood two years ago"
+ },
+ {
+  "id": "baltimore-afro-american/1929-05-11/p5/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A. M. E.'s Given New Method in Appointments",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "AME conference; Church Extension Board says flooded areas need church rehabilitation; flood likely 1927"
+ },
+ {
+  "id": "houston-informer/1929-05-25/p7/a12",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Public Health Bureau Fights Many Diseases",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Public Health Service report says epidemic averted in Mississippi flood area"
+ },
+ {
+  "id": "california-eagle/1929-05-31/p6/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Floods Render 50,000 Acres Useless",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "1929 backwater flooding in Arkansas, not the 1927 flood"
+ },
+ {
+  "id": "amsterdam-news/1929-06-05/p2/a15",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Citizens and Convicts Fight Levee Break",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "1929 Greenville levee threat, convicts working"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p3/a4",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Moton biography mentions 1927 chairmanship of Colored Advisory Commission; OCR jumbled with ads"
+ },
+ {
+  "id": "new-york-age/1929-06-29/p3/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Harvard University Confers Degree Master of Arts Upon Dr. R. R. Moton",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Harvard degree for Moton; one line on flood commission"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-10/p3/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Church Must Save Negro or Lose Its Own Soul",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Welfare A. Battle"
+  ],
+  "event_date": "",
+  "notes": "Welfare worker Battle lists floods and relief reaching Negro sufferers as a discouragement; text cut off"
+ },
+ {
+  "id": "chicago-defender/1929-10-26/p4/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Gives Annual Report",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Tuskegee annual report lists Mississippi flood relief among topics"
+ },
+ {
+  "id": "california-eagle/1929-11-01/p7/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Convict Is Again a Hero",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Trusty convict credited for meritorious service in 1927 flood crisis at Angola"
+ },
+ {
+  "id": "baltimore-afro-american/1929-11-16/p6/a5",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Community Alibis",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Baltimore fell short of Mississippi Flood Relief quota, one line"
+ },
+ {
+  "id": "baltimore-afro-american/1929-11-16/p6/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled duplicate of Community Alibis column"
+ },
+ {
+  "id": "washington-tribune/1930-02-28/p2/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Prophet Andrew Jones Predicts World War",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Andrew Jones"
+  ],
+  "event_date": "",
+  "notes": "Prophet claimed to predict the 1927 flood"
+ },
+ {
+  "id": "chicago-defender/1930-04-05/p3/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Southern U Head Reconsiders Offer to Take Liberian Post",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. S. Clark",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Hoover knew Southern University president J. S. Clark from 1927 flood relief work"
+ },
+ {
+  "id": "chicago-defender/1930-04-26/p7/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Record ad lists Charlie Patton \"High Water Everywhere\" (flood song) among many records; page_text_after has French flood benefit, not relevant"
+ },
+ {
+  "id": "chicago-defender/1930-07-05/p10/a23",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Bookshelf",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Book review of novel; birth during high water, not the 1927 flood"
+ },
+ {
+  "id": "richmond-planet/1930-09-06/p1/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Will Negro Farmers Get Their Share",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Drought loans from leftover storm and flood relief funds; asks if Negro farmers get share"
+ },
+ {
+  "id": "richmond-planet/1930-09-13/p9/a5",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Illustrated Feature Section: Flood Serial",
+  "description": "Installment of serial novel: Chicago youth Carl and fellow flood refugee drift down the Mississippi on a tree past marooned victims and uniformed men.",
+  "quote": "",
+  "people": [
+   "Carl",
+   "Hotshot"
+  ],
+  "event_date": "",
+  "notes": "Fiction; synopsis mentions levee gang labor and flood refugees; page_text_before continues text"
+ },
+ {
+  "id": "richmond-planet/1930-09-13/p9/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Synopsis",
+  "description": "Serial novel installment with synopsis: a Black northerner caught by flood forced to labor on a levee gang under a threatening boss.",
+  "quote": "",
+  "people": [
+   "Carl",
+   "Hotshot"
+  ],
+  "event_date": "",
+  "notes": "Fiction; mostly dialogue; synopsis is the flood-relevant part"
+ },
+ {
+  "id": "negro-world/1930-09-20/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Give the Negro Relief, Too",
+  "description": "Editorial reprint warning Hoover that Negro sufferers are usually passed over in relief, calling his Mississippi flood relief record nothing to boast of.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Credited to The Washington World"
+ },
+ {
+  "id": "richmond-planet/1930-09-20/p9/a8",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Carl a Bit Anxious",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serial novel installment with no flood content here"
+ }
+]

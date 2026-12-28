@@ -1,0 +1,381 @@
+[
+ {
+  "id": "houston-informer/1928-05-12/p3/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Wire item (ANP) on Extension Service funds for farmers in flooded Mississippi valley; OCR says \"Minnesota\"; flood in passing"
+ },
+ {
+  "id": "omaha-monitor/1928-05-25/p1/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Improved Labor Conditions Now Impending, Claim",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood control bill signing and expected demand for Black labor; flood-control aftermath, not refugees"
+ },
+ {
+  "id": "cleveland-gazette/1928-05-26/p3/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Walter White speech in Cleveland quotes \"black peonage and discrimination galore\" in flood area; text cuts off"
+ },
+ {
+  "id": "washington-tribune/1928-06-08/p10/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial urging Black voters to back Hoover, citing his fair handling of Black flood refugees in the camps and his ending of Commerce Department segregation.",
+  "quote": "The absolutely fair and impartial handling of the thousands of Negro flood sufferers in the Mississippi valley last year.",
+  "people": [
+   "Herbert Hoover",
+   "Al Smith",
+   "Calvin Coolidge"
+  ],
+  "event_date": "1928-06",
+  "notes": "Headline missing; opening is in page_text_before; runs on into page_text_after; flood is one of two Hoover points"
+ },
+ {
+  "id": "baltimore-afro-american/1928-06-23/p6/a8",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "On Druid Hill Ave. In Kansas City",
+  "description": "H. L. Mencken's report from the 1928 Republican convention on Holsey and Barnett lobbying for Hoover because he insisted refugees be succored and appointed eminent Black men over them.",
+  "quote": "Left to the mercies of the governor, the refugees would have fared badly, but Dr. Hoover insisted that they be succored.",
+  "people": [
+   "H. L. Mencken",
+   "A. F. Holsey",
+   "Claude A. Barnett",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-06",
+  "notes": "Reprinted from Kansas City Star; OCR garbled; page holds several unrelated reprinted columns; flood is a paragraph"
+ },
+ {
+  "id": "baltimore-afro-american/1928-06-23/p20/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Back From Flood Land",
+  "description": "Brief note that Prof. C. B. Ingram, who taught in the Louisiana Delta during the flood, found conditions deplorable.",
+  "quote": "",
+  "people": [
+   "C. B. Ingram"
+  ],
+  "event_date": "",
+  "notes": "Very short; fuller version in baltimore-afro-american/1928-06-30/p4/a7"
+ },
+ {
+  "id": "baltimore-afro-american/1928-06-30/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Interbreeding Evil of Delta Country",
+  "description": "Teacher back from the Louisiana Delta tells the Afro Club of plantation peonage, refugees in Red Cross camps eager to return, and ignorance of flood warnings.",
+  "quote": "In spite of the actual slavery which existed, the refugees in the red cross camps could hardly wait for the waters to subside so they might return to the plantations.",
+  "people": [
+   "C. B. Ingram",
+   "Red Cross",
+   "Afro-American Club"
+  ],
+  "event_date": "1928-06",
+  "notes": "Condescending framing by speaker; OCR noisy; ends with unrelated item"
+ },
+ {
+  "id": "gary-american/1928-07-13/p1/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Permanent Good Will Arise Out of Disaster",
+  "description": "Second half of Red Cross vice chairman's account of public-health and crop-diversification gains from flood relief.",
+  "quote": "",
+  "people": [
+   "James L. Fieser",
+   "American Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Continuation of gary-american/1928-07-13/p1/a8 (the same story split); headline from page_text_before; quoted from Red Cross Courier; not about Black refugees specifically"
+ },
+ {
+  "id": "gary-american/1928-07-13/p1/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Great Flood Seen Benefit by Red Cross",
+  "description": "Red Cross vice chairman Fieser claims the 1927 flood and relief work built civic leadership across racial lines; official, self-congratulatory view of relief.",
+  "quote": "",
+  "people": [
+   "James L. Fieser",
+   "American Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Quoted from Red Cross Courier; first half only, continues in a7; no mention of Black refugees or camp abuses"
+ },
+ {
+  "id": "seattle-enterprise/1928-09-13/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Black Migration From Mississippi Continues",
+  "description": "Short report that flood-driven loss of Delta laborers has left cotton-harvest labor scarce and Black migration out of Mississippi continuing.",
+  "quote": "",
+  "people": [
+   "Delta laborers"
+  ],
+  "event_date": "1928-09",
+  "notes": "Very short; datelined Clarksdale"
+ },
+ {
+  "id": "baltimore-afro-american/1928-10-20/p2/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "DuBois Thinks 'Al' Muffed Chance For Race Vote",
+  "description": "W. E. B. DuBois in The Nation: charges Hoover first denied Red Cross discrimination in the flood, then buried the Black committee's confirming report.",
+  "quote": "When it was brought to his attention that the Red Cross was discriminating outrageously in Mississippi flood, Hoover at first denied it vehemently.",
+  "people": [
+   "W. E. B. DuBois",
+   "Herbert Hoover",
+   "Al Smith",
+   "Robert R. Moton",
+   "Red Cross"
+  ],
+  "event_date": "1928-10",
+  "notes": "Flood is one section of a larger campaign essay; OCR garbled; flood paragraph partly mangled; text opens with byline Peter Brown"
+ },
+ {
+  "id": "baltimore-afro-american/1928-10-27/p7/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Says Hoover Hushed Up a Flood Report",
+  "description": "Atlantic City rally speech by Isaac Nutter accusing Hoover of suppressing a report on Red Cross discrimination against Black refugees, citing Walter White's NAACP report.",
+  "quote": "",
+  "people": [
+   "Isaac Nutter",
+   "Herbert Hoover",
+   "Walter White",
+   "Red Cross"
+  ],
+  "event_date": "1928-10",
+  "notes": "Headline is on page; flood claim only a few lines at the end of a rally report; OCR noisy"
+ },
+ {
+  "id": "houston-informer/1928-10-27/p6/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Is Al Smith Afraid of the South?",
+  "description": "DuBois essay (The Nation) faulting both parties, including charge that Hoover denied then suppressed findings of Red Cross discrimination in Mississippi flood relief.",
+  "quote": "",
+  "people": [
+   "W. E. B. DuBois",
+   "Herbert Hoover",
+   "Al Smith"
+  ],
+  "event_date": "1928-10",
+  "notes": "Same DuBois essay as baltimore-afro-american/1928-10-20/p2/a3; badly garbled OCR; flood is a single sentence in a long piece; consider mention"
+ },
+ {
+  "id": "houston-informer/1928-10-27/p8/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "An Infamous Canard Exposed!",
+  "description": "Editorial refuting the rumor that Hoover danced with a Black woman at Mound Bayou during flood rehabilitation, then turning on Southern Democrats' hypocrisy about race-mixing.",
+  "quote": "We would prefer the dancing Nordic to the one who leaves visible signs of his cohabitation with some colored woman!",
+  "people": [
+   "Herbert Hoover",
+   "Mound Bayou",
+   "Al Smith"
+  ],
+  "event_date": "1928-10",
+  "notes": "OCR slips: Missouri for Mississippi; flood relief is context for the rumor"
+ },
+ {
+  "id": "negro-world/1928-10-27/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hoover's Cloven Hoof",
+  "description": "Negro World editorial attacking Hoover's angry denial of dancing with a Black woman at Mound Bayou during the 1927 flood as an insult to Black women.",
+  "quote": "Can any Negro man or woman, retaining the slightest vestige of racial self-respect, vote for such a man as this?",
+  "people": [
+   "Herbert Hoover",
+   "Theodore Bilbo",
+   "Mary Booze",
+   "Mound Bayou"
+  ],
+  "event_date": "1928-10",
+  "notes": "Text opens with an unrelated India editorial; Hoover editorial repeated in garbled OCR; flood only the setting of the rumor"
+ },
+ {
+  "id": "california-eagle/1928-11-02/p6/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Column with a paragraph on Gov. Bilbo's rumor that Hoover danced with a Black woman while visiting for flood relief; flood only setting"
+ },
+ {
+  "id": "dallas-express/1928-11-03/p9/a2",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction by Caroline Stanwix; flood and migration are plot background; continues on another page"
+ },
+ {
+  "id": "california-eagle/1928-11-09/p6/a12",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Column on the Red Cross's $17.4 million Mississippi flood relief report, noting verified discrimination against Black sufferers and the same complaints now from Florida.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1928-11",
+  "notes": "Flood is one paragraph of a multi-topic column; headline blank (stars); OCR in a15/a16 neighbors duplicates it"
+ },
+ {
+  "id": "california-eagle/1928-11-09/p6/a16",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled duplicate OCR of the California Eagle column that includes the Red Cross flood-relief discrimination paragraph; see a12"
+ },
+ {
+  "id": "california-eagle/1928-11-09/p6/a15",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled duplicate OCR fragment of the same California Eagle column (a12); see that item"
+ },
+ {
+  "id": "houston-informer/1928-11-24/p2/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Red Cross Seed Produce Crops in Flood Area",
+  "description": "ANP report that Red Cross seed distributed to flood sufferers in seven states produced crops valued at $48.5 million in 1927 and 1928.",
+  "quote": "",
+  "people": [
+   "American Red Cross"
+  ],
+  "event_date": "1928-11",
+  "notes": "Statistical Red Cross rehabilitation item; no mention of race; text runs on into unrelated DuBois literary essay"
+ },
+ {
+  "id": "baltimore-afro-american/1929-04-20/p9/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Mules Worth Most",
+  "description": "Daily Worker report of a Workers Interracial League speaker saying planters demanded mules be saved from the flood before Black workers, and Red Cross gave whites twice as much.",
+  "quote": "",
+  "people": [
+   "Workers Interracial League",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Reprint from N.Y. Daily Worker, one short paragraph appended to a humor list; headline from page_text_before"
+ },
+ {
+  "id": "amsterdam-news/1929-04-24/p13/a10",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Refugees in Chaney's Newest",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Film news about Lon Chaney's \"Thunder,\" whose flood scene employed Black extras and portrays Red Cross segregation; evokes floods generally, not clearly 1927"
+ },
+ {
+  "id": "amsterdam-news/1929-05-15/p13/a3",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "At Harlem Theatres",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Theatre column; Lafayette added attraction \"The Mississippi Flood\" (apparently a show or film), no details"
+ },
+ {
+  "id": "new-york-age/1929-05-18/p6/a14",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Theatre ad copy repeating Lafayette notice of an added attraction \"The Mississippi Flood\"; no details"
+ }
+]

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "chicago-defender/1921-07-09/p15/a11",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Application for Pardon",
+  "description": "Legal notice signed by Mrs. Ida B. Wells-Barnett announcing a pardon application in Springfield for a life-term prisoner, showing her legal advocacy work.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Walter Calm"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; prisoner name uncertain; classified-ad column"
+ },
+ {
+  "id": "omaha-monitor/1921-07-14/p1/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Called National Issue",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only 'Mr. Barnett' appears, arguing the Mason case; not her. Barnett identity unclear"
+ },
+ {
+  "id": "chicago-whip/1921-07-16/p1/a17",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "East St. Louis Riot Victims Paid",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "No mention of her"
+ },
+ {
+  "id": "baltimore-afro-american/1921-07-22/p12/a3",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "No mention of her"
+ },
+ {
+  "id": "chicago-whip/1921-07-30/p8/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Clubs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Listed among guests at South Side Literary Society opening; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1921-08-06/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Equal Rights League convention announcement",
+  "description": "Announcement from Mrs. Wells-Barnett as national committee member calling delegates to the National Equal Rights League convention in Chicago, listing its agenda including the Klan and an anti-lynching defense bureau.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League"
+  ],
+  "event_date": "1921-09",
+  "notes": "Name OCR'd 'Wells-Bergstrom'; Grand Boulevard address fits her; OCR garbled; headline missing"
+ },
+ {
+  "id": "chicago-whip/1921-08-06/p5/a16",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Final Respects Paid to Mrs. Mosely",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1921-07",
+  "notes": "She read the family obituary at funeral"
+ },
+ {
+  "id": "chicago-broad-ax/1921-08-13/p3/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Luncheon at the Appomattox Club for Fort Dearborn Hospital",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1921-08",
+  "notes": "She was one of several speakers"
+ },
+ {
+  "id": "chicago-defender/1921-08-13/p4/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Start Hospital Campaign",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1921-08",
+  "notes": "Garbled version of Fort Dearborn Hospital luncheon notice; she is one of several speakers"
+ },
+ {
+  "id": "chicago-defender/1921-08-20/p5/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Defender Brings First Donation to Hospital",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1921-08",
+  "notes": "She made an appeal for volunteers for Fort Dearborn Hospital campaign; one sentence"
+ },
+ {
+  "id": "omaha-monitor/1921-08-25/p1/a11",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Elaine Men to Be Executed",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage without her"
+ },
+ {
+  "id": "iowa-bystander/1921-09-01/p1/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "N.A.A.C.P. Fights for Prisoners",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage without her"
+ },
+ {
+  "id": "chicago-broad-ax/1921-09-03/p2/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Equal Rights League Meeting",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "National Equal Rights League"
+  ],
+  "event_date": "1921-09",
+  "notes": "F. L. Barnett chairs a professional men's committee; she is not named"
+ },
+ {
+  "id": "iowa-bystander/1921-09-22/p1/a10",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Riot Victims Get Rehearing",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage without her"
+ },
+ {
+  "id": "chicago-broad-ax/1921-09-24/p3/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The National Equal Rights League",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1921-09",
+  "notes": "'Lawyer and Mrs. F. L. Barnett' listed among Chicago contributors to League convention"
+ },
+ {
+  "id": "chicago-whip/1921-09-24/p3/a12",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Clubs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "She introduced speaker Lewis Gregory at Metropolitan Sunday Evening Club"
+ },
+ {
+  "id": "negro-world/1921-10-01/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Dr. Du Bois' Modus Operandi",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "W. E. B. Du Bois",
+   "William Monroe Trotter"
+  ],
+  "event_date": "",
+  "notes": "Single sentence says Du Bois took her anti-lynching campaign into the NAACP without crediting her; piece is about Du Bois"
+ },
+ {
+  "id": "omaha-monitor/1921-10-06/p1/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Review of Case",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage without her"
+ },
+ {
+  "id": "minnesota-messenger/1921-10-29/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Francis to Assist in Duluth Case",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Max Mason"
+  ],
+  "event_date": "",
+  "notes": "Ferdinand Barnett as counsel in Duluth Mason appeal; she is not involved"
+ },
+ {
+  "id": "minnesota-messenger/1921-11-05/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "NAACP funding letter and Messenger reply",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Walter F. White"
+  ],
+  "event_date": "",
+  "notes": "Only a passing reference to Atty. F. L. Barnett soliciting Duluth funds"
+ },
+ {
+  "id": "savannah-tribune/1921-11-10/p1/a18",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Arkansas Sues Phillips County",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage without her"
+ },
+ {
+  "id": "chicago-whip/1921-11-19/p3/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Clubs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alfreda Barnett",
+   "Ida Barnett"
+  ],
+  "event_date": "",
+  "notes": "Her daughters listed as law stenographers in a girls' club roster"
+ },
+ {
+  "id": "chicago-whip/1921-12-03/p4/a0",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "No mention of her; Third District state senate campaign"
+ },
+ {
+  "id": "baltimore-afro-american/1921-12-16/p12/a3",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Not That Kind of Freedom",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage without her"
+ },
+ {
+  "id": "chicago-whip/1921-12-24/p2/a19",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Review of the Annual Literary Contest",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "1921-12",
+  "notes": "'Miss Ida Wells-Barnett' (likely her daughter) played piano"
+ }
+]

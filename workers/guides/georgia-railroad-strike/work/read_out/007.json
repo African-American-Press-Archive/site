@@ -1,0 +1,399 @@
+[
+ {
+  "id": "indianapolis-freeman/1911-07-15/p3/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Items of Race Interest",
+  "description": "",
+  "quote": "",
+  "people": [
+   "C. J. Goff",
+   "Southern Railway"
+  ],
+  "event_date": "1911-07",
+  "notes": "Paragraph in race-news roundup after a clairvoyant ad: Southern Railway settlement limits Negro firemen to a percentage of whites."
+ },
+ {
+  "id": "colorado-statesman/1911-07-22/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Race News",
+  "description": "",
+  "quote": "",
+  "people": [
+   "C. J. Goff",
+   "Southern Railway"
+  ],
+  "event_date": "1911-07",
+  "notes": "One paragraph on Southern Railway terms limiting Negro firemen; rest of roundup unrelated."
+ },
+ {
+  "id": "new-york-age/1911-10-05/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Correspondent's report from Augusta on a 1911 firemen's strike tying up the Georgia & Florida Railroad, with Black firemen joining white strikers and Black crowds stopping trains.",
+  "quote": "The Negroes are as violent as the whites and declare that no trains shall run until the road grants the demands of the Negro firemen.",
+  "people": [
+   "Georgia & Florida Railroad"
+  ],
+  "event_date": "1911-10",
+  "notes": "Headline is a byline; Augusta item is first paragraph of the text, rest unrelated."
+ },
+ {
+  "id": "cleveland-gazette/1911-10-14/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Another Outrage!",
+  "description": "Ohio law dismissed Black train porters because the all-white Brotherhood of Railway Trainmen would not admit Black brakemen; DuBois's Crisis comment on why Black men become scabs.",
+  "quote": "Then in spite of such movements as this the laboring men of America ask why Negro men are scabs.",
+  "people": [
+   "W. E. B. DuBois",
+   "Brotherhood of Railway Trainmen",
+   "Big Four Railway"
+  ],
+  "event_date": "",
+  "notes": "Text then runs into unrelated items; DuBois quoted from The Crisis."
+ },
+ {
+  "id": "chicago-defender/1911-12-16/p8/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "In the Railroad Center",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. R. Winston",
+   "Colored Railroad Men's Union"
+  ],
+  "event_date": "1911-12",
+  "notes": "Railroad-workers' social column plugging a new Colored Railroad Men's Union in Chicago that includes colored firemen; social notes otherwise."
+ },
+ {
+  "id": "savannah-tribune/1912-03-02/p6/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Strike Against Negroes Prevented by a Black Man's Faithfulness",
+  "description": "Short story in which a railroad president refuses a firemen's brotherhood demand to lay off all Negro firemen, citing a Black fireman's past service.",
+  "quote": "",
+  "people": [
+   "Welborn Victor Jenkins",
+   "Alonzo Bryant"
+  ],
+  "event_date": "",
+  "notes": "Fiction from Southern Life Magazine; text cuts off mid-story and continues past the item."
+ },
+ {
+  "id": "savannah-tribune/1912-08-17/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Savannah editorial arguing a Georgia bill requiring firemen to read train orders aims to eliminate Negro firemen, and asking that it apply equally to white firemen.",
+  "quote": "All that we ask is a fair field and no favor.",
+  "people": [
+   "Georgia legislature"
+  ],
+  "event_date": "1912-08",
+  "notes": "Headline missing; the relevant editorial follows an unrelated Labor Day editorial in the same text block."
+ },
+ {
+  "id": "advocate/1912-08-22/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Notes on Racial Progress",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1912-08",
+  "notes": "One sentence says Georgia Negro firemen fear dismissal under a pending state bill; rest is unrelated notes and Roosevelt endorsement."
+ },
+ {
+  "id": "chicago-defender/1913-03-01/p1/a17",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Injustice and Folly in Georgia",
+  "description": "James Samuel Stemons on the Georgia bill to bar Negro firemen and the nationwide displacement of Black workers, with causes and a proposed remedy.",
+  "quote": "They are being systematically displaced from the branches of labor formerly open to them, while no corresponding branches of labor are being opened to them.",
+  "people": [
+   "James Samuel Stemons",
+   "Georgia legislature"
+  ],
+  "event_date": "1913-02",
+  "notes": "From The Congregationalist and Christian World; text begins with an unrelated Maywood entertainment item and is truncated."
+ },
+ {
+  "id": "new-york-age/1913-03-13/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Movement to Oust Railroad Porters",
+  "description": "Report that Locomotive Brotherhood-backed Full Crew bills in Western states aim to eliminate Black train porters; the porters are unorganized.",
+  "quote": "",
+  "people": [
+   "Locomotive Brotherhood"
+  ],
+  "event_date": "1913-03-11",
+  "notes": "Wire-like special story also run in Cleveland Gazette and Colorado Statesman; text includes an unrelated NACW address."
+ },
+ {
+  "id": "colorado-statesman/1913-03-22/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "",
+  "description": "Second half of the Full Crew bill story: Brotherhood-backed bills meant to end employment of Black train porters.",
+  "quote": "",
+  "people": [
+   "Locomotive Brotherhood"
+  ],
+  "event_date": "1913-03",
+  "notes": "Continuation of the story headed Movement to Oust Railroad Porters; fragment, followed by unrelated items."
+ },
+ {
+  "id": "cleveland-gazette/1913-04-26/p2/a10",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "A. A. Goodrich"
+  ],
+  "event_date": "1913-04-27",
+  "notes": "Small notice calling all colored engineers and firemen to a meeting at 3319 Central Ave.; surrounded by ads."
+ },
+ {
+  "id": "denver-star/1913-05-03/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mr. Railroad Man, Are You Thinking?",
+  "description": "Editorial warning Black railroad men that the Brotherhood behind the Full Crew bill will return, urging them to organize and prepare homesteads.",
+  "quote": "Use your job today for a stepping stone of tomorrow.",
+  "people": [
+   "Locomotive Brotherhood"
+  ],
+  "event_date": "",
+  "notes": "Draws on the same wire story as the New York Age item."
+ },
+ {
+  "id": "chicago-defender/1913-05-10/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Full Crew Bill",
+  "description": "Editorial on the Brotherhood of Railroad Trainmen's Full Crew bill as class legislation that would discharge every chair-car porter, as in Ohio.",
+  "quote": "This is one of the few national organizations which draws the color line in its constitution.",
+  "people": [
+   "Brotherhood of Railroad Trainmen"
+  ],
+  "event_date": "",
+  "notes": "First paragraph only is on topic; other editorial paragraphs unrelated."
+ },
+ {
+  "id": "kansas-city-sun/1914-11-28/p1/a23",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Train Porters Pleased",
+  "description": "Santa Fe train porters thank Kansas City clergy for helping defeat Missouri's Full Crew amendment, which would have cost Black porters their jobs.",
+  "quote": "",
+  "people": [
+   "Alice Thomas",
+   "C. A. Fox",
+   "M. J. Fortner",
+   "N. C. Gerren"
+  ],
+  "event_date": "1914-11",
+  "notes": "Signatories at end include porters; the Mrs. Thomas lines at the start belong to a preceding item."
+ },
+ {
+  "id": "colorado-statesman/1915-01-30/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Negro Firemen Displaced by White",
+  "description": "Chicago arbitration of enginemen's wage demands: railroad attorney charges including Yazoo & Mississippi Valley Negro firemen would replace them with whites; Negroes excluded from brotherhoods.",
+  "quote": "Negroes are not eligible to membership in the brotherhoods of enginemen.",
+  "people": [
+   "James M. Sheean",
+   "W. S. Carter",
+   "J. H. Keefe"
+  ],
+  "event_date": "1915-01-27",
+  "notes": "Headline OCR 'Firemend'."
+ },
+ {
+  "id": "mcdowell-times/1915-02-19/p2/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "McDowell Editors Claim Full Crew and Experience Measures Are Unfair",
+  "description": "McDowell Times publishers' protest to West Virginia legislators that Full Crew and Experience bills would push Black porters and others off the railroads.",
+  "quote": "Such words as \"Non promotable\" applies only to Negroes and \"competent and experienced\" to whites in railroad parlance.",
+  "people": [
+   "McDowell Times",
+   "Norfolk & Western"
+  ],
+  "event_date": "1915-02-09",
+  "notes": "Text begins with an unrelated card of thanks."
+ },
+ {
+  "id": "mcdowell-times/1915-02-19/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment of the West Virginia hearing coverage: attorney A. G. Froe protests the Full Crew bill for Negro railroad employees, plus praise for T. Edward Hill.",
+  "quote": "",
+  "people": [
+   "A. G. Froe",
+   "T. Edward Hill",
+   "Governor Hatfield"
+  ],
+  "event_date": "1915-02-16",
+  "notes": "Mid-article fragment; the full story is the Negro Attorneys item that follows on the page."
+ },
+ {
+  "id": "mcdowell-times/1915-02-19/p2/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negro Attorneys Appear Before Senate Committee, Protest Against \"Full Crew\" Bill",
+  "description": "West Virginia Senate hearing at which Black attorneys E. H. Harper and A. G. Froe argued the Full Crew bill would drive Black porters off the railroads.",
+  "quote": "The bill would put out of the train service every Negro porter in the state.",
+  "people": [
+   "E. H. Harper",
+   "A. G. Froe",
+   "Brotherhood of Railroad Trainmen"
+  ],
+  "event_date": "1915-02-16",
+  "notes": "Headline split between page_text_before and text; continues past a break."
+ },
+ {
+  "id": "mcdowell-times/1915-03-05/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Brotherhood Is Sore",
+  "description": "Editorial answering a Brotherhood attack on Senator Godbey, charging the Brotherhood tried to eliminate Negroes from Norfolk & Western jobs as 'nonpromotable' men.",
+  "quote": "The Brotherhood for many years has consistently attempted to entirely eliminate the Negro from railroad service.",
+  "people": [
+   "Senator Godbey",
+   "Doak",
+   "W. S. Battle",
+   "Norfolk & Western"
+  ],
+  "event_date": "1915-03-05",
+  "notes": "Text begins with an unrelated sentence; columns are intermixed on the page."
+ },
+ {
+  "id": "mcdowell-times/1915-03-05/p2/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Second half of the editorial 'The Brotherhood Is Sore': Negro attorneys demolish the Brotherhood's case and the Full Crew bill is killed.",
+  "quote": "",
+  "people": [
+   "Senator Godbey",
+   "Doak"
+  ],
+  "event_date": "1915-03-05",
+  "notes": "Fragment duplicating the end of the editorial; OCR columns garbled."
+ },
+ {
+  "id": "mcdowell-times/1915-03-05/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Brotherhood Is Sore",
+  "description": "Editorial rebutting the Brotherhood over the Full Crew bill hearing, but the OCR is badly garbled with anniversary text mixed in.",
+  "quote": "",
+  "people": [
+   "Senator Godbey"
+  ],
+  "event_date": "1915-03-05",
+  "notes": "Garbled duplicate of the clean version in the other McDowell Times item; prefer that one."
+ },
+ {
+  "id": "colorado-statesman/1916-01-15/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "I. S. Cousins",
+   "Brotherhood of Locomotive Engineers"
+  ],
+  "event_date": "1916-01",
+  "notes": "Engineers' lodge had a man removed from a preferred run by charging he was not white; he won libel damages. Headline not found; the item is unrelated to Black workers directly."
+ },
+ {
+  "id": "mcdowell-times/1916-07-07/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Blackhanders Drive Negroes from Train",
+  "description": "Natchez report that Black brakemen on the Yazoo & Mississippi Valley are being forced out by black-hand letters and shootings from ambush.",
+  "quote": "Several of those who have failed to take the advice have been shot from ambush.",
+  "people": [
+   "Yazoo & Mississippi Valley Railroad"
+  ],
+  "event_date": "1916-06-29",
+  "notes": "Also in California Eagle."
+ },
+ {
+  "id": "new-york-age/1916-09-07/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Census-based figures from Charles E. Hall on Black railroad employees, including 5,188 locomotive firemen, who a threatened 1916 railroad strike would have affected.",
+  "quote": "",
+  "people": [
+   "Charles E. Hall"
+  ],
+  "event_date": "1916-09",
+  "notes": "Headline missing; item is a short paragraph between unrelated stories."
+ }
+]

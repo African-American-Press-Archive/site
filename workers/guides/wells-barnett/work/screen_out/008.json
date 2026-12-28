@@ -1,0 +1,1252 @@
+[
+{
+"id": "kansas-city-sun/1916-09-16/p5/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1916-09-22/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1916-09-23/p4/a14",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-09-23/p4/a17",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-09-23/p5/a5",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "chicago-defender/1916-09-23/p10/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-09-23/p10/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "springfield-forum/1916-09-23/p4/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "mcdowell-times/1916-09-29/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1916-09-30/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-09-30/p9/a25",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-09-30/p9/a26",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "cleveland-advocate/1916-09-30/p1/a7",
+"relevance": "core",
+"genre": "letter"
+},
+{
+"id": "colorado-statesman/1916-09-30/p5/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-10-07/p4/a2",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1916-10-07/p1/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-10-07/p1/a26",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "springfield-forum/1916-10-07/p1/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "springfield-forum/1916-10-07/p1/a15",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "springfield-forum/1916-10-07/p2/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1916-10-07/p5/a1",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "new-york-age/1916-10-12/p1/a16",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-blade/1916-10-12/p1/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "wisconsin-weekly-blade/1916-10-12/p1/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1916-10-14/p1/a0",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1916-10-14/p1/a14",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-10-14/p1/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-10-14/p4/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-10-14/p2/a16",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "savannah-tribune/1916-10-14/p7/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-10-21/p5/a12",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "omaha-monitor/1916-10-21/p11/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1916-10-21/p12/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-10-28/p8/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-10-28/p8/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-10-28/p9/a19",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "denver-star/1916-10-28/p3/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "omaha-monitor/1916-10-28/p13/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-11-04/p5/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-11-04/p9/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1916-11-04/p1/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "kansas-city-sun/1916-11-04/p1/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1916-11-04/p2/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1916-11-09/p8/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-11-11/p6/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-11-11/p6/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "springfield-forum/1916-11-11/p2/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1916-11-16/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1916-11-16/p1/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "plaindealer/1916-11-17/p3/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-11-18/p5/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-11-18/p1/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-11-18/p5/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "indianapolis-freeman/1916-11-18/p3/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1916-11-25/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-11-25/p4/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1916-12-02/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-12-02/p8/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1916-12-02/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1916-12-02/p9/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "washington-bee/1916-12-02/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1916-12-07/p2/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1916-12-09/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1916-12-09/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1916-12-11/p1/a17",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1916-12-14/p5/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1916-12-14/p5/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "wisconsin-weekly-blade/1916-12-14/p3/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "springfield-forum/1916-12-16/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "twin-city-star/1916-12-16/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1916-12-21/p5/a11",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1916-12-23/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-12-23/p5/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1916-12-30/p4/a13",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1916-12-30/p4/a17",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1916-12-30/p9/a14",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1916-12-30/p12/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1917-01-04/p8/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-01-13/p4/a15",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-01-13/p4/a16",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1917-01-13/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "twin-city-star/1917-01-13/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-01-27/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-01-27/p1/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-01-27/p4/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-01-27/p4/a7",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-01-27/p4/a9",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-01-27/p13/a12",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1917-02-01/p8/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-02-03/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-02-03/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-03/p4/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-03/p4/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-02-03/p9/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-02-03/p10/a11",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "st-paul-appeal/1917-02-03/p4/a19",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "nashville-globe/1917-02-09/p5/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-02-10/p1/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-10/p1/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-10/p4/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-10/p4/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-10/p4/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-10/p5/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-02-10/p9/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-02-10/p9/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "norfolk-journal-and-guide/1917-02-10/p3/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "nashville-globe/1917-02-16/p3/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-02-17/p5/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-17/p5/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-17/p5/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-02-17/p8/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-advocate/1917-02-17/p3/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1917-02-23/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "iowa-bystander/1917-02-23/p3/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-02-24/p4/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-03-03/p5/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-03/p4/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-03/p4/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-03-10/p1/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-10/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-03-10/p6/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "kansas-city-advocate/1917-03-16/p2/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-03-17/p1/a13",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-03-17/p4/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-03-17/p4/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-17/p6/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-24/p8/a13",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-03-31/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-31/p2/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-03-31/p5/a1",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-31/p5/a12",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-03-31/p8/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1917-04-05/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1917-04-05/p5/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1917-04-12/p2/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-04-21/p4/a3",
+"relevance": "core",
+"genre": "column"
+},
+{
+"id": "chicago-broad-ax/1917-04-21/p4/a8",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-04-21/p1/a6",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-04-21/p1/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-04-28/p4/a13",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "new-york-age/1917-05-03/p4/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-05-05/p4/a12",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "new-york-age/1917-05-10/p2/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-05-12/p4/a4",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-05-12/p4/a5",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-05-19/p1/a7",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-05-19/p1/a8",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-05-19/p5/a1",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-advocate/1917-05-19/p5/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-05-26/p1/a2",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-05-26/p1/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-05-26/p4/a10",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-05-26/p5/a14",
+"relevance": "mention",
+"genre": "column"
+},
+{
+"id": "chicago-defender/1917-05-26/p3/a9",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "iowa-bystander/1917-06-01/p3/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "mcdowell-times/1917-06-01/p2/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-06-02/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-06-02/p4/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-06-02/p8/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-louis-argus/1917-06-08/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-06-08/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-06-09/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-06-09/p5/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-06-09/p3/a10",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-06-09/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1917-06-09/p7/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-06-09/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "twin-city-star/1917-06-14/p2/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-06-16/p5/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1917-06-16/p8/a6",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "kansas-city-advocate/1917-06-22/p3/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-06-23/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-06-23/p5/a3",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-06-23/p6/a0",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "savannah-tribune/1917-06-23/p6/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-06-30/p4/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-defender/1917-06-30/p7/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-06-30/p8/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-06-30/p8/a12",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-06-30/p12/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "twin-city-star/1917-06-30/p4/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-advocate/1917-07-06/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "nashville-globe/1917-07-06/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "nashville-globe/1917-07-06/p4/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-06/p1/a11",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "st-louis-argus/1917-07-06/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-06/p4/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-06/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-07/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-07/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-07/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-07/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-07/p1/a16",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1917-07-07/p4/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-07-07/p1/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-defender/1917-07-07/p8/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "colorado-statesman/1917-07-07/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1917-07-07/p4/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1917-07-07/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1917-07-07/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1917-07-07/p5/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "norfolk-journal-and-guide/1917-07-07/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-07-07/p1/a15",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "pioneer-press/1917-07-07/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1917-07-07/p10/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1917-07-07/p17/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "twin-city-star/1917-07-07/p6/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1917-07-12/p1/a13",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-12/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-12/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-12/p1/a14",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-advocate/1917-07-13/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "metropolis-weekly-gazette/1917-07-13/p4/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-14/p1/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "baltimore-afro-american/1917-07-14/p1/a16",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "baltimore-afro-american/1917-07-14/p3/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-07-14/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-07-14/p1/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-07-14/p4/a5",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-14/p4/a11",
+"relevance": "core",
+"genre": "other"
+},
+{
+"id": "cleveland-gazette/1917-07-14/p3/a9",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1917-07-14/p1/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "denver-star/1917-07-14/p1/a4",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "kansas-city-sun/1917-07-14/p1/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "norfolk-journal-and-guide/1917-07-14/p1/a16",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "norfolk-journal-and-guide/1917-07-14/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-07-14/p1/a18",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-07-14/p1/a19",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-07-14/p2/a6",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1917-07-14/p1/a12",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "twin-city-star/1917-07-14/p1/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "new-york-age/1917-07-19/p1/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-20/p1/a1",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-20/p4/a2",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-20/p4/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-20/p5/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p1/a1",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p1/a2",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p1/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p1/a4",
+"relevance": "mention",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p1/a5",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p4/a5",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-07-21/p5/a14",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "cleveland-gazette/1917-07-21/p3/a7",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "omaha-monitor/1917-07-21/p1/a8",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "richmond-planet/1917-07-21/p10/a0",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-27/p1/a3",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "st-louis-argus/1917-07-27/p2/a10",
+"relevance": "no",
+"genre": "other"
+},
+{
+"id": "chicago-broad-ax/1917-07-28/p1/a3",
+"relevance": "core",
+"genre": "news"
+},
+{
+"id": "chicago-broad-ax/1917-07-28/p4/a6",
+"relevance": "core",
+"genre": "news"
+}
+]

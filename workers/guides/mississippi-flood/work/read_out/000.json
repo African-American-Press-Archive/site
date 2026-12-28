@@ -1,0 +1,378 @@
+[
+ {
+  "id": "negro-world/1927-03-30/p6/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Menace of Epidemics",
+  "description": "Red Cross director Baker warns of typhoid and disease in the flood zone and the ruin of small farmers' stock and crops; no explicit mention of Black victims.",
+  "quote": "",
+  "people": [
+   "Director Baker",
+   "Red Cross"
+  ],
+  "event_date": "1927-03",
+  "notes": "Pre-Mounds Landing flood; continues into a7; OCR fragmented"
+ },
+ {
+  "id": "negro-world/1927-03-30/p6/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Disaster in South Hits Negroes Hard",
+  "description": "Digest of newspaper dispatches showing that Negroes were the majority of Greenville's refugees, camped on the levee and inoculated against typhoid, with a plea for relief.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-04-24",
+  "notes": "Ends in a4 (Negro Refugees Cheerful and Helpful)"
+ },
+ {
+  "id": "negro-world/1927-03-30/p6/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Flood Losses Estimated",
+  "description": "Fragment estimating the cotton, agricultural and lumber losses of the flood at up to $500,000,000; continuation of the Red Cross Baker story.",
+  "quote": "",
+  "people": [
+   "Hardwood Manufacturers' Association"
+  ],
+  "event_date": "1927-03",
+  "notes": "Headline is a mis-split ad; text continues the Baker story from a6"
+ },
+ {
+  "id": "negro-world/1927-03-30/p6/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Negro Refugees Cheerful and Helpful",
+  "description": "Short passage reporting that Negroes predominated among refugees and were praised for their optimism and cooperation, plus Coast Guard rescue work.",
+  "quote": "",
+  "people": [
+   "Coast Guard"
+  ],
+  "event_date": "1927-04-24",
+  "notes": "Continuation of a1; headline mis-split with an ad"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-02/p7/a10",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Back-Water Blues",
+  "description": "Advertisement for Bessie Smith's Columbia record 'Back-Water Blues,' which evokes the river rising through the levee.",
+  "quote": "",
+  "people": [
+   "Bessie Smith"
+  ],
+  "event_date": "",
+  "notes": "Record ad, not news; text truncated"
+ },
+ {
+  "id": "chicago-defender/1927-04-23/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hundreds Perish in Floods",
+  "description": "Defender report that Black men were conscripted at gunpoint to top levees, convicts were shot, and Memphis police rounded up idle men for flood labor.",
+  "quote": "\"Prejudice and race hate have added their burden to the fury of the storm.\"",
+  "people": [
+   "Memphis police"
+  ],
+  "event_date": "1927-04-22",
+  "notes": "OCR heavily garbled; headline from item; continues into following dispatches"
+ },
+ {
+  "id": "seattle-enterprise/1927-04-29/p1/a21",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Toll of Victims of High Water",
+  "description": "Associated Negro Press account of an estimated 200 Negro deaths and refugees arriving at Vicksburg, with an old man saying 'I don't know, boss.'",
+  "quote": "",
+  "people": [
+   "Associated Negro Press",
+   "Henry D. Bay"
+  ],
+  "event_date": "1927-04-27",
+  "notes": "Headline OCR'd as 'V TOLL'; first part fragmentary; same as a17 and Amsterdam News piece"
+ },
+ {
+  "id": "seattle-enterprise/1927-04-29/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Toll of Victims of High Water",
+  "description": "Opening of the Associated Negro Press flood story estimating 200 Negro deaths; mostly a different item in the same block.",
+  "quote": "",
+  "people": [
+   "Associated Negro Press"
+  ],
+  "event_date": "1927-04-28",
+  "notes": "Duplicate of ANP story in a21; text mixed with unrelated Barnes Foundation story"
+ },
+ {
+  "id": "washington-tribune/1927-04-29/p10/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Floods and Injustice",
+  "description": "Editorial arguing that Negroes suffer worst from floods: conscripted for levee work, served last by relief committees of landlords, and charged for free aid.",
+  "quote": "\"By local custom and practice, they are conscripted to labor on the levees at points where breaks threaten.\"",
+  "people": [],
+  "event_date": "",
+  "notes": "Headline taken from text; mentions need for a real Negro press association"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-30/p1/a20",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "$500,000,000 Loss",
+  "description": "Afro piece tying the flood losses to the sharecropping system and absentee Memphis landowners, and noting how little refugees escaped with.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fragment; continuation of the front-page flood story"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-30/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Scotts, Miss., Typical of Delta Disaster",
+  "description": "Afro report on the plantation settlement of Scotts, Miss., under water, with people on roofs and trees and mothers' babies dying of exposure.",
+  "quote": "",
+  "people": [
+   "Mississippi Delta Plantation Company",
+   "S. L. K. Salisbury"
+  ],
+  "event_date": "1927-04",
+  "notes": "Headline missing; part of a longer front-page story"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-30/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Afro To Receive Flood Fund",
+  "description": "Afro-American opens a flood relief fund, with A.M.E. ministers designating a Sunday collection and Baltimore asked to raise $50,000.",
+  "quote": "",
+  "people": [
+   "Red Cross",
+   "A.M.E. Ministers' Meeting"
+  ],
+  "event_date": "1927-04",
+  "notes": "Text includes a flood-area map labels"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-30/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Draft Labor, Seek Doctors, Many Dead",
+  "description": "Telegrams from Greenville's mayor and a Tennessee school principal describing homeless thousands, colored labor drafted, and Hoover arriving to organize relief.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "J. A. Cannon",
+   "T. J. Johnson"
+  ],
+  "event_date": "1927-04",
+  "notes": "Headline from the head of the telegram block"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-30/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A.M.E.'s Give $5,000 Fund",
+  "description": "Brief note that the A.M.E. Church financial board and regional conferences appropriated money for flood relief.",
+  "quote": "",
+  "people": [
+   "John R. Hawkins",
+   "S. J. Johnson"
+  ],
+  "event_date": "1927-04",
+  "notes": "Short; OCR errors"
+ },
+ {
+  "id": "baltimore-afro-american/1927-04-30/p7/a21",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mound Bayou Aids Refugees",
+  "description": "Continued Afro story noting Helena's 10,500 refugees and that all-Black Mound Bayou housed 1,100 at its own expense.",
+  "quote": "",
+  "people": [
+   "Mound Bayou"
+  ],
+  "event_date": "1927-04",
+  "notes": "Continuation from page one; headline from subhead"
+ },
+ {
+  "id": "chicago-defender/1927-04-30/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "100,000 Already Left Without Homes",
+  "description": "Defender correspondent at Greenville reports hundreds of Black deaths, convicts forced to work the levee, and Black refugees left waiting while whites were evacuated first.",
+  "quote": "\"Despite the debacle which has overcome these southern states, race hate is continuing to add to the burden of poverty in the region.\"",
+  "people": [
+   "J. Winston Harrington"
+  ],
+  "event_date": "1927-04-29",
+  "notes": "OCR garbled; dispatches from several towns follow"
+ },
+ {
+  "id": "chicago-defender/1927-04-30/p7/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Show-business column; flood referenced only as the writer's concern for Mississippi friends"
+ },
+ {
+  "id": "houston-informer/1927-04-30/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Aiding Flood Sufferers",
+  "description": "Houston editorial urging relief for flood sufferers, many of them Black, and promoting a benefit concert by the Coleridge-Taylor Choral Club.",
+  "quote": "",
+  "people": [
+   "Coleridge-Taylor Choral Club",
+   "Houston Commission on Interracial Cooperation"
+  ],
+  "event_date": "1927-05-01",
+  "notes": "OCR badly garbled; ends with unrelated Al Smith editorial"
+ },
+ {
+  "id": "houston-informer/1927-04-30/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Mississippi River Causes Havoc",
+  "description": "Garbled continuation of Associated Negro Press flood story noting black and white men fighting the river and a call for aid.",
+  "quote": "",
+  "people": [
+   "Associated Negro Press"
+  ],
+  "event_date": "1927-04",
+  "notes": "Mostly an unrelated Victory Life item; OCR garbled"
+ },
+ {
+  "id": "houston-informer/1927-04-30/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Houston Singers in Flood Benefit",
+  "description": "Notice for a Coleridge-Taylor Choral Club benefit concert, listing committee names who will collect freewill offerings.",
+  "quote": "",
+  "people": [
+   "Coleridge-Taylor Choral Club"
+  ],
+  "event_date": "1927-05-01",
+  "notes": "Mostly a list of names; headline mis-split"
+ },
+ {
+  "id": "houston-informer/1927-04-30/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Mississippi River Causes Havoc to Valley Residents",
+  "description": "Associated Negro Press piece saying the flood hit Negroes hardest as the chief inhabitants of the low lands, while little was said of them in press.",
+  "quote": "",
+  "people": [
+   "Associated Negro Press"
+  ],
+  "event_date": "1927-04",
+  "notes": "OCR garbled; mixed with Victory Life item"
+ },
+ {
+  "id": "houston-informer/1927-04-30/p8/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Coleridge-Taylor Choral Club"
+  ],
+  "event_date": "1927-05-01",
+  "notes": "Local gossip column; one line promotes flood benefit"
+ },
+ {
+  "id": "new-york-age/1927-04-30/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Refugees Pour Into Vicksburg",
+  "description": "Age report on 125,000 or more refugees, mostly Negroes, arriving at Vicksburg, and Red Cross director Baker taking over relief.",
+  "quote": "",
+  "people": [
+   "Henry M. Baker",
+   "Red Cross"
+  ],
+  "event_date": "1927-04-30",
+  "notes": "Headline is a different story; flood text follows a Tuskegee wedding; repeated OCR passages"
+ },
+ {
+  "id": "richmond-planet/1927-04-30/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Mississippi Flood",
+  "description": "Brief Richmond Planet editorial calling the flood a reminder of God's rule and of the limits of engineering.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One paragraph among other editorials"
+ },
+ {
+  "id": "amsterdam-news/1927-05-04/p1/a7",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Letter to President Coolidge on the Flood",
+  "description": "Open letter urging the government to name a Negro officer to oversee relief for Black sufferers and warning of abuse of conscripted Negro labor.",
+  "quote": "\"When labor is 'conscripted' there it will be mostly Negro labor.\"",
+  "people": [
+   "Calvin Coolidge"
+  ],
+  "event_date": "1927-05",
+  "notes": "Text appears twice, once garbled; author not given in the text"
+ }
+]

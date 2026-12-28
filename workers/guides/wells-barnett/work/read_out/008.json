@@ -1,0 +1,417 @@
+[
+ {
+  "id": "pioneer-press/1913-04-26/p1/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Fellowship Herald"
+  ],
+  "event_date": "",
+  "notes": "Tail of a Fellowship Herald reprint on Southern colored girls and white seducers; Barnett named only as attorney in a Chicago case"
+ },
+ {
+  "id": "chicago-defender/1913-08-09/p4/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ella Flagg Young"
+  ],
+  "event_date": "",
+  "notes": "One paragraph in a Defender editorial miscellany praises Wells-Barnett and quotes her Chicago Tribune article; headline missing"
+ },
+ {
+  "id": "chicago-broad-ax/1913-09-13/p2/a14",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negro Fellowship League moves headquarters",
+  "description": "Note that the Negro Fellowship League moved its reading room to 3005 State Street, where president Wells-Barnett, a probation officer, could be found mornings.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1913-09",
+  "notes": "Single item in a social column: NFL moved from 2830 to 3005 State St.; she is president and a Morals Court probation officer"
+ },
+ {
+  "id": "indianapolis-freeman/1913-09-20/p1/a18",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Fellowship League in new quarters",
+  "description": "Notice that the Negro Fellowship League has moved to 3005 State Street, describing its reading room, weekly meetings and aims.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1913-09",
+  "notes": "OCR badly garbled, founder's name unreadable; headline is masthead junk; reprinted in Broad Ax and Defender"
+ },
+ {
+  "id": "chicago-broad-ax/1913-10-04/p2/a12",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "To Speak at the Negro Fellowship League",
+  "description": "Announcement, signed by Wells-Barnett, of a Sunday talk on ten years in the Philippines at the League's reading room.",
+  "quote": "",
+  "people": [
+   "R. B. Cabell",
+   "B. W. Fitts",
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1913-10-05",
+  "notes": "Headline from page_text; signed Ida B. Wells-Barnett"
+ },
+ {
+  "id": "chicago-defender/1913-10-25/p4/a19",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fourth Annual Essay Contest",
+  "description": "Announcement of the fourth annual essay contest, now under Negro Fellowship League auspices at Quinn Chapel, with rules, prizes and topic on Negro contributions to civilization.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Louis Usselman",
+   "Bethel Literary Club"
+  ],
+  "event_date": "1913-12-14",
+  "notes": "Headline from page_text_before; reprinted in Broad Ax and Freeman"
+ },
+ {
+  "id": "chicago-broad-ax/1913-11-15/p2/a4",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Alpha Suffrage Club Anniversary Dinner",
+  "description": "Wells-Barnett's appeal to Negro women to attend the Alpha Suffrage Club's first-anniversary dinner, with speakers and a voting-machine demonstration.",
+  "quote": "We want every Negro woman in the city of Chicago who is interested in the ballot to be present",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club",
+   "Jane Addams",
+   "Grace Wilbur Trout",
+   "Nina T. Curtis"
+  ],
+  "event_date": "1913-11-19",
+  "notes": "Letter signed Ida B. Wells Barnett; headline missing; earlier part of the letter (in page_text_before) recounts her Washington suffrage parade trip"
+ },
+ {
+  "id": "chicago-broad-ax/1913-11-22/p2/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Women Learn the Art of Voting",
+  "description": "Account of the Alpha Suffrage Club's first-anniversary dinner, with Wells-Barnett presiding, a voting-machine lesson and white and Black suffrage speakers.",
+  "quote": "The Alpha Suffrage Club celebrated its first year of organization by what is to be an annual dinner Wednesday night at the Progressive Club",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club",
+   "Nina T. Curtis",
+   "L. S. Bishop"
+  ],
+  "event_date": "1913-11-19",
+  "notes": "Text opens with unrelated filler; report continues into the next article; headline taken from page_text_after"
+ },
+ {
+  "id": "richmond-planet/1913-11-22/p5/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Ida Barnett Here",
+  "description": "Short notice that Wells-Barnett, fresh from the Trotter delegation protesting segregation to Wilson, was visiting New York as guest of Bishop Walters.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alexander Walters",
+   "William Monroe Trotter"
+  ],
+  "event_date": "1913-11",
+  "notes": "Name garbled as Ida Wolla/Wolls Barnett; item follows an unrelated Spingarn paragraph in the same article"
+ },
+ {
+  "id": "chicago-defender/1913-12-20/p7/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "",
+  "notes": "Club-women column criticizes Chicago clubs, including Wells-Barnett and the Alpha Suffrage Club, for silence on a protest; text is fragmentary and the cause unclear"
+ },
+ {
+  "id": "indianapolis-freeman/1914-01-17/p4/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Jaffrey Barnett"
+  ],
+  "event_date": "",
+  "notes": "Chicago correspondence heavily garbled; Mrs. Barnett appears as Jaffrey, probably Wells-Barnett, tied to settlement-work guests and a Fellowship Chorus; uncertain"
+ },
+ {
+  "id": "iowa-bystander/1914-05-01/p3/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Negro Fellowship League in Its Fourth Year",
+  "description": "First-person description of the League's reading room, free lodging and employment bureau for homeless Black men and boys on the South Side.",
+  "quote": "Five hundred negro men and women have been furnished employment by the Fellowship Employment bureau since July.",
+  "people": [
+   "Negro Fellowship League"
+  ],
+  "event_date": "",
+  "notes": "Ran in five papers under Afro-American Cullings; OCR partly garbled; no credit to Wells-Barnett in text"
+ },
+ {
+  "id": "chicago-defender/1914-06-27/p5/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Alpha Suffrage Club",
+  "description": "Notice of the Alpha Suffrage Club's weekly meetings, with Marion Drake, recent alderman candidate, advising women on the fall election.",
+  "quote": "",
+  "people": [
+   "Alpha Suffrage Club",
+   "Marion Drake"
+  ],
+  "event_date": "1914-06",
+  "notes": "Item sits inside a club-notes column; text starts with unrelated entries"
+ },
+ {
+  "id": "chicago-defender/1914-07-25/p1/a19",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Ida B. Wells-Barnett Writes Chicago Defender",
+  "description": "Wells-Barnett's letter denouncing Greek restaurateurs for shooting Black patrons on State Street and urging a boycott.",
+  "quote": "the alarming frequency with which they have either shot men down or shot at them",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1914-07-22",
+  "notes": "Letter continues on page 2 (next article); headline taken from front-page subheads"
+ },
+ {
+  "id": "chicago-defender/1914-07-25/p2/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Good Suggestion",
+  "description": "Concluding part of Wells-Barnett's letter urging a boycott of Greek restaurants shooting Black patrons, citing the waiters' picket as a model.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1914-07-22",
+  "notes": "Continuation of previous article (Greek restaurants letter); text ends with unrelated Atlanta news"
+ },
+ {
+  "id": "chicago-defender/1914-08-01/p3/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League",
+  "description": "Weekly notices for the Negro Fellowship League's Sunday speaker and the Alpha Suffrage Club meeting, where Wells-Barnett is named president.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Alpha Suffrage Club",
+   "Ida B. Wells-Barnett",
+   "William D. Neighbors"
+  ],
+  "event_date": "1914-08-02",
+  "notes": "Name OCR'd as Ida Wells-Earnett; headline from page_text_before; reprinted in Broad Ax"
+ },
+ {
+  "id": "chicago-broad-ax/1914-09-19/p4/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Fellowship League",
+  "description": "Report of League meetings on the European war and Christianity, with an announcement of Dr. Dogan's talk at the reading room.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Frank Stephens",
+   "M. W. Dogan"
+  ],
+  "event_date": "1914-09-20",
+  "notes": "Text begins with unrelated society items; Wells-Barnett not named in this piece"
+ },
+ {
+  "id": "chicago-broad-ax/1914-10-03/p1/a12",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negro Fellowship League",
+  "description": "Announcement of a Christianity and war talk at the Negro Fellowship League reading room.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "R. N. Foster"
+  ],
+  "event_date": "1914-10-04",
+  "notes": "Very short; page_text_before notes the League club's cooperation in the Isaac Bond case"
+ },
+ {
+  "id": "chicago-defender/1914-10-17/p1/a16",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Noted Race Leader Endorses Chicago Defender Editorial",
+  "description": "Wells-Barnett's letter backing the Defender's complaint that no Black speaker was on the Eighth Regiment armory program.",
+  "quote": "wondered why it is that every time the Negro has anything of any especial merit to offer he feels that he must invariably choose white people to do it for him.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Edward D. Green",
+   "Eighth Regiment",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1914-10",
+  "notes": "Letter continues on page 7 (next article); OCR slightly garbled"
+ },
+ {
+  "id": "chicago-defender/1914-10-17/p7/a9",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Endorse Defender",
+  "description": "Second half of Wells-Barnett's letter on the Eighth Regiment, praising Provident Hospital's choice of a Colored woman superintendent.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Provident Hospital",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1914-10",
+  "notes": "Continuation of previous article; signature appears at start of page_text_after"
+ },
+ {
+  "id": "richmond-planet/1914-11-14/p1/a4",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Another Tribute",
+  "description": "Jack Thorne's tribute recalling Ida B. Wells's lone defiance of Tennessee, rebuffs in the North, and her triumphant return from England.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells",
+   "Jack Thorne",
+   "Bishop Turner",
+   "T. Thomas Fortune"
+  ],
+  "event_date": "",
+  "notes": "Paragraph is part of a series of tributes; OCR noisy; unrelated notices follow"
+ },
+ {
+  "id": "chicago-broad-ax/1914-12-12/p4/a16",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Alpha Suffrage Club",
+  "description": "Notice that the Alpha Suffrage Club will debate whether to have a municipal dance hall.",
+  "quote": "",
+  "people": [
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "1914-12",
+  "notes": "Text is lost in advertisements and jokes; headline missing"
+ },
+ {
+  "id": "chicago-broad-ax/1914-12-19/p4/a10",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Fellowship League's Fifth Annual Emancipation Celebration",
+  "description": "Announcement of the League's Orchestra Hall emancipation celebration with William Monroe Trotter as orator.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "William Monroe Trotter",
+   "Harry Olson"
+  ],
+  "event_date": "1914-12-31",
+  "notes": "Wells-Barnett not named; headline taken from page_text_before"
+ },
+ {
+  "id": "chicago-broad-ax/1914-12-19/p4/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Alpha Suffrage Club",
+  "description": "Report of the Alpha Suffrage Club's discussion on a municipal dance hall in the Second Ward.",
+  "quote": "",
+  "people": [
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "1914-12",
+  "notes": "Item is followed by unrelated local news and jokes"
+ },
+ {
+  "id": "cleveland-gazette/1915-01-09/p2/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Splendidly Received",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Monroe Trotter",
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1915-01",
+  "notes": "Reports Trotter's Chicago visit as the NFL's guest; Wells-Barnett only as his host"
+ }
+]

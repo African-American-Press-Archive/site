@@ -1,0 +1,395 @@
+[
+ {
+  "id": "advocate/1912-06-27/p6/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Washington Notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Jesse Lawson",
+   "Robert H. Terrell",
+   "Roscoe Conkling Bruce",
+   "Alexander Walters"
+  ],
+  "event_date": "1912-09-24",
+  "notes": "Washington column; one item on the National Congress of Colored Educators tied to the emancipation celebration; page_text_after teases a 'National Jub[ilee]' item"
+ },
+ {
+  "id": "pittsburgh-courier/1912-06-28/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Maj. R. R. Wright's Good Effective Plea",
+  "description": "Report that Major R. R. Wright's House testimony won a favorable committee report on a $250,000 Negro semi-centennial exposition bill, with named supporters.",
+  "quote": "",
+  "people": [
+   "R. R. Wright",
+   "Alexander Walters",
+   "Champ Clark",
+   "J. J. Fitzgerald",
+   "Oscar Underwood"
+  ],
+  "event_date": "",
+  "notes": "Truncated; continues in page_text_after; reprinted in several papers"
+ },
+ {
+  "id": "plaindealer/1912-07-19/p6/a6",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine 49th Emancipation Day notice; not fifty-year framing"
+ },
+ {
+  "id": "cleveland-gazette/1912-07-20/p2/a1",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Aug 1 Emancipation Day dispute over Luna Park; no fifty-year framing"
+ },
+ {
+  "id": "cleveland-gazette/1912-07-27/p3/a2",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Luna Park Aug 1 boycott items; no fifty-year framing"
+ },
+ {
+  "id": "cleveland-gazette/1912-07-27/p3/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Purely Personal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "National Emancipation Commemorative Society"
+  ],
+  "event_date": "",
+  "notes": "Local column; one item says editor Harry C. Smith named Ohio commissioner of the National Emancipation Commemorative Society, jubilee at Washington Sept 22 (OCR garbles 'fiftieth' as 'fifteenth'); ends with 'Ex.'"
+ },
+ {
+  "id": "indianapolis-freeman/1912-07-27/p1/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Tulsa, Okla.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Senator Bradley",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; Taft campaign speech by Sen. Bradley at National Civil and Political League that mentions advocating the $250,000 semi-centennial exposition appropriation"
+ },
+ {
+  "id": "pittsburgh-courier/1912-08-09/p1/a6",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Dr. G. W. Haynes Addressed the Women's Clubs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "George E. Haynes",
+   "National Association of Colored Women's Clubs"
+  ],
+  "event_date": "",
+  "notes": "Haynes speech opens 'on the threshold of the semicentennial of our emancipation'; mainly about urban migration; continues in page_text_after"
+ },
+ {
+  "id": "cleveland-gazette/1912-08-10/p3/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "Judson Harmon"
+  ],
+  "event_date": "1912-09-16",
+  "notes": "Local column; one item says Gov. Harmon appointed the editor a delegate to the fiftieth anniversary emancipation celebration in Washington; rest is Luna Park dispute"
+ },
+ {
+  "id": "new-york-age/1912-08-15/p1/a7",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Only Fair Play for the Negro",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Congressman Fitzgerald"
+  ],
+  "event_date": "",
+  "notes": "Press-comment roundup; includes New York World editorial urging more than $250,000 for the fiftieth anniversary exposition; continues in page_text_after"
+ },
+ {
+  "id": "baltimore-afro-american/1912-08-17/p1/a10",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Appropriation Urged for Exposition",
+  "description": "Letter from 'J. C. H.' to the New York Times urging Congress to fund a $250,000 exposition marking Emancipation's fiftieth anniversary, recounting Taft's proposal and Bradley's stalled amendment.",
+  "quote": "",
+  "people": [
+   "J. C. H.",
+   "William H. Taft",
+   "Representative Bradley"
+  ],
+  "event_date": "1912-07-01",
+  "notes": "Headline from page_text_before; continues in a11; credited to NY Times"
+ },
+ {
+  "id": "baltimore-afro-american/1912-08-17/p1/a11",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Tail of a letter urging an emancipation exposition appropriation, arguing the sum is small and no strictly Negro exposition has been held.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fragment continuing a10 (same letter); also contains unrelated Arkansas disfranchisement item"
+ },
+ {
+  "id": "chicago-defender/1912-09-07/p8/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Week in Toledo",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Turner Tandy"
+  ],
+  "event_date": "",
+  "notes": "Toledo column; opening item calls for a statewide commission and demonstration for the fiftieth anniversary of emancipation"
+ },
+ {
+  "id": "seattle-republican/1912-09-20/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipated Slaves' Fiftieth Anniversary",
+  "description": "Brief report that Congress funded the Washington fiftieth-anniversary celebration and that Gov. Hay appointed Seattle, Tacoma and Spokane delegates.",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "Myron E. Hay",
+   "H. R. Cayton"
+  ],
+  "event_date": "",
+  "notes": "Claims a $250,000 appropriation and Sept 22-26, 1913 dates; verify against other sources"
+ },
+ {
+  "id": "seattle-republican/1912-09-20/p1/a7",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fragment: short editorial remark on progress in fifty years since emancipation; garbled tail"
+ },
+ {
+  "id": "chicago-defender/1912-09-21/p8/a9",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Testing the Fifteenth Amendment",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mary Boyle O'Reilly",
+   "Theodore Roosevelt",
+   "Ormsby McHargo"
+  ],
+  "event_date": "",
+  "notes": "Reprint from Chicago Daily Journal; Progressive Party and Negro voting, calls 'jubilee year of Negro citizenship' a second emancipation; headline reassembled from fragments, continues in page_text_after"
+ },
+ {
+  "id": "richmond-planet/1912-09-21/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Interesting Items From New York",
+  "description": "Column headline notes Pittsfield, Mass., preparing a January 1 fifty-years-of-freedom celebration with speakers including Du Bois.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "R. C. Ransom",
+   "Clement G. Morgan"
+  ],
+  "event_date": "",
+  "notes": "Text is only the summary headline; body (Pittsfield celebration) sits in page_text_after"
+ },
+ {
+  "id": "washington-bee/1912-09-21/p5/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Madam C. J. Walker",
+   "S. L. Corrothers"
+  ],
+  "event_date": "",
+  "notes": "Washington column; one item says Mrs. C. J. Walker will attend National Emancipation Commemorative Society exercises"
+ },
+ {
+  "id": "new-york-age/1912-09-26/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Women's Congress at Emancipation Celebration",
+  "description": "Program of the Women's Congress at Nineteenth Street Baptist Church during the Washington emancipation jubilee, with speakers including Mary Church Terrell and Mrs. C. J. Walker.",
+  "quote": "",
+  "people": [
+   "Mary Church Terrell",
+   "C. J. Walker",
+   "Anna J. Cooper",
+   "Kate Barrett"
+  ],
+  "event_date": "1912-09-25",
+  "notes": "Headline missing; no headline in neighbors"
+ },
+ {
+  "id": "new-york-age/1912-09-26/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Fifty Years of Freedom",
+  "description": "Editorial marking the fiftieth anniversary of the preliminary Emancipation Proclamation, asking what the freed Negro has done to justify it.",
+  "quote": "The proclamation signaled the birth of the Negro as a man.",
+  "people": [
+   "Abraham Lincoln"
+  ],
+  "event_date": "1912-09-22",
+  "notes": ""
+ },
+ {
+  "id": "new-york-age/1912-09-26/p4/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Wilson and Emancipation",
+  "description": "Republican committee chairman attacks Woodrow Wilson for writing that Lincoln's proclamation served his own and his party's political ends, timed to the anniversary.",
+  "quote": "",
+  "people": [
+   "Woodrow Wilson",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1912-09-22",
+  "notes": "Campaign press release, likely partisan; continues in a15 tail"
+ },
+ {
+  "id": "baltimore-afro-american/1912-09-28/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "President Taft's Emancipation Speech",
+  "description": "Report on the Washington golden jubilee: Taft's address praising Lincoln, plus a parade, speakers, and a new permanent organization under Jesse Lawson.",
+  "quote": "The extinction of slavery meant the extinction of a living lie, because the Declaration of Independence said that all men were free and equal.",
+  "people": [
+   "William H. Taft",
+   "Jesse Lawson",
+   "Kelly Miller",
+   "Robert H. Terrell"
+  ],
+  "event_date": "1912-09-23",
+  "notes": "Continues in page_text_after (parade Thursday, permanent organization)"
+ },
+ {
+  "id": "indianapolis-freeman/1912-09-28/p2/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "B. M. C. Ends in Turmoil",
+  "description": "",
+  "quote": "",
+  "people": [
+   "E. H. Morris",
+   "Henry Lincoln Johnson"
+  ],
+  "event_date": "",
+  "notes": "Text opens with a fragment about a memorial arch for the fiftieth anniversary at the National Training School (Burroughs plan); remainder is Odd Fellows convention"
+ },
+ {
+  "id": "indianapolis-freeman/1912-09-28/p8/a9",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Louisville column; Emancipation Day plans called off, no fifty-year framing"
+ },
+ {
+  "id": "washington-bee/1912-09-28/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Nannie Burroughs's report to the Baptist convention proposing a national memorial arch to Lincoln at Lincoln Heights, funded by dime-to-dollar gifts, for the 1913 fiftieth anniversary.",
+  "quote": "1913 will mark the fiftieth anniversary of our emancipation.",
+  "people": [
+   "Nannie H. Burroughs",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1912-09",
+  "notes": "Headline taken from page_text_before (Burroughs elected twelfth time); continues in page_text_after"
+ }
+]

@@ -1,0 +1,407 @@
+[
+ {
+  "id": "richmond-planet/1915-08-28/p8/a4",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Chicago Ready for Exposition",
+  "description": "New York correspondent's report that Chicago's exposition has opened, with exhibits of the Negro's fifty years of progress and a commission of both races.",
+  "quote": "",
+  "people": [
+   "Chicago exposition commissioners"
+  ],
+  "event_date": "1915-08",
+  "notes": "Item in a New York column; text begins with a tail of an unrelated letter about Dr. Mason; headline from page_text_before index"
+ },
+ {
+  "id": "richmond-planet/1915-08-28/p8/a0",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Index of headlines for the New York column; body is a vocational-schools item; only a headline list mentions Chicago exposition"
+ },
+ {
+  "id": "tulsa-star/1915-09-03/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "A Success in Chicago; 10,000 See It Monday",
+  "description": "Report that the Chicago Lincoln Jubilee and Fifty Years of Freedom celebration drew over 10,000 on Chicago Day, with a wireless station exhibit.",
+  "quote": "",
+  "people": [
+   "J. C. Edwards",
+   "Alonzo E. Thomas",
+   "Dixon Williams"
+  ],
+  "event_date": "1915-08-30",
+  "notes": "Credited to Broad Axe; headline taken from text, printed headline LINCOLN JUBILEE CELEBRATION"
+ },
+ {
+  "id": "tulsa-star/1915-09-03/p2/a11",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Afro-American Cullings",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Miscellany column; one paragraph on a Census Bureau study of Negro population framed around the fiftieth anniversary and Richmond exposition; rest is filler"
+ },
+ {
+  "id": "cleveland-advocate/1915-09-04/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Swann Is Let Out as Expo Secretary",
+  "description": "Report that the Illinois commission fired Thomas Wallace Swann, originator of the Chicago jubilee, amid charges of unaccounted funds and his counter-charges of padded payrolls.",
+  "quote": "The least you say about Mr. Swann will be for the best.",
+  "people": [
+   "Thomas Wallace Swann",
+   "Bishop Samuel Fallows",
+   "R. R. Jackson",
+   "George W. Ford",
+   "Gov. Dunne"
+  ],
+  "event_date": "1915-09-03",
+  "notes": "Also run in Broad Ax and St. Paul Appeal"
+ },
+ {
+  "id": "omaha-monitor/1915-09-04/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Governor on Platform",
+  "description": "Fragment listing the dignitaries on the platform at the Chicago Lincoln Jubilee opening and the thousand-voice chorus.",
+  "quote": "",
+  "people": [
+   "Gov. Dunne",
+   "Bishop Samuel Fallows",
+   "J. W. E. Bowen",
+   "A. J. Carey",
+   "J. Gray Lucas"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Fragment of the same story as neighbors; continues from opening-exercises paragraph"
+ },
+ {
+  "id": "omaha-monitor/1915-09-04/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom",
+  "description": "Report of the Chicago Lincoln Jubilee's opening: a Coliseum religious service for twelve thousand, then Wilson opening the exposition by telegraph button.",
+  "quote": "",
+  "people": [
+   "President Wilson",
+   "Gov. Dunne"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Opening of a story that continues in the next articles on the page; only the lead is here"
+ },
+ {
+  "id": "omaha-monitor/1915-09-04/p1/a5",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dunne Pays Respects",
+  "description": "Opening of Governor Dunne's address at the Chicago Lincoln Jubilee, contrasting the black man as chattel fifty years ago with equality under law.",
+  "quote": "Fifty years ago, within the personal memory of many of us here today, the black man, before the law, was a thing and not a man.",
+  "people": [
+   "Gov. Dunne",
+   "Bishop Samuel Fallows"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Begins with stray caption 'THE NEW YORK MUSEUM'; headline from page_text_after/before; continues in next article"
+ },
+ {
+  "id": "omaha-monitor/1915-09-04/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Vast Progress of Race",
+  "description": "Governor Dunne's speech at the Chicago jubilee, citing Black gains since 1865 in literacy, property, colleges and professions.",
+  "quote": "From the depths of poverty and slavery, a race has risen into the starlit heaven of liberty.",
+  "people": [
+   "Gov. Dunne"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Statistics (wealth, colleges, physicians, newspapers, churches) are in page_text_after; continues on seventh page"
+ },
+ {
+  "id": "omaha-monitor/1915-09-04/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment: the Chicago jubilee's opening exercises, led by Gov. Dunne's praise and Bishop Fallows opening with a gavel of Lincoln-home wood.",
+  "quote": "",
+  "people": [
+   "Gov. Dunne",
+   "Bishop Samuel Fallows"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Two-paragraph fragment of the Fifty Years of Freedom story; redundant with neighbors"
+ },
+ {
+  "id": "savannah-tribune/1915-09-04/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "National Negro Business League",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Anthony Aery",
+   "Booker T. Washington"
+  ],
+  "event_date": "1915-08",
+  "notes": "Report on Boston Business League convention; mentions fifty years of freedom only in passing and in subhead; text ends mid-sentence"
+ },
+ {
+  "id": "iowa-bystander/1915-09-10/p2/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Afro-American Cullings",
+  "description": "Description of school exhibits at the Chicago Lincoln Jubilee, including Wilberforce, Howard, Meharry, Catholic sisterhoods and Chicago public-school pupils.",
+  "quote": "",
+  "people": [
+   "Wilberforce University",
+   "Howard University",
+   "Meharry Medical College"
+  ],
+  "event_date": "1915-08",
+  "notes": "Embedded in a miscellany column; relevant part is the first paragraphs; ran in several papers"
+ },
+ {
+  "id": "baltimore-afro-american/1915-09-11/p6/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Rev. B. F. Watson",
+   "Bishop Alexander Walters"
+  ],
+  "event_date": "1915-09",
+  "notes": "Traveling correspondent's letter; one line about reaching Chicago to see Lincoln celebration; headline absent"
+ },
+ {
+  "id": "cleveland-advocate/1915-09-11/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Chicago Expo Is Credit to Race",
+  "description": "Report on the National Baptist Publishing Board's exhibit at the Lincoln Jubilee: songbooks, church furniture, Negro dolls, all produced by Black workers.",
+  "quote": "",
+  "people": [
+   "National Baptist Publishing Board"
+  ],
+  "event_date": "1915-09",
+  "notes": "Press-release style, ran in six papers"
+ },
+ {
+  "id": "cleveland-gazette/1915-09-11/p2/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Howard Drew",
+   "John E. Milholland"
+  ],
+  "event_date": "1915-09-11",
+  "notes": "Editorial column of short paragraphs; one paragraph on Ohio Day at the Chicago Half Century Exposition"
+ },
+ {
+  "id": "philadelphia-tribune/1915-09-11/p1/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Enterprising Exposition Secretary in Trouble",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann"
+  ],
+  "event_date": "1915-09-08",
+  "notes": "Miscellany column; only a short paragraph on Swann arrested for alleged misappropriation; headline in text, not true page headline"
+ },
+ {
+  "id": "philadelphia-tribune/1915-09-11/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Colored Boy Operates Wireless",
+  "description": "Short note on Alonzo E. Thomas, 20, operating a wireless station at the Lincoln Jubilee, installed by J. C. Edwards of Atlantic City.",
+  "quote": "",
+  "people": [
+   "Alonzo E. Thomas",
+   "J. C. Edwards"
+  ],
+  "event_date": "1915-08",
+  "notes": "Brief; rest of item is unrelated Birth of a Nation and G.A.R. notes"
+ },
+ {
+  "id": "savannah-tribune/1915-09-11/p8/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Washington notice that Du Bois's historical pageant of the Negro's fifty years of freedom will be staged at the American League ballpark in October.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "L. M. Hershaw",
+   "J. Rosamond Johnson",
+   "E. S. Burroughs"
+  ],
+  "event_date": "1915-10",
+  "notes": "Paragraph in a Washington society column; no true headline; pageant paragraph is second item"
+ },
+ {
+  "id": "tulsa-star/1915-09-17/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Michigan Exhibit at Lincoln Jubilee",
+  "description": "Account of the Michigan exhibit at Chicago: needlework, Cass County farms, a Census Bureau booth, plus Bishop Fallows on the exposition's aims.",
+  "quote": "Fifty years ago, as an army officer and minister, I saw the forbears of the Negro of today walk into camp, ignorant and unlettered.",
+  "people": [
+   "Robert A. Pelham",
+   "Bishop Fallows",
+   "Aunt Debby Anderson",
+   "Hannah Owens"
+  ],
+  "event_date": "1915-08",
+  "notes": "Miscellany column; includes a Hannah Owens item on a 114-year-old ex-slave wishing to return to slavery; Fallows quote continues in page_text_after; headline invented from content"
+ },
+ {
+  "id": "chicago-broad-ax/1915-09-18/p1/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Passing of the Lincoln Jubilee Celebration",
+  "description": "Review of the closing Chicago Lincoln Jubilee with notes on exhibits, Mayor's Night, the Enterprise Institution and dressmaking and beauty-culture demonstrations.",
+  "quote": "",
+  "people": [
+   "L. W. Washington",
+   "G. H. McDaniel",
+   "Madame R. A. Talbert"
+  ],
+  "event_date": "1915-09-15",
+  "notes": "Text begins with an unrelated list of Chicago Negro municipal appointees; continues in page_text_after (Wilberforce painting)"
+ },
+ {
+  "id": "chicago-defender/1915-09-18/p3/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dr. Mary F. Waring Works Faithfully for Exposition Success",
+  "description": "Profile of Dr. Mary Waring, Governor Dunne's appointee to the Illinois Half Century Exposition commission, who brought leading women onto programs.",
+  "quote": "",
+  "people": [
+   "Dr. Mary F. Waring",
+   "Gov. Dunne"
+  ],
+  "event_date": "1915-09",
+  "notes": "Splits across a page_text_after continuation; very short"
+ },
+ {
+  "id": "denver-star/1915-09-18/p4/a4",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Lincoln Jubilee Celebration Notes",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1915-08-23",
+  "notes": "Composite; first paragraph is Leo Frank editorial; Lincoln Jubilee note lists 32 states, Haiti and Liberia exhibits; ran in several papers"
+ },
+ {
+  "id": "philadelphia-tribune/1915-09-18/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Thomas Wallace Swann in Lots of Trouble",
+  "description": "Editorial on Swann's removal from the Chicago exposition, concluding that the fiftieth-anniversary celebrations in Philadelphia, Richmond and Chicago have all been tainted by scandal.",
+  "quote": "We have not had much success with our Emancipation celebrations fifty years after.",
+  "people": [
+   "Thomas Wallace Swann",
+   "Bishop Fallows",
+   "Giles B. Jackson"
+  ],
+  "event_date": "1915-09",
+  "notes": "Headline OCR-merged with 'In Lots of Trouble'; Richmond fraud charges against Giles B. Jackson noted"
+ },
+ {
+  "id": "savannah-tribune/1915-09-18/p7/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Star of Ethiopia",
+  "description": "Plans for Du Bois's Star of Ethiopia pageant at Washington's American League ballpark: a thousand performers, financing by the Horizon Guild, and music by J. Rosamond Johnson.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "L. M. Hershaw",
+   "J. Rosamond Johnson",
+   "E. S. Burroughs"
+  ],
+  "event_date": "1915-10",
+  "notes": "OCR garbled with missing words at line ends; anniversary reference garbled; text then shifts to unrelated gossip"
+ },
+ {
+  "id": "washington-bee/1915-09-18/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Music of the Pageant",
+  "description": "Washington Bee explains that the Star of Ethiopia pageant will present about forty musical selections, including original pieces by Major Charles Young.",
+  "quote": "It will thus be a concert of some forty selections of music ranging from the drum of the African forest down to Will Marion Cook and Coleridge Taylor.",
+  "people": [
+   "Major Charles Young",
+   "Coleridge-Taylor",
+   "J. Rosamond Johnson",
+   "Horizon Guild"
+  ],
+  "event_date": "1915-10-11",
+  "notes": "Continues into page_text_after; performances Oct 11, 13 and 15"
+ }
+]

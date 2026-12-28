@@ -1,0 +1,404 @@
+[
+ {
+  "id": "nashville-globe/1907-12-06/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Foraker and Brownsville",
+  "description": "Editorial as Congress reopens, quoting the New York Sun's prediction that the Senate committee will side with the administration and its dismissal of the Twenty-fifth Infantry men.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "New York Sun"
+  ],
+  "event_date": "1907-12",
+  "notes": "Masthead boilerplate precedes; text continues in page_text_after (Sun passage defending Foraker's motives). Headline from text."
+ },
+ {
+  "id": "advocate/1907-12-12/p4/a12",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Letter urging Black voters to back Foraker for president, citing his Brownsville fight as the race's first and last opportunity.",
+  "quote": "Within this generation there will not be a cause common to the white and black man alike.",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled at start; no headline or byline visible; ad text interleaved."
+ },
+ {
+  "id": "plaindealer/1907-12-13/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial saying the Brownsville affair will not die and has returned to haunt the administration after the experts' bullet report.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1907-12",
+  "notes": "Truncated mid-sentence. page_text_before has an unrelated Salina Journal item on the Preciado claim."
+ },
+ {
+  "id": "colorado-statesman/1907-12-14/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial on the expert bullet analysis, condemning Roosevelt's hasty verdict and comparing the dismissed soldiers to Dreyfus.",
+  "quote": "each one of these men has drank of the dregs of which Capt. Alfred Dreyfus, the French army officer, was compelled to drink",
+  "people": [
+   "Roosevelt",
+   "Gen. Crozier",
+   "Alfred Dreyfus",
+   "25th Infantry"
+  ],
+  "event_date": "1907-12",
+  "notes": "Brownsville is one paragraph in a multi-topic editorial column; masthead and other items are noise."
+ },
+ {
+  "id": "seattle-republican/1907-12-20/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial predicting the Senate committee will report against Roosevelt, who will not admit his error, and charging white moral cowardice.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Senate Committee"
+  ],
+  "event_date": "1907-12",
+  "notes": "Masthead precedes Brownsville text; ends by introducing the quote continued in a1."
+ },
+ {
+  "id": "seattle-republican/1907-12-20/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Quoted exchange praising the dismissed soldiers' dignified, quiet conduct and new employment during their ordeal.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Fragment continued in page_text_after; credited to 'an exchange'; continuation of a0."
+ },
+ {
+  "id": "richmond-planet/1907-12-21/p8/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Those Seven Bullets",
+  "description": "Report that metallurgical analysis of bullets from Brownsville houses showed they were not army ammunition.",
+  "quote": "",
+  "people": [
+   "Prof. Hilderbrand",
+   "Major Blockson",
+   "Geological Survey"
+  ],
+  "event_date": "1907-12",
+  "notes": "Continues in a6; prior section 'Placed Where Found' about shells is in page_text_before."
+ },
+ {
+  "id": "richmond-planet/1907-12-21/p8/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "A Conclusive Demonstration",
+  "description": "Argues the antimony in the Brownsville bullets proves they were not army issue, so the soldiers could not have fired them.",
+  "quote": "how could the shooting have been done by government soldiers if the ammunition is not government ammunition?",
+  "people": [
+   "Gen. Crozier"
+  ],
+  "event_date": "",
+  "notes": "Continuation of 'Those Seven Bullets'; headline from text, not the OCR'd page header."
+ },
+ {
+  "id": "washington-bee/1907-12-21/p1/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker Endorsed",
+  "description": "Letter of thanks to Foraker from Cincinnati's Black leaders, delivered by W. P. Dabney, praising his Brownsville fight.",
+  "quote": "we extend our heartfelt thanks and deepest gratitude for your noble efforts toward securing justice for our soldiers",
+  "people": [
+   "Joseph B. Foraker",
+   "W. P. Dabney",
+   "George W. Hays"
+  ],
+  "event_date": "1907-12-04",
+  "notes": "First sentence is an unrelated Washington school-board fragment."
+ },
+ {
+  "id": "washington-bee/1907-12-21/p4/a7",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Ministers' resolutions endorsing Foraker for president for his service to the dismissed soldiers, with editorial urging the GOP to nominate him.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1907-12",
+  "notes": "Starts mid-resolution; headline 'House&Herrmann' is an ad; real headline missing. Ends with unrelated personal."
+ },
+ {
+  "id": "washington-bee/1908-02-15/p5/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Alabama editorial calling Taft an enemy of the race for his role in Brownsville and urging Black voters to oppose his nomination.",
+  "quote": "Secretary Taft has proved himself an enemy of the black race.",
+  "people": [
+   "William H. Taft",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Only first paragraph is Brownsville; rest of text is unrelated (Freedmen's Bank, YMCA, ad). Continues from page_text_before."
+ },
+ {
+  "id": "advocate/1908-02-20/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Wire report of a Washington mass meeting demanding restoration of the dismissed soldiers and urging Black votes for Foraker.",
+  "quote": "",
+  "people": [
+   "S. S. Turner",
+   "W. D. Chappelle",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1908-02-18",
+  "notes": "Only the first two paragraphs relate; the rest is unrelated social news."
+ },
+ {
+  "id": "washington-bee/1908-02-22/p4/a8",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Ministers' resolution protesting Roosevelt's discharge of 167 men and Taft's endorsement, warning the GOP not to nominate either.",
+  "quote": "enter now and here our solemn protest against the monstrous injustice done the 'black' battalion",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "A.M.E. Church",
+   "A.M.E. Zion",
+   "C.M.E. Church"
+  ],
+  "event_date": "1908-02",
+  "notes": "Begins mid-article; fuller text in page_text_before. Also in advocate, cleveland-gazette, richmond-planet."
+ },
+ {
+  "id": "montana-plaindealer/1908-02-28/p1/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Speak Right Out",
+  "description": "",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Only the last paragraph concerns Brownsville (credits GOP committee members for finding no case against the soldiers); rest is local politics."
+ },
+ {
+  "id": "seattle-republican/1908-02-28/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Taft and the Colored Vote",
+  "description": "Oregonian piece defending Taft's role in Brownsville as an honest mistake and urging Black voters not to turn to Bryan.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "William J. Bryan"
+  ],
+  "event_date": "",
+  "notes": "Credited to the Oregonian; pro-Taft counterview."
+ },
+ {
+  "id": "seattle-republican/1908-02-28/p2/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Last of Brownsville",
+  "description": "Editorial saying the Senate committee approved the discharge, calling it too like Southern lynching to dismiss soldiers without due process.",
+  "quote": "it smacked too much of the lynchings of the South in discharging the soldiers without due process of law",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1908-02",
+  "notes": "Headline from text; its claim that the Senate adopted the report may be inaccurate. Page header noise at start."
+ },
+ {
+  "id": "atlanta-independent/1908-02-29/p4/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial arguing the committee's split verdicts leave no case against the soldiers and urging Roosevelt to reinstate them.",
+  "quote": "No case has been proven against the soldiers, and they are entitled to an acquittal.",
+  "people": [
+   "Roosevelt",
+   "Benjamin Tillman",
+   "Gen. Garlington"
+  ],
+  "event_date": "1908-02",
+  "notes": "Last paragraph is an unrelated church prayer story. Start continues from page_text_before."
+ },
+ {
+  "id": "richmond-planet/1908-02-29/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator Foraker's Bill",
+  "description": "Reports Foraker's bill to let discharged men who swear innocence re-enlist, with the paper's hope the Senate will clear the 167.",
+  "quote": "those advocates of a square deal for all men certainly have an opportunity to meet the issue",
+  "people": [
+   "Joseph B. Foraker",
+   "25th Infantry"
+  ],
+  "event_date": "1908-02",
+  "notes": "Trailing jokes are unrelated. Also in cleveland-gazette and wichita-searchlight."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-03-02/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negro's Humiliation",
+  "description": "Editorial on the race's grievance in Brownsville, attacking Missouri Senator Warner for siding with the administration.",
+  "quote": "Fifty thousand Negro votes were woven into the fabric from which the \"Mysterious Stranger\" made the senatorial toga",
+  "people": [
+   "Senator William Warner",
+   "Roosevelt"
+  ],
+  "event_date": "1908-03",
+  "notes": "Ads precede the editorial; begins mid-sentence; first-line OCR garbled."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-03-02/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator Warner's Subservience",
+  "description": "Editorial lamenting that Missouri's Senator Warner, once loved by Black veterans, backs the administration in the Brownsville inquiry.",
+  "quote": "And Thou, too, Warner.",
+  "people": [
+   "Senator William Warner",
+   "Tillman"
+  ],
+  "event_date": "1908-03",
+  "notes": "Headline garbled in OCR, reconstructed loosely; masthead noise before text."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-03-02/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Brownsville Injustice",
+  "description": "Editorial after the 11-to-2 committee vote, arguing that discharging a whole battalion for a few was unjust whatever the Senate does.",
+  "quote": "the discharge of a whole battalion for the offenses of a few members of it ... was unjust",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1908-03",
+  "notes": "Likely reprinted from a white daily; continues in a5. Also see following Passing of Foraker piece (hostile)."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1908-03-02/p2/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Brownsville Injustice",
+  "description": "Continuation arguing the men's long service and good record make summary expulsion unjust.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a3; begins mid-sentence."
+ },
+ {
+  "id": "richmond-planet/1908-03-07/p5/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Address praising Foraker and denouncing Roosevelt's order discharging the soldiers as executive lynch law fostered by Southern Democrats.",
+  "quote": "an executive order, which in effect lynched 156 men who had sworn to give their lives in defense of the nation",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Genre uncertain (speech or long column); begins mid-text; Foraker section continues in page_text_after."
+ },
+ {
+  "id": "beacon-oklahoma/1908-03-12/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Brownsville Affair",
+  "description": "Editorial saying the committee's majority and minority reports must be published, since suppression would suggest administration pressure.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1908-03",
+  "notes": "Headline spelled 'Brownville' on the page; next piece (New York Sun item) is a separate item."
+ },
+ {
+  "id": "iowa-bystander/1908-03-13/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Negro Soldiers Were Wronged",
+  "description": "Boston Transcript correspondence previewing the minority report by Foraker and four others, noting white officers came to doubt the men's guilt.",
+  "quote": "a grand jury of citizens of Cameron county, Texas, after investigation, failed to find sufficient evidence to indict",
+  "people": [
+   "Joseph B. Foraker",
+   "Major Penrose",
+   "Senator Proctor"
+  ],
+  "event_date": "1908-03",
+  "notes": "Credited to Boston Transcript; text continues at end of page; unrelated Republican convention item embedded."
+ }
+]

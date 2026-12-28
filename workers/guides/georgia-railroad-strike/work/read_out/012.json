@@ -1,0 +1,372 @@
+[
+ {
+  "id": "minnesota-messenger/1923-07-14/p4/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "minnesota-messenger/1923-07-14/p4/a3",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "amsterdam-news/1923-07-18/p1/a15",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "amsterdam-news/1923-08-15/p11/a9",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "colorado-statesman/1923-08-18/p4/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "pittsburgh-courier/1923-09-15/p8/a0",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "california-eagle/1923-11-30/p1/a9",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1923-12-07/p16/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "louisville-leader/1923-12-22/p8/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "pittsburgh-courier/1924-02-16/p9/a16",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "pittsburgh-courier/1924-03-15/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "National Pullman Porter Drive Begins Through Big Railroad Brotherhoods",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1924-03-13",
+  "notes": "Pullman porter organizing, not firemen/trainmen; text cut off"
+ },
+ {
+  "id": "richmond-planet/1924-04-05/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Barred From Union",
+  "description": "Report that Black passenger brakemen on a southern road, barred from the Brotherhood of Railroad Trainmen by color, were reclassified as porters at lower pay; African Blood Brotherhood protests.",
+  "quote": "",
+  "people": [
+   "Brotherhood of Railroad Trainmen",
+   "African Blood Brotherhood",
+   "U.S. Railroad Labor Board"
+  ],
+  "event_date": "",
+  "notes": "Same story as Pittsburgh Courier 1924-04-19 item (Frisco brakemen); text is partial; headline OCR cleaned"
+ },
+ {
+  "id": "pittsburgh-courier/1924-04-19/p2/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Labor Board Rules Against Black Trainmen",
+  "description": "Account of the Labor Board refusing to redress the St. Louis-San Francisco's reclassification of Black passenger brakemen as lower-paid porters, after a two-and-a-half-year delay.",
+  "quote": "The fact that decision in such a case involving the major principles of race discrimination was delayed for more than two and a half years is itself a commentary upon this government tribunal.",
+  "people": [
+   "St. Louis-San Francisco Railroad",
+   "U.S. Railroad Labor Board"
+  ],
+  "event_date": "1921-02",
+  "notes": "Headline 'DYERSBURG, TENN.' is a mis-split; article begins mid-text and its start is missing; same story as Richmond Planet 'Barred From Union'"
+ },
+ {
+  "id": "baltimore-afro-american/1925-08-22/p15/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Reply to William Green on Negro Labor Congress (headline lost)",
+  "description": "Black labor advocate quotes a Locomotive Firemen and Enginemen president boasting of ending Black hiring on locomotives, rebutting AFL's William Green.",
+  "quote": "remarkable strides have been made toward solving the Negro problem",
+  "people": [
+   "D. B. Robertson",
+   "William Green",
+   "Brotherhood of Locomotive Firemen and Enginemen",
+   "American Negro Labor Congress"
+  ],
+  "event_date": "1925-06-01",
+  "notes": "Starts mid-article, headline 'Mrs. Jas. H. Dennis' is an ad name; OCR garbled in the Robertson quote"
+ },
+ {
+  "id": "washington-tribune/1925-09-26/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Porters Hold Monster Mass Meeting",
+  "description": "Washington meeting where Big Four brotherhood representatives and A. Philip Randolph urged Pullman porters to join the new Brotherhood of Sleeping Car Porters.",
+  "quote": "",
+  "people": [
+   "A. Philip Randolph",
+   "Rienzi Lemus",
+   "Neval H. Thomas",
+   "Roy Lancaster"
+  ],
+  "event_date": "1925-09-24",
+  "notes": "Pullman porter organizing; peripheral to firemen/trainmen"
+ },
+ {
+  "id": "chicago-broad-ax/1925-10-03/p3/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Pullman Porters Urged to Unionize",
+  "description": "Preston News Service report of a Washington meeting at which white brotherhood and AFL speakers backed Randolph's porters' union.",
+  "quote": "",
+  "people": [
+   "A. Philip Randolph",
+   "Preston News Service"
+  ],
+  "event_date": "1925-10-01",
+  "notes": "Pullman porter organizing; short; overlaps Washington Tribune item"
+ },
+ {
+  "id": "st-louis-argus/1925-10-23/p8/a16",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "st-louis-argus/1925-10-23/p8/a15",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1926-01-23/p4/a11",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Prominent Society Folk Attend Opera",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. L. Mays"
+  ],
+  "event_date": "",
+  "notes": "Embedded garbled notice from R. L. Mays (Railway Men's International) calling for a Washington delegate Feb. 10 on railroad labor legislation; headline is the opera piece"
+ },
+ {
+  "id": "washington-tribune/1926-03-05/p12/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Trainmen Leader Defends Labor Board",
+  "description": "Letter from the Association of Colored Railway Trainmen's head arguing the Labor Board protects weak unions and asking that the new railway bill carry a no-discrimination amendment.",
+  "quote": "",
+  "people": [
+   "Association of Colored Railway Trainmen",
+   "Congressman Madden",
+   "U.S. Railroad Labor Board"
+  ],
+  "event_date": "1926-03",
+  "notes": "Starts mid-letter; headline lost; tail of article on railway labor bill; same page as 'All Race Leaders in Transportation Crafts Oppose New Labor Bills'"
+ },
+ {
+  "id": "washington-tribune/1926-03-05/p12/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "All Race Leaders in Transportation Crafts Oppose New Labor Bills",
+  "description": "Black railway leaders, including R. L. Mays, fight the Watson-Parker bill that would leave Black firemen, switchmen and brakemen at the mercy of the white brotherhoods.",
+  "quote": "You are correct when you say that the views I am announcing are governed by fear.",
+  "people": [
+   "R. L. Mays",
+   "Joe Watson",
+   "Rienzi Lemus",
+   "Martin B. Madden",
+   "Association of Colored Railway Trainmen"
+  ],
+  "event_date": "1926-03",
+  "notes": "Continues in following article (a2) on same page"
+ },
+ {
+  "id": "amsterdam-news/1926-07-28/p4/a19",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Union of Workers, Way to Progress",
+  "description": "Former Southern Railway fireman recalls Black firemen's missed chance to join the Brotherhood and how those jobs shrank, leaving one Black fireman doing two men's work.",
+  "quote": "The doors of the Brotherhood are closed to the colored people.",
+  "people": [
+   "Major Griffin",
+   "Brotherhood of Locomotive Engineers",
+   "Southern Railway"
+  ],
+  "event_date": "",
+  "notes": "Real headline 'Union of Workers, Way to Progress' sits mid-text among ads; letter cut off; reprinted in Norfolk Journal and Guide"
+ },
+ {
+  "id": "new-york-age/1928-02-11/p9/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "On The Sick List",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One line in a column: many Negro firemen of the A.C.L. R.R. are being replaced by whites"
+ },
+ {
+  "id": "gary-american/1928-05-04/p8/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Efficiency in Mobbism",
+  "description": "Pittsburgh Courier satire on Mississippi whites who dragged Black Panama Limited fireman Silas Virgil from his cab, beat him, and sent him on his run.",
+  "quote": "Fireman Virgil found his engine surrounded by a group of chivalrous Nordies who tore him from the cab and clogged him unmercifully.",
+  "people": [
+   "Silas Virgil",
+   "S. S. Massey",
+   "Illinois Central"
+  ],
+  "event_date": "",
+  "notes": "Headline 'Justice Is Not Racial' is a preceding New Orleans States piece; the Efficiency in Mobbism piece (credited to Pittsburgh Courier) follows and concludes in next article"
+ },
+ {
+  "id": "gary-american/1928-05-04/p8/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Efficiency in Mobbism (conclusion)",
+  "description": "Concluding sarcasm that Mississippi mobs now flog Black firemen without delaying train schedules.",
+  "quote": "",
+  "people": [
+   "Silas Virgil"
+  ],
+  "event_date": "",
+  "notes": "Tail of the Efficiency in Mobbism piece; use the previous article; credited to Pittsburgh Courier"
+ }
+]

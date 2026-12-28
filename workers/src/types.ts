@@ -33,6 +33,13 @@ export interface Issue {
   thumbnail_url: string | null;
   ocr_excerpt: string | null;
   source_url: string | null;
+  /** Printed pages missing from the scans, e.g. '1' or '5,6'. */
+  missing_pages: string | null;
+}
+
+export interface IssueNote {
+  kind: 'misdated' | 'missing_pages' | 'damaged' | 'other';
+  note: string;
 }
 
 export interface Page {
@@ -46,6 +53,8 @@ export interface Page {
   /** 1 = text is indexed in ocr_search (the text itself is in R2). */
   has_text: number;
   is_duplicate: number;
+  /** Page number as printed, when recorded; otherwise page_num is assumed. */
+  printed_page: number | null;
   /** Filled from R2 by handlers that display page text; not a D1 column. */
   ocr_text?: string | null;
 }

@@ -1,0 +1,395 @@
+[
+ {
+  "id": "atlanta-independent/1909-05-29/p4/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Independent",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Editorial paragraph column; one line says white Georgia Railroad firemen have discovered the 'social equality' scarecrow, like white chauffeurs"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Dispatch on the firemen's brotherhood walking out of the Georgia Railroad and terminal lines at 9 p.m., with trains still running on schedule using non-union firemen.",
+  "quote": "",
+  "people": [
+   "E. A. Ball",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1909-05",
+  "notes": "Strike story sits among Knights of Pythias notices; headline missing; likely from an Atlanta daily"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p8/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Augusta dispatch reporting beatings and intimidation of firemen, including Black fireman William Parker taken from his engine at Deering, and the railroad's $500 reward.",
+  "quote": "",
+  "people": [
+   "William Parker",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-19",
+  "notes": "Cabin John Bridge item precedes it in same text block; strike dispatch is the last item"
+ },
+ {
+  "id": "advocate/1909-06-03/p6/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "But John Temple Graves Decried Attempts at Racial Equality.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John Temple Graves"
+  ],
+  "event_date": "1909-05-30",
+  "notes": "Brief wire item: Graves at Carnegie Hall commends Negro firemen in the Georgia strike"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mrs. Sylvester Saves Negro Fireman From Fury of Georgia Mob",
+  "description": "Special report of a white woman who sheltered a beaten Black fireman from a pursuing mob in the strike's final hours, hailed as the strike's heroine.",
+  "quote": "Her attitude cowed the mob and it retreated.",
+  "people": [
+   "Margaret Sylvester",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-29",
+  "notes": "OCR garbled, fireman's name unclear ('Braunt'); headline reconstructed; town not named; begins after unrelated Stratton item"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Papers Advocate Giving the Negro a Square Deal Industrially",
+  "description": "Roundup of Northern and Southern editorials on the settlement keeping Black firemen employed, reading the strike as a conspiracy by white labor leaders to eliminate Black workers.",
+  "quote": "the Georgia strike is an evidence of a conspiracy on the part of some of the white labor leaders to eliminate the Negro as an industrial factor in the Southern states.",
+  "people": [
+   "New York Sun",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continues with New York Sun editorial in page_text_after; OCR rough"
+ },
+ {
+  "id": "new-york-age/1909-06-03/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorial Afterthoughts",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One paragraph says white firemen got the worst of the compromise, returning on prior terms"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p1/a7",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Atlanta Independent local column paragraph from Augusta welcoming the settlement that keeps Negro firemen employed and praising Augusta's racial climate.",
+  "quote": "",
+  "people": [
+   "Augusta",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Strike paragraph is the last in a column of local items; headline 'Resolution' is unrelated"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraphs welcoming settlement despite federal interference, doubting Congressman Hardwick as arbitrator on race, and calling the firemen's queries a mob's vampings.",
+  "quote": "",
+  "people": [
+   "Hardwick",
+   "Atlanta Journal"
+  ],
+  "event_date": "1909-06",
+  "notes": "Short paragraphs in the editorial column; also covers unrelated items"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Garbled editorial on the four queries put to the arbitration board, including whether Black firemen's seniority and employment should be limited, and Hardwick as arbiter.",
+  "quote": "",
+  "people": [
+   "Hardwick",
+   "Connolly"
+  ],
+  "event_date": "1909-06",
+  "notes": "OCR badly garbled; two columns interleaved; continues from preceding editorial on union labor"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Union Labor, Strikes and the Remedy",
+  "description": "Editorial arguing that union exclusion of Black firemen caused the strike and that the unions will lose unless they admit all skilled labor.",
+  "quote": "If the Negro firemen on the Georgia road had been members of the Firemen's Union, the firemen could have won every point at issue.",
+  "people": [
+   "Firemen's Union",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continues after the paragraph about the Governor; may continue past text"
+ },
+ {
+  "id": "atlanta-independent/1909-06-05/p9/a15",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Atlanta reader's letter praising the editor's strike editorial and listing eight lessons for Black Georgians, such as staying calm like the firemen and building property.",
+  "quote": "",
+  "people": [
+   "Atlanta Independent"
+  ],
+  "event_date": "1909-06-01",
+  "notes": "Strike letter follows an unrelated letter by Janie Brown Garnett in same text"
+ },
+ {
+  "id": "cleveland-gazette/1909-06-05/p2/a14",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John Temple Graves"
+  ],
+  "event_date": "",
+  "notes": "Column item: Graves commended Black firemen in the Georgia strike; same as advocate item"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Colored Firemen Wield the Coal Shovel; The Race Issue Uppermost",
+  "description": "Report of the first train after settlement, with veteran Black fireman John Curry on the engine, and how the Black firemen returned.",
+  "quote": "",
+  "people": [
+   "John Curry",
+   "E. A. Ewing",
+   "L. V. Hatcher"
+  ],
+  "event_date": "1909-06-04",
+  "notes": "Continues on next article; likely reprinted from an Atlanta daily though uncredited; headline is a multi-deck"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Atlanta Constitution account of the strike ending and train service resuming after an agreement between Vice President Ball and Manager Scott through federal mediators.",
+  "quote": "",
+  "people": [
+   "E. A. Ball",
+   "T. K. Scott",
+   "Martin A. Knapp",
+   "Charles P. Neill"
+  ],
+  "event_date": "1909-06-04",
+  "notes": "Credited to Atlanta Constitution; continues on page 5; real headline unclear ('What Will the End Be?' is the nearby label)"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a18",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Wendell Phillips Stafford"
+  ],
+  "event_date": "1909-05",
+  "notes": "Report on the race conference speeches; Du Bois cites the white firemen's strike and manifesto as an example of exclusion"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Use of Federal Troops Might Have Been Made",
+  "description": "Atlanta Constitution account of Governor Smith's refusal to send state troops and Chairman Knapp's threat of federal injunction and troops that pressed the strikers to settle.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "Martin A. Knapp",
+   "E. A. Ball",
+   "T. K. Scott"
+  ],
+  "event_date": "1909-06",
+  "notes": "Credited to Atlanta Constitution; begins with 'State intervention was not attempted' continuing"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Mr. Scott a Southerner",
+  "description": "Statement by Joseph B. Cumming rebutting the claim that General Manager Scott favored 'negro supremacy' and noting engineers once preferred Black firemen.",
+  "quote": "",
+  "people": [
+   "Joseph B. Cumming",
+   "T. K. Scott",
+   "E. A. Ball"
+  ],
+  "event_date": "1909-06",
+  "notes": "Part of a longer statement split into pieces; see 'Status of White Firemen' and 'Some Other Reason'"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Status of White Firemen",
+  "description": "Part of Cumming's statement comparing white and Black firemen: white firemen paid 30 percent more and can become engineers, which Black firemen cannot.",
+  "quote": "What more striking and emphatic exhibition of 'white supremacy' could there be than the relative position of a white and negro fireman on the Georgia railroad?",
+  "people": [
+   "Joseph B. Cumming",
+   "T. K. Scott"
+  ],
+  "event_date": "1909-06",
+  "notes": "Fragment of longer statement; begins mid-statement"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Some Other Reason",
+  "description": "Closing of Cumming's statement arguing that the 'negro supremacy' charge is absurd and the real reason may be a movement to drive Black men out of railroad work.",
+  "quote": "",
+  "people": [
+   "Joseph B. Cumming"
+  ],
+  "event_date": "1909-06",
+  "notes": "Very short; ending of the statement"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Notice of Settlement Given to Public",
+  "description": "Joint notice by federal commissioners Knapp and Neill announcing the strike called off and full service resuming.",
+  "quote": "",
+  "people": [
+   "Martin A. Knapp",
+   "Charles P. Neill"
+  ],
+  "event_date": "1909-05",
+  "notes": "Short; followed by terms of the agreement restoring conditions to April 10"
+ },
+ {
+  "id": "washington-bee/1909-06-05/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial warning that if Black firemen are pushed to inferior positions regardless of seniority, the pattern will spread to other roads and gradually displace Black railroad workers.",
+  "quote": "this order of things is likely to be followed on other roads, with the probable result of the gradual displacement of the black man from the railroad service.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Strike editorial follows an unrelated Adair/Brownsville item in same text; headline missing"
+ },
+ {
+  "id": "new-york-age/1909-06-10/p1/a18",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Theoretical Views on Industrial Education",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Booker T. Washington"
+  ],
+  "event_date": "1909-06",
+  "notes": "Strike only used as context for the Negro conferences' talk of industrial handicaps"
+ },
+ {
+  "id": "new-york-age/1909-06-10/p4/a15",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Exchange column; Richmond Planet paragraph on colored labor and strikes does not name the Georgia strike; OCR badly garbled"
+ },
+ {
+  "id": "new-york-age/1909-06-10/p4/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Editorial Afterthoughts",
+  "description": "Reprinted Brooklyn Standard-Union editorial warning that shutting Black men out of railroad firing is a dangerous step toward race crisis.",
+  "quote": "No race of people ever lived in safety much less in prosperity, if it deliberately set about to degrade another race.",
+  "people": [
+   "Brooklyn Standard-Union",
+   "Knapp",
+   "Neill"
+  ],
+  "event_date": "1909-06",
+  "notes": "Short opening paragraph praises Knapp and Neill; main item reprinted from Brooklyn Standard-Union; OCR garbled in places"
+ }
+]

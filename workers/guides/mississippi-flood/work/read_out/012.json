@@ -1,0 +1,385 @@
+[
+ {
+  "id": "dallas-express/1928-01-21/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial praising Hoover for confirming the Negro committee's findings of peonage and Red Cross bias in the camps and promising Negro Red Cross workers.",
+  "quote": "They have been returned to the plantations against their wills to suffer for many more years the ills of peonage.",
+  "people": [
+   "Herbert Hoover",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; part of a Dallas Express editorial column; neighbors cover other topics"
+ },
+ {
+  "id": "gary-colored-american/1928-01-26/p5/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Relief Assured Flood Victims",
+  "description": "Hoover appoints Ray, McCoy and Clark as Red Cross advisers with colored assistants to survey and remedy neglect of Delta flood sufferers; Moton thanks him.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "R. R. Moton",
+   "L. E. McCoy",
+   "Red Cross",
+   "Cordella Townsend"
+  ],
+  "event_date": "1928-01",
+  "notes": "Flood story headline is at end of text; body is in page_text_after (continued from page 2); text field mostly an unrelated dance item"
+ },
+ {
+  "id": "gary-colored-american/1928-01-26/p5/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Colored flood advisory committee photo",
+  "description": "Photo caption of the Colored Advisory Committee meeting to plan aid for Delta flood victims, with Moton as chairman.",
+  "quote": "",
+  "people": [
+   "R. R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Caption only"
+ },
+ {
+  "id": "omaha-monitor/1928-02-17/p4/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Crisis announces Krigwa prizes",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Paragraph notes March Crisis third installment exposing peonage and flood relief maladministration; rest unrelated"
+ },
+ {
+  "id": "western-outlook/1928-02-18/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Crisis blurb on flood relief mal-administration series inside a social column"
+ },
+ {
+  "id": "amsterdam-news/1928-02-22/p13/a12",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1928-02-25/p1/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Week",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Roscoe Simmons column; Will Rogers joke about Negroes praying for another flood and Red Cross as charity; OCR garbled; mostly other topics"
+ },
+ {
+  "id": "western-outlook/1928-02-25/p6/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "What Daily States Say",
+  "description": "New Orleans Daily States remarks that Negro influence in Northern Republican politics could be exerted for flood control in the lower Mississippi states.",
+  "quote": "",
+  "people": [
+   "Daily States"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; reprint from New Orleans States"
+ },
+ {
+  "id": "washington-tribune/1928-03-09/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Interview President on Flood Control",
+  "description": "Delegation of AME bishops and Lott Carey Association ministers visits President Coolidge on Mississippi flood control.",
+  "quote": "",
+  "people": [
+   "A. J. Carey",
+   "W. T. Vernon",
+   "W. H. Jernagin",
+   "Calvin Coolidge"
+  ],
+  "event_date": "1928-03",
+  "notes": "Reprinted in Baltimore Afro-American; mostly a list of delegates"
+ },
+ {
+  "id": "houston-informer/1928-03-10/p3/a3",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Text is a Darrow speech item; headline merged with the flood story (see next article)"
+ },
+ {
+  "id": "houston-informer/1928-03-10/p3/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Red Cross Feeding 71,000 Sufferers in Flood District",
+  "description": "ANP report that Red Cross still feeds 71,000 flood sufferers nearly a year on, with Negro assistants under McCoy working the field.",
+  "quote": "",
+  "people": [
+   "Red Cross",
+   "Herbert Hoover",
+   "L. E. McCoy",
+   "J. S. Hammond"
+  ],
+  "event_date": "1928-03",
+  "notes": "Headline/text mislabeled: headline sits on previous article; ad text mixed in; state figures garbled"
+ },
+ {
+  "id": "western-outlook/1928-03-10/p5/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Still Many Refugees",
+  "description": "Red Cross still feeds about 71,000 valley flood sufferers a year later; breakdown by state and totals replanted.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Same facts as Houston Informer ANP story"
+ },
+ {
+  "id": "california-eagle/1928-03-16/p2/a8",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Advertisements; the Coolidge Flood Control Plan headline belongs to article that follows"
+ },
+ {
+  "id": "california-eagle/1928-03-16/p2/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Coolidge Flood Control Plan",
+  "description": "Arkansas Negro committee under Rev. Townsend returns from Washington after protesting that the state 20 percent cost share of flood relief would burden Negro citizens.",
+  "quote": "",
+  "people": [
+   "V. M. Townsend",
+   "Calvin Coolidge"
+  ],
+  "event_date": "1928-03-13",
+  "notes": "Headline taken from page_text_after; short"
+ },
+ {
+  "id": "seattle-enterprise/1928-03-30/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Flood Fund Thief Given Prison Term",
+  "description": "Red Cross worker at Natchez gets three to nine years for embezzling over $1,200 meant for colored flood sufferers.",
+  "quote": "",
+  "people": [
+   "J. T. Beach",
+   "Red Cross"
+  ],
+  "event_date": "1928-03-28",
+  "notes": "Name spelled Bench/Beach in OCR"
+ },
+ {
+  "id": "baltimore-afro-american/1928-03-31/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Bishop Jones In Philly Says He's For Hoover",
+  "description": "AME Bishop R. E. Jones, a member of Hoover's flood commission, endorses him for president and calls him a second emancipator.",
+  "quote": "",
+  "people": [
+   "R. E. Jones",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-03",
+  "notes": "OCR garbled; flood tie is Hoover's flood record as the reason for endorsement"
+ },
+ {
+  "id": "amsterdam-news/1928-04-04/p3/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hoover for President Meeting Poorly Attended",
+  "description": "Rev. C. C. Neal, flood committee member, tells a thin Harlem Hoover rally that Hoover treated Negro flood sufferers fairly.",
+  "quote": "",
+  "people": [
+   "C. C. Neal",
+   "Herbert Hoover"
+  ],
+  "event_date": "1928-03-30",
+  "notes": "Includes unrelated item on Alabama conviction"
+ },
+ {
+  "id": "baltimore-afro-american/1928-04-07/p6/a17",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Tuskegee fundraising item mentions Moton, no flood"
+ },
+ {
+  "id": "cleveland-gazette/1928-04-21/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial crediting Hoover with removing a discriminatory Red Cross official after Moton's flood committee complained, as grounds for Black support.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "R. R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; text cut off mid-sentence about segregation"
+ },
+ {
+  "id": "houston-informer/1928-04-21/p8/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Houston Informer",
+  "description": "Informer editorial backing Hoover for president, citing his flood administration as a second emancipation for Delta peons.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Calvin Coolidge"
+  ],
+  "event_date": "",
+  "notes": "Mostly about Hoover ending segregation in his department and his candidacy; flood is key evidence; editorial begins on previous article"
+ },
+ {
+  "id": "baltimore-afro-american/1928-04-28/p6/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Flood Relief in Congress",
+  "description": "Column fragments quoting a Missouri Democrat's speech against letting race decide flood relief, plus flood human-interest anecdotes.",
+  "quote": "",
+  "people": [
+   "Nelson"
+  ],
+  "event_date": "",
+  "notes": "Mixed columns; OCR garbled; flood content is two segments"
+ },
+ {
+  "id": "houston-informer/1928-04-28/p3/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Louisiana Rehabilitation and Relief Report",
+  "description": "Colored advisory committee's report on Red Cross rehabilitation in Louisiana, Mississippi and Arkansas, presented to Hoover, praising his handling.",
+  "quote": "",
+  "people": [
+   "R. R. Moton",
+   "Herbert Hoover",
+   "R. A. L. Hoseley",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1928-04-26",
+  "notes": "OCR garbled; ad mixed in; continues in next article; headline guessed from content"
+ },
+ {
+  "id": "houston-informer/1928-04-28/p3/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation of Colored Advisory Committee report praising Hoover's vision and Commission's attention to complaints.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "R. R. Moton"
+  ],
+  "event_date": "1928-04-26",
+  "notes": "Continuation of previous article (houston-informer a6); garbled"
+ },
+ {
+  "id": "washington-tribune/1928-05-11/p10/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Real Flood Control",
+  "description": "Editorial arguing real flood control needs Negro agricultural education and leadership, and that the worst flood is Negro labor leaving the valley.",
+  "quote": "The most disastrous flood is the flow of Negro labor out of the Mississippi Valley region.",
+  "people": [
+   "Mississippi Valley"
+  ],
+  "event_date": "",
+  "notes": "Kappa Alpha Psi item follows, unrelated"
+ },
+ {
+  "id": "baltimore-afro-american/1928-05-12/p4/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Bill in Congress to Pay Salaries Flood Worker",
+  "description": "ANP: agriculture appropriation bill provides funds for white and colored extension agents helping rehabilitate Mississippi Valley flood victims.",
+  "quote": "",
+  "people": [
+   "Congress"
+  ],
+  "event_date": "1928-05",
+  "notes": "Very short"
+ }
+]

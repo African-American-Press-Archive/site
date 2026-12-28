@@ -1,0 +1,364 @@
+[
+ {
+  "id": "washington-bee/1911-12-09/p1/a2",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Wendell Phillips"
+  ],
+  "event_date": "",
+  "notes": "Wendell Phillips centennial tribute; only passing 'less than fifty years of freedom'"
+ },
+ {
+  "id": "oklahoma-guide/1911-12-14/p1/a8",
+  "relevance": "no",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Great Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Wm. E. Pendleton"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Routine annual Emancipation Day resolution, Guthrie"
+ },
+ {
+  "id": "chicago-defender/1911-12-16/p1/a22",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Celebration Exercises",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "A. S. Burt"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Routine Emancipation Day notice, no fifty-year framing"
+ },
+ {
+  "id": "oklahoma-guide/1911-12-21/p3/a2",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "oklahoma-guide/1911-12-21/p3/a3",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "springfield-forum/1911-12-28/p1/a9",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Celebration of Emancipation",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1912-01-01",
+  "notes": "49th anniversary program, routine"
+ },
+ {
+  "id": "springfield-forum/1911-12-28/p1/a11",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "colorado-statesman/1911-12-30/p5/a4",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Alliance Notes and Comments",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1912-01-07",
+  "notes": "49th anniversary program listing; routine"
+ },
+ {
+  "id": "oklahoma-guide/1912-01-04/p3/a2",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "nashville-globe/1912-01-05/p6/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fragment; 49th anniversary celebration; routine"
+ },
+ {
+  "id": "nashville-globe/1912-01-05/p6/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Anniversary",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Walden University",
+   "Meharry"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "49th anniversary, routine"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "2,000 Celebrate Emancipation",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hampton Institute",
+   "H. B. Frissell"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Routine anniversary report; calls it 47th; passing 'less than fifty years of freedom'"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p5/a1",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ernest Lyon",
+   "William L. Houston"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Continuation of Baltimore 49th anniversary address; routine"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p5/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hon. W. L. Houston and Other Prominent Men Deliver Addresses",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William L. Houston",
+   "Ernest Lyon"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Baltimore anniversary meeting; routine"
+ },
+ {
+  "id": "oklahoma-guide/1912-01-11/p1/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William E. Pendleton"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Guthrie union celebration report; routine; OCR garbled"
+ },
+ {
+  "id": "oklahoma-guide/1912-01-11/p1/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1912-01-01",
+  "notes": "Guthrie union celebration report; routine"
+ },
+ {
+  "id": "nashville-globe/1912-01-12/p2/a9",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clifton Notes",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "plaindealer/1912-01-12/p1/a4",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Emancipation Day address to young men; no fifty-year framing"
+ },
+ {
+  "id": "richmond-planet/1912-01-20/p8/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Negro But Half Free",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alexander Walters",
+   "J. E. Churchman"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Newark Emancipation meeting, routine, no fifty-year framing"
+ },
+ {
+  "id": "richmond-planet/1912-01-20/p8/a11",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Celebration",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1912-01-01",
+  "notes": "Routine 47th (sic) anniversary"
+ },
+ {
+  "id": "new-york-age/1912-01-26/p4/a3",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Plans for the Emancipation Celebration",
+  "description": "National Negro Business League committee, after Congress failed to act on Taft's request, proposes local expositions and a Fifteenth (sic) Anniversary Week in October 1913.",
+  "quote": "Wherever it seems feasible, the county or the state should be made the unit of organization for the celebration instead of the local community.",
+  "people": [
+   "National Negro Business League",
+   "William Howard Taft"
+  ],
+  "event_date": "1912-01",
+  "notes": "Reprinted from the Negro press; text says 'fifteenth' for fiftieth (OCR); headline not in text; continues past excerpt"
+ },
+ {
+  "id": "philadelphia-tribune/1912-02-03/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Citizens Plan Celebration",
+  "description": "Philadelphia citizens meet to plan the 50th anniversary exposition, funded by a $20,000 state appropriation from Representative Bass's bill, for September 1913.",
+  "quote": "",
+  "people": [
+   "Representative Bass",
+   "Richard A. Cooper",
+   "William Slowe"
+  ],
+  "event_date": "1912-01-29",
+  "notes": "Short item followed by unrelated column text"
+ },
+ {
+  "id": "pittsburgh-courier/1912-02-03/p7/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial complaining that nothing is being done for the fiftieth anniversary after Congress failed to act, urging churches and fraternal orders to organize celebrations.",
+  "quote": "Fifty years of freedom should at least make us capable to honor the man and the event.",
+  "people": [
+   "Negro Business League"
+  ],
+  "event_date": "",
+  "notes": "Paragraph in Afro-American Cullings column; no separate headline"
+ },
+ {
+  "id": "washington-bee/1912-02-10/p4/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Emancipation Semi-Centenary",
+  "description": "Praises Kentucky Senator William O. Bradley's bill for a federal appropriation for a semi-centennial exposition marking the Emancipation Proclamation's 50th anniversary.",
+  "quote": "Should such an event be commemorated?",
+  "people": [
+   "William O. Bradley"
+  ],
+  "event_date": "",
+  "notes": "Headline taken from text start"
+ },
+ {
+  "id": "indianapolis-freeman/1912-02-17/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Frankfort, Ky. correspondence",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William O. Bradley"
+  ],
+  "event_date": "",
+  "notes": "Kentucky column; one paragraph says Louisville should host the semi-centennial exposition and cites the $20,000 conditional on $50,000 raised by Black citizens"
+ }
+]

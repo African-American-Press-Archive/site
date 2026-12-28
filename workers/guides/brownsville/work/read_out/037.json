@@ -1,0 +1,399 @@
+[
+ {
+  "id": "houston-informer/1926-09-04/p5/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Little Corporal Stacks His Arms at Convention",
+  "description": "Obituary of New York lawyer Gilchrist Stewart, who went to Brownsville in overalls to gather evidence of the soldiers' innocence for Senator Foraker.",
+  "quote": "Gilchrist Stewart, believing in the innocence of the men charged with shooting up Brownville, Texas, donned overalls, went to Brownsville",
+  "people": [
+   "Gilchrist Stewart",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Bishop Walters",
+   "Charles W. Anderson"
+  ],
+  "event_date": "1926-08-25",
+  "notes": "ANP wire; OCR garbles Foraker's name"
+ },
+ {
+  "id": "amsterdam-news/1927-03-09/p14/a12",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Column on Black politicians who abandoned principle for patronage, recalling a delegate who 'shouted Foraker and Brownsville until he became hoarse' before backing Taft.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Page headline is a section banner; article begins mid-column; first part is a separate fragment (Amsterdam News a9)"
+ },
+ {
+  "id": "amsterdam-news/1927-03-09/p14/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Column hailing Foraker as 'noblest Roman of them all' for staking his career against Roosevelt's condemnation of the Brownsville soldiers, and lamenting Black delegates who deserted him in 1908.",
+  "quote": "Senator Foraker, the noblest Roman of them all, staked his political life in defending the reputation of the race against the pernicious policy of Roosevelt of condemning the Brownville soldiers without trial.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Mark Hanna",
+   "Cuney"
+  ],
+  "event_date": "",
+  "notes": "Beginning of column is in page_text_before; continues in a12"
+ },
+ {
+  "id": "baltimore-afro-american/1927-03-12/p16/a19",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "The Noblest Roman of Them All",
+  "description": "Garbled reprint of a column praising Foraker's defense of the Brownsville soldiers and Black delegates' desertion of him.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; same column as Amsterdam News 1927-03-09; source credit not shown"
+ },
+ {
+  "id": "new-york-age/1927-05-14/p4/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Booker T. Washington",
+   "James Amos"
+  ],
+  "event_date": "",
+  "notes": "Review of book by Roosevelt's valet; Brownsville only listed as a chapter topic"
+ },
+ {
+  "id": "chicago-defender/1927-08-27/p11/a9",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hit by Stray Bullet",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brooklyn Brownsville police station; unrelated"
+ },
+ {
+  "id": "houston-informer/1927-10-08/p5/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Green Castigated",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Green",
+   "Knights of Pythias"
+  ],
+  "event_date": "",
+  "notes": "Rebuttal over Pythias meeting in Dallas; Brownsville only in passing; Green's reply is a separate item"
+ },
+ {
+  "id": "cleveland-gazette/1927-10-22/p2/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Reminiscence",
+  "description": "Ohio editor recalls Foraker's Senate fight for the 'Black Battalion' and Roosevelt's refusal to reinstate men he calls proven innocent.",
+  "quote": "Foraker ... made that wonderful fight for the \"Black Battalion,\" our soldiers at Brownville, Tex. who were \"lynched\" out of the U. S. army by President Theodore Roosevelt",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; also in New York Age"
+ },
+ {
+  "id": "richmond-planet/1927-11-12/p8/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Supreme Chancellor Green Makes Reply",
+  "description": "Pythian leader argues against meeting in Dallas, citing Brownsville and Houston as proof that even army protection could not prevent clashes between uniformed Black men and local whites.",
+  "quote": "",
+  "people": [
+   "Green",
+   "Knights of Pythias"
+  ],
+  "event_date": "",
+  "notes": "Letter to the Richmond Planet editor, continued from prior week"
+ },
+ {
+  "id": "baltimore-afro-american/1928-03-10/p1/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Villard's 'Grand-dad' Imprisoned Here For Race Equality Theory",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "'Brownsville' appears to be OCR error for another word"
+ },
+ {
+  "id": "amsterdam-news/1928-09-05/p16/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Garbled copy of editorial endorsing Hamilton Fish for Senate, saying Black citizens lacked a Senate defender since Foraker, 'martyred' for the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "Hamilton Fish Jr.",
+   "Joseph B. Foraker",
+   "Royal S. Copeland"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; clean version in next item"
+ },
+ {
+  "id": "amsterdam-news/1928-09-05/p16/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hamilton Fish for Senator",
+  "description": "Endorsement of Hamilton Fish Jr. for Senate, arguing Black citizens had no outstanding Senate defender since Foraker, 'martyred' for the Brownsville soldiers.",
+  "quote": "Black citizens ... have not had an outstanding defender in the Senate since the days of Joseph B. Foraker, who was martyred for championing the cause of the Negro soldiers at Brownsville.",
+  "people": [
+   "Hamilton Fish Jr.",
+   "Joseph B. Foraker",
+   "Royal S. Copeland"
+  ],
+  "event_date": "",
+  "notes": "Clean version of the garbled item; Brownsville in first paragraph"
+ },
+ {
+  "id": "seattle-enterprise/1928-10-25/p4/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "From Senator C. C. Dill",
+  "description": "Washington senator tells Black voters the War Department's treatment of the Brownsville soldiers is 'indefensible' and promises to back legislation reinstating them.",
+  "quote": "I think the attitude of the War Department and government officials toward the soldiers who were discharged because of the Brownsville affair is indefensible.",
+  "people": [
+   "C. C. Dill",
+   "William Thomas"
+  ],
+  "event_date": "",
+  "notes": "1928 campaign appeal; Dill was a Democrat"
+ },
+ {
+  "id": "dallas-express/1928-12-01/p4/a7",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Church news; Brownsville is the town only"
+ },
+ {
+  "id": "chicago-defender/1928-12-08/p10/a7",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Ad and filler; no Brownsville content"
+ },
+ {
+  "id": "california-eagle/1929-02-01/p6/a14",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "White Alabaman Joseph Manning lists fighting for the discharged Brownsville soldiers, while a federal officeholder, among his battles for Black rights.",
+  "quote": "",
+  "people": [
+   "Joseph Manning",
+   "Mary White Ovington"
+  ],
+  "event_date": "1929-01-27",
+  "notes": "ANP interview; Brownsville is one item in a list of his campaigns"
+ },
+ {
+  "id": "amsterdam-news/1929-02-13/p3/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Liberties Restricted",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Capt. Marshall"
+  ],
+  "event_date": "",
+  "notes": "Brownsville only in lawyer's biography: attorney for Gen. Daggett at the Court of Inquiry"
+ },
+ {
+  "id": "new-york-age/1929-04-20/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Walter F. Brown",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Foraker 'of Brownsville fame' in passing"
+ },
+ {
+  "id": "washington-tribune/1929-08-23/p1/a25",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Was Leader Among Valiant Soldiers Who Repulsed Whites' Attack",
+  "description": "Death notice of Mingo Sanders, first sergeant of Company B, framing the Brownsville soldiers as resisting a Texan attack and dishonorably discharged by Roosevelt after 25 years of service.",
+  "quote": "The name of Mingo Sanders carries one's memory back to Brownville, Texas, the 25th Infantry, and President Roosevelt.",
+  "people": [
+   "Mingo Sanders",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1929-08-17",
+  "notes": "Unrelated local items follow in text"
+ },
+ {
+  "id": "washington-tribune/1929-08-30/p4/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Arlington Gets Last Remains of Mingo Sanders",
+  "description": "Funeral notice for discharged Brownsville sergeant Mingo Sanders, buried at Arlington despite his dismissal.",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1929-08-26",
+  "notes": "Also in Chicago Defender"
+ },
+ {
+  "id": "washington-tribune/1929-08-30/p10/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Contrast Between Two Men",
+  "description": "Editorial contrasting the press eulogy for a 'good Negro' with silence on Mingo Sanders, discharged at Brownsville and who maintained his innocence to death.",
+  "quote": "He was not of the servile type",
+  "people": [
+   "Mingo Sanders",
+   "Theodore Roosevelt",
+   "G. W. Parks Curtis"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; Brownsville section is part of a longer editorial page"
+ },
+ {
+  "id": "new-york-age/1929-08-31/p7/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mingo Sanders, One of 25th Infantrymen In Brownsville Riot, Dead",
+  "description": "Obituary of Mingo Sanders, first sergeant of Company B, noting his 25 years of service, six reenlistments, and non-restoration after the Brownsville discharge.",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1929-08",
+  "notes": "OCR error 'honorably' for dishonorably; dates vary from other papers"
+ },
+ {
+  "id": "chicago-defender/1929-11-02/p14/a14",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Ridiculing Our Friends",
+  "description": "Reader defends Roosevelt's handling of the Brownsville soldiers against George Schuyler's attacks, arguing discharge was merciful compared with what Wilson did at Houston.",
+  "quote": "I contend that Colonel Roosevelt did the only sensible thing possible",
+  "people": [
+   "George Schuyler",
+   "Theodore Roosevelt",
+   "Woodrow Wilson"
+  ],
+  "event_date": "",
+  "notes": "Rare defense of Roosevelt; OCR garbled in places; continues after"
+ },
+ {
+  "id": "california-eagle/1930-01-31/p6/a19",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Myers",
+   "Joseph B. Foraker",
+   "Ralph W. Tyler"
+  ],
+  "event_date": "",
+  "notes": "Obituary of a Cleveland barber; Foraker called 'leader in the Brownsville riot incident' in passing"
+ },
+ {
+  "id": "baltimore-afro-american/1930-08-23/p7/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Second Group Gold Star Mothers Sail",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brownsville, Tenn. residence in a name list"
+ }
+]

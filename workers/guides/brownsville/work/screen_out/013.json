@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "atlanta-independent/1908-04-25/p8/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-04-25/p8/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-04-25/p8/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-04-25/p8/a8",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p1/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p1/a11",
+  "relevance": "mention",
+  "genre": "resolution"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p1/a18",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p1/a20",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p2/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p2/a1",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-04-25/p2/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p2/a5",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p4/a2",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p4/a3",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p4/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p4/a10",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p1/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p1/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p4/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p4/a4",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p4/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p4/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p4/a7",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p4/a8",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p6/a7",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-04-25/p7/a7",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "savannah-tribune/1908-04-25/p1/a14",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p1/a6",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p1/a7",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p1/a8",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p1/a10",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p4/a7",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p4/a8",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p4/a9",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-04-25/p4/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "wichita-searchlight/1908-04-25/p6/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-04-30/p1/a1",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-04-30/p1/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-04-30/p3/a2",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-04-30/p3/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-04-30/p3/a6",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-04-30/p4/a6",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-04-30/p4/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1908-04-30/p7/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1908-04-30/p1/a7",
+  "relevance": "no",
+  "genre": "other"
+ },
+ {
+  "id": "oklahoma-guide/1908-04-30/p2/a0",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "montana-plaindealer/1908-05-01/p1/a1",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "muskogee-cimeter/1908-05-01/p1/a5",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-01/p2/a6",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-01/p4/a4",
+  "relevance": "core",
+  "genre": "column"
+ },
+ {
+  "id": "atlanta-independent/1908-05-02/p1/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-05-02/p1/a14",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-05-02/p8/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a3",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a7",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a8",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a15",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a16",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a17",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p2/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p2/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p2/a2",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p2/a6",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p2/a7",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p2/a12",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-02/p1/a6",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-02/p4/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-02/p4/a1",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-02/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-02/p6/a2",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a2",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a10",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a11",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a12",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a13",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a15",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p1/a16",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p3/a7",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p3/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p3/a5",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p3/a10",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "springfield-forum/1908-05-02/p2/a5",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "springfield-forum/1908-05-02/p7/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-02/p1/a4",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-02/p1/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-02/p1/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-05-07/p1/a0",
+  "relevance": "mention",
+  "genre": "other"
+ },
+ {
+  "id": "advocate/1908-05-07/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-07/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-07/p2/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-07/p4/a15",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-07/p5/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-07/p6/a11",
+  "relevance": "mention",
+  "genre": "resolution"
+ },
+ {
+  "id": "new-york-age/1908-05-07/p1/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1908-05-07/p8/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-08/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-08/p4/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-08/p4/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "nashville-globe/1908-05-08/p4/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-08/p4/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1908-05-08/p3/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-05-09/p1/a5",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "atlanta-independent/1908-05-09/p1/a12",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "atlanta-independent/1908-05-09/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "atlanta-independent/1908-05-09/p8/a5",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "atlanta-independent/1908-05-09/p8/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p1/a16",
+  "relevance": "mention",
+  "genre": "letter"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p1/a18",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p1/a19",
+  "relevance": "mention",
+  "genre": "resolution"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p2/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p2/a2",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-09/p2/a11",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1908-05-09/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-09/p4/a1",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-09/p5/a16",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-09/p6/a1",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p1/a12",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p1/a15",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p3/a4",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p3/a7",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p3/a9",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p3/a10",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p3/a15",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p3/a18",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p4/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p4/a8",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p4/a10",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p4/a11",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-09/p4/a12",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p1/a8",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p1/a9",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p1/a10",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p1/a14",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p4/a8",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p4/a2",
+  "relevance": "mention",
+  "genre": "letter"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p4/a4",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p4/a7",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p4/a9",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-05-09/p8/a1",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-09/p1/a2",
+  "relevance": "no",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-09/p2/a6",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-09/p3/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p1/a4",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-05-14/p1/a5",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-05-14/p1/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p1/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p3/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p4/a14",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p5/a3",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "advocate/1908-05-14/p6/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p6/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p6/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-14/p6/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1908-05-14/p1/a10",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "new-york-age/1908-05-14/p8/a4",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1908-05-14/p8/a1",
+  "relevance": "mention",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "new-york-age/1908-05-14/p8/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "new-york-age/1908-05-14/p8/a3",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "oklahoma-guide/1908-05-14/p2/a4",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "iowa-bystander/1908-05-15/p2/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-15/p2/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-15/p4/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "plaindealer/1908-05-15/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "seattle-republican/1908-05-15/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "atlanta-independent/1908-05-16/p1/a0",
+  "relevance": "mention",
+  "genre": "resolution"
+ },
+ {
+  "id": "atlanta-independent/1908-05-16/p1/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-05-16/p4/a5",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "atlanta-independent/1908-05-16/p4/a8",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-16/p1/a10",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-16/p2/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-16/p2/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "colorado-statesman/1908-05-16/p1/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1908-05-16/p2/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-16/p1/a5",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-16/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-16/p7/a8",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p1/a7",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p1/a10",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p1/a11",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p3/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p3/a3",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p3/a4",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p3/a5",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p4/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p4/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "richmond-planet/1908-05-16/p4/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "savannah-tribune/1908-05-16/p4/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "springfield-forum/1908-05-16/p2/a1",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "springfield-forum/1908-05-16/p5/a1",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "washington-bee/1908-05-16/p1/a10",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1908-05-16/p4/a2",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "washington-bee/1908-05-16/p4/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "wichita-searchlight/1908-05-16/p6/a4",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "advocate/1908-05-21/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-21/p1/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-21/p1/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-21/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-21/p4/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1908-05-21/p5/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1908-05-21/p5/a12",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1908-05-21/p1/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1908-05-21/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1908-05-21/p4/a2",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1908-05-21/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1908-05-21/p4/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "muskogee-cimeter/1908-05-22/p1/a5",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-22/p1/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1908-05-22/p4/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "plaindealer/1908-05-22/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1908-05-23/p4/a5",
+  "relevance": "no",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a1",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a2",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a4",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a5",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a6",
+  "relevance": "mention",
+  "genre": "resolution"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a9",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1908-05-23/p1/a11",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p1/a5",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p1/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p1/a10",
+  "relevance": "mention",
+  "genre": "letter"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p1/a11",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p2/a0",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p2/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p2/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-23/p4/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1908-05-23/p1/a6",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-23/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-23/p4/a3",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "indianapolis-freeman/1908-05-23/p4/a4",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p1/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p1/a3",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p1/a4",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p1/a5",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p3/a3",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "richmond-planet/1908-05-23/p3/a4",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ }
+]

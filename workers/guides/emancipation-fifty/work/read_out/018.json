@@ -1,0 +1,401 @@
+[
+ {
+  "id": "new-york-age/1915-02-18/p5/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lincoln's Birthday Observances",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Pickens"
+  ],
+  "event_date": "1915-02",
+  "notes": "Regional roundup of Lincoln birthday programs; mentions a 'Fifty Years of Freedom' address at Sharp Street church. Headline is a dateline fragment."
+ },
+ {
+  "id": "plaindealer/1915-02-19/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "T. A. Harvey"
+  ],
+  "event_date": "",
+  "notes": "Church column; one item on Rev. Harvey appointed by the Governor to represent Missouri at the Chicago half-century celebration."
+ },
+ {
+  "id": "baltimore-afro-american/1915-02-20/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Fifty Years of Freedom",
+  "description": "Report of William Pickens's Baltimore lecture on fifty years since freedom, arguing the race's progress proves fitness for the ballot and attacking disfranchising laws.",
+  "quote": "Slavery and oppression are poor schools in which to train citizens.",
+  "people": [
+   "William Pickens"
+  ],
+  "event_date": "1915-02-16",
+  "notes": "Front-page masthead text at start; continues in page_text_after."
+ },
+ {
+  "id": "kansas-city-sun/1915-02-20/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Missouri to Assist in Negro Exposition",
+  "description": "Explains the planned August 1915 national exposition in Chicago on half a century of freedom, the Illinois commission, and Missouri's appointed commissioners.",
+  "quote": "",
+  "people": [
+   "Samuel Fallows",
+   "Edward F. Dunne",
+   "Frank L. Williams",
+   "T. Allen Harvey"
+  ],
+  "event_date": "",
+  "notes": "Text opens with an unrelated letter on Bishop Parks (OCR splitting); exposition story is the second half."
+ },
+ {
+  "id": "washington-bee/1915-02-20/p1/a1",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lincoln's Birthday",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Wesley L. Jones",
+   "Jesse Lawson"
+  ],
+  "event_date": "1915-02-12",
+  "notes": "National Emancipation Commemorative Society Lincoln birthday meeting; speech on citizenship, no fifty-year framing."
+ },
+ {
+  "id": "twin-city-star/1915-03-12/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Richmond Elks Are Progressive",
+  "description": "Richmond mass meeting of fraternal orders endorses the July 1915 emancipation-fiftieth exposition and plans to host President Wilson on Virginia Day.",
+  "quote": "",
+  "people": [
+   "Woodrow Wilson",
+   "Richmond Elks"
+  ],
+  "event_date": "1915-02-25",
+  "notes": "Also in Denver Star. OCR says 'fifteenth anniversary'; means fiftieth."
+ },
+ {
+  "id": "california-eagle/1915-03-13/p5/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Fifty Years of Freedom",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Los Angeles rehearsal schedule for emancipation pageant mixed with ads; no narrative."
+ },
+ {
+  "id": "kansas-city-sun/1915-03-13/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Semi-Centennial Celebration of Anniversary of Freedom",
+  "description": "Missouri bill for a $10,000 exhibit at the August Chicago semi-centennial of freedom clears the Senate appropriations committee.",
+  "quote": "",
+  "people": [
+   "Kinney",
+   "Green",
+   "Casey"
+  ],
+  "event_date": "1915-03",
+  "notes": "Brief; other items in text are unrelated lodge notes."
+ },
+ {
+  "id": "oakland-sunshine/1915-03-20/p2/a10",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "The Virginia Exposition (continued)",
+  "description": "Virginia governor's letter asking President Wilson to back a federal appropriation for the Richmond Negro exposition marking the fiftieth anniversary.",
+  "quote": "",
+  "people": [
+   "H. C. Stuart",
+   "Woodrow Wilson",
+   "Giles B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "Continuation of the Virginia Exposition piece; starts mid-letter. Overlaps items 9 and 10."
+ },
+ {
+  "id": "oakland-sunshine/1915-03-20/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "The Virginia Exposition: Governor H. C. Stuart's Interest in Plans for the Coming Celebration",
+  "description": "Describes Richmond's July 4 national exposition under the Negro Historical and Industrial Association, with Giles Jackson organizing exhibits and ex-governor Mann's support.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "William Hodges Mann",
+   "H. C. Stuart"
+  ],
+  "event_date": "",
+  "notes": "Text begins with railroad ad; headline in text."
+ },
+ {
+  "id": "oakland-sunshine/1915-03-20/p2/a11",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "The Virginia Exposition (continued)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled, mostly ad fragments; end of Stuart letter and a $55,000 federal appropriation mention. Redundant with items 8 and 9."
+ },
+ {
+  "id": "st-louis-argus/1915-03-26/p5/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Lincoln C. Valle"
+  ],
+  "event_date": "",
+  "notes": "Local notes; one item on Valle seeking a Catholic exhibit for the Illinois half-century exposition."
+ },
+ {
+  "id": "california-eagle/1915-04-03/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Fight Without",
+  "description": "Defends the Los Angeles historical drama 'Fifty Years of Freedom' against criticism, describing its sweep from slavery through Reconstruction to progress.",
+  "quote": "",
+  "people": [
+   "Madam Pond Pope",
+   "Mrs. T. A. Cole"
+  ],
+  "event_date": "",
+  "notes": "Headline appears truncated; 'A Fight Without ...'. Text begins mid-piece."
+ },
+ {
+  "id": "muskogee-cimeter/1915-04-17/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Some Historical Facts",
+  "description": "Byline explainer tying the Emancipation Proclamation anniversary to the coming Richmond exposition marking fifty years of freedom.",
+  "quote": "",
+  "people": [
+   "N. Barnett Dodson",
+   "Giles B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "Continues on next article block; Jackson name garbled as William B."
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-01/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Prosperity Parade / Fifty Years of Freedom Appropriation",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann"
+  ],
+  "event_date": "",
+  "notes": "Parade text plus tail of attack on Carey and Swann over Illinois commission funds; redundant with item 15."
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-01/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Carey and Swann Endeavoring to Grab $25,000 More from the Legislature to Celebrate Fifty Years of Freedom",
+  "description": "Julius Taylor's scathing editorial urging the legislature to withhold more money from the Illinois Commission, accusing Carey and Swann of squandering the first $25,000.",
+  "quote": "We honestly feel that the members of the legislature of this state should not make it possible for the Rev. Hon. Archibald James Carey to pull out twenty-five thousand dollars more of the people's money to celebrate his fifty years of freedom.",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "Julius F. Taylor",
+   "Edward F. Dunne"
+  ],
+  "event_date": "",
+  "notes": "Very long headline. Headline is a caption; quote lightly condensed. Personal invective."
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-01/p4/a7",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Chicago City Council Resolution on Lincoln Jubilee",
+  "description": "Chicago City Council resolution backing the Lincoln Jubilee and Half Century Anniversary exposition and urging the legislature to pass House Bill 132.",
+  "quote": "",
+  "people": [
+   "R. R. Jackson",
+   "Ald. Harding"
+  ],
+  "event_date": "1915-04-12",
+  "notes": "Headline is for council journal; relevant item buried among routine orders. Also in Defender, Denver Star, Springfield Forum."
+ },
+ {
+  "id": "chicago-defender/1915-05-01/p7/a22",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Bishop Fallows Takes Editor of Crisis to Task",
+  "description": "Illinois Commission president Bishop Fallows replies to W. E. B. Du Bois's Crisis attack on the Chicago half-century exposition commission.",
+  "quote": "",
+  "people": [
+   "Samuel Fallows",
+   "W. E. B. Du Bois",
+   "Fred R. Moore"
+  ],
+  "event_date": "1915-04-28",
+  "notes": "OCR badly garbled; reply letter to Du Bois partly legible."
+ },
+ {
+  "id": "indianapolis-freeman/1915-05-01/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mayor Thompson at Institutional",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Hale Thompson",
+   "A. J. Carey"
+  ],
+  "event_date": "",
+  "notes": "Chicago notes; one passing mention of Lincoln Jubilee Exposition committee member Dr. Waring."
+ },
+ {
+  "id": "baltimore-afro-american/1915-05-08/p7/a8",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Richmond Exposition Appeal",
+  "description": "Appeal urging Black Americans to exhibit and attend Richmond's exposition of fifty years of progress, warning that a poor showing would harm the race.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "Printed as advertisement; begins after Mother's Day ad. Continues in item 20."
+ },
+ {
+  "id": "baltimore-afro-american/1915-05-08/p7/a10",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Richmond Exposition Appeal (conclusion)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "Mostly business directory ads; end of Richmond exposition notice with dates July 5 to 27 and closing early to avoid Chicago conflict."
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-08/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Carey Declared Swann Beat Him Out of One Hundred Dollars",
+  "description": "Julius Taylor again urges the legislature to refuse further Illinois commission funds until Governor Dunne removes Swann and Carey.",
+  "quote": "",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "Julius F. Taylor",
+   "Edward F. Dunne"
+  ],
+  "event_date": "1913-06-11",
+  "notes": "Very long headline; personal attack; redundant with item 15."
+ },
+ {
+  "id": "cleveland-gazette/1915-05-08/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Half Century of Freedom",
+  "description": "Preparations for the July Richmond exposition showing fifty years of Black progress, including use of the state fair grounds and exhibit placement.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson"
+  ],
+  "event_date": "",
+  "notes": "Also in Denver Star; includes Richmond Virginian quote."
+ },
+ {
+  "id": "springfield-forum/1915-05-08/p4/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Letters to Swann Endorsing Illinois Half Century Commission",
+  "description": "Letters from John Wanamaker and others congratulating Secretary Thomas W. Swann on the Illinois Half Century Anniversary of Negro Freedom commission's work.",
+  "quote": "Success is not a matter of race, or face, but a matter of grace.",
+  "people": [
+   "John Wanamaker",
+   "T. W. Swann",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Headline from page ('Private office') unrelated; letter text spans this and next block."
+ },
+ {
+  "id": "st-louis-argus/1915-05-14/p1/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Y. W. C. A. Notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Pickens"
+  ],
+  "event_date": "1915-05",
+  "notes": "Brief note that Pickens spoke on 'Fifty Years of Emancipation' at Central Baptist Church."
+ }
+]

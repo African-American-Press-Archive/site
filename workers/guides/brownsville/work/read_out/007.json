@@ -1,0 +1,421 @@
+[
+ {
+  "id": "chicago-broad-ax/1906-12-29/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hew to the Line",
+  "description": "Col. Moseley's mass-meeting speech condemning the discharge, sarcastically summarizing Garlington's report as convicting 300 men of refusing to testify against themselves.",
+  "quote": "",
+  "people": [
+   "Col. Moseley",
+   "General Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Speech opening is in page_text_before and in a5; text is the middle of the speech."
+ },
+ {
+  "id": "chicago-broad-ax/1906-12-29/p1/a5",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Lead-in to Col. Moseley's speech at a protest meeting against Roosevelt's discharge of the 25th Infantry companies.",
+  "quote": "",
+  "people": [
+   "Col. Moseley",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Fragment; duplicates opening of a6 speech."
+ },
+ {
+  "id": "cleveland-gazette/1906-12-29/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Editorial paragraphs",
+  "description": "Gazette editorial column hailing Foraker as the soldiers' champion and presidential candidate for 1908, while attacking Taft, Penrose and Lodge.",
+  "quote": "For president in 1908, Senator Joseph Benson Foraker, of the United States of America!",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Taft",
+   "Penrose",
+   "Lodge",
+   "Scott"
+  ],
+  "event_date": "1906-12",
+  "notes": "Begins with masthead junk; editorial paragraphs follow. Headline of next piece 'The American Dreyfus Case' in page_text_after."
+ },
+ {
+  "id": "colorado-statesman/1906-12-29/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Negro Soldiers in War and Peace",
+  "description": "Springfield Republican defends Black regiments against a Texas congressman's bill to disband them, calling it race prejudice, citing Taft's letter to Culberson.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Culberson"
+  ],
+  "event_date": "",
+  "notes": "Reprint from Springfield Republican; Brownsville not named in this portion; continues in page_text_after."
+ },
+ {
+  "id": "richmond-planet/1906-12-29/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Roosevelt's Home-Made Orders",
+  "description": "Richmond Planet answers Roosevelt's message point by point, arguing he had no legal power to punish the companies without trial.",
+  "quote": "The attempt even by the President of the United States to prejudice his case before he even has a legal trial is contrary to one of the fundamental tenets of the Constitution.",
+  "people": [
+   "Roosevelt",
+   "John Mitchell Jr."
+  ],
+  "event_date": "",
+  "notes": "Headline in text is page masthead; actual headline is at end of page_text_before ('Roosevelt's Commentaries or Theodore Roosevelt's Home-made Orders and Messages?'). Continues in page_text_after."
+ },
+ {
+  "id": "richmond-planet/1906-12-29/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Planet editorial calling Roosevelt a prosecutor, not judge, citing Sergeant Mingo Sanders' innocence and the absurdity of presuming 200 men guilty.",
+  "quote": "President Roosevelt has left the bench as a judge to accept service as a prosecutor.",
+  "people": [
+   "Roosevelt",
+   "Sgt. Mingo Sanders",
+   "Foraker",
+   "Major Penrose",
+   "Cadet Whittaker"
+  ],
+  "event_date": "",
+  "notes": "Continued from page_text_before and into page_text_after; OCR minor errors."
+ },
+ {
+  "id": "washington-bee/1906-12-29/p1/a0",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Some Cold Facts: Open Letter to Cortelyou",
+  "description": "Open letter to the Republican National Committee chairman warning that Black voters will abandon Roosevelt and back Foraker over the discharge.",
+  "quote": "",
+  "people": [
+   "Cortelyou",
+   "Roosevelt",
+   "Foraker",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled, lines missing; same series as Jan. 5 letter."
+ },
+ {
+  "id": "wichita-searchlight/1906-12-29/p1/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial arguing no precedent exists for dismissing the battalion without court-martial, and comparing Roosevelt's act to the charges against Andrew Johnson.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Andrew Johnson"
+  ],
+  "event_date": "",
+  "notes": "Possibly reprint; start is in page_text_before. OCR garble mid-text."
+ },
+ {
+  "id": "wisconsin-weekly-advocate/1907-01-03/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Evening Wisconsin notes the Advocate urges moderation on Brownsville, quoting its belief that Roosevelt would rather be right than President.",
+  "quote": "President Roosevelt is one of the few men who would rather be right than be President.",
+  "people": [
+   "Roosevelt",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Brief; reprint noticing the Advocate, not the Advocate's own text."
+ },
+ {
+  "id": "atlanta-independent/1907-01-05/p5/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial faulting Roosevelt for answering Foraker's resolution with argument rather than evidence, and for punishing without trial, while not defending the guilty.",
+  "quote": "It is inconsistent under our scheme of jurisprudence to convict a man and then investigate his guilt or innocence.",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "M. D. Purdy"
+  ],
+  "event_date": "",
+  "notes": "Starts mid-editorial; continues in page_text_after."
+ },
+ {
+  "id": "portland-new-age/1907-01-05/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Both Houses of Congress Down to Business After Holidays",
+  "description": "Wire report of Senate debate where Culberson defended the discharge and Lodge offered an amendment limiting the Foraker inquiry.",
+  "quote": "",
+  "people": [
+   "Culberson",
+   "Foraker",
+   "Lodge",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01-03",
+  "notes": "First two paragraphs are unrelated Oregon politics (Bourne); Brownsville story continues in page_text_after."
+ },
+ {
+  "id": "savannah-tribune/1907-01-05/p8/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Roosevelt Knows Nothing About the Negro, Says Tillman",
+  "description": "Tillman tells reporters Roosevelt made a mess of the Brownsville discharge and may lack authority, then lectures racist views.",
+  "quote": "Roosevelt does not know anything about the negro, and every time he touches him he makes a mess of it.",
+  "people": [
+   "Benjamin Tillman",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Text opens with unrelated whiskey item; headline reconstructed; only first paragraph is on Brownsville, rest is Tillman's race lecture."
+ },
+ {
+  "id": "st-louis-palladium/1907-01-05/p3/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "The Negro: Senate Spends First Session After Holidays Discussing Brownsville",
+  "description": "Wire summary of Culberson defending Roosevelt's order, Foraker pressing for investigation, and Lodge's amendment, with Culberson's speech on the race problem.",
+  "quote": "",
+  "people": [
+   "Culberson",
+   "Foraker",
+   "Lodge",
+   "Hale",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01-03",
+  "notes": "Text begins with unrelated St. Petersburg assassination story."
+ },
+ {
+  "id": "washington-bee/1907-01-05/p1/a0",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Some Cold Facts",
+  "description": "Open letter to Cortelyou arguing Roosevelt's request for more Brownsville evidence shows haste, and that Black voters will follow Foraker, not Taft.",
+  "quote": "There is no possible way to influence the colored vote to support the Chief Executive.",
+  "people": [
+   "Cortelyou",
+   "Roosevelt",
+   "Foraker",
+   "Taft",
+   "Bryan"
+  ],
+  "event_date": "",
+  "notes": "Continues in page_text_after."
+ },
+ {
+  "id": "wichita-searchlight/1907-01-05/p6/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Former first sergeant of the Tenth Cavalry rebukes Bryan's call to disband the regiment and defends loyalty to the Republican party pending fair investigation.",
+  "quote": "",
+  "people": [
+   "W. J. Bryan",
+   "Tillman",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Letter's start is in page_text_before; text then runs into unrelated filler paragraphs."
+ },
+ {
+  "id": "wisconsin-weekly-advocate/1907-01-10/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Editorial Paragraphs",
+  "description": "Editor insists justice outweighs discipline: it is wrong to disgrace hundreds of innocent soldiers for a half-dozen guilty, quoting the Milwaukee Sentinel on Lodge's amendment.",
+  "quote": "Discipline has its hour and place, but JUSTICE, even-handed justice, is ETERNAL AND FOR EVERYWHERE.",
+  "people": [
+   "Roosevelt",
+   "Lodge",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Includes Roosevelt quote on Ninth and Tenth Cavalry and a reprinted Sentinel paragraph."
+ },
+ {
+  "id": "denver-star/1907-01-11/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Light Begins to Shine",
+  "description": "Franklin's Statesman says Roosevelt wants no investigation, Foraker is winning, and Culberson votes against his conscience for his Texas constituents.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Culberson",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continues; following Moses satire in page_text_after."
+ },
+ {
+  "id": "nashville-globe/1907-01-11/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Reports of Outrages Exaggerated",
+  "description": "Nashville correspondents argue that white-newspaper reports of Black soldier outrages are exaggerated and an old Brownsville resident says the town set up the soldiers.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brownsville portion mid-article; mixed with other soldier reports."
+ },
+ {
+  "id": "nashville-globe/1907-01-11/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Hasty Denial",
+  "description": "Editorial doubting the War Department's denial that sending Black regiments to the Philippines was linked to the Brownsville affair.",
+  "quote": "",
+  "people": [
+   "War Department"
+  ],
+  "event_date": "1907-01",
+  "notes": "Continues in page_text_after."
+ },
+ {
+  "id": "nashville-globe/1907-01-11/p8/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Soldier's Opinion of the Recent Excitement at Brownsville, Texas",
+  "description": "Veteran stationed at Brownsville in 1899 describes the town's hostility to Black soldiers and Jim Crow humiliation, explaining why the raid story was believed.",
+  "quote": "The majority of the inhabitants of that section think a colored man is not good enough to wear the uniform of a United States soldier.",
+  "people": [
+   "Texas Rangers"
+  ],
+  "event_date": "",
+  "notes": "Letter continues on next column/page; ends mid-anecdote."
+ },
+ {
+  "id": "chicago-broad-ax/1907-01-12/p1/a10",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment of John T. Campbell's letter on Roosevelt's message, noting roll-call and empty guns, and comparing Black soldiers' fate to Indians.",
+  "quote": "",
+  "people": [
+   "John T. Campbell",
+   "Roosevelt",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Fragment of the same Campbell letter as a9 (a9, a10, a11, a12 are interleaved by OCR); see a9."
+ },
+ {
+  "id": "chicago-broad-ax/1907-01-12/p1/a12",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment of Campbell's letter doubting Roosevelt's claims of eyewitnesses and arguing Brownsville citizens staged the shooting.",
+  "quote": "",
+  "people": [
+   "John T. Campbell",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Fragment of Campbell letter (see a9); ends with unrelated society item."
+ },
+ {
+  "id": "chicago-broad-ax/1907-01-12/p1/a11",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Roosevelt's Ground Position",
+  "description": "Fragment of Campbell's letter comparing Roosevelt to Andrew Johnson and questioning his eyewitness evidence.",
+  "quote": "",
+  "people": [
+   "John T. Campbell",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Fragment of Campbell letter (see a9); includes decorative headline shreds."
+ },
+ {
+  "id": "chicago-broad-ax/1907-01-12/p1/a9",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Rough Rider Conducts Himself Like the Czar of Russia, by John T. Campbell",
+  "description": "Veteran's letter attacking Roosevelt's message as campaign oratory and finding the soldiers' silence a remarkable fidelity.",
+  "quote": "If this be true, it is the most remarkable fidelity to their clan ever recorded in history.",
+  "people": [
+   "John T. Campbell",
+   "Roosevelt",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Letter is split by OCR across a9, a10, a11, a12; this is the opening; Campbell dated Lafayette, Ind., Jan. 4, 1907."
+ },
+ {
+  "id": "indianapolis-freeman/1907-01-12/p3/a6",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Sergeant Mingo Sanders",
+  "description": "Poem from the New York Sun contrasting 30-year veteran Sgt. Mingo Sanders, discharged without retirement, with Roosevelt's brief service.",
+  "quote": "Sergeant Mingo Sanders, Thirty years on deck, For the good of service Gets it in the neck!",
+  "people": [
+   "Mingo Sanders",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; headline from metadata; credited [-R. L. in New York Sun]. Also in Nashville Globe and Sedalia Conservator."
+ }
+]

@@ -1,0 +1,412 @@
+[
+ {
+  "id": "iowa-bystander/1912-12-27/p1/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Social column; only a passing note of the coming emancipation celebration at Plymouth church on New Year's night"
+ },
+ {
+  "id": "liberator-los-angeles/1912-12-27/p2/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "PATRIOTIC SERVICES IN HONOR OF HALF CENTURY OF FREEDOM",
+  "description": "Church notice announcing a patriotic service marking fifty years of Negro freedom, with a discourse on 'A Half Century of Freedom.'",
+  "quote": "",
+  "people": [
+   "J. Gordon McPherson",
+   "Shiloh Baptist Church"
+  ],
+  "event_date": "1912-12-29",
+  "notes": "Headline from title in page_text_after/before uncertain; short notice"
+ },
+ {
+  "id": "denver-star/1912-12-28/p5/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Laura Hill"
+  ],
+  "event_date": "",
+  "notes": "Local items; one paragraph on club presidents meeting with the emancipation celebration committee"
+ },
+ {
+  "id": "washington-bee/1912-12-28/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "THE ABOLITIONISTS",
+  "description": "Open letter to Black Americans warning that fiftieth-anniversary celebrations credit Lincoln and forget Garrison and the abolitionists who made emancipation possible.",
+  "quote": "Our Hercules, however, was not Abraham Lincoln, great and good that he was, but William Lloyd Garrison.",
+  "people": [
+   "William Lloyd Garrison",
+   "Abraham Lincoln",
+   "Frederick Douglass",
+   "John Greenleaf Whittier"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Continues into page_text_after; author not visible in text; also printed in four other papers"
+ },
+ {
+  "id": "iowa-bystander/1913-01-03/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "LINCOLN PROCLAMATION",
+  "description": "Editorial on Des Moines's Golden Jubilee emancipation celebration, quoting a white editor's praise of the Black audience's demeanor and progress.",
+  "quote": "",
+  "people": [
+   "Harvey Ingham",
+   "Governor Clarke",
+   "Prof. Holt"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "OCR garbled in places; continues in page_text_after; includes a photo caption of jubilee children"
+ },
+ {
+  "id": "iowa-bystander/1913-01-03/p3/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Anna T. Jeanes",
+   "Booker T. Washington",
+   "Mrs. C. J. Walker"
+  ],
+  "event_date": "",
+  "notes": "Year-in-review roundup of 1912 Negro news; fiftieth-anniversary framing only for Alabama Penny Savings celebration. Headline in before/after is a person's name, not real"
+ },
+ {
+  "id": "nashville-globe/1913-01-03/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Schools, Churches, and Organizations Hold Public Meetings",
+  "description": "Nashville's New Year's Eve and Day emancipation jubilee meetings, with a quoted address on the nation's 'confession of faith.'",
+  "quote": "The world rejoiced, ten million Negroes had a double portion coming to them for it meant also that fifty years of freedom had been theirs.",
+  "people": [
+   "Abraham Lincoln",
+   "Dr. Fuller",
+   "Bishop Tyree",
+   "Mt. Olive Baptist Church",
+   "Fisk University"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Mixed news report and speech text; OCR garbled; continues across page"
+ },
+ {
+  "id": "nashville-globe/1913-01-03/p4/a14",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Jubilee-morning address crediting Douglass, Garrison and God alongside Lincoln, and defending freedpeople against charges of laziness and migration.",
+  "quote": "We did not know what to do when emancipated, we thought freedom meant freedom indeed.",
+  "people": [
+   "Frederick Douglass",
+   "Abraham Lincoln",
+   "William Lloyd Garrison",
+   "Henry Ward Beecher"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Speaker not identified in text; headline missing; continues in page_text_after"
+ },
+ {
+  "id": "nashville-globe/1913-01-03/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom",
+  "description": "Editorial taking stock at the fiftieth anniversary and urging Black Americans to turn from education toward commerce in the next half century.",
+  "quote": "",
+  "people": [
+   "Dr. J. A. Kenney"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "OCR garbled ('fifteenth' for fiftieth); trailing paragraph on booklet 'The Negro in Medicine' is unrelated"
+ },
+ {
+  "id": "denver-star/1913-01-04/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Celebration a Big Success",
+  "description": "Report of Denver's emancipation celebration at Calvary Church, with a long summary of Rev. R. E. Jones's address on Lincoln, Black troops and race progress.",
+  "quote": "",
+  "people": [
+   "R. E. Jones",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Continues in page_text_after"
+ },
+ {
+  "id": "indianapolis-freeman/1913-01-04/p6/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial on fifty years of Black progress, quoting a white Harlem Valley paper's praise and arguing population growth refutes claims of decline.",
+  "quote": "He has accomplished his success against the discrimination, the prejudice, and even the positive injustice of the white race.",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Headline is the masthead; real headline not visible; unrelated humor follows"
+ },
+ {
+  "id": "richmond-planet/1913-01-04/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "PENNSYLVANIANS AND THE CELEBRATION",
+  "description": "Editorial on Pennsylvania's $20,000 appropriation for a Philadelphia semicentennial, the quarrels over its management, and regret it was not joined to the federal Wright bill.",
+  "quote": "We regret that this Pennsylvania movement was not made in unison with the Wright movement which is now pending before the Congress of the United States.",
+  "people": [
+   "Harry W. Bass",
+   "W. W. Crow",
+   "Richmond Planet"
+  ],
+  "event_date": "1913-09",
+  "notes": "Headline cut by OCR line break; Farmville column follows"
+ },
+ {
+  "id": "savannah-tribune/1913-01-04/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Day Celebrated",
+  "description": "Savannah's fiftieth-anniversary parade and church exercises, with societies, three bands, and an address by Presiding Elder Giddens.",
+  "quote": "",
+  "people": [
+   "E. D. Giddens",
+   "Knights of Pythias",
+   "Knights of Damon"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Starts with volume masthead; continues in page_text_after"
+ },
+ {
+  "id": "savannah-tribune/1913-01-04/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial praising Savannah's New Year's parade for the fiftieth anniversary and urging year-round planning for next year's.",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-01-01",
+  "notes": "Headline missing; text begins with masthead boilerplate"
+ },
+ {
+  "id": "twin-city-star/1913-01-04/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Nye",
+   "Frank Nimocks"
+  ],
+  "event_date": "",
+  "notes": "Mostly masthead and editorial paragraphs; a sarcastic remark on Mayor Nye's speech at the Minneapolis emancipation celebration and a claim of a grafter promoter"
+ },
+ {
+  "id": "oklahoma-guide/1913-01-09/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "EMANCIPATION SPEECH",
+  "description": "Printed local emancipation address by G. N. Perkins tracing slavery history and Black military service from the colonial era to the Civil War.",
+  "quote": "",
+  "people": [
+   "G. N. Perkins"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "OCR very rough; 'fifteenth' for fiftieth; continues in page_text_after"
+ },
+ {
+  "id": "oklahoma-guide/1913-01-09/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Report of a fiftieth-anniversary program with parade of old soldiers, orations on Negro progress, a medical history and recitations.",
+  "quote": "",
+  "people": [
+   "G. Burdett",
+   "Calvin Lane",
+   "G. N. Perkins",
+   "Prof. I. F. Scott"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Headline 'Popularity' belongs to another item; real headline absent; town not clear"
+ },
+ {
+  "id": "baltimore-afro-american/1913-01-11/p6/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "FIFTY YEARS OF FREEDOM",
+  "description": "Editorial reflecting on the semicentennial celebrations, the Boston watch night of 1863, and credit owed to abolitionists.",
+  "quote": "",
+  "people": [
+   "Carl Schurz"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Start of a piece that continues in a8 (middle) and a11 (end); opening filler items are unrelated; may be a quoted editorial of another paper"
+ },
+ {
+  "id": "baltimore-afro-american/1913-01-11/p6/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "FIFTY YEARS OF FREEDOM",
+  "description": "Editorial on freedpeople rising 'up from slavery' unaided, citing Dunbar, Tanner, Coleridge-Taylor and Dvorak's New World Symphony played in tribute.",
+  "quote": "They have fought their way onward against odds great enough to discourage any race.",
+  "people": [
+   "Booker T. Washington",
+   "W. E. B. Du Bois",
+   "Kelly Miller",
+   "Paul Laurence Dunbar",
+   "Samuel Coleridge-Taylor",
+   "Will Marion Cook",
+   "J. Rosamond Johnson",
+   "Henry O. Tanner"
+  ],
+  "event_date": "",
+  "notes": "Final part of the editorial begun in a7 and a8; opening is cut off; OCR errors"
+ },
+ {
+  "id": "baltimore-afro-american/1913-01-11/p6/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "FIFTY YEARS OF FREEDOM",
+  "description": "Middle section of an editorial on the Emancipation Proclamation's aftermath and the nation's neglect of the freedpeople.",
+  "quote": "",
+  "people": [
+   "Carl Schurz"
+  ],
+  "event_date": "",
+  "notes": "Fragment; same piece as a7 and a11; photo caption of a couple celebrating a fiftieth anniversary is unrelated"
+ },
+ {
+  "id": "cleveland-gazette/1913-01-11/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hon. Harry C. Smith, Speaker",
+  "description": "Toledo's semicentennial emancipation celebration at Zenobia Theater, with a citizens' committee and Cleveland editor Harry C. Smith's ninety-minute address.",
+  "quote": "Possibly the most successful, and surely the most enthusiastic and satisfying emancipation celebration ever held in this section of Ohio.",
+  "people": [
+   "Harry C. Smith",
+   "J. D. Brandon",
+   "Albertus Brown",
+   "Phillip M. Johnson"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Headline is a photo caption; program continues in a10; begins with the Toledo dateline after unrelated text"
+ },
+ {
+  "id": "cleveland-gazette/1913-01-11/p3/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Brief program of Mt. Zion Congregational Church's semicentennial emancipation celebration in Cleveland.",
+  "quote": "",
+  "people": [
+   "W. T. Caldwell",
+   "Robert I. Drake"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Buried in a column of local items; headline is the page dateline"
+ },
+ {
+  "id": "cleveland-gazette/1913-01-11/p3/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Concluding program and praise for the Toledo emancipation celebration featuring Harry C. Smith.",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "Adah Brown Stewart",
+   "Drusilla Tandy"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Continuation of a9 (Toledo); musical program list"
+ },
+ {
+  "id": "denver-star/1913-01-11/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "RECORD YEAR IN FINANCE",
+  "description": "Report on Birmingham's Alabama Penny Savings Bank opening a new building and re-celebrating the fiftieth emancipation anniversary as a milestone of Black finance.",
+  "quote": "",
+  "people": [
+   "W. R. Pettiford",
+   "George W. Murray",
+   "B. H. Hudson"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Section of a financial roundup; ran in other papers; Jeanes Fund item follows"
+ },
+ {
+  "id": "indianapolis-freeman/1913-01-11/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A FITTING EMANCIPATION CELEBRATION",
+  "description": "Editorial urging Indiana to fund a state emancipation fair like Pennsylvania's $20,000 appropriation, with exhibits, prizes and a ballpark site.",
+  "quote": "A fitting demonstration would be no less than a miniature fair.",
+  "people": [
+   "Pennsylvania legislature"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; text starts mid-sentence"
+ }
+]

@@ -1,0 +1,407 @@
+[
+ {
+  "id": "st-louis-palladium/1907-05-18/p2/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Saw Negroes Shooting",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Senate committee on military affairs"
+  ],
+  "event_date": "1907-05",
+  "notes": "One-line news brief buried in lodge notices; two witnesses say they saw Black soldiers shooting."
+ },
+ {
+  "id": "wichita-searchlight/1907-05-18/p5/a11",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Reader's letter endorsing Foraker's fight for a fair trial for the discharged soldiers and praising Ohio's Black voters for backing him.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline absent; letter responds to editorial 'Colored Men with Foraker in Ohio Contest'."
+ },
+ {
+  "id": "american-citizen/1907-05-24/p1/a14",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Administrator's Notice",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Legal notice; trailing notice asks discharged soldiers to send names and addresses to Foraker."
+ },
+ {
+  "id": "colorado-statesman/1907-05-25/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Next Presidential Candidate",
+  "description": "Editorial arguing Brownsville has become a presidential issue, with Taft tarred by the discharge and Foraker the Black voter's choice for 1908.",
+  "quote": "There are very few Negroes who believe that President Roosevelt did right when he thus punished the black soldiers against whom no crime had ever been proved.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continues in next item (a2); text cut off mid-sentence."
+ },
+ {
+  "id": "colorado-statesman/1907-05-25/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Next Presidential Candidate (continued)",
+  "description": "Concluding half of editorial objecting to Roosevelt dictating a successor and Taft's endorsement of the Brownsville discharge.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continuation of colorado-statesman a1; real headline taken from page_text_before/previous item; given headline UNDESIRABLE CITIZENS belongs to the following piece."
+ },
+ {
+  "id": "advocate/1907-05-30/p3/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Weekly column; only the closing paragraph on Foraker pressing the reopened Brownsville hearings is relevant. Starts mid-column on another subject."
+ },
+ {
+  "id": "seattle-republican/1907-05-31/p8/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "We Will Buy Up the Niggers",
+  "description": "Reprinted editorial alleging the White House plans to buy Black votes with offices to offset Brownsville and Foraker, and praising Baltimore Black protest voting.",
+  "quote": "Colored Americans are going to stand by those soldiers to the end.",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Credited to the Guardian (Boston). Contains slur in quoted headline."
+ },
+ {
+  "id": "st-louis-palladium/1907-06-01/p4/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Baltimore Negroes Vote Democratic Over Brownsville",
+  "description": "Report that Baltimore Black Republicans voted the Democratic ticket in protest of Roosevelt's Brownsville action, with warning to Ohio and Missouri Republicans.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1907-05",
+  "notes": "Headline absent; dateline Baltimore May 8. Remainder of text is unrelated sermon-like column."
+ },
+ {
+  "id": "richmond-planet/1907-06-08/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Roosevelt \"Consistency.\"",
+  "description": "Reprinted editorial contrasting Roosevelt's re-enlisting a white dishonorably discharged soldier, John L. Sullivan's nephew, with refusing the Brownsville 167.",
+  "quote": "That is the difference, and all of the difference as much as we try to believe otherwise.",
+  "people": [
+   "Roosevelt",
+   "John L. Sullivan",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Credited to Cleveland Gazette; OCR renders Sullivan as 'Lillivan'; also ran in Broad Ax."
+ },
+ {
+  "id": "savannah-tribune/1907-06-08/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Await Foraker Should He Elect to Visit Brownsville",
+  "description": "Senate hearing report: Brownsville witness Louis Cowan denies threatening to tar and feather Foraker and describes seeing shots from barracks.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Louis Cowan",
+   "Bernard Kowalski",
+   "R. B. Creager"
+  ],
+  "event_date": "1907-06",
+  "notes": "Washington special; also contains unrelated Cannon speech item after the Brownsville story."
+ },
+ {
+  "id": "montana-plaindealer/1907-06-21/p2/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Short Dispatches From All Parts of the Globe",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Wreford",
+   "Captain William Kelley",
+   "Jesse Thorman"
+  ],
+  "event_date": "1907-06",
+  "notes": "Roundup; one paragraph reports the killing of Brownsville businessman S. H. Wreford over a circular attacking Captain Kelley's testimony."
+ },
+ {
+  "id": "chicago-broad-ax/1907-06-22/p1/a10",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Ohio Senator at Wilberforce Commencement Goes at Length into Senatorial Investigation",
+  "description": "Report of Foraker's Wilberforce commencement address defending his Brownsville inquiry and saying the soldiers were never given a fair hearing.",
+  "quote": "If for what I have done in their behalf, I am to be eliminated from public life, then let it be known that I shall at least carry with me to private life the consoling satisfaction of feeling and knowing that I have been rebuked for an action that I shall never regret.",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Garlington",
+   "Blocksom"
+  ],
+  "event_date": "1907-06-20",
+  "notes": "Text ends mid-speech; wire story run by many papers. Real headline is in the headline field."
+ },
+ {
+  "id": "st-louis-palladium/1907-06-22/p1/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Gilchrist Stewart",
+   "Napoleon B. Marshall",
+   "Constitution League"
+  ],
+  "event_date": "1907-06",
+  "notes": "St. Louis local-news column; one paragraph notes Constitution League commissioners returning from Brownsville investigation."
+ },
+ {
+  "id": "new-york-age/1907-06-27/p1/a4",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Foraker at Wilberforce",
+  "description": "Excerpts from Foraker's Wilberforce address saying Roosevelt was misled and Gen. Garlington prejudiced against the soldiers.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "1907-06-20",
+  "notes": "Headline 'A. Honor Student' is wrong (belongs to following local item); OCR badly garbled; text also includes unrelated Connecticut graduation item."
+ },
+ {
+  "id": "new-york-age/1907-06-27/p4/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Yet the Soldier Boys Had a Hearing All Right",
+  "description": "Short editorial: Roosevelt punished the whole battalion without evidence of a single culprit, and the Senate probe found none either.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; also in Wichita Searchlight."
+ },
+ {
+  "id": "colorado-statesman/1907-06-29/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph hailing Foraker's brave Wilberforce address as heroic and arguing the Brownsville stand would not hurt his presidential chances.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1907-06-20",
+  "notes": "Item is whole editorial column (masthead, notices, many topics); Foraker paragraph begins 'JOSEPH BENSON FORAKER'; headline absent."
+ },
+ {
+  "id": "colorado-statesman/1907-06-29/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Foraker at Wilberforce",
+  "description": "Garbled duplicate of the editorial on Foraker's Wilberforce address and his presidential prospects.",
+  "quote": "",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "1907-06-20",
+  "notes": "OCR heavily garbled (column edge lost); same editorial as colorado-statesman p4/a0."
+ },
+ {
+  "id": "savannah-tribune/1907-06-29/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Stirs Race Prejudice",
+  "description": "Washington special on Republican fear that Foraker's Wilberforce speech will split the party, with Taft angered and a cabinet member predicting a 'white man's party.'",
+  "quote": "If Foraker makes many more such speeches there will be only one political party in the north and the name of it will be the white man's party.",
+  "people": [
+   "Foraker",
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "1907-06",
+  "notes": "Headline from a1 text; speech urged opposition to grandfather clause."
+ },
+ {
+  "id": "wichita-searchlight/1907-06-29/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Foraker and Brownsville",
+  "description": "Reprinted New York World editorial summarizing Foraker's Wilberforce case: no missing cartridges, no dirty guns, ambiguous shell evidence, and officers say night too dark to identify anyone.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1907-06-20",
+  "notes": "From New York World; item is mixed with Searchlight anniversary ad and OCR columns cut; continues in next item."
+ },
+ {
+  "id": "wichita-searchlight/1907-06-29/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Foraker and Brownsville (continued)",
+  "description": "Continuation of the New York World editorial on the Foraker evidence, including witness and officer claims about identifying soldiers in the dark.",
+  "quote": "",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continuation of wichita-searchlight a1; starts with ad debris; the next paragraph ('The truth of the matter') is a separate editorial."
+ },
+ {
+  "id": "advocate/1907-07-04/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Short editorial pledging Black voters' undying gratitude to Foraker for championing the Black Battalion at the peril of his political life.",
+  "quote": "At great peril the peril of his political life Senator Foraker has championed the cause of the Black Battalion against the enormous and unexampled injustice and wanton abuse of executive authority.",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline absent; ran in several papers; OCR run-in phrase 'Address to the Country Past two' from adjacent item."
+ },
+ {
+  "id": "oklahoma-guide/1907-07-11/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Negroes May Reenlist",
+  "description": "Kansas City Journal special predicting the Senate report will not charge the soldiers and will back a law letting them reenlist if they deny taking part.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Senate committee"
+  ],
+  "event_date": "1907-07",
+  "notes": "Credited to Kansas City Journal; headline OCR-corrected; surrounded by drugstore ad text."
+ },
+ {
+  "id": "st-louis-palladium/1907-07-13/p1/a4",
+  "relevance": "mention",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "George E. Stevens"
+  ],
+  "event_date": "1907-07",
+  "notes": "Report of Missouri Negro Baptist/ministers meeting; resolutions thank Foraker for defending the 25th Infantry soldiers. One clause only."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1907-07-15/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Foraker Doctrine",
+  "description": "Editorial defining the 'Foraker Doctrine' from his Wilberforce address: back parties that respect Black rights, and Black men must rise by their own effort.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Text runs past excerpt end; says Foraker acted from love of the Constitution rather than race."
+ },
+ {
+  "id": "richmond-planet/1907-07-20/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Word About Senator Foraker",
+  "description": "Richmond Planet defends Wilberforce for inviting Foraker and rejects the New York Age's charge that his Brownsville speech was political.",
+  "quote": "If these white folks want peace, let them restore our \"Dreyfuses\" to the army.",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Wilberforce University",
+   "New York Age"
+  ],
+  "event_date": "1907-06-20",
+  "notes": "Item opens with unrelated Richmond city-politics paragraph; real headline 'A Word About Senator Foraker' (OCR truncated)."
+ }
+]

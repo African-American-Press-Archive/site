@@ -1,0 +1,436 @@
+[
+ {
+  "id": "chicago-defender/1916-05-20/p4/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Societies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "",
+  "notes": "Club column; one garbled Alpha Suffrage Club item; OCR very noisy"
+ },
+ {
+  "id": "chicago-defender/1916-06-17/p8/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Societies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "1916-06-18",
+  "notes": "Club column; short NFL race-discrimination meeting notice and Alpha Suffrage item; headline in file is wrong"
+ },
+ {
+  "id": "chicago-broad-ax/1916-07-01/p4/a9",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Fellowship League Resolution on Marshall Field",
+  "description": "Negro Fellowship League resolutions condemning Marshall Field & Co. for refusing to sell goods to Black customers, and appointing a committee to act.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Marshall Field & Co."
+  ],
+  "event_date": "1916-06",
+  "notes": "NFL item is the last part of an article that begins with an unrelated recital; headline taken from page context"
+ },
+ {
+  "id": "chicago-defender/1916-07-15/p9/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Societies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club",
+   "National Association of Colored Women"
+  ],
+  "event_date": "",
+  "notes": "Club column; Alpha Suffrage lawn fete notice signed Mrs. I. B. W. Barnett, president; headline in file is wrong"
+ },
+ {
+  "id": "chicago-defender/1916-09-16/p6/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Fellowship League and Alpha Suffrage Club notes",
+  "description": "Notes from the Negro Fellowship League and Alpha Suffrage Club, signed by Wells-Barnett as president: delegates to the Equal Rights congress, candidate meetings, fall election work.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Alpha Suffrage Club",
+   "William Monroe Trotter"
+  ],
+  "event_date": "1916-09",
+  "notes": "Signed Ida B. Wells Barnett, president; OCR rough; headline taken from context (NOTICE is a guess)"
+ },
+ {
+  "id": "chicago-defender/1916-09-23/p5/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Boston Elects Delegates to National Race Congress",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Monroe Trotter",
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1916-10-04",
+  "notes": "Telegram within the story reports her election as Chicago delegate; mostly about Boston delegates; same text as item 6"
+ },
+ {
+  "id": "cleveland-advocate/1916-09-30/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Equal Rights Sunday; Mrs. Barnett Delegate From Illinois",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Monroe Trotter",
+   "Ida B. Wells-Barnett",
+   "John F. Hughes",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1916-10-04",
+  "notes": "Telegram from NFL secretary says she was elected delegate; headline missing; shares text with item 5; rest of text is unrelated gossip"
+ },
+ {
+  "id": "washington-bee/1916-10-07/p5/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Washington social notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1916-10",
+  "notes": "One line: she represented Chicago at the Race Congress"
+ },
+ {
+  "id": "wisconsin-weekly-blade/1916-10-12/p1/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Condemn Wilson, Favor Hughes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Equal Rights League",
+   "Ida B. Wells-Barnett",
+   "William Monroe Trotter"
+  ],
+  "event_date": "1916-10",
+  "notes": "Race Congress report; she is named only as a speaker and signer; names of her role in preceding/following items"
+ },
+ {
+  "id": "wisconsin-weekly-blade/1916-10-12/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "9th Annual Meeting of the Equal Rights League",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Equal Rights League",
+   "Ida B. Wells-Barnett",
+   "William Monroe Trotter"
+  ],
+  "event_date": "1916-10-13",
+  "notes": "Lists her as chair of the lynching committee within long committee list"
+ },
+ {
+  "id": "baltimore-afro-american/1916-10-14/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Equal Rights League to Inform Southern Governors on Migration",
+  "description": "Equal Rights League industrial commission, including Wells-Barnett, plans to tell Southern governors they must improve conditions or lose Black labor; she is also elected a vice president.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League",
+   "James E. Churchman",
+   "F. Morris Murray",
+   "Byron Gunner"
+  ],
+  "event_date": "1916-10-11",
+  "notes": "Headline in file is the page headline; real headline may be about the Equal Rights League; continues officers list"
+ },
+ {
+  "id": "chicago-broad-ax/1916-10-14/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Equal Rights League Declares for Hughes",
+  "description": "Wells-Barnett, on the resolutions committee, signs the National Equal Rights League statement against Wilson and for Hughes in 1916.",
+  "quote": "a vote for President Wilson means a \"vote for the destruction of equality of citizenship in the north, east, and west as well as in the south.\"",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League",
+   "Woodrow Wilson",
+   "Charles E. Hughes"
+  ],
+  "event_date": "1916-10-13",
+  "notes": "Text is mixed with an unrelated health department notice; headline combined from the item's two parts"
+ },
+ {
+  "id": "savannah-tribune/1916-10-14/p7/a4",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Washington column notes a reception for Wells-Barnett at the home of Mrs. M. W. Clair during the Race Congress.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "M. W. Clair"
+  ],
+  "event_date": "1916-10",
+  "notes": "One sentence; same event as item 14; embedded in column about the Race Congress"
+ },
+ {
+  "id": "kansas-city-sun/1916-11-04/p1/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Charles E. Hughes Day",
+  "description": "Notice that Wells-Barnett, the famous Chicago lecturer, will speak on \"Civic Righteousness\" at Second Baptist Church on Hughes Day.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Charles E. Hughes"
+  ],
+  "event_date": "1916-11-05",
+  "notes": "Short boxed notice set in a Republican campaign story; headline is for the Dabney story"
+ },
+ {
+  "id": "savannah-tribune/1916-11-04/p2/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "News of the Nation's Capital",
+  "description": "Washington column reports a reception for Wells-Barnett by about a hundred women at Mrs. M. W. Clair's home while she attended the Equal Rights Congress.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "M. W. Clair",
+   "Marie A. D. Madre"
+  ],
+  "event_date": "1916-10",
+  "notes": "Single paragraph in a long column; headline in file is wrong; same event as item 12"
+ },
+ {
+  "id": "plaindealer/1916-11-17/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mrs. Ida Wells Barnett",
+  "description": "Topeka paper praises her Republican campaign speech to several hundred at Mt. Olive, saying Chicago women's political work won recognition for Black men.",
+  "quote": "held her audience spellbound for almost an hour.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Women's Bureau of Speakers",
+   "Women's Local League"
+  ],
+  "event_date": "1916-11",
+  "notes": "Brief but concrete; speech date approximate (late October to early November 1916)"
+ },
+ {
+  "id": "chicago-defender/1916-12-02/p8/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Societies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Alpha Suffrage Club",
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1916-12-03",
+  "notes": "Club column; short NFL annual meeting and Alpha Suffrage notes signed Ida B. Wells Barnett, president"
+ },
+ {
+  "id": "chicago-broad-ax/1917-01-27/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League",
+  "description": "Negro Fellowship League meeting on Second Ward vice, with report on the Delbridge case the president investigated and a letter praising Kentucky's governor for stopping lynching.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "F. L. Barnett",
+   "Charles E. Merriam",
+   "Marjorie Delbridge",
+   "J. E. Hughes"
+  ],
+  "event_date": "1917-01-28",
+  "notes": "Text cut off at the end and runs into other columns; partly overlaps item 18"
+ },
+ {
+  "id": "chicago-defender/1917-01-27/p13/a12",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Clubs and Societies",
+  "description": "Column reports that Wells-Barnett told the Alpha Suffrage Club's annual meeting she would not serve another term as president and recommended Fannie Emanuel.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club",
+   "Fannie Emanuel",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1917-01-16",
+  "notes": "Continued from fourth page; OCR garbled; NFL notice duplicates item 17; also a Woman's Civic League item"
+ },
+ {
+  "id": "chicago-broad-ax/1917-02-03/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Alpha Suffrage Club",
+  "description": "Alpha Suffrage Club elects Fannie Emanuel president, Wells-Barnett executive board chair, and protests an officer's coarse language about Black women to the Juvenile Protective Association.",
+  "quote": "A request was made that he be taken off the Colored cases, and if it was possible to do so, a representative of the Negro race be put in the work.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Fannie Emanuel",
+   "Alpha Suffrage Club",
+   "Joseph T. Bowen",
+   "Juvenile Protective Association"
+  ],
+  "event_date": "1917-02",
+  "notes": "Rest of text is unrelated Health Department filler"
+ },
+ {
+  "id": "chicago-defender/1917-02-03/p10/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Societies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club",
+   "Negro Fellowship League",
+   "Ideal Woman's Club"
+  ],
+  "event_date": "1917-01-26",
+  "notes": "Club column; three small items on her organizations, one a Reciprocity Day at her address; headline in file is wrong"
+ },
+ {
+  "id": "chicago-broad-ax/1917-02-17/p5/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Alpha Suffrage Club",
+  "description": "Alpha Suffrage Club notice that Mrs. Barnett presented Dr. Giles's dismissal to the Cook County Clubs and was reelected director of the Women's Protective Association.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alpha Suffrage Club",
+   "Dr. Giles",
+   "Women's Protective Association",
+   "Fannie Emanuel"
+  ],
+  "event_date": "1917-02",
+  "notes": "Signed Ida B. Wells Barnett; followed by unrelated crime story"
+ },
+ {
+  "id": "chicago-broad-ax/1917-05-12/p4/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Negro Fellowship League notice",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Ida B. Wells-Barnett",
+   "F. L. Barnett",
+   "Claude A. Barnett"
+  ],
+  "event_date": "1917-05-13",
+  "notes": "Real NFL notice (signed Ida B. Wells Barnett) is at the end of page_text_before; text itself is Chips items including F. L. Barnett moving his law office"
+ },
+ {
+  "id": "baltimore-afro-american/1917-07-14/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Mrs. Barnett Investigates",
+  "description": "Report that Wells-Barnett and other Chicago women came to East St. Louis to investigate the 1917 riot.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Frank Lowden",
+   "Lawrence Sherman"
+  ],
+  "event_date": "1917-07",
+  "notes": "Text fragmentary and garbled; name appears in only one sentence; headline in file"
+ },
+ {
+  "id": "chicago-broad-ax/1917-07-21/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Governor Lowden Receives Citizens Committee Chosen at Negro Fellowship League Meeting",
+  "description": "Broad Ax report on the delegation named at the Negro Fellowship League meeting that met Governor Lowden on East St. Louis, with sharp attacks on a rival committee.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Frank O. Lowden",
+   "Julius F. Taylor",
+   "Lawrence Y. Sherman",
+   "S. B. Turner"
+  ],
+  "event_date": "1917-07-09",
+  "notes": "Her name does not appear in the visible text; NFL is the originating body; continues past text end; all-caps OCR"
+ }
+]

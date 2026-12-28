@@ -1,0 +1,417 @@
+[
+ {
+  "id": "richmond-planet/1909-12-18/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial note that Mrs. Ida Wells Barnett wrote a ringing letter opposing reinstatement of Sheriff Davis, ousted over the Cairo lynching, and urging Governor Deneen to hold firm.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Frank E. Davis",
+   "Governor Deneen"
+  ],
+  "event_date": "1909-12",
+  "notes": "Item is one paragraph amid exchange notices and invitations; headline is a date line."
+ },
+ {
+  "id": "washington-bee/1909-12-25/p1/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "PARAGRAPHIC NEWS",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Frank E. Davis"
+  ],
+  "event_date": "",
+  "notes": "One-sentence note on her communication against Sheriff Davis (Cairo lynching); people:"
+ },
+ {
+  "id": "chicago-broad-ax/1910-01-08/p2/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ferdinand L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Society column; Mr. and Mrs. F. L. Barnett, 3234 Rhodes Ave., received New Year's callers."
+ },
+ {
+  "id": "indianapolis-freeman/1910-01-08/p2/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Majors' Melange",
+  "description": "Columnist's ambivalent tribute: rebukes Mrs. Barnett for attacking Booker T. Washington yet praises her Cairo investigation and Governor Deneen presentation that blocked Sheriff Davis's reinstatement.",
+  "quote": "The good lady well nigh made herself a heroine and placed every individual of any race upon the plain of gratitude for the part she took in getting the law sustained.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Booker T. Washington",
+   "Frank E. Davis",
+   "Governor Deneen",
+   "John Mitchell Jr.",
+   "T. Thomas Fortune",
+   "Ferdinand L. Barnett"
+  ],
+  "event_date": "1909-12",
+  "notes": "Continues into page_text_after, which carries the praise of her anti-lynching career; Washington-camp view of Wells-Barnett."
+ },
+ {
+  "id": "springfield-forum/1910-01-15/p2/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A DESERVED MONUMENT",
+  "description": "Editorial tribute calling Mrs. Ida B. Wells Barnett the most deserving woman in America and recounting her flight from Memphis, her English tour and her Chicago work.",
+  "quote": "No woman in all America is more deserving of high praise for real valiant services rendered to mankind than Mrs. Ida B. Wells Barnett of Chicago.",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Biographical sketch; date of Memphis exodus garbled in OCR ('1890 2')."
+ },
+ {
+  "id": "new-york-age/1910-01-20/p5/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Report of a large Negro Fellowship League meeting at Institutional Church at which Mrs. F. L. Barnett presided and Dr. M. C. B. Mason spoke on 'The Second Emancipation.'",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "M. C. B. Mason"
+  ],
+  "event_date": "1910-01-16",
+  "notes": "Short Chicago correspondence column; headline is for an unrelated adjacent piece."
+ },
+ {
+  "id": "chicago-defender/1910-03-19/p1/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Her letter urging Chicago Negroes to join the white-led Original Rights Society to gain allies in the fight against the color line and perhaps win an aldermanic seat.",
+  "quote": "Who knows but it might help us to win the aldermanic victory.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Original Rights Society"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-letter; headline is the Defender masthead date line; signed with her address 3234 Rhodes Ave."
+ },
+ {
+  "id": "chicago-defender/1910-04-30/p1/a13",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Short correction letter: writer was musical director, not president, of the Negro Fellowship League, a post Mrs. Barnett fills. Rest of text is unrelated ads."
+ },
+ {
+  "id": "chicago-defender/1910-05-07/p6/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1910-01-21",
+  "notes": "Society column; Mrs. B. F. Moseley lunched Mrs. Ida Wells Barnett and actress Ada Overton Walker."
+ },
+ {
+  "id": "baltimore-afro-american/1910-05-21/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "DISFRANCHISEMENT AFFECTS WOMEN",
+  "description": "Report of a disfranchisement conference in which Mrs. Ida Wells Barnett urged accepting the laws for now and organizing to get every qualified Black and white voter registered.",
+  "quote": "let us for the time being accept the laws as they are, and build upward from that point.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Mary Church Terrell",
+   "W. S. Bennett",
+   "Beverly Ransom",
+   "Albert Pillsbury"
+  ],
+  "event_date": "1910-05",
+  "notes": "Appears to be the 1910 National Negro Committee conference in New York (Cooper Union, May 12 per Broad Ax); continues in page_text_after."
+ },
+ {
+  "id": "indianapolis-freeman/1910-05-21/p1/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League"
+  ],
+  "event_date": "",
+  "notes": "Chicago column; unnamed Reading Room at 2830 State Street (the NFL reading room) praised. Headline is '...'."
+ },
+ {
+  "id": "indianapolis-freeman/1910-05-28/p1/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Chicago column describing the Negro Fellowship League at 2830 State Street, its Sunday addresses and reading room, with Mrs. Ida Wells-Barnett as president.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "F. A. Curtright"
+  ],
+  "event_date": "",
+  "notes": "One paragraph within a long society column; OCR garbled."
+ },
+ {
+  "id": "chicago-defender/1910-06-04/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "PERSONALS",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: Mrs. I. B. W. Barnett has returned from her trip to New York."
+ },
+ {
+  "id": "chicago-defender/1910-06-11/p3/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Sylvester Russell column, badly garbled OCR; fragment praises 'Mrs. Barnett and Mrs. Wooley' for good work, unclear which Mrs. Barnett."
+ },
+ {
+  "id": "chicago-broad-ax/1910-06-18/p2/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "EQUALITY OF PRIVILEGE",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett",
+   "Katherine D. Tillman Club"
+  ],
+  "event_date": "",
+  "notes": "Mixed article; Katherine D. Tillman Club acted through 'Mrs. Barnett' to raise rent for a Mrs. Smith facing eviction (possibly Wells-Barnett, unclear). Mostly Cooper Union conference."
+ },
+ {
+  "id": "nashville-globe/1910-07-15/p8/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "ATTENDING FEDERATION.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Federation of Colored Women's Clubs"
+  ],
+  "event_date": "1910-07",
+  "notes": "Short item on the NACW Louisville meeting naming Mrs. Ida Wells Barnett as one prominent attendee."
+ },
+ {
+  "id": "chicago-defender/1910-07-23/p2/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "DON'T HESITATE!",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League"
+  ],
+  "event_date": "1910-07-24",
+  "notes": "Society column; NFL meeting notice for 2830 State St. Mrs. Barnett, 449 E. 32nd St. is a different person."
+ },
+ {
+  "id": "new-york-age/1910-07-28/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mrs. Barnett and White Lady Friend Distribute Literature.",
+  "description": "Hostile eyewitness account of Mrs. Barnett and a white associate distributing literature and pressing speeches at the 1910 women's clubs convention, ending in hisses.",
+  "quote": "Mrs. Barnett was persistent and untiring in her effort to speak.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Miss Carslaw",
+   "Mrs. E. Carter",
+   "National Association of Colored Women's Clubs"
+  ],
+  "event_date": "1910-07",
+  "notes": "Piece begins before the text (see page_text_before); ends with signature 'M. H. H.' in page_text_after; NACW Louisville meeting; white friend named variously Glasgow/Carslaw."
+ },
+ {
+  "id": "chicago-broad-ax/1910-07-30/p2/a6",
+  "relevance": "mention",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1910-07",
+  "notes": "NACW Louisville resolutions committee listing; Wells-Barnett, Ill., chairman."
+ },
+ {
+  "id": "chicago-broad-ax/1910-08-06/p1/a6",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Her account of the young NAACP and why Black papers ignore it, with a sharp attack on Booker T. Washington's Tuskegee influence over the press.",
+  "quote": "You can count on the fingers of one hand the Negro newspapers that are not in the Tuskegee syndicate, and not use all the fingers on that hand.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Booker T. Washington",
+   "Moorfield Story",
+   "Albert Pillsbury",
+   "Oswald Garrison Villard",
+   "John Milholland",
+   "NAACP"
+  ],
+  "event_date": "1910-08",
+  "notes": "Begins mid-piece; headline missing; first-person interviewer; may be a letter or club report; text cut off by the next story."
+ },
+ {
+  "id": "chicago-broad-ax/1910-08-27/p2/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "DID YOU EVER SEE CINDERELLA, THE BEAUTIFUL OPERETTA?",
+  "description": "Announcement of a children's operetta benefit to buy books for the Negro Fellowship League reading room, signed by Mrs. I. B. W. Barnett as president.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Ideal Woman's Club of Englewood",
+   "Adelaide Brown"
+  ],
+  "event_date": "1910-09-09",
+  "notes": "Event notice; signed president (of the sponsoring club or the league; unclear)."
+ },
+ {
+  "id": "chicago-broad-ax/1910-08-27/p2/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "",
+  "notes": "Society column; Mrs. Ida B. Wells Barnett and children vacationing at Delavan, Wis.; NFL planning memorial for vice-president Phillip Prosser."
+ },
+ {
+  "id": "chicago-defender/1910-09-03/p1/a17",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "MEMORIAL SERVICES.",
+  "description": "Notice of NFL memorial services for vice-president Phillip Prosser at the State Street reading room, with an address by R. E. Cantwell, signed by Wells-Barnett as president.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Phillip Prosser",
+   "R. E. Cantwell"
+  ],
+  "event_date": "1910-09-04",
+  "notes": "Preceded by garbled bank list; OCR rough. Also printed in the Broad Ax."
+ },
+ {
+  "id": "chicago-defender/1910-09-24/p2/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1910-09-25",
+  "notes": "Buried NFL notice signed Wells-Barnett, President: Judge McKenzie Cleland to speak on 'The Newer Justice.' Rest is unrelated society column."
+ },
+ {
+  "id": "chicago-defender/1910-10-01/p2/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "William English Walling"
+  ],
+  "event_date": "1910-10-02",
+  "notes": "Buried NFL notice: William English Walling and Miss Blascoer to address the league on the National Negro Committee; signature garbled."
+ }
+]

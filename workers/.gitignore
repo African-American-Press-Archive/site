@@ -1,1 +1,8 @@
 .rebuild/
+# topic-guide intermediates (regenerable); labels in */work/*_out/ and triaged.jsonl are kept
+guides/*/work/ocr/
+guides/*/work/*_batches/
+guides/*/work/fts_hits.jsonl
+guides/*/work/embed_hits.jsonl
+guides/*/work/candidates.jsonl
+guides/*/work/clusters.jsonl

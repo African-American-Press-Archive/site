@@ -1,0 +1,419 @@
+[
+ {
+  "id": "st-louis-palladium/1906-12-08/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "President Let the Senators Know He Courted Penrose Resolution",
+  "description": "Wire digest on the Senate adopting the Penrose and Foraker resolutions on the Twenty-fifth Infantry discharges, with the Culberson amendment and debate on whom to address.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Penrose",
+   "Foraker",
+   "Culberson",
+   "Spooner",
+   "Lodge"
+  ],
+  "event_date": "1906-12",
+  "notes": "Brownsville is one paragraph of a mixed Washington news roundup; headline from text."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1906-12-10/p3/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Still There Is Doubt",
+  "description": "Editorial arguing the president has no power to discharge soldiers without due process, and asking what would happen if white troops were treated this way.",
+  "quote": "If the president can do what he has done in the Brownsville case he can discharge the whole army without the permission of any body or without \"due process\" of any kind.",
+  "people": [
+   "Roosevelt",
+   "A. B. Nettleton"
+  ],
+  "event_date": "",
+  "notes": "Continues in page_text_after; may be a reprint, no credit shown."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-12-13/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph saying a great injustice was done the discharged soldiers, naming Foraker as leader of the fight despite Taft, with veterans gathering in Washington.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "1906-12",
+  "notes": "Brownsville paragraph follows an unrelated Tillman quote; no headline."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-12-13/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Foraker Asks Facts",
+  "description": "Senate report on Foraker's resolution seeking soldiers' records and retained pay, and his statement that he is not raising the race question.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Hale"
+  ],
+  "event_date": "1906-12",
+  "notes": "Headline in page_text_before; OCR garbled; subscription ad inside text; continues in next article."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-12-13/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Strong Feeling in Senate",
+  "description": "Fragment saying Southerners feel Roosevelt punished innocent men, and recalling an earlier Twenty-fifth Infantry incident at Fort Sturgis, Dakota.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1906-12",
+  "notes": "Heavily garbled OCR; continuation of the Foraker Asks Facts story."
+ },
+ {
+  "id": "cleveland-gazette/1906-12-15/p2/a17",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Other Side",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Cleveland Leader",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Brownsville is only a paragraph; the letter referred to is elsewhere in the issue."
+ },
+ {
+  "id": "indianapolis-freeman/1906-12-15/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Foraker Resolution",
+  "description": "Prints Foraker's resolution in full and assesses it, noting Black distrust of Garlington's report and calling for a fair hearing for the soldiers.",
+  "quote": "A fair and impartial court martial in the first place would have obviated all this trouble.",
+  "people": [
+   "Foraker",
+   "Taft",
+   "Garlington",
+   "Roosevelt",
+   "Mingo Saunders",
+   "Elmer Brown",
+   "William S. Bennet"
+  ],
+  "event_date": "1906-12",
+  "notes": "Headline absent in OCR; continues in next article."
+ },
+ {
+  "id": "indianapolis-freeman/1906-12-15/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Political Aspect of the Brownsville Affair",
+  "description": "Weighs the political stakes: Republican fears of losing the Black vote, Foraker's presidential ambitions against Taft, and why Black leaders should accept his help.",
+  "quote": "Little as may be said about it, none of the several candidates wishes to go into the race with any large black vote arrayed against them.",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline taken from page_text_before; second half of the Freeman editorial; ends with Foraker's statement on the race question."
+ },
+ {
+  "id": "st-louis-palladium/1906-12-15/p1/a9",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Y. M. C. A. Notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Central Protective League"
+  ],
+  "event_date": "1906-12-09",
+  "notes": "Only a short paragraph on Brownsville amid fundraising lists."
+ },
+ {
+  "id": "st-louis-palladium/1906-12-15/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial praising Foraker as the man of the hour and describing Black America's relief when he introduced his resolution for Companies B, C and D.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Penrose",
+   "Garfield"
+  ],
+  "event_date": "",
+  "notes": "Brownsville portion follows an ad block; a Negro Press roundup follows on the page."
+ },
+ {
+  "id": "montana-plaindealer/1906-12-21/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Possible Decline of the President's Great Popularity",
+  "description": "Editorial arguing Major Penrose's account that nearly all troops were in quarters undermines Roosevelt's action, and noting the Tenth Cavalry's help at San Juan.",
+  "quote": "In Texas strange things happen, and gun-play is an accomplishment more highly cultivated than in our effete but civilized East.",
+  "people": [
+   "Major Penrose",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline OCR-garbled; continues on page 8 (next article)."
+ },
+ {
+  "id": "montana-plaindealer/1906-12-21/p8/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Concluding paragraph of an editorial saying Roosevelt's dismissal may prove the cloud that dims his popularity and demanding a searching inquiry.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Major Penrose"
+  ],
+  "event_date": "",
+  "notes": "Concluded from page 4; Brownsville text sits inside unrelated local items."
+ },
+ {
+  "id": "muskogee-cimeter/1906-12-21/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "The Boston Editor",
+  "description": "Wire report of Foraker's Senate speech saying Roosevelt misconceived his constitutional power, and modifying his resolution to ask for a military committee probe.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Lodge",
+   "Scott"
+  ],
+  "event_date": "1906-12-20",
+  "notes": "Duplicate of the Foraker in the Senate story; followed by an unrelated letter to the editor."
+ },
+ {
+  "id": "muskogee-cimeter/1906-12-21/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Foraker in the Senate",
+  "description": "Dispatch on Foraker's Dec. 20 Senate speech, arguing Roosevelt misread his constitutional power, with resolution sent to the Military Affairs Committee.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Lodge",
+   "Scott",
+   "Roosevelt"
+  ],
+  "event_date": "1906-12-20",
+  "notes": "Starts after an unrelated Bixby editorial; same wire text appears in the Boston Editor article."
+ },
+ {
+  "id": "cleveland-gazette/1906-12-22/p3/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Clippings from other Black papers praising soldiers who did not inform, and asking why Roosevelt's son was not dismissed from Harvard for silence.",
+  "quote": "Why was not Roosevelt's son dismissed from Harvard \"without honor\" when he refused to testify against his college mates?",
+  "people": [
+   "Roosevelt",
+   "St. Luke's Herald"
+  ],
+  "event_date": "",
+  "notes": "Brownsville paragraphs sit after ads and unrelated clippings; second credited to Richmond St. Luke's Herald."
+ },
+ {
+  "id": "richmond-planet/1906-12-22/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Secretary Taft and the Colored Soldiers",
+  "description": "Point-by-point rebuttal of Taft's annual report, arguing the soldiers were treated as guilty until proven innocent and citing their Cuban and Philippine records.",
+  "quote": "Secretary Taft has reversed this rule by boldly announcing that these soldiers shall be presumed guilty until they prove themselves innocent.",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Shafter",
+   "Wheeler",
+   "Chaffee",
+   "Nelson A. Miles"
+  ],
+  "event_date": "",
+  "notes": "Continues in page_text_after."
+ },
+ {
+  "id": "savannah-tribune/1906-12-22/p8/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Evidence of Guilt, Says President, Cannot Be Disputed",
+  "description": "Excerpts from Roosevelt's message to the Senate defending the discharge and describing the raid, as reported to a Black reader.",
+  "quote": "\"I ordered the discharge of nearly all the members of companies B, C and D of the twenty-fifth infantry by name, in the exercise of my constitutional power.\"",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Garlington",
+   "Blockson"
+  ],
+  "event_date": "1906-12-19",
+  "notes": "Headline fragments at start of text; the president's side, not Black editorial opinion."
+ },
+ {
+  "id": "washington-bee/1906-12-22/p5/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Sentence Without Trial",
+  "description": "Cleveland News editorial reprinted, calling the dismissal a penalty without trial and urging Roosevelt to follow Taft's retreat.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Credited to the Cleveland, Ohio News; text begins with an unrelated music essay."
+ },
+ {
+  "id": "wichita-searchlight/1906-12-22/p4/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Defends Negro Soldiers",
+  "description": "Kansas Congressman Scott's letter to his Iola Register on the Senate debate, the Slayden bill to bar Black troops, and the case for Black soldiers.",
+  "quote": "",
+  "people": [
+   "Scott",
+   "Slayden",
+   "Taft"
+  ],
+  "event_date": "1906-12",
+  "notes": "Letter is credited to Congressman Scott's own paper; ends in page_text_after."
+ },
+ {
+  "id": "iowa-bystander/1906-12-28/p1/a16",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Discharging of the Negro Troops",
+  "description": "Reader's passionate statement asking why the president dismissed a whole battalion while ignoring lynchings and the Atlanta riot.",
+  "quote": "Would the president have dismissed in disgrace the whole battalion as a punishment?",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled mid-column; author and occasion unclear; continues in next article."
+ },
+ {
+  "id": "iowa-bystander/1906-12-28/p1/a17",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing lines of the Fort Madison statement: the soldiers must take their medicine, but the nation will need the black regiment again.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Continuation of The Discharging of the Negro Troops, ending with verse."
+ },
+ {
+  "id": "plaindealer/1906-12-28/p4/a0",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Nick Chiles to President Roosevelt",
+  "description": "Open letter by Kansas editor Nick Chiles accusing Roosevelt of a biased message, exclusion of Black cadets, and favoring the South.",
+  "quote": "You seem to be more interested in the killing of one white man than in righting the wrongs of the defenders of this nation.",
+  "people": [
+   "Nick Chiles",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline absent; Chiles letter follows a Sanders affidavit continued from page 1; ads follow."
+ },
+ {
+  "id": "seattle-republican/1906-12-28/p5/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Northern Man Talks",
+  "description": "Seattle Post-Intelligencer editorial, reprinted, urging Black critics to stop denouncing Roosevelt, who it says will right any wrong done to individual soldiers.",
+  "quote": "Negroes, and organizations composed of Negroes, will not gain anything by abusing and denouncing President Roosevelt.",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Rare defense of the president; an ad block interrupts text."
+ },
+ {
+  "id": "seattle-republican/1906-12-28/p5/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Final paragraphs of the Post-Intelligencer defense, saying Roosevelt has not deserved the abuse and the new inquiry will separate the guilty from the innocent.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Ending of the Northern Man Talks editorial."
+ },
+ {
+  "id": "seattle-republican/1906-12-28/p5/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Middle section of the Post-Intelligencer defense of Roosevelt, claiming he meant to treat innocent men justly and Black leaders refuse to credit him.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Middle of the Northern Man Talks editorial; text begins with an ad."
+ }
+]

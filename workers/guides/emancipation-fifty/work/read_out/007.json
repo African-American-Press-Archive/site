@@ -1,0 +1,384 @@
+[
+ {
+  "id": "st-paul-appeal/1913-01-11/p3/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Emancipation Celebration",
+  "description": "Society column report of a fiftieth-anniversary Emancipation Proclamation program at Hiawatha Temple, St. Paul, sponsored by the Odd Fellows building committee.",
+  "quote": "",
+  "people": [
+   "W. T. Francis",
+   "Odd Fellows Building Committee",
+   "Lyndon Smith"
+  ],
+  "event_date": "1913-01-09",
+  "notes": "Headline taken from text; column header OCR garbled"
+ },
+ {
+  "id": "washington-bee/1913-01-11/p1/a9",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Fifty Years",
+  "description": "Poem by consul James W. Johnson marking the fiftieth anniversary, tracing the race from slavery to citizenship and claiming the land by right of toil.",
+  "quote": "Since God, through Lincoln's ready hand, Struck off our bonds and made us men.",
+  "people": [
+   "James W. Johnson",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Poem continues in page_text_after; author unnamed in text but identified by the Bee's next editorial; likely reprinted from New York Times"
+ },
+ {
+  "id": "washington-bee/1913-01-11/p4/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years",
+  "description": "Editorial praising James W. Johnson's emancipation-anniversary poem 'Fifty Years' and the New York Times's editorial endorsement of it.",
+  "quote": "",
+  "people": [
+   "James W. Johnson",
+   "New York Times"
+  ],
+  "event_date": "1913-01",
+  "notes": "Companion to poem on page 1"
+ },
+ {
+  "id": "liberator-los-angeles/1913-01-17/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dr. Locke Makes a Masterly Plea for Fair Play",
+  "description": "Editorial on a white Los Angeles minister's Emancipation Proclamation anniversary sermon demanding full constitutional rights for Black citizens.",
+  "quote": "It was a plea for justice, so out of keeping with the compromising spirit of the age on the race problem that it fell like a bolt from a clear sky.",
+  "people": [
+   "Charles Edward Locke",
+   "First M. E. Church"
+  ],
+  "event_date": "1913-01",
+  "notes": "Sermon repeated Feb. 11 per later issue"
+ },
+ {
+  "id": "chicago-broad-ax/1913-01-18/p1/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Rev. Duncan Chambers Milner Thunders from His Pulpit",
+  "description": "Sermon by a white Chicago pastor on fifty years since emancipation, recalling Union soldiers' hostility and attacking Jim Crow and unequal schools.",
+  "quote": "The notorious \"Jim Crow\" car system in vogue on most of the Southern railroads, is a disgrace to a civilized nation.",
+  "people": [
+   "Duncan Chambers Milner",
+   "Booker T. Washington",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1913-01",
+  "notes": "Headline is the Broad Ax's display heading; text partly scrambled by column order"
+ },
+ {
+  "id": "denver-star/1913-01-18/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Washington Speaks Truth",
+  "description": "Report of the New York joint church meeting for the fiftieth anniversary, with Booker T. Washington denouncing lynching and Stephen Wise on white moral loss.",
+  "quote": "We may deny justice to the Negro, we may withhold from him elementary political rights, we may scourge and stripe him, we may hang and burn him, but in the end the white race will suffer most.",
+  "people": [
+   "Booker T. Washington",
+   "Stephen S. Wise",
+   "Fanny Garrison Villard"
+  ],
+  "event_date": "1913-01",
+  "notes": "Also ran in Afro-American, Broad Ax, Twin-City Star; headline from text"
+ },
+ {
+  "id": "denver-star/1913-01-18/p3/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "NAACP annual meeting notice; not about the anniversary"
+ },
+ {
+  "id": "richmond-planet/1913-01-18/p1/a13",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "DuBois lecture on Africa in Richmond"
+ },
+ {
+  "id": "richmond-planet/1913-01-18/p1/a14",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Tail of DuBois lecture report"
+ },
+ {
+  "id": "liberator-los-angeles/1913-01-24/p5/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Charles Edward Locke"
+  ],
+  "event_date": "1913-02-11",
+  "notes": "Notice that Locke will repeat his fiftieth-anniversary sermon on Feb. 11; also Tuskegee calendar item"
+ },
+ {
+  "id": "indianapolis-freeman/1913-01-25/p1/a11",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Literary club address on Negro authors; no anniversary framing visible"
+ },
+ {
+  "id": "indianapolis-freeman/1913-01-25/p2/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Education",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-01-01",
+  "notes": "Columns jumbled; mentions the year of jubilee, fifty years of freedom, and Orlando Emancipation celebration Jan. 1"
+ },
+ {
+  "id": "cleveland-gazette/1913-02-01/p2/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "More Power to Mrs. Wooley",
+  "description": "Gazette report of the Chicago fiftieth-anniversary meeting at Lincoln Center, quoting a white speaker's demand that whites emancipate themselves from prejudice.",
+  "quote": "When are we going to emancipate ourselves from the prejudices which we have against him?",
+  "people": [
+   "Celia Parker Woolley",
+   "Edwin Markham",
+   "Hamlin Garland",
+   "S. Lang Williams"
+  ],
+  "event_date": "1913-01-05",
+  "notes": "OCR garbled; headline from text; speaker's name spelled variously"
+ },
+ {
+  "id": "savannah-tribune/1913-02-08/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Lincoln's Memorial Exercises To-morrow",
+  "description": "Notice of Savannah's Golden Jubilee of Emancipation Lincoln memorial service at First Congregational Church, with full program.",
+  "quote": "",
+  "people": [
+   "S. A. Grant",
+   "Beach Institute"
+  ],
+  "event_date": "1913-02-09",
+  "notes": "OCR noisy"
+ },
+ {
+  "id": "liberator-los-angeles/1913-02-14/p3/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Allen Allensworth",
+   "J. Gordon McPherson"
+  ],
+  "event_date": "1913-02-12",
+  "notes": "Los Angeles Lincoln-Douglass Day program with talk on fifty years of freedom"
+ },
+ {
+  "id": "plaindealer/1913-02-14/p1/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Column urging all churches to observe the fiftieth anniversary of the Proclamation, with a Villard message on racial unity for the next fifty years.",
+  "quote": "",
+  "people": [
+   "Oswald Garrison Villard",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Mixed items; Villard piece credited to A.M.E. Quarterly Review; headline absent"
+ },
+ {
+  "id": "plaindealer/1913-02-14/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Reminiscences of the Emancipation Proclamation",
+  "description": "Bishop Turner's first-person memory of the scene after Lincoln's Proclamation, written on the eve of its fiftieth anniversary.",
+  "quote": "Well do I remember the circumstances and incidents connected with my surroundings, and experience on that occasion.",
+  "people": [
+   "Henry McNeal Turner",
+   "Abraham Lincoln"
+  ],
+  "event_date": "",
+  "notes": "From A.M.E. Review; text mixes masthead; continues on later page"
+ },
+ {
+  "id": "denver-star/1913-02-15/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Emancipation Meeting",
+  "description": "NAACP's Cooper Union emancipation meeting in New York, with Du Bois, Villard and Spingarn presenting resolutions.",
+  "quote": "",
+  "people": [
+   "John E. Milholland",
+   "M. C. B. Mason",
+   "Fanny Garrison Villard",
+   "John Jay Chapman",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1913-02-10",
+  "notes": "Also in Cleveland Gazette; no explicit fifty-year wording"
+ },
+ {
+  "id": "philadelphia-tribune/1913-02-15/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Abraham Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Lincoln birthday editorial contrasting liberation with continuing discrimination; no fifty-year framing"
+ },
+ {
+  "id": "washington-bee/1913-02-15/p1/a1",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Hon. Wm. H. Lewis Delivers a Masterly Address",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William H. Lewis"
+  ],
+  "event_date": "1913-02-12",
+  "notes": "Lincoln Day address to Massachusetts legislature; continues in later article IDs"
+ },
+ {
+  "id": "washington-bee/1913-02-15/p1/a7",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Master of the Music",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William H. Lewis"
+  ],
+  "event_date": "1913-02-12",
+  "notes": "Continuation of Lewis address; headline unrelated"
+ },
+ {
+  "id": "washington-bee/1913-02-15/p1/a9",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Question Now Agitating",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William H. Lewis",
+   "Abraham Lincoln"
+  ],
+  "event_date": "1913-02-12",
+  "notes": "Section of Lewis address on intermarriage and injustice"
+ },
+ {
+  "id": "washington-bee/1913-02-15/p4/a13",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William H. Lewis"
+  ],
+  "event_date": "1913-02-12",
+  "notes": "End of Lewis address; refers to the Negro's fifty years of freedom"
+ },
+ {
+  "id": "iowa-bystander/1913-02-21/p3/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913",
+  "notes": "Short paragraph on planned summer golden jubilee in southern California, among filler items; credited paragraphs from other papers"
+ },
+ {
+  "id": "iowa-bystander/1913-02-21/p4/a0",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local news notes; routine emancipation celebration, no fifty-year framing"
+ }
+]

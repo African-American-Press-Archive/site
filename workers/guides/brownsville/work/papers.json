@@ -1,0 +1,126 @@
+{
+ "advocate": {
+  "place": "Charleston, West Virginia",
+  "title": "The Advocate"
+ },
+ "amsterdam-news": {
+  "place": "New York, New York",
+  "title": "Amsterdam News"
+ },
+ "atlanta-independent": {
+  "place": "Atlanta, Georgia",
+  "title": "The Atlanta Independent"
+ },
+ "baltimore-afro-american": {
+  "place": "Baltimore, Maryland",
+  "title": "The Afro-American"
+ },
+ "black-dispatch": {
+  "place": "Oklahoma City, Oklahoma",
+  "title": "The Black Dispatch"
+ },
+ "chicago-broad-ax": {
+  "place": "Chicago, Illinois",
+  "title": "The Broad Ax"
+ },
+ "chicago-defender": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Defender"
+ },
+ "cleveland-gazette": {
+  "place": "Cleveland, Ohio",
+  "title": "The Gazette"
+ },
+ "colorado-statesman": {
+  "place": "Denver, Colorado",
+  "title": "Colorado Statesman"
+ },
+ "denver-star": {
+  "place": "Denver, Colorado",
+  "title": "Denver Star"
+ },
+ "houston-informer": {
+  "place": "Houston, Texas",
+  "title": "Houston Informer"
+ },
+ "indianapolis-freeman": {
+  "place": "Indianapolis, Indiana",
+  "title": "The Freeman"
+ },
+ "iowa-bystander": {
+  "place": "Des Moines, Iowa",
+  "title": "Iowa State Bystander"
+ },
+ "liberator-los-angeles": {
+  "place": "Los Angeles, California",
+  "title": "The Liberator"
+ },
+ "muskogee-cimeter": {
+  "place": "Muskogee, Oklahoma",
+  "title": "Muskogee Cimeter"
+ },
+ "nashville-globe": {
+  "place": "Nashville, Tennessee",
+  "title": "Nashville Globe"
+ },
+ "new-york-age": {
+  "place": "New York, New York",
+  "title": "New York Age"
+ },
+ "philadelphia-tribune": {
+  "place": "Philadelphia, Pennsylvania",
+  "title": "The Philadelphia Tribune"
+ },
+ "pioneer-press": {
+  "place": "Martinsburg, West Virginia",
+  "title": "The Pioneer Press"
+ },
+ "plaindealer": {
+  "place": "Topeka, Kansas",
+  "title": "Plaindealer"
+ },
+ "richmond-planet": {
+  "place": "Richmond, Virginia",
+  "title": "Richmond Planet"
+ },
+ "rising-son": {
+  "place": "Kansas City, Missouri",
+  "title": "The Rising Son"
+ },
+ "seattle-caytons-weekly": {
+  "place": "Seattle, Washington",
+  "title": "Cayton's Weekly"
+ },
+ "seattle-republican": {
+  "place": "Seattle, Washington",
+  "title": "Seattle Republican"
+ },
+ "sedalia-weekly-conservator": {
+  "place": "Sedalia, Missouri",
+  "title": "Sedalia Weekly Conservator"
+ },
+ "springfield-forum": {
+  "place": "Springfield, Illinois",
+  "title": "The Forum"
+ },
+ "st-louis-palladium": {
+  "place": "St. Louis, Missouri",
+  "title": "St. Louis Palladium"
+ },
+ "twin-city-star": {
+  "place": "Minneapolis, Minnesota",
+  "title": "Twin City Star"
+ },
+ "washington-bee": {
+  "place": "Washington, D.C.",
+  "title": "Washington Bee"
+ },
+ "washington-tribune": {
+  "place": "Washington, D.C.",
+  "title": "Washington Tribune"
+ },
+ "wichita-searchlight": {
+  "place": "Wichita, Kansas",
+  "title": "Wichita Searchlight"
+ }
+}

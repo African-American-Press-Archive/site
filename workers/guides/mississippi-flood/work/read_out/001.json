@@ -1,0 +1,385 @@
+[
+ {
+  "id": "california-eagle/1927-05-06/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negroes Suffer as Mississippi River Collects Unprecedented Toll",
+  "description": "ANP overview of the flood's scope, rescue work and the relief appeal, written from Memphis in early May.",
+  "quote": "",
+  "people": [
+   "Coolidge"
+  ],
+  "event_date": "1927-05-02",
+  "notes": "Headline taken from page_text_before; first lines in the previous fragment; an unrelated pistol-duel story is mixed into the text."
+ },
+ {
+  "id": "california-eagle/1927-05-06/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Refugees Sheltered in Tents",
+  "description": "ANP roundup of thousands of Black refugees in tents and churches at Vicksburg, Helena and Scott, with epidemics in Arkansas camps.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Same ANP text as Baltimore Afro 'Sheltered in Churches'; continues with Tom Lee rescue story."
+ },
+ {
+  "id": "california-eagle/1927-05-06/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Tail of the ANP flood story: Black residents sing spirituals on a crumbling levee while whites are rescued first.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Fragment; second half is an unrelated shooting story. Headline of whole story is in a6."
+ },
+ {
+  "id": "california-eagle/1927-05-06/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Negroes Suffer as Mississippi River Collects Unprecedented Toll",
+  "description": "Opening lines only of the ANP flood story; the body is in a7.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-05-02",
+  "notes": "Fragment: headline and dateline only; see a7."
+ },
+ {
+  "id": "omaha-monitor/1927-05-06/p1/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Help Generously",
+  "description": "Fragment of the Monitor's appeal to Omaha readers to give to the Red Cross for flood sufferers.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; fuller text in a10; also contains unrelated Poro College text."
+ },
+ {
+  "id": "omaha-monitor/1927-05-06/p1/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Help Generously",
+  "description": "Omaha editorial urging readers to give to the Red Cross for flood victims, many of them of the race.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Headline taken from garbled a12 text; headline sits in page_text_before area/garbled."
+ },
+ {
+  "id": "seattle-enterprise/1927-05-06/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial calling on the federal government to fund flood control, noting Black tenants get relief only after whites.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood is one paragraph group in a multi-topic editorial column; also salesmanship and ancient race history."
+ },
+ {
+  "id": "washington-tribune/1927-05-06/p1/a16",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Opinion piece arguing flood relief money should buy railroad tickets north for Black refugees rather than rebuild plantations.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Begins mid-piece; ends with ad and page fragments; likely continues from page_text_before."
+ },
+ {
+  "id": "washington-tribune/1927-05-06/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Refugees Get Hospital",
+  "description": "Hoover meets Mound Bayou's Eugene Booze and a temporary hospital for 2,500 Black refugees opens at Cleveland, Miss.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Eugene P. Booze",
+   "Mound Bayou"
+  ],
+  "event_date": "1927-05-04",
+  "notes": "Headline truncated by OCR."
+ },
+ {
+  "id": "washington-tribune/1927-05-06/p6/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Report that planters and Red Cross officials herd peons in camps, take Black relief money, and hope the flood frees workers.",
+  "quote": "Well informed observers state that if the flood does nothing more than give thousands of Negroes an opportunity to escape from the slave life on the peonage farms, this alone will more than compensate for the loss suffered by the race because of the flood waters.",
+  "people": [
+   "Red Cross",
+   "state militia"
+  ],
+  "event_date": "",
+  "notes": "Real headline and opening are in preceding article; text begins with a hotel ad; ends with unrelated caption."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mississippi Soldiers and Red Cross Cooperate to Prevent Flight",
+  "description": "Special dispatch: National Guard and health board keep Black plantation workers in authorized camps so planters keep their labor.",
+  "quote": "The State National Guard and the State Board of Health are cooperating to see that black laborers from the plantations do not leave this section after the floods are over.",
+  "people": [
+   "Curtis G. Green",
+   "Felix J. Underwood",
+   "National Guard"
+  ],
+  "event_date": "",
+  "notes": "Subheads 'Labor Agents from North are Feared'; OCR noisy; Seattle Enterprise ran similar text."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "10,000 Refugees in Vicksburg",
+  "description": "Short ANP items: editor A. A. Casey on 10,000 refugees at Vicksburg, and 1,000 workers kept on an Inverness plantation.",
+  "quote": "",
+  "people": [
+   "A. A. Casey"
+  ],
+  "event_date": "",
+  "notes": "Includes '1,000 Held on Plantation' item; refers to more flood news on p7."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "2,000 Sheltered in Churches",
+  "description": "ANP roundup of refugee counts from Scott, Helena, Pine Bluff, plus epidemics and Black people left on a levee while whites were rescued.",
+  "quote": "",
+  "people": [
+   "Red Cross",
+   "F. T. Lytos"
+  ],
+  "event_date": "",
+  "notes": "Same ANP text as California Eagle p1 pieces."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p5/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Perry Howard Asks Flood Gifts",
+  "description": "Mississippi Republican committeeman Perry Howard urges giving to the Red Cross, since flood victims in places are seven to one Black.",
+  "quote": "",
+  "people": [
+   "Perry Howard",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Heavily garbled; mixed with civil service exam notices and a book review."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p9/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "T.O.B.A. Houses in Flood Districts",
+  "description": "Flood damage and empty houses hurt Black T.O.B.A. theaters in Mississippi Valley towns, a side effect of the disaster.",
+  "quote": "",
+  "people": [
+   "T.O.B.A."
+  ],
+  "event_date": "",
+  "notes": "Mixed with an unrelated Glascock profile and an ad; flood item is the first two paragraphs."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p16/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Coolidge Asked to Name Colored Folk to Care for Flood Sufferers in the South",
+  "description": "Reader's letter to Coolidge asking for a Black officer to oversee relief, warning conscripted labor invites abuse.",
+  "quote": "When labor is \"conscripted\" there, it will be great injustice and much scandal unless there is sympathetic authority with the local colored leaders and people.",
+  "people": [
+   "Calvin Coolidge"
+  ],
+  "event_date": "",
+  "notes": "Flood letter is one of several letters in this block; OCR garbled in places."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-07/p16/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood",
+  "description": "Editorial welcoming the flood as freeing peonage-bound workers, who may now head north instead of returning to the plantations.",
+  "quote": "But God sent a flood to strike off their shackles and, glory be, they are bound for a land of greater promise.",
+  "people": [
+   "Calvin Coolidge"
+  ],
+  "event_date": "",
+  "notes": "Headline is a one-word 'Flood'; OCR garbled."
+ },
+ {
+  "id": "chicago-defender/1927-05-07/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Plantation Owners in Fear of Raids by Labor Agents",
+  "description": "Defender special from Vicksburg on Jim Crow relief camps, tagged refugees, planters fearing labor agents and a camp shooting.",
+  "quote": "Tags bearing the name of the refugee and the owner of the plantation from which he came, are being placed on the men and women of the plantation.",
+  "people": [
+   "Felix J. Underwood",
+   "Curtis G. Green",
+   "Marshall Dunbar"
+  ],
+  "event_date": "1927-05-06",
+  "notes": "Continues on p2 (a6); neighbor text irrelevant."
+ },
+ {
+  "id": "chicago-defender/1927-05-07/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Use Troops in Flood Area to Imprison Farm Workers",
+  "description": "Defender report of refugees held in boxcars by planters, Greenville dead, Black refugees given little food and Chicago nurses sent.",
+  "quote": "This city is still a swirling Venice.",
+  "people": [
+   "Curtis G. Green",
+   "Del Weber"
+  ],
+  "event_date": "1927-05-06",
+  "notes": "Begins mid-story, continued from p1 (a15 id 17); several sub-items; OCR garbled."
+ },
+ {
+  "id": "cleveland-gazette/1927-05-07/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Swept to Their Death",
+  "description": "Brief item: fifteen Black women drowned at Winterville near Greenville, 6,000 Black people camped on the levee.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Short item under the headline of an unrelated Coffeyville item."
+ },
+ {
+  "id": "houston-informer/1927-05-07/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Majestic River Reaps Unprecedented Toll; Negroes in Hero Roles",
+  "description": "ANP flood overview with Tom Lee's river rescues; badly garbled duplicate paragraphs.",
+  "quote": "",
+  "people": [
+   "Tom Lee"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled and repeated; same ANP story as California Eagle."
+ },
+ {
+  "id": "negro-world/1927-05-07/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Deluge in the Mississippi States",
+  "description": "UNIA editorial sympathizing with flood victims while warning white Mississippians their racial injustice invites disaster.",
+  "quote": "When fire and water get out of control they make no distinction of race or condition, but victimize all sorts and conditions alike.",
+  "people": [
+   "UNIA",
+   "Calvin Coolidge",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Text begins with masthead boilerplate."
+ },
+ {
+  "id": "new-york-age/1927-05-07/p1/a19",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Captain and Crew Lands 785 Refugees in 2 Trips",
+  "description": "Rescue narratives at Vicksburg: boat captain's two trips, a drowned husband, plantation exodus and 217 people packed in one cabin.",
+  "quote": "One of the greatest migrations in the history of the United States was in progress Monday in northeast Louisiana.",
+  "people": [
+   "Harris Clifford",
+   "Gordon Reese",
+   "R. E. Malone",
+   "A. M. & N. School"
+  ],
+  "event_date": "",
+  "notes": "Several dispatches combined; continues in next article; Afro ran similar text."
+ },
+ {
+  "id": "new-york-age/1927-05-07/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mother Zion Church Gives $100 to Red X",
+  "description": "Harlem's Mother Zion A.M.E. Zion congregation raised $100 for the Red Cross flood appeal.",
+  "quote": "",
+  "people": [
+   "Mother Zion Church",
+   "J. W. Brown"
+  ],
+  "event_date": "",
+  "notes": "Short."
+ },
+ {
+  "id": "richmond-planet/1927-05-07/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Flood Benefit at Reformer Hall Sunday",
+  "description": "Richmond benefit program for Rev. S. A. Morgan's Episcopal rescue work among Black flood sufferers at Mound Bayou, Greenville and Vicksburg.",
+  "quote": "",
+  "people": [
+   "S. A. Morgan",
+   "Mound Bayou",
+   "Vicksburg"
+  ],
+  "event_date": "1927-05-08",
+  "notes": "Includes talk on the 1844 Ohio flood as a side feature."
+ }
+]

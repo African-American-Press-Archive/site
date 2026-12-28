@@ -1,0 +1,411 @@
+[
+ {
+  "id": "phoenix-tribune/1919-07-05/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Interstate Association of Colored Trainmen Incorporate (continued)",
+  "description": "Continuation describing the aims of the new Interstate Association of Negro Trainmen: uniform wages, ending color prejudice, five brotherhoods, and talks with Gompers.",
+  "quote": "",
+  "people": [
+   "E. T. Barbour",
+   "Samuel Gompers",
+   "Interstate Association of Negro Trainmen"
+  ],
+  "event_date": "1919-06",
+  "notes": "Continuation of the next item (a10); fragment with page-header OCR noise."
+ },
+ {
+  "id": "phoenix-tribune/1919-07-05/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Interstate Association of Colored Trainmen Incorporate for Protection of Railway Employees",
+  "description": "Special report on the incorporation of a national union of unorganized Black railway employees, with Oklahoma leaders, over 2,000 members and plans for five brotherhoods.",
+  "quote": "The present plans contemplate the formation of five brotherhoods, to include all classes of labor now being performed by members of the race upon the railway systems of the land.",
+  "people": [
+   "E. T. Barbour",
+   "Richard A. Buford",
+   "Samuel Gompers",
+   "Interstate Association of Negro Trainmen"
+  ],
+  "event_date": "1919-06-30",
+  "notes": "Continues in a11 (listed first in the batch)."
+ },
+ {
+  "id": "phoenix-tribune/1919-07-26/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Augusta Colored Railroad Men Organize Local",
+  "description": "Brief note that Augusta's Black railroad men formed a local of the International Railroad Men's Benevolent Industrial Aid Association, with the union's Southern reach and claimed 60,000 members.",
+  "quote": "",
+  "people": [
+   "International Railroad Men's Benevolent Industrial Aid Association"
+  ],
+  "event_date": "1919-07",
+  "notes": "Only one paragraph of the item; the printed headline (Iowa fire station) belongs to a different, irrelevant story."
+ },
+ {
+  "id": "dallas-express/1919-08-30/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "To Boost Railroad Men's Association",
+  "description": "Short garbled notice of the Railroad Men's International Benevolent Industrial Association's plans for director meetings and Labor Day speeches by its officers.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "M. O. Bousfield",
+   "Railroad Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1919-08",
+  "notes": "OCR badly garbled; the text box also holds unrelated items."
+ },
+ {
+  "id": "st-louis-argus/1919-09-26/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "NAACP Protests Exclusion of Negroes",
+  "description": "NAACP telegram protesting a brotherhood convention's vote against admitting Black members to full membership, a policy it says needlessly divides labor.",
+  "quote": "",
+  "people": [
+   "John R. Shillady",
+   "NAACP",
+   "United Brotherhood of Way and Maintenance Employees and Railroad Shop Laborers"
+  ],
+  "event_date": "1919-09-24",
+  "notes": "Headline from the article's own line; text is the telegram."
+ },
+ {
+  "id": "chicago-defender/1919-09-27/p3/a10",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Railroad Men's International Benevolent Industrial Association Convention Call",
+  "description": "Paid call to Black railroad men to join the sixth annual convention of the Railroad Men's International Association in Chicago, with a roster of Black railway bodies.",
+  "quote": "Negroes, ORGANIZE. The fights a few thousand of us have made have brought SOME results. Many thousands fighting all together will bring other and better results.",
+  "people": [
+   "Railroad Men's International Benevolent Industrial Association",
+   "Grand United Order of Locomotive Firemen of America"
+  ],
+  "event_date": "1919-10-07",
+  "notes": "Display ad; text duplicated in the OCR."
+ },
+ {
+  "id": "chicago-defender/1919-11-01/p18/a8",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Organize! Railway Awaits You",
+  "description": "Advertisement urging Black railway workers to join the International Association, listing proposed national brotherhoods including locomotive firemen and citing Gompers and the Railroad Administration.",
+  "quote": "",
+  "people": [
+   "Railway Men's International Benevolent Industrial Association",
+   "Samuel Gompers",
+   "W. S. Carter"
+  ],
+  "event_date": "1919-11",
+  "notes": "OCR heavily garbled and mixed with a tailoring ad; page 18 ad in same issue as a1."
+ },
+ {
+  "id": "chicago-defender/1919-11-01/p18/a1",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Organize! Organize!! Organize!!! Railroad Men: The White Heat of Opportunity Awaits Your Striking",
+  "description": "Association manifesto listing its record before the Railroad Administration for equal pay and fair treatment of Black railway workers, and calling on them to organize.",
+  "quote": "Will the Colored man remain the bottom stone of the structure? Will he again be the poorest paid man on the job?",
+  "people": [
+   "R. L. Mays",
+   "W. L. Houston",
+   "William G. McAdoo",
+   "Albert B. Cummins",
+   "Railroad Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1919-11",
+  "notes": "Paid ad; OCR rough in places."
+ },
+ {
+  "id": "chicago-defender/1919-11-01/p18/a4",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Organize! Our Heat of Opportunity",
+  "description": "Garbled second OCR of the International Association's organize-now advertisement about its equal-pay demands and Washington lobbying for Black railway workers.",
+  "quote": "",
+  "people": [
+   "Railroad Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1919-11",
+  "notes": "Same ad as a1 on the same page; text very garbled."
+ },
+ {
+  "id": "dallas-express/1919-12-06/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Colored Firemen Jubilant Over Awards",
+  "description": "Memphis report that Black locomotive firemen welcomed awards putting them on the same contract and wage basis as white firemen under the Brotherhood contracts.",
+  "quote": "",
+  "people": [
+   "Brotherhood of Locomotive Firemen and Enginemen",
+   "M. I. Chick"
+  ],
+  "event_date": "1919-12-06",
+  "notes": "OCR garbled; item embedded in a column of unrelated news."
+ },
+ {
+  "id": "iowa-bystander/1919-12-26/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Colored Railroad Men Protest Anderson Amendment",
+  "description": "Black railway workers petition Congress against an amendment giving the white brotherhoods control of adjustment boards, warning of job loss and recalling an earlier Georgia strike.",
+  "quote": "None of these unions receive or accept in full membership natural American citizens if of Negro race.",
+  "people": [
+   "Anderson amendment",
+   "Railroad brotherhoods",
+   "American Federation of Labor"
+  ],
+  "event_date": "1919-11-14",
+  "notes": "Date of the strike given as 1906 in the text (the Georgia strike was 1909); headline supplied from content."
+ },
+ {
+  "id": "chicago-defender/1920-01-03/p10/a14",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "The Political Pot",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mentions Mays going south to help organize locomotive firemen into a national body; mostly a political column."
+ },
+ {
+  "id": "savannah-tribune/1920-01-10/p8/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Thos. C. Jefferson on the Railroad Men's International Association",
+  "description": "Letter from the Association's Savannah organizer reporting its meeting with the Board of Working Conditions, claimed 25,000 members, and its National Order of Locomotive Firemen.",
+  "quote": "",
+  "people": [
+   "Thos. C. Jefferson",
+   "R. L. Mays",
+   "Railroad Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1919",
+  "notes": "Beginning of the letter is on page_text_before; no headline."
+ },
+ {
+  "id": "chicago-defender/1920-02-28/p5/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Where Does the Colored Railway Worker Stand?",
+  "description": "Argues white brotherhoods will name the railroad labor boards that bar Black men from firemen and machinist jobs, and urges complete organization through the Railway Men's International Association.",
+  "quote": "Where does the Colored railway worker stand?",
+  "people": [
+   "Railway Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1920-02",
+  "notes": "Possibly a paid notice from the association; continues in page_text_after."
+ },
+ {
+  "id": "chicago-whip/1920-02-28/p7/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Brakeman Shot in Cold Blood in Mississippi",
+  "description": "White brakeman who vowed to clear Black brakemen from the Frisco line shoots and beats a Black brakeman, James Henderson, to death on a train near Nettleton, Mississippi.",
+  "quote": "After declaring that he would get all the colored brakemen off the Frisco System or kill them off, Fred Lewis, white, proceeded to carry out his threat.",
+  "people": [
+   "Fred Lewis",
+   "James Henderson",
+   "Frisco System"
+  ],
+  "event_date": "1920-03-08",
+  "notes": "Dateline March 8, though the paper is dated Feb. 28; headline from page_text_before. Emmett Scott paragraph following is unrelated."
+ },
+ {
+  "id": "st-louis-argus/1920-03-26/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "White Laborers Strike on California Belt Line Over Colored Hires",
+  "description": "Investigation report on a strike of white laborers on a railroad after Black workers were hired; the superintendent refused a color line until Black men were pressed to resign.",
+  "quote": "",
+  "people": [
+   "Belt Line Railroad"
+  ],
+  "event_date": "1920-03-24",
+  "notes": "Short item inside a column of Associated Negro Press briefs."
+ },
+ {
+  "id": "phoenix-tribune/1920-03-27/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Attorney W. H. Lewis Nominee of the Race for Railroad Labor Board",
+  "description": "Black railroad men's association petitions for a seat on the new Railroad Labor Board, warning white unions seek contracts reducing Black workers to common laborers.",
+  "quote": "The hard position of colored locomotive firemen demands that the race men should have personal representation on the board.",
+  "people": [
+   "William H. Lewis",
+   "W. L. Houston",
+   "R. L. Mays",
+   "Railroad Labor Board"
+  ],
+  "event_date": "1920-03-24",
+  "notes": "Headline is the lead page headline; ANP wire story."
+ },
+ {
+  "id": "tulsa-star/1920-03-27/p9/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negro Member Urged for Railroad Labor Board",
+  "description": "Tulsa Star's version of the story urging William H. Lewis for the Railroad Labor Board, with Black railroad brotherhood opposing exclusion from jobs.",
+  "quote": "",
+  "people": [
+   "William H. Lewis",
+   "W. L. Houston",
+   "R. L. Mays"
+  ],
+  "event_date": "1920-03-27",
+  "notes": "Text field holds social notes; the story text starts in page_text_after. Same ANP story as phoenix-tribune 1920-03-27."
+ },
+ {
+  "id": "omaha-monitor/1920-04-15/p2/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Negro Member Urged for Railroad Labor Board (fragment)",
+  "description": "Fragment of the Associated Negro Press story urging a Black seat on the Railroad Labor Board, noting the hard position of Black locomotive firemen.",
+  "quote": "",
+  "people": [
+   "Railroad Labor Board"
+  ],
+  "event_date": "1920-03",
+  "notes": "Only a mid-story fragment amid ads; OCR garbled."
+ },
+ {
+  "id": "dallas-express/1920-04-24/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "NAACP Gets Raise for Negro Railroad Men",
+  "description": "Report that NAACP-aided representatives of Black railroad employees secured wage increases of over $12,000 from the Southern Railway.",
+  "quote": "",
+  "people": [
+   "NAACP",
+   "Southern Railway"
+  ],
+  "event_date": "1920-04",
+  "notes": "OCR very garbled; detail uncertain."
+ },
+ {
+  "id": "tulsa-star/1920-05-01/p5/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Effective Organization Demanded",
+  "description": "Reports Black railroad employees failed to win a seat for W. H. Lewis on the new Railroad Labor Board and that Great Northern men voted to leave the AF of L for the Mays association.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "William H. Lewis",
+   "Railroad Labor Board",
+   "American Federation of Labor"
+  ],
+  "event_date": "1920-04-27",
+  "notes": "Headline taken from the first line; ANP service."
+ },
+ {
+  "id": "savannah-tribune/1920-05-22/p5/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Social column; only passing note that Thos. C. Jefferson left for the National Order of Locomotive Firemen convention in Birmingham."
+ },
+ {
+  "id": "chicago-defender/1920-07-24/p12/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Need to Be Watched",
+  "description": "Warns Black railroad men that white locomotive firemen in the South are using union contracts to make firemen's jobs white men's jobs, and urges organized resistance.",
+  "quote": "To make these jobs white men's jobs by the clever use of the union contracts is a thing to be avoided.",
+  "people": [
+   "R. L. Mays",
+   "M. O. Bousfield",
+   "Railway Men's International Benevolent Industrial Association",
+   "American Federation of Labor"
+  ],
+  "event_date": "1920-07",
+  "notes": "Likely an association statement; OCR rough; beginning is in page_text_before."
+ },
+ {
+  "id": "chicago-defender/1920-08-07/p2/a6",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Call to Railroad Men: Convention September 28",
+  "description": "Association appeal urging Black railroad workers of every craft to organize, and promoting its September convention in Chicago and firemen's and switchmen's efficiency.",
+  "quote": "Organized to Demand a Square Deal from the White Workers and Right Pay and Proper Working Conditions From the Companies.",
+  "people": [
+   "R. L. Mays",
+   "Railway Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1920-09-28",
+  "notes": "Full-width ad; OCR garbled; text field starts with an unrelated shoe ad."
+ },
+ {
+  "id": "chicago-defender/1920-08-07/p2/a1",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Call to the Men and Women of Our Group in Railroad Employment",
+  "description": "Association tells Black railroad workers they share in the Railroad Labor Board's wage award though barred from white unions, and warns against joining federal labor unions.",
+  "quote": "Hence the people of our group share fully with all others of the crew to which they belong as workmen if not as members of the unions.",
+  "people": [
+   "United States Railroad Labor Board",
+   "American Federation of Labor",
+   "Railway Men's International Benevolent Industrial Association"
+  ],
+  "event_date": "1920-07",
+  "notes": "Paid call; OCR garbled; references the May 1, 1920 wage award."
+ }
+]

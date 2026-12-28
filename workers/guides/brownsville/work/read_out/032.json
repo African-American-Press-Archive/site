@@ -1,0 +1,395 @@
+[
+ {
+  "id": "cleveland-advocate/1916-07-01/p1/a15",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Here's a Line on Hon. Harry Daugherty",
+  "description": "Campaign editorial warning Black voters that Senate candidate Harry Daugherty betrayed Foraker, the soldiers' champion, so Brownsville becomes a test of whom to trust.",
+  "quote": "Foraker, a man around whose name honors clustered \"as thick as autumnal leaves in Vallombroso,\" had the misfortune to arouse the enmity of the vast powers controlling this government through his advocacy of the cause of the Colored soldiers",
+  "people": [
+   "Harry Daugherty",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Text breaks off mid-sentence ('when election'); remainder not seen"
+ },
+ {
+  "id": "richmond-planet/1916-07-01/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Report that fourteen discharged men re-enlisted with large back-pay sums after an Army board cleared them, calling the truth about the raid unknowable.",
+  "quote": "",
+  "people": [
+   "Robert Williams",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "Brownsville passage is embedded in an unrelated 'Another Colored Inventor' item; continues in page_text_after; reprinted in several papers"
+ },
+ {
+  "id": "chicago-defender/1916-07-08/p2/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment listing the reinstated Brownsville soldiers by name and rank with the back pay each received.",
+  "quote": "",
+  "people": [
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; continuation of the Army and Navy Register item that begins in the next article on the page"
+ },
+ {
+  "id": "chicago-defender/1916-07-08/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Army and Navy Register notice that fourteen soldiers discharged after Brownsville were restored with full back pay, with a short recap of the affair.",
+  "quote": "",
+  "people": [
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1916-07-07",
+  "notes": "Real headline missing; embedded among ads and Illinois Eighth Regiment news; continues in the preceding-numbered article"
+ },
+ {
+  "id": "indianapolis-freeman/1916-07-15/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negro Soldiers Reinstated",
+  "description": "Editorial welcoming the reinstatement of fourteen men while defending Roosevelt as motivated by discipline, not malice, and saying his critics have come around.",
+  "quote": "It's a pretty good government after all that attempts to keep faith with all that serve it.",
+  "people": [
+   "Theodore Roosevelt",
+   "Robert Williams"
+  ],
+  "event_date": "",
+  "notes": "Headline from text subhead; masthead text opens the OCR block"
+ },
+ {
+  "id": "plaindealer/1916-07-28/p1/a17",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "For the Relief of Former Enlisted Men of Companies B, C and D, Twenty-fifth United States Infantry",
+  "description": "Text of the Anthony bill directing the Secretary of War to re-enlist the Brownsville-discharged men, waiving other disqualifications.",
+  "quote": "",
+  "people": [
+   "D. R. Anthony",
+   "Companies B, C and D"
+  ],
+  "event_date": "",
+  "notes": "Bill text followed by unrelated Topeka social items; framing story is 'Dan Anthony to the Rescue'"
+ },
+ {
+  "id": "plaindealer/1916-07-28/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dan Anthony to the Rescue",
+  "description": "Praises Kansas Congressman Anthony for his bill to re-enlist all Brownsville soldiers, blaming Texas prejudice and urging Congress to restore rights and back pay.",
+  "quote": "It is no more than right that Companies B, C and D of the Twenty-fifth infantry... should be reinstated.",
+  "people": [
+   "D. R. Anthony"
+  ],
+  "event_date": "",
+  "notes": "Bill text follows in the next article"
+ },
+ {
+  "id": "pioneer-press/1916-07-29/p2/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Column citing the reinstatement of fourteen 'shamefully discharged' Brownsville soldiers as evidence Northern Democrats, not Republicans, have defended Black rights in 1916.",
+  "quote": "Had it not been for the same class of men, fourteen of the unlawfully and shamefully discharged Brownsville soldiers would not have been reinstated.",
+  "people": [
+   "Vardaman",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; Brownsville is one sentence in a political column"
+ },
+ {
+  "id": "savannah-tribune/1916-07-29/p7/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Washington column notes fourteen discharged soldiers' back pay as a vindication that truth crushed to earth will rise again.",
+  "quote": "",
+  "people": [
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "Single paragraph in 'The Town in Review'; redundant with fuller stories"
+ },
+ {
+  "id": "chicago-broad-ax/1916-09-09/p9/a8",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Negro Soldiers",
+  "description": "Broad Ax reprints William Sulzer's 1909 House speech urging justice for the discharged soldiers, using it to show Sulzer's record as a friend of the race in 1916.",
+  "quote": "We have no braver soldiers in the Republic than the Negro troops.",
+  "people": [
+   "William Sulzer"
+  ],
+  "event_date": "1909-02-27",
+  "notes": "Surrounding text is Sulzer campaign praise; speech continues after the OCR block"
+ },
+ {
+  "id": "cleveland-gazette/1916-09-16/p2/a6",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Short note that only fourteen of the discharged 'Black Battalion' were allowed back, with back-pay figures.",
+  "quote": "",
+  "people": [
+   "Robert Williams",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled (credits an unclear senator); item sits in a miscellany of Ohio and race news"
+ },
+ {
+  "id": "chicago-broad-ax/1916-11-18/p5/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "President Wilson Restores to Honor and Pensions Negro Soldiers",
+  "description": "Reprinted claim, with editor's gloss, that Wilson restored honor to soldiers Roosevelt discharged, used in the 1916 contest to contrast the two presidents.",
+  "quote": "Even a Texas grand jury was unable to fix the responsibility upon a single member of that battalion located at Brownsville, though an effort was made to do so.",
+  "people": [
+   "Woodrow Wilson",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Reprinted from the Educator, Kansas City, Kan., Nov. 11, 1916; claim about pensions is the paper's own"
+ },
+ {
+  "id": "cleveland-gazette/1916-12-23/p2/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Opportunities in 1920",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Only the epithet 'Brownsville' Roosevelt; headline from page text"
+ },
+ {
+  "id": "washington-bee/1917-03-03/p2/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Sarcastic aside doubting Roosevelt could raise white Texans around Brownsville to fight, while Black troops are segregated yet needed.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled and fragmentary; text begins mid-item"
+ },
+ {
+  "id": "cleveland-gazette/1917-04-28/p2/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Epithet 'Brownsville' Roosevelt only, in item dismissing a report of 25,000 Black volunteers for his division"
+ },
+ {
+  "id": "baltimore-afro-american/1917-05-12/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Senator J. B. Foraker Was Staunch Friend of the Race",
+  "description": "Obituary recounting Foraker's fight over the 167 discharges, his three-hour Senate speech, Roosevelt's countermove through Ralph Tyler, and the loving cup given him.",
+  "quote": "Just before he retired from the United States Senate in 1909, the colored citizens of Washington presented him a handsome silver loving cup for his strong stand against the Brownville discharge.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Ralph Tyler",
+   "Booker T. Washington"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Reprinted in the Omaha Monitor; some OCR date errors"
+ },
+ {
+  "id": "philadelphia-tribune/1917-05-12/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Joseph Benson Foraker Former U. S. Senator, Dead",
+  "description": "Wire obituary whose only race-related note is that Foraker is remembered for defending the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Brownsville is one sentence at the end of a short obituary"
+ },
+ {
+  "id": "savannah-tribune/1917-05-12/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Ex-Senator Foraker Passes Away",
+  "description": "Obituary under the subhead that Foraker strongly opposed the soldiers' dismissal, though the text seen is a general biography.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Brownsville appears only in subhead in the text available; may continue"
+ },
+ {
+  "id": "st-paul-appeal/1917-05-12/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Death of Senator Foraker",
+  "description": "Editorial obituary calling Foraker a friend of Black people for defending the discharged battalion; paper mislabels it the Ninth Battalion.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Text truncated; ends in a quoted tribute fragment; 'Ninth Battalion' is the paper's error"
+ },
+ {
+  "id": "cleveland-gazette/1917-05-19/p2/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Tribute ranking Foraker with Sumner and Tourgee and saying he gave up his political future for 'the Black Battalion,' Brownsville as the measure of friendship.",
+  "quote": "At the very zenith of his career as a statesman his political future was snuffed out because of his espousal of the cause of \"The Black Battallion,\" the Roosevelt-Taft victims of the alleged \"Brownsville Affray.\"",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Headline and first part of tribute in previous article"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1917-05-19/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Joseph Benson Foraker Dead",
+  "description": "One-sentence notice that Negroes remember Foraker as the man who opposed discharging the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Rest of text is unrelated local news"
+ },
+ {
+  "id": "twin-city-star/1917-05-19/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Brief note, credited to the Afro-American, urging that Black people honor Foraker, who protested the discharge of 167 men, at Decoration Day services.",
+  "quote": "Negroes will forever honor his memory\u2014and appropriate services should be held on Decoration day.",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1917-05-10",
+  "notes": "Single paragraph within a mixed news column; headline missing"
+ },
+ {
+  "id": "cleveland-gazette/1917-05-26/p1/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Foraker tributes (Indianapolis Freeman, N.Y. News) arguing his fight kept the case alive and made him a lasting benefactor, though not directly restoring the men.",
+  "quote": "His effort gave the affair a standing which otherwise it would not have had, thus keeping it high in the minds of Presidents and officials",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1917-05",
+  "notes": "Headline 'Renews His Subscription' is a different item; includes letters about Foraker's 'Notes of a Busy Life'"
+ },
+ {
+  "id": "kansas-city-sun/1917-06-23/p5/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Foraker Memorial",
+  "description": "Report of a 2,000-person Cincinnati memorial for Foraker, with Gilchrist Stewart, his Brownsville investigation assistant, pleading against lynching and segregation.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Gilchrist Stewart",
+   "R. C. Ransom"
+  ],
+  "event_date": "1917-06-10",
+  "notes": "Brownsville link is Stewart's role; Carrizal mentioned by Ransom"
+ },
+ {
+  "id": "cleveland-gazette/1917-07-14/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Roosevelt and the Riots",
+  "description": "Gazette lists its grievances against Roosevelt, including Brownsville and his persecution of Foraker, before grudgingly praising his denunciation of the East St. Louis riot.",
+  "quote": "While we never blamed him for being mislead into that, we have always held him responsible, and rightly, too, for the fail to return those lynch-murdered soldiers to the army",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Samuel Gompers"
+  ],
+  "event_date": "1917-07-06",
+  "notes": "Headline OCR as 'Boosevelt and the Biots'; 'lynch-murdered soldiers' is the paper's phrasing"
+ }
+]

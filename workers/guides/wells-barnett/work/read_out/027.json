@@ -1,0 +1,390 @@
+[
+ {
+  "id": "new-york-age/1926-12-18/p6/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Age anniversary retrospective; one sentence says Wells began her anti-lynching campaign through the Age"
+ },
+ {
+  "id": "chicago-broad-ax/1927-01-01/p4/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Binga Twilight Party Was the Finest Social Affair Ever Held",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Society guest list; Mrs. Wells Barnett in gown list and F. L. Barnett and family among guests"
+ },
+ {
+  "id": "chicago-defender/1927-02-19/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Aged Man Slugged to Death in Burglary",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Attorney F. L. Barnett only as defense counsel; she not involved"
+ },
+ {
+  "id": "amsterdam-news/1927-03-16/p14/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Negro Journalism in America",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "History of Black women in journalism; she appears in a list as 'Iola', Princess of the Press"
+ },
+ {
+  "id": "new-york-age/1927-04-23/p4/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Passing line that she was forced from Memphis for editing a Negro newspaper"
+ },
+ {
+  "id": "chicago-defender/1927-05-07/p5/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Women Plan Big Political Meet",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Republican women's conference; listed as club chairman on a committee"
+ },
+ {
+  "id": "chicago-defender/1927-05-14/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "200 Chicagoans Honor Two Distinguished Residents",
+  "description": "Banquet at the Appomattox Club where Nathan McGill honored attorney Ferdinand L. Barnett Sr., with tributes to the Barnett family's service to Chicago.",
+  "quote": "",
+  "people": [
+   "Ferdinand L. Barnett",
+   "Nathan K. McGill",
+   "Louis B. Anderson",
+   "Albert B. George"
+  ],
+  "event_date": "1927-05",
+  "notes": "OCR garbled; unclear how much of the tribute is to Mrs. Barnett; continues in next article (a6)"
+ },
+ {
+  "id": "chicago-defender/1927-05-14/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation of the banquet honoring Ferdinand L. Barnett Sr. and the Barnetts, with speeches crediting them for Chicago race progress.",
+  "quote": "",
+  "people": [
+   "Ferdinand L. Barnett",
+   "Albert B. George",
+   "Nathan K. McGill"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continuation of 200 Chicagoans Honor Two Distinguished Residents; no headline; OCR garbled"
+ },
+ {
+  "id": "twin-city-herald/1927-06-11/p1/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Glimpse of Chicago Women's Club and Welfare Activities as Seen by a Week-End Visitor",
+  "description": "Visitor's account of Chicago club women and settlements, including a personal interview with Ida Wells Barnett, called Chicago's stormy petrel.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ada Waters",
+   "Friendship House",
+   "Phyllis Wheatley Home"
+  ],
+  "event_date": "",
+  "notes": "Text cuts off before the Wells Barnett interview; check the continuation"
+ },
+ {
+  "id": "california-eagle/1927-07-01/p6/a8",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "California Eagle columnist notes Mrs. Ida Wells-Barnett pressed Herbert Hoover to investigate discrimination in Mississippi flood relief, and doubts the Moton committee's clean report.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Herbert Hoover",
+   "Robert R. Moton"
+  ],
+  "event_date": "1927-06",
+  "notes": "Column item; headline in neighbor is for an unrelated brief; she appears in one paragraph"
+ },
+ {
+  "id": "chicago-defender/1927-07-16/p4/a9",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "People In Slavery",
+  "description": "Letter to Mrs. Barnett from a Greenville, Mississippi flood refugee describing Black men held in levee camps and forced to work for rations.",
+  "quote": "Mrs. Barnett, our people are in slavery. They are held in camps here on the levee.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Robert S. Abbott",
+   "Greenville, Mississippi"
+  ],
+  "event_date": "1927-07",
+  "notes": "OCR garbled; part of a longer Defender story with subheads (Provisions Destroyed, Actions of Preachers, Appeals For Help); writer asks that his name be withheld"
+ },
+ {
+  "id": "chicago-defender/1927-09-03/p2/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Public Invited to Join in Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Poro college branch opening; named among attendees"
+ },
+ {
+  "id": "chicago-defender/1927-10-29/p7/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Society column; 'Mrs. Ida B. Wells and sister' as guests of the Cary B. Lewises; identity uncertain"
+ },
+ {
+  "id": "chicago-whip/1927-11-19/p7/a16",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Phalanx Forum to Have Debate",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Named as a judge of a Prohibition debate"
+ },
+ {
+  "id": "chicago-defender/1928-01-14/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Fine Audience",
+  "description": "Report of a Chicago mass meeting where Mrs. Barnett introduced Louisville editor William Warley and urged raising money for his $500 contempt fine.",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett",
+   "William Warley",
+   "Louisville News"
+  ],
+  "event_date": "",
+  "notes": "Beginning of article missing; 'Mrs. Barnett' presumed to be Ida B. Wells-Barnett (likely Negro Fellowship League meeting); OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1928-04-07/p2/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Promises Quick Relief of Situation",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Delegation to Governor Small on girls' detention; named last in a list of participants"
+ },
+ {
+  "id": "chicago-defender/1928-04-14/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chicago Has Hectic Day at Election",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Primary results; garbled reference to a Mrs. Wells Barnett among successful runners"
+ },
+ {
+  "id": "chicago-defender/1928-05-12/p8/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Miss A. Dukye Woode Is Crowned Kappa Queen",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Society column; named among program participants at Phyllis Wheatley Home painting unveiling"
+ },
+ {
+  "id": "inter-state-tattler/1928-07-20/p4/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Essay on early Black women journalists; calls her 'Princess of the Press' and still active in Chicago; same essay in California Eagle"
+ },
+ {
+  "id": "inter-state-tattler/1928-07-20/p4/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Continuation of early women journalists essay; says she published the Memphis Speech"
+ },
+ {
+  "id": "inter-state-tattler/1928-07-20/p4/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Continuation of early women journalists essay; says she was editor-in-chief of Our Women and Children"
+ },
+ {
+  "id": "california-eagle/1928-07-27/p1/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Same early women journalists essay as the Tattler; headline MURDERS WIFE belongs to a neighboring brief; one line on her as editor-in-chief"
+ },
+ {
+  "id": "washington-tribune/1928-08-17/p3/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Members list of a Republican/committee roster; named only in a long list"
+ },
+ {
+  "id": "chicago-defender/1928-08-18/p10/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Society column; named in a Cook County Bar auxiliary event program"
+ },
+ {
+  "id": "houston-informer/1928-08-18/p5/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Duplicate committee roster list; named only in a long list"
+ }
+]

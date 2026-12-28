@@ -1,4 +1,4 @@
-import type { Paper, Issue, Page, SearchResult, SearchFilters, YearStat } from '../types';
+import type { Paper, Issue, IssueNote, Page, SearchResult, SearchFilters, YearStat } from '../types';
 import { MIN_YEAR, MAX_YEAR } from '../types';
 import { fetchPageText, paperFacet, yearStartId } from '../lib/ocr-text';
 import { queryTerms, buildSnippet } from '../lib/snippet';
@@ -66,9 +66,22 @@ export async function getIssuesByDate(db: D1Database, date: string): Promise<(Is
   return results as unknown as (Issue & { paper_title: string; location: string | null })[];
 }
 
+export async function getIssueRedirect(db: D1Database, slug: string, date: string): Promise<string | null> {
+  const row = await db.prepare('SELECT new_date FROM issue_redirects WHERE paper_slug = ? AND old_date = ?')
+    .bind(slug, date).first<{ new_date: string }>();
+  return row?.new_date ?? null;
+}
+
+export async function getIssueNotes(db: D1Database, slug: string, date: string): Promise<IssueNote[]> {
+  const { results } = await db.prepare(
+    'SELECT kind, note FROM issue_notes WHERE paper_slug = ? AND date = ? ORDER BY rowid'
+  ).bind(slug, date).all<IssueNote>();
+  return results;
+}
+
 export async function getPages(db: D1Database, issueId: string): Promise<Page[]> {
   const { results } = await db.prepare(
-    'SELECT id, issue_id, paper_slug, year, page_num, image_url, thumbnail_url, has_text, is_duplicate FROM pages WHERE issue_id = ? AND is_duplicate = 0 ORDER BY page_num'
+    'SELECT id, issue_id, paper_slug, year, page_num, image_url, thumbnail_url, has_text, is_duplicate, printed_page FROM pages WHERE issue_id = ? AND is_duplicate = 0 ORDER BY page_num'
   ).bind(issueId).all<Page>();
   return results;
 }

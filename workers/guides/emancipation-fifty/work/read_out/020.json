@@ -1,0 +1,398 @@
+[
+ {
+  "id": "new-york-age/1915-07-15/p6/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "R. G. Doggett Launches Musical Bureau",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. G. Doggett",
+   "R. Nathaniel Dett"
+  ],
+  "event_date": "",
+  "notes": "Music bureau to furnish talent for Emancipation Exposition New York Day; passing mention only"
+ },
+ {
+  "id": "omaha-monitor/1915-07-17/p2/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Lincoln C. Valle"
+  ],
+  "event_date": "",
+  "notes": "Brief note on Captain Valle touring for the Chicago Half Century Exposition within a news-notes column; headline missing"
+ },
+ {
+  "id": "springfield-forum/1915-07-17/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Great Exposition at Chicago.",
+  "description": "Editorial urging promotion of the Chicago fiftieth-anniversary exposition, noting Illinois' $25,000 appropriation and calling for special railroad fares and hotel rates.",
+  "quote": "",
+  "people": [
+   "Illinois legislature"
+  ],
+  "event_date": "1915-08",
+  "notes": "Shoe advertisement precedes the editorial in text"
+ },
+ {
+  "id": "baltimore-afro-american/1915-07-24/p5/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Chicago's Big Celebration",
+  "description": "Preview of the Chicago Lincoln Jubilee listing pageants, congresses, the Lincoln Sentinel, and state and organization days such as Mound Bayou Day.",
+  "quote": "",
+  "people": [
+   "N. Barnett Dodson",
+   "Isaiah T. Montgomery"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Preceded by garbled ad fragments; byline N. Barnett Dodson; appears syndicated"
+ },
+ {
+  "id": "boley-progress/1915-07-30/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Will Show Negro Progress",
+  "description": "Report on Illinois' $50,000 appropriation, state exhibits, and a Lincolniana collection planned for the Chicago Half Century Anniversary exposition.",
+  "quote": "",
+  "people": [
+   "Gov. Dunne",
+   "Bishop Fallows",
+   "W. R. Dawes"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Likely wire copy"
+ },
+ {
+  "id": "twin-city-star/1915-07-30/p4/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Important Post for the Rev. Dr. A. J. Carey",
+  "description": "",
+  "quote": "",
+  "people": [
+   "A. J. Carey",
+   "William Hale Thompson"
+  ],
+  "event_date": "",
+  "notes": "Carey named to Illinois jubilee commission in passing; item is about his appointment"
+ },
+ {
+  "id": "chicago-defender/1915-07-31/p1/a18",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Plain Truth.",
+  "description": "Defender editorial calling the Richmond Negro exposition a fiasco that spared the president humiliation at an inadequate display of fifty years of progress.",
+  "quote": "The surface of the race's achievements in the arts, sciences, the industries, invention, agriculture, manufactures, literature, and a thousand and one of the activities of civilization was scarcely scratched.",
+  "people": [
+   "Woodrow Wilson",
+   "Governor of Virginia"
+  ],
+  "event_date": "1915-07",
+  "notes": "Headline from article; start of text sits at end of page_text_before; continues in page_text_after (Congress Will Investigate)"
+ },
+ {
+  "id": "indianapolis-freeman/1915-07-31/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Garbled copy of the Defender's editorial on the failed Richmond exposition and its inadequate display of fifty years of progress.",
+  "quote": "",
+  "people": [
+   "Congress"
+  ],
+  "event_date": "1915-07",
+  "notes": "OCR heavily garbled; same as Chicago Defender 1915-07-31 'The Plain Truth'; no headline"
+ },
+ {
+  "id": "richmond-planet/1915-07-31/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Officers of Negro Exposition Here Disagree",
+  "description": "Account of a factional dispute among directors of the Richmond Negro exposition over alleged mismanagement of the $55,000 federal appropriation under Giles B. Jackson.",
+  "quote": "Serious differences have arisen among the directors of the Negro Historical and Industrial Association.",
+  "people": [
+   "Giles B. Jackson",
+   "William Miller",
+   "R. E. Jones",
+   "John H. Braxton",
+   "Gov. Stuart"
+  ],
+  "event_date": "1915-07",
+  "notes": "Continues in following article (Treasurer Miller forced to return voucher book)"
+ },
+ {
+  "id": "iowa-bystander/1915-08-06/p4/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "1865. Half Century Celebration",
+  "description": "Day-by-day program of the Chicago jubilee exposition, billed as the first such colored celebration west of the Alleghenies.",
+  "quote": "",
+  "people": [
+   "Illinois commission"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Text interleaved with ad copy; program list truncated"
+ },
+ {
+  "id": "cleveland-advocate/1915-08-07/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Kentucky Expo. Next.",
+  "description": "Announcement that Kentucky's Black citizens will hold a golden-anniversary emancipation exposition at the state fair grounds in Lexington, July 27 to August 12, 1916.",
+  "quote": "",
+  "people": [
+   "Lincoln"
+  ],
+  "event_date": "1916-07-27",
+  "notes": "Short item"
+ },
+ {
+  "id": "richmond-planet/1915-08-07/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Named Committee to Examine Exposition Accounts",
+  "description": "Richmond exposition directors reconcile after a tour; Jackson invites a committee audit of $55,000 federal appropriation accounts.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "William Miller",
+   "John H. Braxton",
+   "Alexander Forward"
+  ],
+  "event_date": "1915-08-06",
+  "notes": "Headline partly garbled; credited to Times-Dispatch (July 24, 1915 per tag); continues in next article"
+ },
+ {
+  "id": "richmond-planet/1915-08-07/p3/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation reporting Jackson's claim that Black people can run an exposition, Congressman Montague's visit and an Education Day plan at Richmond.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "A. J. Montague",
+   "William Hodges Mann"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding article; ends with Times-Dispatch credit; unrelated boxing item follows"
+ },
+ {
+  "id": "twin-city-star/1915-08-07/p2/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Celebration",
+  "description": "Announcement of a Fiftieth Anniversary of the Emancipation Proclamation program at Bethesda Baptist Church with blind Congressman Thomas Schall as orator.",
+  "quote": "",
+  "people": [
+   "Thomas D. Schall",
+   "R. S. Brown",
+   "Chas. Sumner Smith"
+  ],
+  "event_date": "1915-08-08",
+  "notes": "Embedded in a local news-notes column; headline taken from page_text_before"
+ },
+ {
+  "id": "cleveland-gazette/1915-08-14/p2/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Lincoln Jubilee Exposition",
+  "description": "Overview of the Chicago Lincoln Jubilee with exhibits from over 350 institutions, state appropriations, 32 states, and expected 100,000 visitors.",
+  "quote": "",
+  "people": [
+   "Abraham Lincoln"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "First paragraph of text is unrelated baby item; headline from article"
+ },
+ {
+  "id": "chicago-defender/1915-08-21/p8/a4",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Long Live Mr. Sweeney",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. Allison Sweeney",
+   "Z. Withers"
+  ],
+  "event_date": "",
+  "notes": "Letter praises Sweeney's article; mentions 50th anniversary celebration only in passing"
+ },
+ {
+  "id": "cleveland-advocate/1915-08-21/p5/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Ohio Day at the Half Century Lincoln Jubilee Arranged for Sept. 13",
+  "description": "Notice of the Ohio Commission's program for Ohio Day at the Chicago jubilee, naming educators on the program.",
+  "quote": "",
+  "people": [
+   "W. S. Scarborough",
+   "J. Warren Keifer",
+   "E. B. Curry",
+   "Ida Joyce Jackson"
+  ],
+  "event_date": "1915-09-13",
+  "notes": "OCR garbled; display advertisement style"
+ },
+ {
+  "id": "indianapolis-freeman/1915-08-21/p5/a12",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Lincoln Jubilee",
+  "description": "Poem greeting the Chicago Lincoln Jubilee, recalling slavery and Lincoln's emancipation.",
+  "quote": "Declaring slaves were free to go.",
+  "people": [
+   "Abraham Lincoln",
+   "Ben Butler"
+  ],
+  "event_date": "",
+  "notes": "Poem OCR rough; unrelated show-business items follow in text"
+ },
+ {
+  "id": "mcdowell-times/1915-08-27/p2/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Ohio Negro School Prominent Feature at Chicago Jubilee",
+  "description": "Wire report on the opening of the Chicago half-century exposition with school exhibits and a city holiday proclaimed.",
+  "quote": "",
+  "people": [
+   "Wilberforce University",
+   "Howard University"
+  ],
+  "event_date": "1915-08-23",
+  "notes": "Text begins with unrelated college catalogue sentence"
+ },
+ {
+  "id": "chicago-defender/1915-08-28/p6/a5",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Theatres, Music and Art, Society and Woman's Clubs",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Society column; no jubilee content in text, only an after-text concert note"
+ },
+ {
+  "id": "chicago-defender/1915-08-28/p8/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Exodus?",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Text is legal-advice column with a brief appeal to visit the Chicago exposition and an Irish-wit anecdote about the city holiday; real exposition editorial is at p8/a5"
+ },
+ {
+  "id": "chicago-defender/1915-08-28/p8/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The South at the Bar",
+  "description": "Defender editorial hailing the Chicago Half Century Exposition as ocular proof of fifty years of racial progress that even skeptical Southerners could not deny.",
+  "quote": "Here under the roof of this vast building are assembled thousands of specimens, the handwork of members of our own race.",
+  "people": [
+   "Marshall Field"
+  ],
+  "event_date": "1915-08",
+  "notes": "Editorial column mixing items; Georgia lynching item precedes; jubilee piece begins 'The week just passed'; continues in next article"
+ },
+ {
+  "id": "cleveland-gazette/1915-08-28/p2/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "How Do You Like This?",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hallie Q. Brown",
+   "Dora E. Johnson"
+  ],
+  "event_date": "1915-09-13",
+  "notes": "Editorial column; one paragraph says Chicago exposition is a grand success compared with Richmond and promotes Ohio Day"
+ },
+ {
+  "id": "colorado-statesman/1915-08-28/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Expect 200,000 Here for Lincoln Jubilee",
+  "description": "Report on preparations at the Chicago Coliseum, the city-hall holiday, and expected attendance of 200,000 or more at the fifty-year freedom jubilee.",
+  "quote": "",
+  "people": [
+   "Bishop Samuel Fallows"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Continues in next article"
+ },
+ {
+  "id": "colorado-statesman/1915-08-28/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation with Bishop Fallows predicting church conventions and describing Lincoln relics, civil war cannon displays at the Chicago jubilee.",
+  "quote": "Every Negro institution will have exhibits.",
+  "people": [
+   "Bishop Samuel Fallows",
+   "C. F. Gunther"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Continuation of preceding article; headline missing"
+ }
+]

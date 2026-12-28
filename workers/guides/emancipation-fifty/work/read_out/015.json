@@ -1,0 +1,385 @@
+[
+ {
+  "id": "chicago-defender/1913-11-15/p8/a16",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Webb Banks"
+  ],
+  "event_date": "",
+  "notes": "Washington news notes; one sentence on Kentucky commissioner to the New York Emancipation Exposition"
+ },
+ {
+  "id": "iowa-bystander/1913-11-21/p3/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Column recap of the New York Emancipation Exposition: Negro-managed, $25,000 state appropriation, foreign delegations, and four-day pageant sequence from Africa to the future.",
+  "quote": "The legislature of New York state appropriated $25,000 for the project, but that was not nearly sufficient.",
+  "people": [
+   "Frederick Douglass",
+   "John Brown",
+   "William Lloyd Garrison"
+  ],
+  "event_date": "1913-10",
+  "notes": "Item in a miscellany column ('fifteenth' is OCR for fiftieth); reprinted in other papers; headline not present"
+ },
+ {
+  "id": "iowa-bystander/1913-11-21/p3/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Afro-American Cullings",
+  "description": "Report of the lawyers' congress at the New York emancipation exposition, quoting Baltimore councilman Harry Cummings on fifty years of race progress and what bank accounts prove.",
+  "quote": "Bank accounts and property of various kinds speak louder than words.",
+  "people": [
+   "Harry S. Cummings",
+   "James D. Carr",
+   "Edward H. Morris",
+   "S. O. T. Watkins"
+  ],
+  "event_date": "1913-10",
+  "notes": "Headline taken from page_text_before-style column title; OCR garbled in speech; column continues with other items"
+ },
+ {
+  "id": "plaindealer/1913-11-21/p6/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hon. I. F. Bradley"
+  ],
+  "event_date": "1913-11-27",
+  "notes": "Church column; one line announcing a 'Fifty Years of Freedom' jubilee on Nov. 27 with speakers; little detail"
+ },
+ {
+  "id": "st-paul-appeal/1913-11-22/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Urge Rights of Negroes",
+  "description": "St. Paul celebration of the fiftieth anniversary of the Proclamation, with speakers urging unity and resolutions against Washington segregation bills; editor adds a complaint about white press coverage.",
+  "quote": "",
+  "people": [
+   "Julius A. Schmalt",
+   "Lyndon A. Smith"
+  ],
+  "event_date": "1913-11",
+  "notes": "Includes Pioneer Press clipping plus Appeal editorial comment; 'fifteenth' is OCR for fiftieth; OCR rough"
+ },
+ {
+  "id": "baltimore-afro-american/1913-11-29/p2/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Dr. Richard H. Boyd",
+  "description": "Address by formerly enslaved publisher R. H. Boyd at the Toledo emancipation jubilee, 'Hindrances That Help,' on obstacles overcome in fifty years.",
+  "quote": "They have surmounted, climbed over, dug under and gone around the Alps of opposition and the pyramids of discrimination.",
+  "people": [
+   "R. H. Boyd"
+  ],
+  "event_date": "1913-11-27",
+  "notes": "Same story as denver-star Big Celebration in North Ohio; headline from page_text_before; continues in page_text_after"
+ },
+ {
+  "id": "chicago-broad-ax/1913-11-29/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Broad Ax ridicules the Illinois half-century commission's $3,000 booklet and claims the 1915 exposition cannot be housed in the unbuilt Eighth Regiment Armory.",
+  "quote": "It is nothing more than the height of folly for anyone to hold out the idea that the celebration or exhibition in 1915 will be held in the new Eighth Regiment Armory.",
+  "people": [
+   "Edward F. Dunne",
+   "A. J. Carey",
+   "Swann"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-article; headline absent; continues on page_text_after"
+ },
+ {
+  "id": "denver-star/1913-11-29/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Big Celebration in North Ohio",
+  "description": "Toledo emancipation jubilee report centered on formerly enslaved publisher R. H. Boyd's address on the race's fifty-year progress.",
+  "quote": "",
+  "people": [
+   "R. H. Boyd"
+  ],
+  "event_date": "1913-11-27",
+  "notes": "Reprint of the Boyd/Toledo story also in baltimore-afro-american; text cuts off; 'fifteenth' is OCR for fiftieth"
+ },
+ {
+  "id": "washington-bee/1913-11-29/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "50th Celebration",
+  "description": "Announcement of a Fifty Years of Freedom rally in Washington to raise $50,000 for Livingstone College, with Bishop Walters and church and professional representatives.",
+  "quote": "",
+  "people": [
+   "Alexander Walters",
+   "Kelly Miller",
+   "J. C. Dancy",
+   "W. Calvin Chase"
+  ],
+  "event_date": "1913-12-08",
+  "notes": "Program list continues in page_text_after"
+ },
+ {
+  "id": "philadelphia-tribune/1913-12-06/p8/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Wilmington social notes; one passing reference to chorus that sang at the Philadelphia Emancipation Exposition"
+ },
+ {
+  "id": "washington-bee/1913-12-06/p4/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Rival Celebration Fails",
+  "description": "Account of a failed private rival to the official Illinois half-century commission, a tango-ball launch condemned by the Bee, with the commission's membership listed.",
+  "quote": "Beauregard F. Moseley became very indignant and organized a rival association.",
+  "people": [
+   "Samuel Fellows",
+   "Beauregard F. Moseley",
+   "Gov. Edward Dunne",
+   "Medill McCormick"
+  ],
+  "event_date": "1913-12",
+  "notes": "Special to the Bee; continues in page_text_after"
+ },
+ {
+  "id": "denver-star/1913-12-13/p2/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Statement of Illinois Exposition Commission",
+  "description": "Illinois commission's resolution warning the public that only it, not the private National Negro Semicentennial Exposition Association, is authorized to plan the freedom anniversary.",
+  "quote": "",
+  "people": [
+   "Samuel Fallows",
+   "Gov. Edward Dunne"
+  ],
+  "event_date": "1913-12",
+  "notes": "Text preceded by unrelated classified ads; also in Baltimore Afro-American"
+ },
+ {
+  "id": "indianapolis-freeman/1913-12-13/p1/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Annual Negro Fellowship League Emancipation Proclamation meeting Jan 1, 1914, no fifty-year framing; includes unrelated obituary"
+ },
+ {
+  "id": "washington-bee/1913-12-13/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom",
+  "description": "Report of Washington rally for Livingstone College marking the fiftieth anniversary of freedom, where Bishop Walters opposed segregation and about $4,000 was raised.",
+  "quote": "",
+  "people": [
+   "Alexander Walters",
+   "Kelly Miller",
+   "J. C. Dancy",
+   "S. L. Corrothers"
+  ],
+  "event_date": "1913-12-08",
+  "notes": "Begins with unrelated Greensboro dateline fragment"
+ },
+ {
+  "id": "denver-star/1913-12-20/p4/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Emancipation Celebration",
+  "description": "Denver announcement of a Jan 1 emancipation program; recalls last year's large 50th anniversary jubilee but this year's is routine.",
+  "quote": "",
+  "people": [
+   "R. E. Jones"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Brief; program follows in page_text_after"
+ },
+ {
+  "id": "savannah-tribune/1913-12-20/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Tuskegee Negro Conference preview: a parade of farm implements and livestock marking fifty years of Negro farming, plus a health-themed workers' conference.",
+  "quote": "",
+  "people": [
+   "Tuskegee Institute"
+  ],
+  "event_date": "1914-01-21",
+  "notes": "Headline absent (masthead captured); article mixes farmers' and workers' conference plans"
+ },
+ {
+  "id": "iowa-bystander/1913-12-26/p1/a1",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Iowa Bystander society column; one announcement of a routine Jan 1 emancipation celebration, no fifty-year framing"
+ },
+ {
+  "id": "iowa-bystander/1913-12-26/p1/a2",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Program for a routine Jan 1, 1914 Des Moines emancipation celebration; no fifty-year framing"
+ },
+ {
+  "id": "chicago-defender/1913-12-27/p2/a7",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Frankfort KY routine Jan 1 emancipation celebration announcement; no fifty-year framing"
+ },
+ {
+  "id": "atlanta-independent/1914-01-03/p5/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored People of Atlanta Celebrate 50 Years of Freedom at Bethel Church",
+  "description": "Atlanta's emancipation celebration with Clark University's Dr. Crogman delivering a masterful survey of the Negro's fifty years of freedom to a packed church.",
+  "quote": "",
+  "people": [
+   "W. H. Crogman",
+   "J. W. Madison",
+   "W. B. Barco"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Headline in text; preceded by New Year poem; a few lines of text follow in page_text_after"
+ },
+ {
+  "id": "atlanta-independent/1914-01-03/p8/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Emancipation Day Is Celebrated by Savannah Negroes",
+  "description": "Savannah speech by R. R. Wright reviewing what freedom brought, with an itemized fifty-year progress list; the occasion was called the fifty-first anniversary.",
+  "quote": "",
+  "people": [
+   "R. R. Wright"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Continues in page_text_after; origin may be wire, not confirmed"
+ },
+ {
+  "id": "new-york-age/1914-01-08/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation of Rev. A. Clayton Powell's New Year's sermon complaining the New York fifty-years celebration advertised dancing, and urging support of Black business.",
+  "quote": "We could not even celebrate our fifty years of progress without advertising 'dancing every afternoon.'",
+  "people": [
+   "A. Clayton Powell"
+  ],
+  "event_date": "1914-01-04",
+  "notes": "Continuation/duplicate of new-york-age p1 a0; headline absent"
+ },
+ {
+  "id": "new-york-age/1914-01-08/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Race Is Dancing Itself to Death",
+  "description": "Rev. A. Clayton Powell criticizes the New York emancipation exposition's advertised daily dancing as unfit for fifty years of progress, and urges race business patronage.",
+  "quote": "We could not even celebrate our fifty years of progress without advertising 'dancing every afternoon.'",
+  "people": [
+   "A. Clayton Powell"
+  ],
+  "event_date": "1914-01-04",
+  "notes": "Text repeated in a1"
+ },
+ {
+  "id": "new-york-age/1914-01-08/p2/a3",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Oswald Garrison Villard"
+  ],
+  "event_date": "1914-01-07",
+  "notes": "Oswald Garrison Villard speech at Jersey City's 51st emancipation anniversary urging Black unity; no fifty-year framing; embedded in column after ads"
+ },
+ {
+  "id": "atlanta-independent/1914-01-10/p3/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Hawkinsville GA 51st anniversary routine celebration"
+ }
+]

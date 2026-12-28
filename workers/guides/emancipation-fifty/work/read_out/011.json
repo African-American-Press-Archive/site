@@ -1,0 +1,373 @@
+[
+ {
+  "id": "chicago-defender/1913-08-09/p4/a15",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Exposition of Negro Achievement",
+  "description": "Christian Science Monitor editorial, reprinted, backing Chicago's proposed 1915 national Negro exposition to show what Black Americans achieved in fifty years of freedom.",
+  "quote": "The purpose of the projected exposition is to show the nation and the world as fully as may be what the negro has really accomplished since 1863.",
+  "people": [
+   "Christian Science Monitor"
+  ],
+  "event_date": "1915",
+  "notes": "Credited to a white publication"
+ },
+ {
+  "id": "richmond-planet/1913-08-09/p4/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Trouble in Pennsylvania",
+  "description": "Editorial on quarrels among Black leaders in New York and Pennsylvania over the $25,000 and $75,000 anniversary appropriations, and Governor Tener's vetoes of Black institutions.",
+  "quote": "It is a racial weakness.",
+  "people": [
+   "John K. Tener",
+   "Abel P. Caldwell"
+  ],
+  "event_date": "",
+  "notes": "Opening paragraph about Vardaman and Tillman belongs to a different item; text calls the 'fifteenth' anniversary (OCR/error for fiftieth)"
+ },
+ {
+  "id": "iowa-bystander/1913-08-15/p3/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Washington, Iowa, Notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "D. W. Brown"
+  ],
+  "event_date": "",
+  "notes": "Local notes; one paragraph says Rev. Brown appointed to Illinois emancipation semi-centennial commission ($25,000)"
+ },
+ {
+  "id": "philadelphia-tribune/1913-08-16/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Exposition and Celebration",
+  "description": "Philadelphia Tribune front-page piece on Pennsylvania's Emancipation Exposition plans, including a historical feature and a planned 1,000-page history.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "philadelphia-tribune/1913-08-16/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation of Tribune's exposition plans: organizations to display progress and a planned 1,000-page history of the Exposition.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "philadelphia-tribune/1913-08-16/p4/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Proclamation Exposition",
+  "description": "Philadelphia exposition program: women's sessions dedicated to Harriet Tubman and others, baby show, business clerks' congress, and prizes for ode, art and essays.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "savannah-tribune/1913-08-16/p1/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Business League meeting preview; one sentence calls it the fiftieth anniversary year of freedom"
+ },
+ {
+  "id": "colorado-statesman/1913-08-22/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "",
+  "description": "Report that New York Black leaders threaten to boycott the October 1913 state exposition, charging the governor's commission with partisanship and impractical plans.",
+  "quote": "It will be impossible to give a creditable exposition in such a short time.",
+  "people": [
+   "Hunter C. Haynes"
+  ],
+  "event_date": "1913-10",
+  "notes": "Wire story also in Cleveland Gazette, Iowa Bystander, Tulsa Star; headline missing"
+ },
+ {
+  "id": "liberator-los-angeles/1913-08-29/p1/a0",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Prizes Offered by the Emancipation Commission",
+  "description": "Ad listing the Pennsylvania commission's cash prizes for ode, song, essay, painting, drama, chorus and military pageant, and exposition grounds notice.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "liberator-los-angeles/1913-08-29/p4/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Notice",
+  "description": "Los Angeles editors disclaim any connection to a local fair planned to mark the Emancipation Proclamation's fiftieth anniversary, saying only two or three people promote it.",
+  "quote": "",
+  "people": [
+   "H. Jevne"
+  ],
+  "event_date": "",
+  "notes": "Ad for H. Jevne Co. follows"
+ },
+ {
+  "id": "mcdowell-times/1913-08-29/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Exposition Commission Receives $100,000 For Semi Centennial Celebration",
+  "description": "Roundup of state appropriations for fifty-year celebrations: Pennsylvania leads, with New York $25,000, New Jersey $20,000 and Illinois $25,000.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "st-paul-appeal/1913-08-30/p3/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "The Appeal"
+  ],
+  "event_date": "",
+  "notes": "Social column; mentions patrons list for the Appeal's Fiftieth Anniversary of Emancipation celebration"
+ },
+ {
+  "id": "mcdowell-times/1913-09-05/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Great Emancipation Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Edward Cooper"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Local Emancipation Day event in Keystone WV under Colored Republican Organization; no fifty-year framing stated"
+ },
+ {
+  "id": "mcdowell-times/1913-09-05/p2/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Nurses' Convention / Grand Opening",
+  "description": "Philadelphia exposition report: seven buildings built by Black workmen, Governor's Day, a 10,000-person historical pageant, and the nurses' convention.",
+  "quote": "",
+  "people": [
+   "Governor Tener",
+   "L. J. Coppin"
+  ],
+  "event_date": "1913-09-15",
+  "notes": "Two items run together; reprinted in Chicago Broad Ax"
+ },
+ {
+  "id": "mcdowell-times/1913-09-05/p2/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Proclamation Celebration Now Going On in Philadelphia",
+  "description": "Progress report on the Philadelphia celebration: press association, Business League, tennis tournament and track meet at Broad and Oregon grounds.",
+  "quote": "",
+  "people": [
+   "Howard Drew"
+  ],
+  "event_date": "1913-08-18",
+  "notes": ""
+ },
+ {
+  "id": "nashville-globe/1913-09-05/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Greenwood Park Is Ready for the National Baptist Convention",
+  "description": "Nashville park buildings made available for the National Baptist Convention's Fifty Years of Freedom jubilee exhibits, including Tuskegee displays.",
+  "quote": "",
+  "people": [
+   "Tuskegee"
+  ],
+  "event_date": "1913-09-17",
+  "notes": "Reprinted in Broad Ax and Freeman"
+ },
+ {
+  "id": "clearview-patriarch/1913-09-06/p1/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Opening Notice",
+  "description": "Exhibitors notified that the Philadelphia exposition opens September 15 with Governor Tener and a parade; free space and prizes offered.",
+  "quote": "",
+  "people": [
+   "H. W. Bass"
+  ],
+  "event_date": "1913-09-15",
+  "notes": "Short notice"
+ },
+ {
+  "id": "clearview-patriarch/1913-09-06/p7/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Afro-American Cullings",
+  "description": "Notes fiftieth-anniversary edition of the Negro Year Book, with statistics on land and church property owned by Black Americans since emancipation.",
+  "quote": "",
+  "people": [
+   "Negro Year Book"
+  ],
+  "event_date": "",
+  "notes": "Second paragraph on NAACP appeal against federal segregation is separate"
+ },
+ {
+  "id": "philadelphia-tribune/1913-09-06/p4/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "L. Victor Burrell"
+  ],
+  "event_date": "",
+  "notes": "Ad for a souvenir song of the Philadelphia celebration; mostly other ads"
+ },
+ {
+  "id": "nashville-globe/1913-09-12/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Nashville schedule and delegate list for the National Baptist Convention and Fifty Years of Freedom jubilee.",
+  "quote": "",
+  "people": [
+   "R. H. Boyd",
+   "Booker T. Washington"
+  ],
+  "event_date": "1913-09-17",
+  "notes": "Mostly delegate names; OCR scrambled"
+ },
+ {
+  "id": "nashville-globe/1913-09-12/p4/a6",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled ad for Greenwood Park Fair Association; a fragment mentions honor of the Fiftieth Anniversary of the Race"
+ },
+ {
+  "id": "baltimore-afro-american/1913-09-13/p7/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Anniversary: Citizens of Montclair, N. J., Hold Fine Local Celebration",
+  "description": "Montclair, New Jersey's local anniversary celebration with pageant and addresses, a precursor to the Atlantic City exposition.",
+  "quote": "",
+  "people": [
+   "Burr Lee",
+   "F. H. Butler"
+  ],
+  "event_date": "1913-09-01",
+  "notes": "Text says 'fifth anniversary' (OCR for fiftieth); cricket item unrelated; reprinted widely"
+ },
+ {
+  "id": "cleveland-gazette/1913-09-13/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "First Week of Jubilee",
+  "description": "Program for the first week of Philadelphia's emancipation celebration, from the religious congress to Governor's Day and a parade.",
+  "quote": "",
+  "people": [
+   "L. J. Coppin",
+   "H. W. Bass",
+   "John K. Tener"
+  ],
+  "event_date": "1913-09-14",
+  "notes": "Reprinted in Denver Star"
+ },
+ {
+  "id": "philadelphia-tribune/1913-09-13/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Commission Will Open the Gates of the Emancipation Exposition on Sunday",
+  "description": "Exposition opening notice, with the race drama 'Fifty Years After' and Bishop Coppin's Emancipation Sermon.",
+  "quote": "",
+  "people": [
+   "Lela Walker Bryan",
+   "L. J. Coppin",
+   "Beresford Gale"
+  ],
+  "event_date": "1913-09-14",
+  "notes": "Text opens with the exposition opening notice and race drama 'Fifty Years After'; headline in field is from neighboring item"
+ },
+ {
+  "id": "st-paul-appeal/1913-09-13/p4/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Doings in and about the Great Flour City",
+  "description": "",
+  "quote": "",
+  "people": [
+   "The Appeal"
+  ],
+  "event_date": "1913-09-30",
+  "notes": "Social column; notes Minneapolis attendance at the Appeal's Fiftieth Anniversary celebration"
+ }
+]
