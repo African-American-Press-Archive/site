@@ -1,6 +1,6 @@
 # Tables for oni-next
 
-Exported December 28, 2026, with read-only queries on the live database. Nothing on the live site was changed. Keys are `slug` and `date` (YYYY-MM-DD). `NOTES.md` is the one-page summary.
+Exported December 28, 2026, with read-only queries on the live database. Nothing on the live site was changed. Keys are `slug` and `date` (YYYY-MM-DD).
 
 | File | Rows | What it holds |
 |---|---|---|
