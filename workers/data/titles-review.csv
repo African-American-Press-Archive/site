@@ -9,7 +9,7 @@ arizona-gleam,The Arizona Gleam,"Phoenix, Arizona",1929-12-15,1930-03-15,sn95060
 arizona-times,The Arizona Times,"Tucson, Arizona",1926-09-03,1927-04-16,sn00060009,existing,from set-sources.py / papers.yaml
 athens-republique,Athens Republique,"Athens, Georgia",1921-01-15,1926-03-27,2012233098,existing,from set-sources.py / papers.yaml
 atlanta-independent,The Atlanta Independent,"Atlanta, Georgia",1904-01-23,1915-04-10,sn84025917,match,Atlanta Independent 1903-1928
-baltimore-afro-american,The Afro-American,"Baltimore, Maryland",1902-01-04,1930-12-27,sn83045829,check,The Afro-American 1915-current; issues 1902-1915 ran as Afro-American Ledger sn83045756
+baltimore-afro-american,The Afro-American,"Baltimore, Maryland",1902-01-04,1930-12-27,sn83045829,match,"Mastheads: The Afro-American Ledger to Dec. 1915 (sn83045756, 711 issues), The Afro-American from Dec. 11 1915 (758 issues). Filed under The Afro-American"
 beacon-oklahoma,The Beacon (Boley),"Boley, Oklahoma",1908-02-20,1908-03-19,sn83025053,match,
 black-dispatch,The Black Dispatch,"Oklahoma City, Oklahoma",1917-09-21,1922-11-02,sn83025214,match,
 boley-progress,The Boley Progress,"Boley, Oklahoma",1905-03-09,1926-05-20,sn83025077,match,Gateway to Oklahoma History title page gives sn83025077. The old value sn93067919 is the Palmetto Leader
@@ -19,8 +19,8 @@ chicago-broad-ax,The Broad Ax,"Chicago, Illinois",1900-01-06,1927-09-10,sn840240
 chicago-defender,Chicago Defender,"Chicago, Illinois",1909-07-31,1930-12-27,sn84037018,match,The Chicago Defender 1906?-1966 (LOC MARC: one record for all weekly editions)
 chicago-whip,Chicago Whip,"Chicago, Illinois",1919-06-24,1931-10-10,sn86056950,existing,from set-sources.py / papers.yaml
 clarksville-echo,The Clarksville Echo,"Clarksville, Oklahoma",1905-04-01,1905-06-10,sn96087762,match,
-clearview-patriarch,The Clearview Patriarch (The Patriarch),"Clearview, Oklahoma",1911-01-26,1916-08-04,sn83025116,check,Clearview Patriarch 1911-1913; renamed The Patriarch 1913 = sn83025115 (our run goes to 1916)
-cleveland-advocate,The Cleveland Advocate,"Cleveland, Ohio",1915-05-15,1920-12-18,sn83035391,check,"The Cleveland Advocate 1918-1924; 1914-1918 was The Advocate sn83035390. Also: main commit f4513d1 removed this paper as mislabeled KC Advocate data, but it is still in D1"
+clearview-patriarch,The Clearview Patriarch (The Patriarch),"Clearview, Oklahoma",1911-01-26,1916-08-04,sn83025116,match,"Mastheads: The Clearview Patriarch 1911 (sn83025116), The Patriarch by 1914 (sn83025115). About 100 of 135 issues fall before mid-1913; filed under the Clearview Patriarch"
+cleveland-advocate,The Cleveland Advocate,"Cleveland, Ohio",1915-05-15,1920-12-18,sn83035390,match,"The Advocate, May 15 1915 to June 1 1918 (153 issues), then The Cleveland Advocate from June 8 1918 (129 issues): mastheads and LOC MARC agree. Filed under The Advocate, the title for most of the run"
 cleveland-gazette,The Gazette,"Cleveland, Ohio",1900-01-06,1935-12-28,sn83035387,existing,from set-sources.py / papers.yaml
 colorado-statesman,Colorado Statesman,"Denver, Colorado",1900-01-27,1924-08-16,sn83025514,existing,from set-sources.py / papers.yaml
 colored-american,The Colored American,"Washington, D.C.",1900-01-06,1904-11-12,sn83027091,existing,from set-sources.py / papers.yaml
@@ -30,7 +30,7 @@ commonwealth,The Commonwealth,"Baltimore, Maryland",1915-07-24,1915-09-04,sn8302
 daily-american-citizen,Daily American Citizen,"Kansas City, Kansas",1900-01-31,1900-04-24,sn85066912,existing,from set-sources.py / papers.yaml
 dallas-express,Dallas Express,"Dallas, Texas",1900-01-13,1928-12-29,sn83025779,match,
 dayton-forum,Dayton Forum,"Dayton, Ohio",1918-06-07,1930-04-11,sn84024234,existing,from set-sources.py / papers.yaml
-denver-star,Denver Star,"Denver, Colorado",1900-01-27,1918-10-26,sn84025887,check,"Three titles in one: The Statesman sn83025516 (to 1906-06-01), Franklin's Paper the Statesman sn91052311 (1906-06-08 to 1912-11-16), then the Denver Star (LOC also has Franklin's Paper the Denver Star sn91052312, 1912-1913)"
+denver-star,Denver Star,"Denver, Colorado",1900-01-27,1918-10-26,sn84025887,match,"Mastheads confirm three titles, each in its own image folder, so each folder takes its own LCCN in the import: statesman = The Statesman sn83025516 (to June 1 1906), franklins-paper-the-statesman = sn91052311 (June 8 1906 to Nov. 16 1912), denver-star = The Denver Star sn84025887. LOC also has Franklin's Paper the Denver Star sn91052312, 1912-1913"
 garvin-pioneer,The Garvin Pioneer,"Garvin, Oklahoma",1908-10-15,1910-07-26,sn94058805,match,
 gary-american,Gary American,"Gary, Indiana",1928-03-22,1930-12-27,sn86058053,existing,from set-sources.py / papers.yaml
 gary-colored-american,The Gary Colored American,"Gary, Indiana",1927-11-10,1928-02-16,sn86058052,existing,from set-sources.py / papers.yaml
@@ -38,9 +38,9 @@ hot-springs-echo,Hot Springs Echo,"Hot Springs, Arkansas",1905-08-12,1928-07-21,
 houston-informer,Houston Informer,"Houston, Texas",1919-06-07,1930-12-27,sn84024124,match,The Houston Informer 1919-1931
 indianapolis-freeman,The Freeman,"Indianapolis, Indiana",1900-01-06,1916-12-30,sn82016211,existing,from set-sources.py / papers.yaml
 indianapolis-recorder,The Recorder,"Indianapolis, Indiana",1900-01-06,1900-12-29,sn84025902,existing,from set-sources.py / papers.yaml
-inter-state-tattler,The Inter-State Tattler,"New York, New York",1922-10-22,1929-12-27,sn88073081,check,Inter-State Tattler 1925-; 1924 was The Tattler sn88073080; our run starts 1922
+inter-state-tattler,The Inter-State Tattler,"New York, New York",1922-10-22,1929-12-27,sn88073081,match,"Mastheads: The Hotel Tattler 1922 (2 issues, no LCCN found), The Tattler 1924 (5 issues, sn88073080), The Inter-State Tattler 1925 on (135 issues). Filed under the Inter-State Tattler"
 iowa-bystander,Iowa State Bystander,"Des Moines, Iowa",1900-01-05,1921-12-31,sn83025186,existing,from set-sources.py / papers.yaml. Bystander from 1916-01-21 is sn85049804
-kansas-city-advocate,Kansas City Advocate,"Kansas City, Kansas",1916-01-07,1926-04-23,sn85032363,check,Kansas City Advocate 1917-1926; 1916-1917 was Kansas City Advocate and Independent sn85032340
+kansas-city-advocate,Kansas City Advocate,"Kansas City, Kansas",1916-01-07,1926-04-23,sn85032363,match,"Mastheads: The Kansas City Independent (Jan. 1916, sn85032335), Kansas City Advocate and Independent (Sept. 1916, sn85032340), Kansas City Advocate (1918 on, sn85032363). Filed under Kansas City Advocate, the title for most of the run"
 kansas-city-sun,Kansas City Sun,"Kansas City, Missouri",1914-01-10,1920-12-25,sn90061556,existing,from set-sources.py / papers.yaml
 lexington-standard,Lexington Standard,"Lexington, Kentucky",1900-01-27,1911-12-16,sn83025729,existing,from set-sources.py / papers.yaml
 lexington-weekly-news,Lexington Weekly News,"Lexington, Kentucky",1912-03-15,1912-08-17,sn86069070,existing,from set-sources.py / papers.yaml
@@ -49,7 +49,7 @@ lincoln-tribune,The Lincoln Tribune,"Clearview, Oklahoma",1904-09-17,1904-12-17,
 louisville-leader,The Louisville Leader,"Louisville, Kentucky",1917-11-10,1930-12-27,sn86069223,match,
 mcdowell-times,McDowell Times,"Keystone, West Virginia",1913-05-09,1918-11-01,sn86092050,existing,from set-sources.py / papers.yaml
 metropolis-weekly-gazette,Metropolis Weekly Gazette,"Metropolis, Illinois",1911-07-21,1922-12-22,sn89080007,existing,from set-sources.py / papers.yaml
-minnesota-messenger,The Minnesota Messenger (Minneapolis Messenger),"Minneapolis, Minnesota",1921-05-07,1924-02-09,sn90060139,check,Minnesota Messenger 1922-1924; 1921-1922 was Minneapolis Messenger sn90060138
+minnesota-messenger,The Minnesota Messenger (Minneapolis Messenger),"Minneapolis, Minnesota",1921-05-07,1924-02-09,sn90060139,match,"Mastheads: The Minneapolis Messenger to Apr. 1 1922 (sn90060138), The Minnesota Messenger from Apr. 15 1922 (sn90060139). 49 issues vs 95; filed under the Minnesota Messenger"
 montana-plaindealer,Montana Plaindealer,"Helena, Montana",1906-03-16,1911-09-08,sn84036199,existing,from set-sources.py / papers.yaml
 muskogee-cimeter,Muskogee Cimeter,"Muskogee, Oklahoma",1904-06-02,1920-08-27,sn83025060,existing,from set-sources.py / papers.yaml
 muskogee-lantern,The Muskogee Lantern,"Muskogee, Oklahoma",1930-01-11,1930-01-25,sn83025097,match,
@@ -83,7 +83,7 @@ phoenix-tribune,Phoenix Tribune,"Phoenix, Arizona",1918-08-03,1931-03-01,sn96060
 pioneer-press,The Pioneer Press,"Martinsburg, West Virginia",1911-01-07,1917-09-22,sn83025146,existing,from set-sources.py / papers.yaml
 pittsburgh-courier,Pittsburgh Courier,"Pittsburgh, Pennsylvania",1911-03-25,1924-12-27,sn83045181,match,The Pittsburgh Courier 1910-Aug. 1950 (checked in LOC MARC)
 pittsburgh-plain-dealer,The Pittsburg Plain Dealer,"Pittsburg, Kansas",1900-01-06,1900-05-12,sn84029141,likely,"From Wikipedia's Kansas list (LOC: Pittsburg, Kan., 1899-1900). The January 6, 1900 masthead reads Pittsburg, Kansas; the live site says Pittsburgh, Pennsylvania"
-plaindealer,Plaindealer,"Topeka, Kansas",1900-01-05,1923-12-28,sn85067152,check,"Topeka Plaindealer, Mar. 1900 on (LOC MARC: it succeeds The Plaindealer sn84025820, Jan. 6 1899 to Mar. 9 1900). Our Jan.-Mar. 1900 issues fall under sn84025820. Scans are not from Chronicling America"
+plaindealer,Plaindealer,"Topeka, Kansas",1900-01-05,1923-12-28,sn85067152,match,"Mastheads: The Plaindealer, Jan. 5 1900 (sn84025820, to Mar. 9 1900: 10 issues), The Topeka Plaindealer by June 1900 (1,232 issues). Filed under the Topeka Plaindealer"
 portland-new-age,The New Age (Portland),"Portland, Oregon",1905-12-23,1907-03-30,sn83025107,existing,from set-sources.py / papers.yaml
 professional-world,The Professional World,"Columbia, Missouri",1901-11-01,1903-12-25,sn89066321,existing,from set-sources.py / papers.yaml
 raleigh-independent,Raleigh Independent,"Raleigh, North Carolina",1918-12-21,1920-12-28,sn92072995,existing,from set-sources.py / papers.yaml
