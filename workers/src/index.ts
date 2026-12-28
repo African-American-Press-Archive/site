@@ -9,6 +9,7 @@ import sitemap from './handlers/sitemap';
 import search from './handlers/search';
 import { handleOcrCron } from './handlers/ocr-cron';
 import { extractText } from './lib/ocr-text';
+import { requireAdmin } from './lib/admin-auth';
 import { setPageText, markDuplicate } from './db/ocr-writes';
 import { notFoundPage, errorPage } from './templates/error-page';
 
@@ -123,6 +124,10 @@ app.get('/ocr/*', async (c) => {
   });
 });
 
+// The /admin routes that write need the admin token
+app.use('/admin/ocr-index', requireAdmin);
+app.use('/admin/ocr-run', requireAdmin);
+
 // OCR indexing status
 app.get('/admin/ocr-status', async (c) => {
   const db = c.env.DB;
@@ -150,6 +155,7 @@ app.get('/admin/ocr-status', async (c) => {
 
 // Webhook: index a single OCR JSON from R2 into D1
 // Called by OCR pipeline after uploading to R2
+// Needs "Authorization: Bearer <ADMIN_TOKEN>"
 // POST /admin/ocr-index { "key": "chicago-defender/1919/1919-07-26/page_01.json" }
 app.post('/admin/ocr-index', async (c) => {
   try {

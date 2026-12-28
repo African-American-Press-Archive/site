@@ -7,6 +7,8 @@ export interface Env {
   DB: D1Database;
   R2: R2Bucket;
   ASSETS: Fetcher;
+  /** Worker secret for the /admin routes that write (src/lib/admin-auth.ts) */
+  ADMIN_TOKEN?: string;
 }
 
 export interface Paper {
