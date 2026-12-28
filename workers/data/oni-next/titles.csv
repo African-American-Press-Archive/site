@@ -112,7 +112,7 @@ twin-city-star,Twin City Star,Minneapolis,Minnesota,"Minneapolis, Minnesota",sn9
 voice-of-the-people,Voice of the People,Laurel,Mississippi,"Laurel, Mississippi",sn89065000,,1926-06-14,1926-10-25,8,voice-of-the-people,existing,from set-sources.py / papers.yaml
 wagoner-echo,The Wagoner Echo,Wagoner,Oklahoma,"Wagoner, Oklahoma",sn96087761,,1904-07-28,1904-11-19,15,wagoner-echo,match,
 washington-bee,Washington Bee,Washington,District of Columbia,"Washington, D.C.",sn84025891,,1905-01-07,1922-01-21,856,washington-bee,match,
-washington-daily-american,Washington Daily American,Washington,District of Columbia,"Washington, D.C.",,,1924-12-10,1925-11-10,12,washington-daily-american,check,"No LCCN found at LOC, Wikipedia or Howard. Needs a local identifier"
+washington-daily-american,Washington Daily American,Washington,District of Columbia,"Washington, D.C.",,,1924-12-10,1925-11-10,12,washington-daily-american,check,"No LCCN found (LOC, Wikipedia, Howard catalog). Masthead reads ""The Daily Washington American"", ""Oldest Colored Daily in the United States"", Vol. 7 in 1925, second-class entry Mar. 6, 1922. Howard catalogs it as The Washington Daily American (American Publicity Bureau; ed. Eugene C. Davidson). Leave LCCN empty; oni-next falls back to the folder name"
 washington-tribune,Washington Tribune,Washington,District of Columbia,"Washington, D.C.",sn87062236,,1921-05-14,1935-12-31,699,washington-tribune,existing,from set-sources.py / papers.yaml
 weekly-progress,The Weekly Progress,Muskogee,Oklahoma,"Muskogee, Oklahoma",sn83025096,,1926-05-27,1926-10-07,11,weekly-progress,match,
 western-outlook,Western Outlook,Oakland,California,"Oakland, California",sn84025815,,1926-05-15,1928-05-26,22,western-outlook,match,
