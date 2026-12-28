@@ -22,7 +22,11 @@ Most page images come from public digital newspaper collections, chiefly the Lib
   - `src/public/`: static JS and CSS (the page viewer)
   - `scripts/`: Python ingest CLIs (`ingest.py`, `d1v2.py`, `set-sources.py`, `set-issue-notes.py`, topic-guide pipeline in `scripts/guides/`)
   - `guides/`: data and drafts for the topic guides at `/guides/<slug>`
-- **Repo root** (`index.html`, `app.js`, `web_content/`, `merge_manifests.py`, …) is the original static GitHub Pages site, kept as a historical snapshot. It is no longer maintained.
+  - `paper-descriptions/`: the paper descriptions, uploaded with `scripts/upload-descriptions.py`
+  - `data/`: issue notes, the LCCN table (`titles-review.csv`) and the export for oni-next (`data/oni-next/`)
+- **`docs/`** holds memos on the OCR pipeline.
+
+The original static GitHub Pages site that used to live in the repo root was removed in December 2026; it is still in the git history.
 
 ## Development
 

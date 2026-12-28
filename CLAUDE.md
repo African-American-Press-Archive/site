@@ -1,13 +1,12 @@
 # CLAUDE.md
 
-This repository contains two codebases:
+This repository holds the live Cloudflare Worker serving https://dangerouspress.org, in **`workers/`**: Hono + D1 + R2 + server-rendered HTML, Workers Static Assets for JS/CSS.
 
-- **`workers/`** — the live Cloudflare Worker serving https://dangerouspress.org. **This is the main site.** Hono + D1 + R2 + server-rendered HTML, Workers Static Assets for JS/CSS.
-- **repo root** — the legacy vanilla-JS GitHub Pages site, now archived at https://archive.dangerouspress.org. Kept as a historical snapshot; its `robots.txt` is `Disallow: /` so crawlers ignore it.
+The legacy vanilla-JS GitHub Pages site that used to live in the repo root was deleted in December 2026 (it is in the git history).
 
 ## Active branch
 
-Development happens on `feat/workers-rewrite`. `main` still contains the legacy static site and has **not yet been merged** with the Workers rewrite. When merging, the `CNAME` file must end up as `archive.dangerouspress.org` — GitHub Pages auto-rewrote main's CNAME during the 2026-05-10 cutover, and the branch's stale value should not win that merge.
+Development happens on `feat/workers-rewrite`; `main` is kept identical to it. Keep the `CNAME` file (`archive.dangerouspress.org`) until that hostname's DNS no longer points at GitHub Pages: removing it while the record still points there would leave the subdomain open to takeover.
 
 ## Deploying the Worker
 
@@ -27,7 +26,7 @@ npm run dev                   # local dev against local D1
 | `dangerouspress.org` | Worker (canonical) |
 | `www.dangerouspress.org` | Worker → 301 to apex |
 | `beta.dangerouspress.org` | Worker → 301 to apex |
-| `archive.dangerouspress.org` | Old GitHub Pages site (`African-American-Press-Archive/site`, `main`) |
+| `archive.dangerouspress.org` | Retired. DNS still points at GitHub Pages, which now has no site to serve; the Worker has a redirect for it once DNS moves |
 | `pages.dangerouspress.org` | R2 bucket, direct image hosting |
 
 ## Bindings

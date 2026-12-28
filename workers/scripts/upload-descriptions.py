@@ -2,7 +2,7 @@
 """
 Upload paper descriptions from Markdown files to D1.
 
-Reads ../paper-descriptions/*.md, converts body to HTML, and updates
+Reads paper-descriptions/*.md, converts body to HTML, and updates
 the papers table's description and description_source columns. Image credits
 (image_source) are set by set-sources.py.
 
@@ -22,7 +22,7 @@ import tempfile
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 WORKERS_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
-DESCRIPTIONS_DIR = os.path.abspath(os.path.join(WORKERS_DIR, "..", "paper-descriptions"))
+DESCRIPTIONS_DIR = os.path.abspath(os.path.join(WORKERS_DIR, "paper-descriptions"))
 DB_NAME = "dangerouspress-db-v2"
 
 
