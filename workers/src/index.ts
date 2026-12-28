@@ -21,6 +21,14 @@ app.use('*', async (c, next) => {
     url.hostname = 'dangerouspress.org';
     return c.redirect(url.toString(), 301);
   }
+  // Retired legacy GitHub Pages site: map its old paths onto the new routes
+  if (url.hostname === 'archive.dangerouspress.org') {
+    const paper = url.pathname.match(/^\/newspapers\/([\w-]+)\.html$/);
+    let path = '/';
+    if (paper) path = `/papers/${paper[1]}`;
+    else if (url.pathname.startsWith('/about')) path = '/about';
+    return c.redirect(`https://dangerouspress.org${path}`, 301);
+  }
   return next();
 });
 
