@@ -1,0 +1,33 @@
+kind,form,example,status_2026_12_28,redirects_to,for_the_new_site
+home,/,https://dangerouspress.org/,200,,Keep
+paper list,/papers,https://dangerouspress.org/papers,200,,Keep
+paper,/papers/{slug},https://dangerouspress.org/papers/chicago-defender,200,,Keep or redirect
+"paper, one year",/papers/{slug}?year=YYYY,https://dangerouspress.org/papers/chicago-defender?year=1919,200,,Redirect
+"paper, one month","/papers/{slug}?year=YYYY&month=M (also &page=N, &sort=date-asc|date-desc)",https://dangerouspress.org/papers/chicago-defender?year=1919&month=7,200,,Redirect
+"paper year, short form",/papers/{slug}/YYYY,https://dangerouspress.org/papers/chicago-defender/1919,301,/papers/chicago-defender?year=1919,Redirect
+issue,/papers/{slug}/YYYY-MM-DD,https://dangerouspress.org/papers/chicago-defender/1919-07-05,200,,"Must keep. 35,398 of these, all in issues.csv and the sitemap"
+page of an issue,/papers/{slug}/YYYY-MM-DD?page=N,https://dangerouspress.org/papers/chicago-defender/1919-07-05?page=2,200,,"Must keep. N is page_num (scan order), not the printed number, and does not renumber around hidden pages"
+page from a search,/papers/{slug}/YYYY-MM-DD?page=N&q=words,https://dangerouspress.org/papers/chicago-defender/1919-07-05?page=2&q=riot,200,,Must keep. q marks the words on the page
+article on a page,/papers/{slug}/YYYY-MM-DD?page=N&region=N,https://dangerouspress.org/papers/richmond-planet/1906-08-25?page=4&region=31,200,,"Must keep the page. region is a position in the old OCR JSON, so it will not match the new OCR. The topic guides use it"
+moved issue,/papers/{slug}/{old date},https://dangerouspress.org/papers/advocate/1909-01-22,301,/papers/advocate/1909-01-21,Must keep. See issue-redirects.csv; ?page=N carries over
+address with a trailing slash,any page address + /,https://dangerouspress.org/papers/chicago-defender/,301,https://dangerouspress.org/papers/chicago-defender,Redirect
+all papers on a date,/date/YYYY-MM-DD,https://dangerouspress.org/date/1919-07-05,200,,Keep
+search,/search?q=words&from=YYYY&to=YYYY&paper={slug}&sort=relevance|date-asc|date-desc&page=N (paper can repeat),https://dangerouspress.org/search?q=lynching&from=1919&to=1920&paper=chicago-defender&sort=date-asc,200,,Redirect to the new search with the same words
+about,/about,https://dangerouspress.org/about,200,,Keep
+topic guide,/guides/{slug},https://dangerouspress.org/guides/brownsville,200,,"Keep. Unlisted. The others: emancipation-fifty, wells-barnett, mississippi-flood, georgia-railroad-strike"
+story,/stories/a-thousand-nights/,https://dangerouspress.org/stories/a-thousand-nights/,200,,"Keep. A static page with its own images, not in the sitemap"
+sitemap index,/sitemap.xml,https://dangerouspress.org/sitemap.xml,200,,Keep
+sitemap of a paper,/sitemap/{slug}.xml (also static.xml),https://dangerouspress.org/sitemap/chicago-defender.xml,200,,Replace
+robots,/robots.txt,https://dangerouspress.org/robots.txt,200,,Keep
+"page text, JSON",/ocr/{folder}/YYYY/YYYY-MM-DD/page_NN.json,https://dangerouspress.org/ocr/chicago-defender/1919/1919-07-05/page_01.json,200,,"Decide. Used by the page viewer. folder is not always the slug, see titles.csv"
+word boxes,/ocr/{folder}/YYYY/YYYY-MM-DD/page_NN.words.json,https://dangerouspress.org/ocr/chicago-defender/1919/1919-07-05/page_01.words.json,200,,Decide
+ALTO,/ocr/{folder}/YYYY/YYYY-MM-DD/page_NN.alto.xml,https://dangerouspress.org/ocr/chicago-defender/1919/1919-07-05/page_01.alto.xml,200,,Decide. Offered to readers as a download
+image download,/download/{folder}/YYYY/YYYY-MM-DD/page_NN.jpg?fn={file name},https://dangerouspress.org/download/chicago-defender/1919/1919-07-05/page_01.jpg?fn=chicago-defender_1919-07-05_p01.jpg,200,,Decide
+page image,pages.dangerouspress.org/{folder}/YYYY/YYYY-MM-DD/page_NN.jpg,https://pages.dangerouspress.org/chicago-defender/1919/1919-07-05/page_01.jpg,200,,Must keep. Other sites and datasets may point here
+issue thumbnail,pages.dangerouspress.org/{folder}/YYYY/YYYY-MM-DD/thumb.jpg,https://pages.dangerouspress.org/chicago-defender/1919/1919-07-05/thumb.jpg,200,,Keep
+other hosts,www. and beta.dangerouspress.org/{any path},https://www.dangerouspress.org/papers,301,https://dangerouspress.org/papers,Redirect
+"old site, home and issue links",archive.dangerouspress.org/?paper={slug}&date=YYYY-MM-DD&page=N#chunk-N,https://archive.dangerouspress.org/?paper=chicago-defender&date=1919-07-05,200,,"Decide. Still served by GitHub Pages, see the note"
+"old site, paper",archive.dangerouspress.org/newspapers/{slug}.html,https://archive.dangerouspress.org/newspapers/chicago-defender.html,200,,Decide
+"old site, about",archive.dangerouspress.org/about.html,https://archive.dangerouspress.org/about.html,200,,Decide
+old issue link on the main address,/?paper={slug}&date=YYYY-MM-DD&page=N,https://dangerouspress.org/?paper=chicago-defender&date=1919-07-05&page=2,200,,Already lost: shows the home page. Could be redirected to the issue
+old paper page on the main address,/newspapers/{slug}.html,https://dangerouspress.org/newspapers/chicago-defender.html,404,,Already broken. Could be redirected to /papers/{slug}
