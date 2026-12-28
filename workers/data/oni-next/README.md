@@ -4,7 +4,7 @@ Exported December 28, 2026, with read-only queries on the live database. Nothing
 
 | File | Rows | What it holds |
 |---|---|---|
-| `titles.csv` | 123 | Name, city, state, LCCN, dates, image folders. `live_site_location` is what the site shows now. `other_lccns` lists earlier or later titles in the same run |
+| `titles.csv` | 123 | Name, city, state, LCCN, dates, image folders. `live_site_location` is what the site shows now. `other_lccns` lists earlier or later titles in the same run. A paper with no LCCN gets a local id, `dp_` plus its slug with underscores (`dp_washington_daily_american`), which can't be mistaken for a real LCCN |
 | `issues.csv` | 35,398 | Every issue, its count of shown pages, and its address |
 | `hidden-pages.csv` | 2,263 | Pages hidden from readers and search. Match on `image_path`. `reason` is filled in where the page is not a plain duplicate. `duplicate_of_image_path` is a hint only, and is unreliable for California Eagle |
 | `printed-page-numbers.csv` | 594 | Pages with a recorded printed number. `differs` = 1 on the 215 where it is not the scan's number |
