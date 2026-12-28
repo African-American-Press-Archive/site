@@ -4,7 +4,7 @@ afro-american-advance,The Afro-American Advance,Minneapolis,Minnesota,"Minneapol
 afro-american-courier,The Afro-American Courier,Yazoo City,Mississippi,"Yazoo City, Mississippi",sn88067171,,1926-08-01,1930-11-01,12,afro-american-courier,existing,from set-sources.py / papers.yaml
 american-baptist,The American Baptist,Louisville,Kentucky,"Louisville, Kentucky",sn93062854,,1903-04-10,1904-12-23,37,american-baptist,existing,from set-sources.py / papers.yaml
 american-citizen,The American Citizen,Kansas City,Kansas,"Topeka, Kansas",sn85032031,,1900-01-05,1907-08-02,287,american-citizen,existing,"from set-sources.py / papers.yaml. The November 7, 1902 masthead reads Kansas City, Kansas; the live site says Topeka"
-amsterdam-news,Amsterdam News,New York,New York,"New York, New York",sn78005580,,1922-11-29,1930-12-31,354,amsterdam-news,likely,The New York Amsterdam News 1919-1938
+amsterdam-news,Amsterdam News,New York,New York,"New York, New York",sn78005580,,1922-11-29,1930-12-31,354,amsterdam-news,match,"The New York Amsterdam News, Aug. 1919-1938 (checked at LOC)"
 arizona-gleam,The Arizona Gleam,Phoenix,Arizona,"Phoenix, Arizona",sn95060626,,1929-12-15,1930-03-15,4,arizona-gleam,existing,from set-sources.py / papers.yaml
 arizona-times,The Arizona Times,Tucson,Arizona,"Tucson, Arizona",sn00060009,,1926-09-03,1927-04-16,16,arizona-times,existing,from set-sources.py / papers.yaml
 athens-republique,Athens Republique,Athens,Georgia,"Athens, Georgia",2012233098,,1921-01-15,1926-03-27,19,athens-republique,existing,from set-sources.py / papers.yaml
@@ -16,7 +16,7 @@ boley-progress,The Boley Progress,Boley,Oklahoma,"Boley, Oklahoma",sn83025077,,1
 bookertee-searchlight,The Bookertee Searchlight,Bookertee,Oklahoma,"Bookertee, Oklahoma",sn83025126,,1919-01-24,1919-02-21,5,bookertee-searchlight,match,
 california-eagle,California Eagle,Los Angeles,California,"Los Angeles, California",sn82016196,,1914-02-14,1930-12-26,744,california-eagle,match,LOC record and Internet Archive metadata
 chicago-broad-ax,The Broad Ax,Chicago,Illinois,"Chicago, Illinois",sn84024055,,1900-01-06,1927-09-10,1440,broad-ax,existing,from set-sources.py / papers.yaml
-chicago-defender,Chicago Defender,Chicago,Illinois,"Chicago, Illinois",sn84037018,,1909-07-31,1930-12-27,1032,chicago-defender,likely,The Chicago Defender 1906-1966; LOC also has separate edition records
+chicago-defender,Chicago Defender,Chicago,Illinois,"Chicago, Illinois",sn84037018,,1909-07-31,1930-12-27,1032,chicago-defender,match,The Chicago Defender 1906?-1966 (LOC MARC: one record for all weekly editions)
 chicago-whip,Chicago Whip,Chicago,Illinois,"Chicago, Illinois",sn86056950,,1919-06-24,1931-10-10,177,chicago-whip,existing,from set-sources.py / papers.yaml
 clarksville-echo,The Clarksville Echo,Clarksville,Oklahoma,"Clarksville, Oklahoma",sn96087762,,1905-04-01,1905-06-10,6,clarksville-echo,match,
 clearview-patriarch,The Clearview Patriarch (The Patriarch),Clearview,Oklahoma,"Clearview, Oklahoma",sn83025116,sn83025115,1911-01-26,1916-08-04,135,clearview-patriarch,check,Clearview Patriarch 1911-1913; renamed The Patriarch 1913 = sn83025115 (our run goes to 1916)
@@ -44,7 +44,7 @@ kansas-city-advocate,Kansas City Advocate,Kansas City,Kansas,"Kansas City, Kansa
 kansas-city-sun,Kansas City Sun,Kansas City,Missouri,"Kansas City, Missouri",sn90061556,,1914-01-10,1920-12-25,360,kansas-city-sun,existing,from set-sources.py / papers.yaml
 lexington-standard,Lexington Standard,Lexington,Kentucky,"Lexington, Kentucky",sn83025729,,1900-01-27,1911-12-16,5,lexington-standard,existing,from set-sources.py / papers.yaml
 lexington-weekly-news,Lexington Weekly News,Lexington,Kentucky,"Lexington, Kentucky",sn86069070,,1912-03-15,1912-08-17,3,lexington-weekly-news,existing,from set-sources.py / papers.yaml
-liberator-los-angeles,The Liberator,Los Angeles,California,"Los Angeles, California",sn2012271153,,1901-02-01,1913-09-05,184,liberator-los-angeles,likely,From Wikidata and Wikipedia; not checked at LOC
+liberator-los-angeles,The Liberator,Los Angeles,California,"Los Angeles, California",sn2012271153,,1901-02-01,1913-09-05,184,liberator-los-angeles,likely,From Wikidata and Wikipedia; the California Digital Newspaper Collection uses the same id. Not in the LOC catalog
 lincoln-tribune,The Lincoln Tribune,Clearview,Oklahoma,"Clearview, Oklahoma",sn83025117,,1904-09-17,1904-12-17,8,lincoln-tribune,match,
 louisville-leader,The Louisville Leader,Louisville,Kentucky,"Louisville, Kentucky",sn86069223,,1917-11-10,1930-12-27,366,louisville-leader,match,
 mcdowell-times,McDowell Times,Keystone,West Virginia,"Keystone, West Virginia",sn86092050,,1913-05-09,1918-11-01,239,mcdowell-times,existing,from set-sources.py / papers.yaml
@@ -81,9 +81,9 @@ peoples-recorder,The People's Recorder,Columbia,South Carolina,"Columbia, South 
 philadelphia-tribune,The Philadelphia Tribune,Philadelphia,Pennsylvania,"Philadelphia, Pennsylvania",sn83045144,,1912-01-06,1919-12-27,406,philadelphia-tribune,match,1884-current
 phoenix-tribune,Phoenix Tribune,Phoenix,Arizona,"Phoenix, Arizona",sn96060881,,1918-08-03,1931-03-01,284,phoenix-tribune,existing,from set-sources.py / papers.yaml
 pioneer-press,The Pioneer Press,Martinsburg,West Virginia,"Martinsburg, West Virginia",sn83025146,,1911-01-07,1917-09-22,325,pioneer-press,existing,from set-sources.py / papers.yaml
-pittsburgh-courier,Pittsburgh Courier,Pittsburgh,Pennsylvania,"Pittsburgh, Pennsylvania",sn83045181,,1911-03-25,1924-12-27,161,pittsburgh-courier,likely,The Pittsburgh Courier 1910-1950 (many duplicate edition records)
+pittsburgh-courier,Pittsburgh Courier,Pittsburgh,Pennsylvania,"Pittsburgh, Pennsylvania",sn83045181,,1911-03-25,1924-12-27,161,pittsburgh-courier,match,The Pittsburgh Courier 1910-Aug. 1950 (checked in LOC MARC)
 pittsburgh-plain-dealer,The Pittsburg Plain Dealer,Pittsburg,Kansas,"Pittsburgh, Pennsylvania",sn84029141,,1900-01-06,1900-05-12,13,pittsburgh-plain-dealer,likely,"From Wikipedia's Kansas list (LOC: Pittsburg, Kan., 1899-1900). The January 6, 1900 masthead reads Pittsburg, Kansas; the live site says Pittsburgh, Pennsylvania"
-plaindealer,Plaindealer,Topeka,Kansas,"Topeka, Kansas",sn84025820,,1900-01-05,1923-12-28,1242,plaindealer,match,The Plaindealer (Topeka) as on Chronicling America
+plaindealer,Plaindealer,Topeka,Kansas,"Topeka, Kansas",sn85067152,sn84025820,1900-01-05,1923-12-28,1242,plaindealer,check,"Topeka Plaindealer, Mar. 1900 on (LOC MARC: it succeeds The Plaindealer sn84025820, Jan. 6 1899 to Mar. 9 1900). Our Jan.-Mar. 1900 issues fall under sn84025820. Scans are not from Chronicling America"
 portland-new-age,The New Age (Portland),Portland,Oregon,"Portland, Oregon",sn83025107,,1905-12-23,1907-03-30,51,portland-new-age,existing,from set-sources.py / papers.yaml
 professional-world,The Professional World,Columbia,Missouri,"Columbia, Missouri",sn89066321,,1901-11-01,1903-12-25,103,professional-world,existing,from set-sources.py / papers.yaml
 raleigh-independent,Raleigh Independent,Raleigh,North Carolina,"Raleigh, North Carolina",sn92072995,,1918-12-21,1920-12-28,3,raleigh-independent,existing,from set-sources.py / papers.yaml
@@ -91,7 +91,7 @@ richmond-planet,Richmond Planet,Richmond,Virginia,"Richmond, Virginia",sn8402584
 rising-son,The Rising Son,Kansas City,Missouri,"Kansas City, Missouri",sn83025494,,1900-01-27,1907-12-28,195,rising-son,existing,from set-sources.py / papers.yaml
 savannah-tribune,Savannah Tribune,Savannah,Georgia,"Savannah, Georgia",sn84020323,,1900-01-06,1922-12-28,1120,savannah-tribune,match,1876-1960
 seattle-caytons-weekly,Cayton's Weekly,Seattle,Washington,"Seattle, Washington",sn87093353,,1917-07-14,1920-12-18,170,seattle-caytons-weekly,existing,from set-sources.py / papers.yaml
-seattle-enterprise,The Enterprise,Seattle,Washington,"Seattle, Washington",sn87093375,,1926-10-08,1928-12-27,98,seattle-enterprise,match,The Enterprise (Seattle) as on Chronicling America
+seattle-enterprise,The Enterprise,Seattle,Washington,"Seattle, Washington",sn87093375,,1926-10-08,1928-12-27,98,seattle-enterprise,likely,"The Enterprise, ?-1930 (LOC MARC). Preceded by Seattle Enterprise sn87093376, which may cover the earliest issues"
 seattle-republican,Seattle Republican,Seattle,Washington,"Seattle, Washington",sn84025811,,1900-01-19,1913-05-02,658,seattle-republican,existing,from set-sources.py / papers.yaml
 sedalia-times,Sedalia Times,Sedalia,Missouri,"Sedalia, Missouri",sn84020293,,1901-08-31,1905-02-04,92,sedalia-times,existing,from set-sources.py / papers.yaml
 sedalia-weekly-conservator,Sedalia Weekly Conservator,Sedalia,Missouri,"Sedalia, Missouri",sn89067598,,1903-05-08,1908-09-21,238,sedalia-weekly-conservator,existing,from set-sources.py / papers.yaml
