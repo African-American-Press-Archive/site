@@ -76,6 +76,11 @@
           '<span style="font-size:0.85rem;white-space:nowrap;">Page <span id="dpv-current-page">1</span> / <span id="dpv-total-pages">' + pages.length + '</span></span>',
           '<button id="dpv-next-page" title="Next page (&#x2192;)" aria-label="Next page" style="background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer;padding:0.25rem 0.5rem;">&#x203A;</button>',
         '</div>',
+        '<div id="dpv-hits" class="dpv-hits hidden" aria-live="polite">',
+          '<button id="dpv-prev-hit" title="Previous match (Shift+N)" aria-label="Previous match">&#x2039;</button>',
+          '<span id="dpv-hit-label"></span>',
+          '<button id="dpv-next-hit" title="Next match (N)" aria-label="Next match">&#x203A;</button>',
+        '</div>',
         '<div style="display:flex;align-items:center;gap:0.25rem;">',
           '<button id="dpv-zoom-out" title="Zoom out (-)" aria-label="Zoom out" style="background:none;border:none;color:#fff;font-size:1rem;cursor:pointer;padding:0.25rem 0.5rem;">&#x2212;</button>',
           '<span id="dpv-zoom-label" style="font-size:0.8rem;min-width:3ch;text-align:center;">1&times;</span>',
@@ -114,6 +119,7 @@
         '<div id="ocr-panel" class="hidden">',
           '<div id="ocr-panel-header">',
             '<span class="ocr-panel-title">Page Text</span>',
+            '<a id="ocr-alto-link" class="ocr-alto-link hidden" download title="This page\'s text with the position of every word (ALTO XML)">ALTO XML</a>',
             '<button id="ocr-panel-close" title="Close panel">&times;</button>',
           '</div>',
           '<div id="ocr-panel-content"></div>',
@@ -470,6 +476,7 @@
       renderOCROverlays(ocrState.currentData);
       ocrToggleBtn.classList.remove('hidden');
       if (!ocrState.panelVisible) showOCRPanel();
+      loadWordHits(r2Path);
       return;
     }
 
@@ -492,6 +499,7 @@
         ocrToggleBtn.classList.remove('hidden');
         if (!ocrState.panelVisible) showOCRPanel();
         autoHighlightSearchQuery(data);
+        loadWordHits(r2Path);
       })
       .catch(function () {
         ocrState.currentData = null;
@@ -710,6 +718,123 @@
     }
   }
 
+  // ── Word-level search hits ───────────────────────────────────────────────
+  // page_NN.words.json (next to the page's OCR JSON) gives each word's box:
+  // {width, height, regions: [{i, lines: [[[x0, y0, x1, y1, text, wc, whole?], ...]]}]}.
+  // wc is how the box was found (100 a detected word that reads the same, 80 aligned
+  // between those, 50 on its printed line, 20 in its region): 80+ gets a box on the
+  // word, lower gets its line. Terms match as FTS5 does: Porter stems, 'term*' prefixes.
+  // The query stays for the visit, so later pages of the issue are highlighted too.
+  var hitQuery = new URLSearchParams(window.location.search).get('q');
+  var hitTerms = parseHitTerms(hitQuery);
+  var wordState = { cache: {}, hits: [], idx: -1, width: 0, height: 0 };
+
+  function parseHitTerms(q) {
+    if (!q) return [];
+    var stem = window.dpStem || function (w) { return w; };
+    return q.toLowerCase().replace(/["'\u201c\u201d\u2018\u2019]/g, ' ')
+      .split(/\s+/).filter(function (t) { return t && !/^(and|or|not|near)$/.test(t); })
+      .map(function (t) {
+        var prefix = /\*$/.test(t);
+        var w = t.replace(/[^a-z0-9]/g, '');
+        return w ? { prefix: prefix, w: prefix ? w : stem(w) } : null;
+      }).filter(Boolean);
+  }
+
+  function wordMatches(text) {
+    var w = (text || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (!w) return false;
+    var s = (window.dpStem || function (x) { return x; })(w);
+    for (var i = 0; i < hitTerms.length; i++) {
+      var t = hitTerms[i];
+      if (t.prefix ? w.indexOf(t.w) === 0 : s === t.w) return true;
+    }
+    return false;
+  }
+
+  function updateAltoLink(r2Path) {
+    var a = document.getElementById('ocr-alto-link');
+    if (!a) return;
+    var url = '/ocr/' + r2Path.replace(/\.[^.]+$/, '.alto.xml');
+    a.classList.add('hidden');
+    fetch(url, { method: 'HEAD' }).then(function (r) {
+      if (!r.ok) return;
+      a.href = url;
+      a.setAttribute('download', r2Path.replace(/\//g, '_').replace(/\.[^.]+$/, '.alto.xml'));
+      a.classList.remove('hidden');
+    }).catch(function () {});
+  }
+
+  function loadWordHits(r2Path) {
+    updateAltoLink(r2Path);
+    clearWordHits();
+    if (!hitTerms.length) return;
+    var url = '/ocr/' + r2Path.replace(/\.[^.]+$/, '.words.json');
+    var page = state.currentPageIndex;
+    var got = wordState.cache[url] ? Promise.resolve(wordState.cache[url]) :
+      fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    got.then(function (data) {
+      if (!data || state.currentPageIndex !== page) return;   // no word file (yet), or the reader moved on
+      wordState.cache[url] = data;
+      showWordHits(data);
+    });
+  }
+
+  function clearWordHits() {
+    wordState.hits = []; wordState.idx = -1;
+    var old = ocrOverlays ? ocrOverlays.querySelectorAll('.word-hit') : [];
+    for (var i = 0; i < old.length; i++) old[i].remove();
+    var nav = document.getElementById('dpv-hits');
+    if (nav) nav.classList.add('hidden');
+  }
+
+  function showWordHits(data) {
+    var W = data.width, H = data.height, hits = [];
+    (data.regions || []).forEach(function (r) {
+      (r.lines || []).forEach(function (line) {
+        var lb = [Infinity, Infinity, -Infinity, -Infinity];
+        line.forEach(function (w) {
+          lb[0] = Math.min(lb[0], w[0]); lb[1] = Math.min(lb[1], w[1]);
+          lb[2] = Math.max(lb[2], w[2]); lb[3] = Math.max(lb[3], w[3]);
+        });
+        line.forEach(function (w) {
+          if (!wordMatches(w[6] || w[4])) return;
+          var precise = w[5] >= 80;
+          hits.push({ box: precise ? [w[0], w[1], w[2], w[3]] : lb, precise: precise, region: r.i });
+        });
+      });
+    });
+    wordState.hits = hits; wordState.width = W; wordState.height = H;
+    hits.forEach(function (h, k) {
+      var b = h.box, pad = h.precise ? 2 : 0;
+      var el = document.createElement('div');
+      el.className = 'word-hit' + (h.precise ? '' : ' word-hit-line');
+      el.dataset.hit = k;
+      el.style.left = ((b[0] - pad) / W * 100) + '%';
+      el.style.top = ((b[1] - pad) / H * 100) + '%';
+      el.style.width = ((b[2] - b[0] + 2 * pad) / W * 100) + '%';
+      el.style.height = ((b[3] - b[1] + 2 * pad) / H * 100) + '%';
+      ocrOverlays.appendChild(el);
+    });
+    var nav = document.getElementById('dpv-hits');
+    if (!hits.length) { nav.classList.add('hidden'); return; }
+    nav.classList.remove('hidden');
+    // after the region highlight (300 ms), so the first match is what's in view
+    setTimeout(function () { gotoHit(0); }, 350);
+  }
+
+  function gotoHit(k) {
+    var n = wordState.hits.length;
+    if (!n) return;
+    wordState.idx = (k + n) % n;
+    var h = wordState.hits[wordState.idx];
+    var els = ocrOverlays.querySelectorAll('.word-hit');
+    for (var i = 0; i < els.length; i++) els[i].classList.toggle('word-hit-active', +els[i].dataset.hit === wordState.idx);
+    document.getElementById('dpv-hit-label').textContent = (wordState.idx + 1) + ' of ' + n + (n === 1 ? ' match' : ' matches');
+    var b = h.box, H = wordState.height, W = wordState.width, ctx = 6 * (b[3] - b[1]);
+    zoomToRegion([b[0], Math.max(0, b[1] - ctx), b[2], Math.min(H, b[3] + ctx)], W, H);
+  }
+
   // ── Event binding ────────────────────────────────────────────────────────
   function bindEvents() {
     // Header buttons
@@ -724,6 +849,8 @@
     document.getElementById('dpv-thumbs-toggle').addEventListener('click', toggleThumbnails);
     document.getElementById('dpv-fullscreen').addEventListener('click', toggleFullscreen);
     document.getElementById('dpv-download').addEventListener('click', downloadPage);
+    document.getElementById('dpv-prev-hit').addEventListener('click', function () { gotoHit(wordState.idx - 1); });
+    document.getElementById('dpv-next-hit').addEventListener('click', function () { gotoHit(wordState.idx + 1); });
 
     // OCR buttons
     ocrToggleBtn.addEventListener('click', toggleOCRPanel);
@@ -852,6 +979,8 @@
         case 'T':          if (pages.length > 1) toggleThumbnails(); e.preventDefault(); break;
         case 'r':
         case 'R':          if (ocrState.currentData) toggleOCRPanel(); e.preventDefault(); break;
+        case 'n':
+        case 'N':          if (wordState.hits.length) { gotoHit(wordState.idx + (e.shiftKey ? -1 : 1)); e.preventDefault(); } break;
       }
     });
 
