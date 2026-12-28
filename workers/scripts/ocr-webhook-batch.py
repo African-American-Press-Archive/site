@@ -17,6 +17,14 @@ import time
 import urllib.request
 import urllib.error
 
+def admin_token():
+    """Token for the site's /admin/ocr-index: $DP_ADMIN_TOKEN, else ~/.config/dangerouspress/admin-token."""
+    import os
+    from pathlib import Path
+    return (os.environ.get("DP_ADMIN_TOKEN")
+            or Path("~/.config/dangerouspress/admin-token").expanduser().read_text()).strip()
+
+
 WEBHOOK_URL = "https://dangerouspress.org/admin/ocr-index"
 DEFAULT_BATCH = 5  # keys per request
 DEFAULT_DELAY = 0.2  # seconds between batches
@@ -28,7 +36,7 @@ def post_keys(keys):
     req = urllib.request.Request(
         WEBHOOK_URL,
         data=payload,
-        headers={"Content-Type": "application/json", "User-Agent": "dp-ocr-indexer/1.0"},
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {admin_token()}", "User-Agent": "dp-ocr-indexer/1.0"},
         method="POST",
     )
     try:

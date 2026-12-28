@@ -1,0 +1,124 @@
+slug,title,location,first_date,last_date,lccn,confidence,note
+advocate,The Advocate,"Charleston, West Virginia",1907-02-07,1912-11-14,sn85059812,existing,from set-sources.py / papers.yaml
+afro-american-advance,The Afro-American Advance,"Minneapolis, Minnesota",1900-01-06,1900-11-17,sn86058061,existing,from set-sources.py / papers.yaml
+afro-american-courier,The Afro-American Courier,"Yazoo City, Mississippi",1926-08-01,1930-11-01,sn88067171,existing,from set-sources.py / papers.yaml
+american-baptist,The American Baptist,"Louisville, Kentucky",1903-04-10,1904-12-23,sn93062854,existing,from set-sources.py / papers.yaml
+american-citizen,The American Citizen,"Kansas City, Kansas",1900-01-05,1907-08-02,sn85032031,existing,"from set-sources.py / papers.yaml. The November 7, 1902 masthead reads Kansas City, Kansas; the live site says Topeka"
+amsterdam-news,Amsterdam News,"New York, New York",1922-11-29,1930-12-31,sn78005580,match,"The New York Amsterdam News, Aug. 1919-1938 (checked at LOC)"
+arizona-gleam,The Arizona Gleam,"Phoenix, Arizona",1929-12-15,1930-03-15,sn95060626,existing,from set-sources.py / papers.yaml
+arizona-times,The Arizona Times,"Tucson, Arizona",1926-09-03,1927-04-16,sn00060009,existing,from set-sources.py / papers.yaml
+athens-republique,Athens Republique,"Athens, Georgia",1921-01-15,1926-03-27,2012233098,existing,from set-sources.py / papers.yaml
+atlanta-independent,The Atlanta Independent,"Atlanta, Georgia",1904-01-23,1915-04-10,sn84025917,match,Atlanta Independent 1903-1928
+baltimore-afro-american,The Afro-American,"Baltimore, Maryland",1902-01-04,1930-12-27,sn83045829,match,"Mastheads: The Afro-American Ledger to Dec. 1915 (sn83045756, 711 issues), The Afro-American from Dec. 11 1915 (758 issues). Filed under The Afro-American"
+beacon-oklahoma,The Beacon (Boley),"Boley, Oklahoma",1908-02-20,1908-03-19,sn83025053,match,
+black-dispatch,The Black Dispatch,"Oklahoma City, Oklahoma",1917-09-21,1922-11-02,sn83025214,match,
+boley-progress,The Boley Progress,"Boley, Oklahoma",1905-03-09,1926-05-20,sn83025077,match,Gateway to Oklahoma History title page gives sn83025077. The old value sn93067919 is the Palmetto Leader
+bookertee-searchlight,The Bookertee Searchlight,"Bookertee, Oklahoma",1919-01-24,1919-02-21,sn83025126,match,
+california-eagle,California Eagle,"Los Angeles, California",1914-02-14,1930-12-26,sn82016196,match,LOC record and Internet Archive metadata
+chicago-broad-ax,The Broad Ax,"Chicago, Illinois",1900-01-06,1927-09-10,sn84024055,existing,from set-sources.py / papers.yaml
+chicago-defender,Chicago Defender,"Chicago, Illinois",1909-07-31,1930-12-27,sn84037018,match,The Chicago Defender 1906?-1966 (LOC MARC: one record for all weekly editions)
+chicago-whip,Chicago Whip,"Chicago, Illinois",1919-06-24,1931-10-10,sn86056950,existing,from set-sources.py / papers.yaml
+clarksville-echo,The Clarksville Echo,"Clarksville, Oklahoma",1905-04-01,1905-06-10,sn96087762,match,
+clearview-patriarch,The Clearview Patriarch (The Patriarch),"Clearview, Oklahoma",1911-01-26,1916-08-04,sn83025116,match,"Mastheads: The Clearview Patriarch 1911 (sn83025116), The Patriarch by 1914 (sn83025115). About 100 of 135 issues fall before mid-1913; filed under the Clearview Patriarch"
+cleveland-advocate,The Cleveland Advocate,"Cleveland, Ohio",1915-05-15,1920-12-18,sn83035390,match,"The Advocate, May 15 1915 to June 1 1918 (153 issues), then The Cleveland Advocate from June 8 1918 (129 issues): mastheads and LOC MARC agree. Filed under The Advocate, the title for most of the run"
+cleveland-gazette,The Gazette,"Cleveland, Ohio",1900-01-06,1935-12-28,sn83035387,existing,from set-sources.py / papers.yaml
+colorado-statesman,Colorado Statesman,"Denver, Colorado",1900-01-27,1924-08-16,sn83025514,existing,from set-sources.py / papers.yaml
+colored-american,The Colored American,"Washington, D.C.",1900-01-06,1904-11-12,sn83027091,existing,from set-sources.py / papers.yaml
+colored-citizen-pensacola,The Colored Citizen (Pensacola),"Pensacola, Florida",1914-10-02,1930-04-11,sn95026103,match,
+colored-citizen-topeka,The Colored Citizen (Topeka),"Topeka, Kansas",1900-06-15,1900-11-16,sn85067023,existing,from set-sources.py / papers.yaml
+commonwealth,The Commonwealth,"Baltimore, Maryland",1915-07-24,1915-09-04,sn83027090,existing,from set-sources.py / papers.yaml
+daily-american-citizen,Daily American Citizen,"Kansas City, Kansas",1900-01-31,1900-04-24,sn85066912,existing,from set-sources.py / papers.yaml
+dallas-express,Dallas Express,"Dallas, Texas",1900-01-13,1928-12-29,sn83025779,match,
+dayton-forum,Dayton Forum,"Dayton, Ohio",1918-06-07,1930-04-11,sn84024234,existing,from set-sources.py / papers.yaml
+denver-star,Denver Star,"Denver, Colorado",1900-01-27,1918-10-26,sn84025887,match,"Mastheads confirm three titles, each in its own image folder, so each folder takes its own LCCN in the import: statesman = The Statesman sn83025516 (to June 1 1906), franklins-paper-the-statesman = sn91052311 (June 8 1906 to Nov. 16 1912), denver-star = The Denver Star sn84025887. LOC also has Franklin's Paper the Denver Star sn91052312, 1912-1913"
+garvin-pioneer,The Garvin Pioneer,"Garvin, Oklahoma",1908-10-15,1910-07-26,sn94058805,match,
+gary-american,Gary American,"Gary, Indiana",1928-03-22,1930-12-27,sn86058053,existing,from set-sources.py / papers.yaml
+gary-colored-american,The Gary Colored American,"Gary, Indiana",1927-11-10,1928-02-16,sn86058052,existing,from set-sources.py / papers.yaml
+hot-springs-echo,Hot Springs Echo,"Hot Springs, Arkansas",1905-08-12,1928-07-21,sn89051273,existing,from set-sources.py / papers.yaml
+houston-informer,Houston Informer,"Houston, Texas",1919-06-07,1930-12-27,sn84024124,match,The Houston Informer 1919-1931
+indianapolis-freeman,The Freeman,"Indianapolis, Indiana",1900-01-06,1916-12-30,sn82016211,existing,from set-sources.py / papers.yaml
+indianapolis-recorder,The Recorder,"Indianapolis, Indiana",1900-01-06,1900-12-29,sn84025902,existing,from set-sources.py / papers.yaml
+inter-state-tattler,The Inter-State Tattler,"New York, New York",1922-10-22,1929-12-27,sn88073081,match,"Mastheads: The Hotel Tattler 1922 (2 issues, no LCCN found), The Tattler 1924 (5 issues, sn88073080), The Inter-State Tattler 1925 on (135 issues). Filed under the Inter-State Tattler"
+iowa-bystander,Iowa State Bystander,"Des Moines, Iowa",1900-01-05,1921-12-31,sn83025186,existing,from set-sources.py / papers.yaml. Bystander from 1916-01-21 is sn85049804
+kansas-city-advocate,Kansas City Advocate,"Kansas City, Kansas",1916-01-07,1926-04-23,sn85032363,match,"Mastheads: The Kansas City Independent (Jan. 1916, sn85032335), Kansas City Advocate and Independent (Sept. 1916, sn85032340), Kansas City Advocate (1918 on, sn85032363). Filed under Kansas City Advocate, the title for most of the run"
+kansas-city-sun,Kansas City Sun,"Kansas City, Missouri",1914-01-10,1920-12-25,sn90061556,existing,from set-sources.py / papers.yaml
+lexington-standard,Lexington Standard,"Lexington, Kentucky",1900-01-27,1911-12-16,sn83025729,existing,from set-sources.py / papers.yaml
+lexington-weekly-news,Lexington Weekly News,"Lexington, Kentucky",1912-03-15,1912-08-17,sn86069070,existing,from set-sources.py / papers.yaml
+liberator-los-angeles,The Liberator,"Los Angeles, California",1901-02-01,1913-09-05,sn2012271153,likely,From Wikidata and Wikipedia; the California Digital Newspaper Collection uses the same id. Not in the LOC catalog
+lincoln-tribune,The Lincoln Tribune,"Clearview, Oklahoma",1904-09-17,1904-12-17,sn83025117,match,
+louisville-leader,The Louisville Leader,"Louisville, Kentucky",1917-11-10,1930-12-27,sn86069223,match,
+mcdowell-times,McDowell Times,"Keystone, West Virginia",1913-05-09,1918-11-01,sn86092050,existing,from set-sources.py / papers.yaml
+metropolis-weekly-gazette,Metropolis Weekly Gazette,"Metropolis, Illinois",1911-07-21,1922-12-22,sn89080007,existing,from set-sources.py / papers.yaml
+minnesota-messenger,The Minnesota Messenger (Minneapolis Messenger),"Minneapolis, Minnesota",1921-05-07,1924-02-09,sn90060139,match,"Mastheads: The Minneapolis Messenger to Apr. 1 1922 (sn90060138), The Minnesota Messenger from Apr. 15 1922 (sn90060139). 49 issues vs 95; filed under the Minnesota Messenger"
+montana-plaindealer,Montana Plaindealer,"Helena, Montana",1906-03-16,1911-09-08,sn84036199,existing,from set-sources.py / papers.yaml
+muskogee-cimeter,Muskogee Cimeter,"Muskogee, Oklahoma",1904-06-02,1920-08-27,sn83025060,existing,from set-sources.py / papers.yaml
+muskogee-lantern,The Muskogee Lantern,"Muskogee, Oklahoma",1930-01-11,1930-01-25,sn83025097,match,
+nashville-globe,Nashville Globe,"Nashville, Tennessee",1907-01-11,1918-12-27,sn86064259,existing,from set-sources.py / papers.yaml
+national-advocate,The National Advocate,"Minneapolis–St. Paul, Minnesota",1917-07-27,1924-08-22,sn90060154,match,
+national-forum,The National Forum,"Washington, D.C.",1910-05-28,1910-11-12,sn82015056,existing,from set-sources.py / papers.yaml
+negro-star,Negro Star,"Wichita, Kansas",1920-05-07,1930-12-26,sn85032569,match,
+negro-world,The Negro World,"New York, New York",1921-02-12,1930-12-27,sn84037003,match,New York 1917-1933
+new-age-butte,The New Age (Butte),"Butte, Montana",1902-05-30,1903-02-07,sn84036148,existing,from set-sources.py / papers.yaml
+new-york-age,New York Age,"New York, New York",1905-01-05,1930-12-27,sn83030005,match,1887-1953
+norfolk-journal-and-guide,Norfolk Journal and Guide,"Norfolk, Virginia",1916-09-30,1926-12-25,sn86091462,likely,Norfolk Journal and Guide 19??-1931 (earliest-starting record; described from 1921 issue). Wikipedia LCCN sn95079582 is the 1991- New Journal & Guide
+northwestern-bulletin,Northwestern Bulletin,"St. Paul, Minnesota",1922-03-11,1924-01-05,sn90060931,existing,from set-sources.py / papers.yaml
+northwestern-bulletin-appeal,Northwestern Bulletin-Appeal,"St. Paul, Minnesota",1924-01-12,1925-08-15,sn90060932,existing,from set-sources.py / papers.yaml
+northwestern-vine,The Northwestern Vine,"Minneapolis–St. Paul, Minnesota",1902-10-04,1903-10-10,sn90060184,match,
+oakland-sunshine,Oakland Sunshine,"Oakland, California",1915-03-20,1922-02-25,sn84025837,existing,from set-sources.py / papers.yaml
+ohio-state-monitor,The Ohio State Monitor,"Columbus, Ohio",1918-09-14,1920-05-22,sn88077669,match,
+oklahoma-city-guide,The Guide,"Oklahoma City, Oklahoma",1900-01-04,1903-08-01,sn83025110,existing,from set-sources.py / papers.yaml
+oklahoma-guide,The Oklahoma Guide,"Guthrie, Oklahoma",1904-01-07,1922-04-13,sn83025066,match,
+oklahoma-safeguard,The Oklahoma Safeguard,"Guthrie, Oklahoma",1905-02-02,1906-12-20,sn83025056,match,
+oklahoma-sun,The Oklahoma Sun,"Tulsa, Oklahoma",1921-08-03,1921-08-24,sn93050593,match,
+oklahoma-tribune,The Oklahoma Tribune,"Oklahoma City, Oklahoma",1907-06-21,1910-04-16,sn95076328,match,
+omaha-monitor,The Monitor,"Omaha, Nebraska",1915-07-03,1928-11-30,00225879,existing,from set-sources.py / papers.yaml
+paden-press,The Paden Press,"Paden, Oklahoma",1908-04-25,1908-08-29,sn83025004,match,
+paden-times,The Paden Times,"Paden, Oklahoma",1907-04-06,1907-07-27,sn83025003,match,
+palladium,The Palladium,"St. Louis, Missouri",1903-01-10,1903-05-30,sn84020234,existing,from set-sources.py / papers.yaml
+palmetto-leader,The Palmetto Leader,"Columbia, South Carolina",1925-01-10,1930-12-20,sn93067919,match,Confirmed on the University of South Carolina title page
+peoples-elevator,The Peoples Elevator,"Guthrie, Oklahoma",1922-04-20,1922-12-28,sn83025058,match,
+peoples-recorder,The People's Recorder,"Columbia, South Carolina",1900-01-13,1909-09-11,sn83025797,existing,from set-sources.py / papers.yaml
+philadelphia-tribune,The Philadelphia Tribune,"Philadelphia, Pennsylvania",1912-01-06,1919-12-27,sn83045144,match,1884-current
+phoenix-tribune,Phoenix Tribune,"Phoenix, Arizona",1918-08-03,1931-03-01,sn96060881,existing,from set-sources.py / papers.yaml
+pioneer-press,The Pioneer Press,"Martinsburg, West Virginia",1911-01-07,1917-09-22,sn83025146,existing,from set-sources.py / papers.yaml
+pittsburgh-courier,Pittsburgh Courier,"Pittsburgh, Pennsylvania",1911-03-25,1924-12-27,sn83045181,match,The Pittsburgh Courier 1910-Aug. 1950 (checked in LOC MARC)
+pittsburgh-plain-dealer,The Pittsburg Plain Dealer,"Pittsburg, Kansas",1900-01-06,1900-05-12,sn84029141,likely,"From Wikipedia's Kansas list (LOC: Pittsburg, Kan., 1899-1900). The January 6, 1900 masthead reads Pittsburg, Kansas; the live site says Pittsburgh, Pennsylvania"
+plaindealer,Plaindealer,"Topeka, Kansas",1900-01-05,1923-12-28,sn85067152,match,"Mastheads: The Plaindealer, Jan. 5 1900 (sn84025820, to Mar. 9 1900: 10 issues), The Topeka Plaindealer by June 1900 (1,232 issues). Filed under the Topeka Plaindealer"
+portland-new-age,The New Age (Portland),"Portland, Oregon",1905-12-23,1907-03-30,sn83025107,existing,from set-sources.py / papers.yaml
+professional-world,The Professional World,"Columbia, Missouri",1901-11-01,1903-12-25,sn89066321,existing,from set-sources.py / papers.yaml
+raleigh-independent,Raleigh Independent,"Raleigh, North Carolina",1918-12-21,1920-12-28,sn92072995,existing,from set-sources.py / papers.yaml
+richmond-planet,Richmond Planet,"Richmond, Virginia",1900-01-06,1930-12-27,sn84025841,existing,from set-sources.py / papers.yaml
+rising-son,The Rising Son,"Kansas City, Missouri",1900-01-27,1907-12-28,sn83025494,existing,from set-sources.py / papers.yaml
+savannah-tribune,Savannah Tribune,"Savannah, Georgia",1900-01-06,1922-12-28,sn84020323,match,1876-1960
+seattle-caytons-weekly,Cayton's Weekly,"Seattle, Washington",1917-07-14,1920-12-18,sn87093353,existing,from set-sources.py / papers.yaml
+seattle-enterprise,The Enterprise,"Seattle, Washington",1926-10-08,1928-12-27,sn87093375,likely,"The Enterprise, ?-1930 (LOC MARC). Preceded by Seattle Enterprise sn87093376, which may cover the earliest issues"
+seattle-republican,Seattle Republican,"Seattle, Washington",1900-01-19,1913-05-02,sn84025811,existing,from set-sources.py / papers.yaml
+sedalia-times,Sedalia Times,"Sedalia, Missouri",1901-08-31,1905-02-04,sn84020293,existing,from set-sources.py / papers.yaml
+sedalia-weekly-conservator,Sedalia Weekly Conservator,"Sedalia, Missouri",1903-05-08,1908-09-21,sn89067598,existing,from set-sources.py / papers.yaml
+southern-indicator,Southern Indicator,"Columbia, South Carolina",1913-02-15,1923-02-03,sn83025803,existing,from set-sources.py / papers.yaml
+springfield-forum,The Forum,"Springfield, Illinois",1906-02-03,1917-06-30,sn86086415,existing,from set-sources.py / papers.yaml
+st-louis-argus,St. Louis Argus,"St. Louis, Missouri",1915-01-08,1925-12-25,sn94081607,likely,"From Wikipedia's Missouri list (LOC microfilm record, 1912-). A second LOC record is sn84025916"
+st-louis-palladium,St. Louis Palladium,"St. Louis, Missouri",1903-06-06,1907-10-05,sn84020235,existing,from set-sources.py / papers.yaml
+st-paul-appeal,The Appeal,"St. Paul, Minnesota",1900-01-06,1923-11-24,sn83016810,existing,from set-sources.py / papers.yaml
+st-paul-echo,St. Paul Echo,"St. Paul, Minnesota",1925-11-07,1927-06-25,sn90059272,existing,from set-sources.py / papers.yaml
+st-paul-negro-world,The Negro World (St. Paul),"St. Paul, Minnesota",1900-03-10,1900-06-09,sn86058057,existing,from set-sources.py / papers.yaml
+state-ledger,State Ledger,"Topeka, Kansas",1900-01-06,1906-06-16,sn85067106,existing,from set-sources.py / papers.yaml
+tulsa-guide,The Tulsa Guide,"Tulsa, Oklahoma",1906-09-08,1906-10-20,sn93050465,match,
+tulsa-star,Tulsa Star,"Tulsa, Oklahoma",1913-04-11,1921-01-29,sn86064118,existing,from set-sources.py / papers.yaml
+tulsa-weekly-planet,Tulsa Weekly Planet,"Tulsa, Oklahoma",1912-07-18,1912-09-12,sn93050466,likely,"From Wikipedia's Oklahoma list (LOC: Tulsa, Okla., 191?-19??)"
+twin-city-guardian,The Twin City Guardian,"Minneapolis–St. Paul, Minnesota",1918-01-05,1920-01-17,sn83045427,likely,From Wikipedia's Minnesota list. The old value sn83016810 is The Appeal (St. Paul)
+twin-city-herald,Twin-City Herald,"Minneapolis, Minnesota",1927-04-30,1927-06-25,sn90060227,existing,from set-sources.py / papers.yaml
+twin-city-star,Twin City Star,"Minneapolis, Minnesota",1910-06-02,1919-01-25,sn90060427,existing,from set-sources.py / papers.yaml
+voice-of-the-people,Voice of the People,"Laurel, Mississippi",1926-06-14,1926-10-25,sn89065000,existing,from set-sources.py / papers.yaml
+wagoner-echo,The Wagoner Echo,"Wagoner, Oklahoma",1904-07-28,1904-11-19,sn96087761,match,
+washington-bee,Washington Bee,"Washington, D.C.",1905-01-07,1922-01-21,sn84025891,match,
+washington-daily-american,Washington Daily American,"Washington, D.C.",1924-12-10,1925-11-10,dp_washington_daily_american,local,"Local id (dp_ + slug): no LCCN exists at LOC, Wikipedia or the Howard catalog. Masthead reads ""The Daily Washington American"", ""Oldest Colored Daily in the United States"", Vol. 7 in 1925, second-class entry Mar. 6, 1922. Howard catalogs it as The Washington Daily American (American Publicity Bureau; ed. Eugene C. Davidson)"
+washington-tribune,Washington Tribune,"Washington, D.C.",1921-05-14,1935-12-31,sn87062236,existing,from set-sources.py / papers.yaml
+weekly-progress,The Weekly Progress,"Muskogee, Oklahoma",1926-05-27,1926-10-07,sn83025096,match,
+western-outlook,Western Outlook,"Oakland, California",1926-05-15,1928-05-26,sn84025815,match,
+western-world,The Western World,"Oklahoma City, Oklahoma",1903-04-23,1904-07-14,sn83025073,match,
+wewoka-and-lima-courier,The Wewoka and Lima Courier,"Wewoka, Oklahoma",1913-10-03,1914-01-30,sn83025023,match,
+wichita-searchlight,Wichita Searchlight,"Wichita, Kansas",1900-06-02,1912-10-26,sn85032585,existing,from set-sources.py / papers.yaml
+wisconsin-enterprise-blade,The Wisconsin Enterprise-Blade,"Milwaukee, Wisconsin",1925-01-10,1930-11-01,sn84025843,existing,from set-sources.py / papers.yaml
+wisconsin-weekly-advocate,Wisconsin Weekly Advocate,"Milwaukee, Wisconsin",1900-01-04,1907-09-19,sn84025861,existing,from set-sources.py / papers.yaml
+wisconsin-weekly-blade,Wisconsin Weekly Blade,"Madison, Wisconsin",1916-06-08,1922-09-02,sn84025842,existing,"from set-sources.py / papers.yaml. LOC and the September 2, 1922 masthead say Madison; the live site says Milwaukee"
