@@ -1,0 +1,387 @@
+[
+ {
+  "id": "twin-city-star/1913-05-16/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Profile of Freedmen's Aid Society secretary Dr. Penn describing the Methodist jubilee offering of $500,000 to mark fifty years of emancipation.",
+  "quote": "",
+  "people": [
+   "Dr. Penn",
+   "Freedmen's Aid Society"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; begins mid-article; OCR 'fifthteen' for fiftieth"
+ },
+ {
+  "id": "baltimore-afro-american/1913-05-24/p1/a4",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "First Anniversary of Washington Y.M.C.A.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Senator Works",
+   "Lewis E. Johnson"
+  ],
+  "event_date": "1913-05",
+  "notes": "Only Senator Works's remark on progress in 'the past fifty years'"
+ },
+ {
+  "id": "washington-bee/1913-05-24/p2/a2",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Letters of Nick Chiles and Senator Tillman",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Benjamin Tillman",
+   "Nick Chiles"
+  ],
+  "event_date": "",
+  "notes": "Begins with unrelated census item"
+ },
+ {
+  "id": "chicago-defender/1913-05-31/p4/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Blease",
+   "Vardaman",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Essay on race problem; 'fifty years of freedom' passing phrase; headline not found"
+ },
+ {
+  "id": "denver-star/1913-05-31/p7/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Big State Exhibition",
+  "description": "News that New York Governor Sulzer signed a $25,000 appropriation for a fiftieth-anniversary emancipation exhibition, with the full text of the act.",
+  "quote": "The sum of $25,000 or as much thereof as may be necessary for the accomplishment of the above specified purpose is hereby appropriated.",
+  "people": [
+   "William Sulzer",
+   "Sumner H. Lark",
+   "Senator Carswell"
+  ],
+  "event_date": "1913-05",
+  "notes": "Reprinted in Broad Ax and Cleveland Gazette"
+ },
+ {
+  "id": "indianapolis-freeman/1913-05-31/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; one paragraph notes Pennsylvania's $20,000 for its fifty-years-of-freedom exposition"
+ },
+ {
+  "id": "iowa-bystander/1913-06-06/p1/a5",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Welcome to the Old Soldiers",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-06",
+  "notes": "Welcome to G.A.R. veterans; cites fifty years since the Proclamation and asks for equal justice"
+ },
+ {
+  "id": "plaindealer/1913-06-06/p1/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Race Progress in Fifty Years (series)",
+  "description": "Installment in a series on race progress in fifty years, surveying Black churches built since emancipation and the church's role in uplift.",
+  "quote": "No people have made greater advancement in Christian and moral character.",
+  "people": [
+   "Dunbar",
+   "Tanner"
+  ],
+  "event_date": "",
+  "notes": "Opens mid-article; headline of this installment not clear"
+ },
+ {
+  "id": "baltimore-afro-american/1913-06-07/p6/a4",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Maryland Episcopal diocese resolution honoring Black Americans' progress at the semi-centennial of the Emancipation Proclamation and recalling the diocese's early Black clergy.",
+  "quote": "",
+  "people": [
+   "Rev. Dr. Bragg",
+   "Bishop Holly",
+   "Bishop Whittingham"
+  ],
+  "event_date": "1913-06",
+  "notes": "Headline missing; resolution continues in page_text_after"
+ },
+ {
+  "id": "plaindealer/1913-06-13/p1/a3",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Governor Hodges at State Industrial University",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Governor Hodges"
+  ],
+  "event_date": "",
+  "notes": "Passing line about not rehearsing 'fifty years of freedom'; begins and continues mid-article"
+ },
+ {
+  "id": "chicago-defender/1913-06-14/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Illinois Appropriation",
+  "description": "Editorial doubting what Illinois Black citizens could usefully exhibit at a state fifty-years display, noting a Milwaukee jubilee banquet.",
+  "quote": "Let us celebrate, not so much to show what we have done, as to get together and formulate plans for the great work ahead of us.",
+  "people": [],
+  "event_date": "",
+  "notes": "Appropriation question debated before bill passed"
+ },
+ {
+  "id": "colorado-statesman/1913-06-14/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Pennsylvania House bill to extend the Philadelphia emancipation celebration from one week to six weeks, amid opposition to further funds.",
+  "quote": "",
+  "people": [
+   "Representative Bass",
+   "S. B. Scott"
+  ],
+  "event_date": "1913-06-04",
+  "notes": "Headline missing; original appropriation $20,000, $75,000 pending"
+ },
+ {
+  "id": "plaindealer/1913-06-20/p5/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Negro Educational Congress and Its Object",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-07",
+  "notes": "Kansas City congress; 'half century of freedom' passing; text starts mid-article"
+ },
+ {
+  "id": "chicago-broad-ax/1913-06-21/p1/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Major Robert R. Jackson, The Fearless Representative in the Legislature of Illinois",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert R. Jackson"
+  ],
+  "event_date": "",
+  "notes": "Record of legislator; one item says he passed the $25,000 fiftieth-anniversary bill; text interleaved with bank story"
+ },
+ {
+  "id": "chicago-broad-ax/1913-06-21/p1/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Hew to the Line; Let the Chips Fall Where They May",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Sulzer"
+  ],
+  "event_date": "",
+  "notes": "Praise of Sulzer; $25,000 commission is one of three laws cited; reprints Albany Argus"
+ },
+ {
+  "id": "indianapolis-freeman/1913-06-21/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1913-06",
+  "notes": "Editorial column; one paragraph notes New York's $25,000 for fiftieth anniversary and asks about Indiana"
+ },
+ {
+  "id": "washington-bee/1913-06-21/p6/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "He Congratulates Governor Sulzer",
+  "description": "Letter from New York describing the nine-member Black commission, a September exhibit and parade funded by Sulzer's $25,000 appropriation.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "Robert N. Wood"
+  ],
+  "event_date": "",
+  "notes": "Headline in text; beginning is unrelated text"
+ },
+ {
+  "id": "nashville-globe/1913-06-27/p6/a16",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The National Negro Business League",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "S. Laing Williams",
+   "Mayor Blankenburg"
+  ],
+  "event_date": "1913-08-20",
+  "notes": "Philadelphia meeting called Fiftieth Anniversary Year of Freedom"
+ },
+ {
+  "id": "plaindealer/1913-06-27/p1/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Fifty Years Ago and Now",
+  "description": "Reprinted essay by Ida C. Craig weighing Black economic gains since emancipation against the slavery-era denial of property.",
+  "quote": "",
+  "people": [
+   "Ida C. Craig"
+  ],
+  "event_date": "",
+  "notes": "Credited to National Review; continues in page_text_after"
+ },
+ {
+  "id": "chicago-broad-ax/1913-06-28/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Final sections of the Illinois bill appropriating $25,000 for a fiftieth-anniversary celebration, with Governor Dunne expected to sign and name commissioners.",
+  "quote": "",
+  "people": [
+   "Edward F. Dunne"
+  ],
+  "event_date": "1915",
+  "notes": "Continuation of bill text; see companion article with headline"
+ },
+ {
+  "id": "chicago-broad-ax/1913-06-28/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Movement on Foot to Start a National Exposition to Celebrate the Fiftieth Anniversary of the Freedom of the Slaves",
+  "description": "Report of a push to make Illinois's 1915 emancipation exposition national, asking Governor Dunne to name Medill McCormick to the commission.",
+  "quote": "The real friends of the Negro Race believe that the event is too important to be annihilated by several minor expositions in various states.",
+  "people": [
+   "Beauregard F. Moseley",
+   "Medill McCormick",
+   "Edward F. Dunne",
+   "A. J. Carey"
+  ],
+  "event_date": "1915",
+  "notes": "Text cut off at end"
+ },
+ {
+  "id": "chicago-broad-ax/1913-06-28/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Both Branches of the Legislature of Illinois Have Appropriated $25,000 to Enable the Afro-Americans Residing in This State to Celebrate the Fiftieth Anniversary of Freedom in 1915",
+  "description": "Illinois legislature passes $25,000 for a 1915 fiftieth-anniversary exposition, with bill text and demands that Dunne appoint serious commissioners including a Black woman.",
+  "quote": "",
+  "people": [
+   "Edward F. Dunne"
+  ],
+  "event_date": "1915",
+  "notes": "Headline from text and page_text_before; bill continues in next article"
+ },
+ {
+  "id": "chicago-defender/1913-06-28/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "National Baptist Convention Jubilee Celebration",
+  "description": "Plans for the National Baptist Convention's Nashville jubilee and exposition titled Fifty Years of Freedom, with state commissioners collecting exhibits.",
+  "quote": "The official name of the occasion would be Fifty Years of Freedom.",
+  "people": [
+   "E. C. Morris"
+  ],
+  "event_date": "1913-09-17",
+  "notes": "Special to the Defender; widely reprinted; trailing Galesburg items are unrelated"
+ },
+ {
+  "id": "indianapolis-freeman/1913-06-28/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Editorial column; one paragraph on Pennsylvania's $20,000 plus $75,000 for the fiftieth-anniversary celebration; masthead text at start"
+ },
+ {
+  "id": "philadelphia-tribune/1913-06-28/p1/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mr. Bass Won His Spurs at the Legislature",
+  "description": "Praise for Pennsylvania legislator Harry Bass for securing the emancipation celebration funds and inspiring New Jersey and New York appropriations.",
+  "quote": "",
+  "people": [
+   "Harry W. Bass"
+  ],
+  "event_date": "",
+  "notes": "Reprinted widely; emancipation funding is one of several achievements"
+ }
+]

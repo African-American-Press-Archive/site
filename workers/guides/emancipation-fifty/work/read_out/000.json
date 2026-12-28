@@ -1,0 +1,379 @@
+[
+ {
+  "id": "advocate/1911-01-05/p1/a14",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Segregation Responsible in Large Measure for Progress of Race Is Opinion of Dr. Lyon",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ernest Lyon",
+   "Robert H. Terrell",
+   "Harry S. Cummings"
+  ],
+  "event_date": "1911-01-02",
+  "notes": "Emancipation Day address (48th anniversary); resolution praises proposed 1913 exposition; main focus is Lyon's segregation remarks; headline from text, not 'A HELPING HAND'"
+ },
+ {
+  "id": "chicago-broad-ax/1911-01-14/p3/a2",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Rev. Dr. William M. Moss",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brooklyn 47th-anniversary Emancipation Day sermon; no fifty-year framing"
+ },
+ {
+  "id": "chicago-broad-ax/1911-01-14/p3/a1",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Afro-Americans Honor Lincoln",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brooklyn 47th-anniversary celebration; routine Emancipation Day"
+ },
+ {
+  "id": "advocate/1911-01-19/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Former Recorder Heads Reorganized Lincoln Memorial Building Co.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John C. Dancy",
+   "T. J. Calloway",
+   "Walter A. Pinchback"
+  ],
+  "event_date": "1911-01",
+  "notes": "Business item; Lincoln Arcade promised for the 1913 semi-centennial; only incidental"
+ },
+ {
+  "id": "plaindealer/1911-01-20/p7/a3",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local news column; routine Emancipation Day mention"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "How Should the Fiftieth Anniversary of the Freedom of the Negro Be Celebrated?",
+  "description": "Symposium letters from Evans, Moton, Pettiford and others on how to mark 1913, mostly urging an exposition of racial progress.",
+  "quote": "",
+  "people": [
+   "W. Bruce Evans",
+   "R. R. Moton",
+   "W. R. Pettiford",
+   "John W. Thompson"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; OCR renders 'fiftieth' as 'fifteenth'; continues in following article"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "How the Fiftieth Anniversary Should Be Celebrated (continued)",
+  "description": "Further symposium replies from Scarborough, Hall and Brascher; Brascher wants federal aid and a permanent memorial at Douglass's Cedar Hill.",
+  "quote": "",
+  "people": [
+   "W. S. Scarborough",
+   "George C. Hall",
+   "N. D. Brascher",
+   "Booker T. Washington",
+   "Frederick Douglass"
+  ],
+  "event_date": "",
+  "notes": "Continuation of symposium; first byline cut off by splitting"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a4",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "By Prof. John Hope, Atlanta Baptist College",
+  "description": "Symposium letter from John Hope urging an exposition run by a broad committee, plus local celebrations nationwide.",
+  "quote": "",
+  "people": [
+   "John Hope"
+  ],
+  "event_date": "",
+  "notes": "Short fragment; continues after unrelated filler; Moorland letter follows"
+ },
+ {
+  "id": "wichita-searchlight/1911-01-21/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Segregation is a God-send",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Report of Lyon's segregation speech; no fifty-year framing"
+ },
+ {
+  "id": "nashville-globe/1911-01-27/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Business League committee advises community plan for fiftieth anniversary",
+  "description": "National Negro Business League executive committee drops the central exposition, urging local celebrations and low expectations of federal help.",
+  "quote": "Probably the most important matter and of general interest to the public, discussed was the celebration of the Fiftieth Anniversary of the freedom of the Negro people.",
+  "people": [
+   "Booker T. Washington",
+   "J. C. Napier",
+   "Emmett J. Scott",
+   "National Negro Business League"
+  ],
+  "event_date": "1911-01-12",
+  "notes": "Headline is the subhead; wide reprint (7 papers); text truncated by my read at 2500 chars"
+ },
+ {
+  "id": "chicago-defender/1911-02-04/p2/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "George C. Hall"
+  ],
+  "event_date": "",
+  "notes": "Editorial page, OCR badly garbled; fragments reference comment on how to celebrate the Fiftieth Negro anniversary"
+ },
+ {
+  "id": "advocate/1911-02-09/p4/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Nation's Capital",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John C. Dancy"
+  ],
+  "event_date": "",
+  "notes": "Washington column; one paragraph says Business League abandoned central exposition for local celebrations in October 1913, and Bible college plans a demonstration"
+ },
+ {
+  "id": "oklahoma-guide/1911-02-09/p3/a6",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Epistolae Pelitanea",
+  "description": "Business League committee resolutions urging Fiftieth Anniversary Week observances and state-apportioned federal funds, if Congress grants any.",
+  "quote": "",
+  "people": [
+   "National Negro Business League"
+  ],
+  "event_date": "",
+  "notes": "OCR very garbled, interleaved with ads; start of resolutions is in page_text_before"
+ },
+ {
+  "id": "indianapolis-freeman/1911-02-11/p4/a1",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorial paragraphs",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Editorial column; no fifty-year content in visible text"
+ },
+ {
+  "id": "iowa-bystander/1911-03-10/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Commemorative Society Formed in Washington",
+  "description": "Describes the new society's plan for a national 1913 jubilee in Washington, with permanent buildings and a hall of fame.",
+  "quote": "",
+  "people": [
+   "Jesse Lawson",
+   "W. W. Mayle",
+   "Edward L. Scott"
+  ],
+  "event_date": "",
+  "notes": "Middle section of Oliver Randolph's story; headline from the adjacent piece; overlaps article 15 and Forum reprint"
+ },
+ {
+  "id": "iowa-bystander/1911-03-10/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Emancipation Commemorative Society Formed in Washington",
+  "description": "Washington leaders organize a society for a national 1913 jubilee, with a permanent hall, library, art gallery and hall of fame.",
+  "quote": "show to the best advantage the progress of the race since emancipation",
+  "people": [
+   "Jesse Lawson",
+   "W. W. Mayle",
+   "Edward L. Scott",
+   "Oliver Randolph"
+  ],
+  "event_date": "1911-03",
+  "notes": "Headline taken from text; reprinted in Springfield Forum"
+ },
+ {
+  "id": "springfield-forum/1911-03-11/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Emancipation Commemorative Society: Proposed Building",
+  "description": "Second half of the Washington society's plan: a permanent building with auditorium, library, industrial hall, art gallery and hall of fame.",
+  "quote": "",
+  "people": [
+   "Jesse Lawson",
+   "W. W. Mayle"
+  ],
+  "event_date": "",
+  "notes": "Continuation of same story as Iowa Bystander; headline in text is 'Proposed Building to Be Erected'; OCR dates garbled"
+ },
+ {
+  "id": "wichita-searchlight/1911-03-11/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Washington Jubilee Planned for 1913",
+  "description": "Colored people in Virginia, Delaware and Maryland asked to join Washington in a 1913 emancipation jubilee, with memorials and a Rodenberg commission bill.",
+  "quote": "",
+  "people": [
+   "Rodenberg"
+  ],
+  "event_date": "1911-03",
+  "notes": "Headline is page dateline; item is short paragraph at top of text"
+ },
+ {
+  "id": "washington-bee/1911-03-18/p1/a16",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Paragraphic News",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Russian serf jubilee and Lincoln call-for-troops item only; no Negro fifty-year content"
+ },
+ {
+  "id": "cleveland-gazette/1911-03-25/p1/a18",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Negro Business League"
+  ],
+  "event_date": "1911-01",
+  "notes": "Column of clippings; one item (from Western Star) reports league recommending local Fiftieth Anniversary Week in October 1913 instead of central exposition"
+ },
+ {
+  "id": "savannah-tribune/1911-04-01/p11/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "News of the Nation's Capital",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. R. Wright"
+  ],
+  "event_date": "",
+  "notes": "Washington column; one paragraph on R. R. Wright coming to push semi-centennial celebration and Washington's jubilee plan modeled on Russian serf anniversary"
+ },
+ {
+  "id": "advocate/1911-04-06/p1/a3",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Day Celebrated Monday",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Richmond, Va. fall-of-city Emancipation Day sermon; no fifty-year framing"
+ },
+ {
+  "id": "richmond-planet/1911-04-22/p4/a11",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "True Reformers' Failure",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "True Reformers Bank failure"
+ },
+ {
+  "id": "indianapolis-freeman/1911-04-29/p3/a12",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Navasota, Texas",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Texas news and editorial on Japanese alliance"
+ },
+ {
+  "id": "st-paul-appeal/1911-04-29/p3/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Doings in and About the Great Flour City",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Afro-American Women's Association"
+  ],
+  "event_date": "",
+  "notes": "Social column; one line announces a drama 'Fifty Years of Freedom or From Cabin to Congress'; not clearly anniversary-linked"
+ }
+]

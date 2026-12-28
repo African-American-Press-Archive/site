@@ -1,0 +1,430 @@
+[
+ {
+  "id": "new-york-age/1913-11-06/p3/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Emancipation Commission of New Jersey"
+  ],
+  "event_date": "",
+  "notes": "Newark column; one line on NJ Emancipation Commission calling a stenographer to fill a post"
+ },
+ {
+  "id": "new-york-age/1913-12-11/p3/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Oswald Garrison Villard",
+   "Committee of One Hundred",
+   "George E. Cannon"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Jersey City item on Jan 1 emancipation celebration at Lincoln High School; buried in Westfield/Jersey City column"
+ },
+ {
+  "id": "new-york-age/1913-12-11/p4/a9",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Key West column; routine Emancipation Day plans, no fifty-year framing"
+ },
+ {
+  "id": "new-york-age/1913-12-11/p8/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "C. E. Wilson"
+  ],
+  "event_date": "1913-12",
+  "notes": "Jamaica/Long Island column; Rev. Wilson spoke on 'Fifty Years of Freedom and Its Effect' at Hempstead emancipation celebration; rest is ads and church items"
+ },
+ {
+  "id": "new-york-age/1914-01-01/p3/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Traverse A. Spraggs",
+   "Oswald Garrison Villard",
+   "Florence Randolph",
+   "M. L. Harvey",
+   "Committee of One Hundred"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Jersey City program for the 51st anniversary of emancipation, with address 'After Fifty Years of Freedom What Next?'; item inside a social column"
+ },
+ {
+  "id": "new-york-age/1914-01-08/p4/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Stover Post No. 1 G.A.R."
+  ],
+  "event_date": "1913-12-31",
+  "notes": "Portsmouth NH item on 51st anniversary observance; brief"
+ },
+ {
+  "id": "new-york-age/1914-01-08/p7/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Manhattan Y. M. C. A. Notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Oswald Garrison Villard",
+   "Harry T. Burleigh",
+   "Thomas Jefferson Bell"
+  ],
+  "event_date": "1914-01-04",
+  "notes": "Manhattan YMCA sixth annual Emancipation Proclamation celebration; routine annual event, no fifty-year framing; OCR garbled"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-11/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editor's denunciation of Rev. A. J. Carey and T. W. Swann of the Illinois fifty-years-of-freedom commission, with a Baptist leader's complaint of exclusion.",
+  "quote": "",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "Rev. Fisher",
+   "National Baptist Convention",
+   "Illinois State Commission"
+  ],
+  "event_date": "1914-07",
+  "notes": "Headline in field belongs to a different part; starts mid-article ('E.'). Quotes earlier Broad Ax attacks. Heavy invective"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-11/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hew to the Line; Let the Chips Fall Where They May",
+  "description": "Broad Ax account of the Illinois commission moving headquarters out of Carey's Institutional Church, with Carey and Swann furious and the editor demanding they be removed.",
+  "quote": "the Illinois State Commission must be reorganized, that Messrs. Carey and Swann must be separated from all official connection with it",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "Bishop Samuel Fallows",
+   "Gov. Edward F. Dunne"
+  ],
+  "event_date": "1914-07",
+  "notes": "Standing column heading; continues in page_text_after"
+ },
+ {
+  "id": "chicago-broad-ax/1915-01-23/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Governor Dunne Turns His Back on the Illinois State Commission",
+  "description": "Broad Ax reports Gov. Dunne refusing more money for the Illinois commission and a $150,000 federal bill for the fifty-years celebration, urging that Swann and Carey be removed.",
+  "quote": "NO MONEY SHOULD BE APPROPRIATED TO BE EXPENDED IN THAT DIRECTION UNLESS THE ILLINOIS STATE COMMISSION IS RE-ORGANIZED BY ELIMINATING COL. SWANN AND BROTHER CAREY FROM IT.",
+  "people": [
+   "Thomas Wallace Swann",
+   "Archibald J. Carey",
+   "Edward F. Dunne",
+   "Lawrence Y. Sherman",
+   "James Hale Porter",
+   "George W. Ford"
+  ],
+  "event_date": "1915-01",
+  "notes": "Headline taken from page; partisan, invective-laden; first line is a front-page summary"
+ },
+ {
+  "id": "chicago-broad-ax/1915-01-23/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax charges that Gov. Dunne and the commission have killed the goose that laid the golden egg, and opposes Sherman's $150,000 bill unless Carey and Swann are removed.",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann",
+   "Archibald J. Carey",
+   "Edward F. Dunne",
+   "Lawrence Y. Sherman"
+  ],
+  "event_date": "1915-01",
+  "notes": "First paragraph is stray text from a health item; continues in page_text_after (Mayor Harrison and censor board)"
+ },
+ {
+  "id": "chicago-broad-ax/1915-02-06/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Report of the Commission to Celebrate Fifty Years of Freedom",
+  "description": "Broad Ax itemizes the Illinois commission's spending, almost $8,000 in six months with over 40 percent allegedly going to Swann, and demands no more public money.",
+  "quote": "more than forty per cent of that sum found its way into the pockets of the Hon. Thomas Wallace Swann",
+  "people": [
+   "Thomas Wallace Swann",
+   "Archibald J. Carey",
+   "James Hale Porter",
+   "Julius F. Taylor",
+   "James J. Brady"
+  ],
+  "event_date": "1915-01-12",
+  "notes": "Headline reconstructed from fragmented page_text_after; text begins mid-sentence; invective"
+ },
+ {
+  "id": "chicago-broad-ax/1915-03-20/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Swann and Carey Fail to Receive $150,000 from Congress",
+  "description": "Broad Ax gloats that the $150,000 federal fifty-years-of-freedom bill died in committee after it circulated its expos\u00e9 of the Illinois commission's spending.",
+  "quote": "the bill to fall fast to sleep in the committee room and at no time after that was any member of congress able to pump any life into it",
+  "people": [
+   "Thomas Wallace Swann",
+   "Archibald J. Carey",
+   "Illinois State Commission"
+  ],
+  "event_date": "1915-03",
+  "notes": "Headline from article's own head (field); text begins mid-article; continues in page_text_after"
+ },
+ {
+  "id": "chicago-broad-ax/1915-03-27/p1/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann",
+   "Julius F. Taylor"
+  ],
+  "event_date": "",
+  "notes": "Broad Ax Chicago mayoral politics column; one paragraph says Swann returned from Washington after failing to get $150,000 for the fifty-years celebration"
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-01/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax argues Illinois should not appropriate another $25,000 for Swann's fifty-years-of-freedom celebration, since he does not represent Black advancement.",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann",
+   "Archibald J. Carey"
+  ],
+  "event_date": "1915-05",
+  "notes": "Mostly one paragraph; rest is unrelated filler (kissing pastor item); text begins mid-article"
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-01/p4/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Chicago Day at the Lincoln Half Century Anniversary Exposition",
+  "description": "Notice that Chicago's council, on Ald. DePriest's first resolution, set Aug. 23 as Chicago Day at the Lincoln Half Century Anniversary Exposition, which the President would open.",
+  "quote": "Alderman DePriest is the first member of his race to be elected to the city council in Chicago",
+  "people": [
+   "Oscar DePriest",
+   "Mayor Thompson",
+   "Edward F. Dunne"
+  ],
+  "event_date": "1915-08-23",
+  "notes": "Marked '\u2014Adv.' (promotional notice); begins mid-article among twilight sleep and legal items; embedded paragraph"
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-08/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax demands the legislature withhold funds for the Lincoln Jubilee until Gov. Dunne removes Carey and Swann, who are accusing each other of dishonesty.",
+  "quote": "",
+  "people": [
+   "Archibald J. Carey",
+   "Thomas Wallace Swann",
+   "Edward F. Dunne",
+   "Mayor William Hale Thompson"
+  ],
+  "event_date": "1915-05",
+  "notes": "Starts mid-article; the second and third paragraphs are about Carey's alleged misconduct and a Thompson appointment, mostly off-topic"
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-22/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax reprints a Springfield newspaper story on a saloonkeeper's suit against commission officers Swann and Ford over loans for promoting the celebration, and its settlement.",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann",
+   "George W. Ford",
+   "F. L. Osborne",
+   "Oscar DePriest"
+  ],
+  "event_date": "1913-12-29",
+  "notes": "Quotes Springfield Evening News of 1913-12-29; page_text_after begins a different story; commission is the Illinois State Commission for the Half Century Anniversary of Negro Freedom"
+ },
+ {
+  "id": "chicago-broad-ax/1915-06-12/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax editor Julius Taylor tells Gov. Dunne he protests letting Fallows and Carey run the Illinois commission and squander money, while others lobby for another $25,000.",
+  "quote": "",
+  "people": [
+   "Julius F. Taylor",
+   "Edward F. Dunne",
+   "Samuel Fallows",
+   "Archibald J. Carey",
+   "Oscar DePriest",
+   "W. T. Scott"
+  ],
+  "event_date": "1915-06",
+  "notes": "Headline absent; text begins mid-article, continues in page_text_after"
+ },
+ {
+  "id": "chicago-broad-ax/1915-06-12/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Front-page masthead and headline fragments of Broad Ax's story on Taylor's Springfield visit to Gov. Dunne about the Illinois commission and Coliseum exposition.",
+  "quote": "",
+  "people": [
+   "Julius F. Taylor",
+   "Samuel Fallows",
+   "Oscar DePriest",
+   "Edward F. Dunne"
+  ],
+  "event_date": "1915-06",
+  "notes": "OCR garbled, headline lines truncated; full story is next article (June 12 a3)"
+ },
+ {
+  "id": "chicago-broad-ax/1915-06-19/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Claim Commission Funds Are Wasted",
+  "description": "Springfield paper's report that Black editors asked the appropriations committee to withhold further money from the Negro Semi-Centennial Commission.",
+  "quote": "",
+  "people": [
+   "J. F. Taylor",
+   "Illinois Negro Semi-Centennial Commission"
+  ],
+  "event_date": "1915-06-09",
+  "notes": "Text field has only the headline and unrelated preceding items; body is in page_text_after and duplicated in the next article; credited Illinois State Register"
+ },
+ {
+  "id": "chicago-broad-ax/1915-06-19/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Colored Men Ask Appropriations Committee to Withhold Further Funds from Negro Semi-Centennial Commission",
+  "description": "Springfield report of Black editors urging legislators not to renew funds for the state's fifty-years-of-freedom commission, saying Black leaders ran up expenses.",
+  "quote": "The White men on the commission are not taking their work seriously and the Colored men are profiting by it.",
+  "people": [
+   "J. F. Taylor",
+   "C. C. Wilson",
+   "W. H. Pitts",
+   "Thomas W. Swann",
+   "A. J. Carey",
+   "George W. Ford"
+  ],
+  "event_date": "1915-06-09",
+  "notes": "Credited Illinois State Register, June 10, 1915; headline from preceding article; plans for Coliseum exposition Aug. 22 to Sept. 16"
+ },
+ {
+  "id": "chicago-broad-ax/1915-07-31/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Oscar DePriest Resigns as Business Manager of Half-Century Exposition",
+  "description": "Broad Ax prints Oscar DePriest's resignation letter as business manager of the Half-Century of Negro Freedom Commission exposition at the Coliseum, and says why he quit.",
+  "quote": "it seemed almost impossible to raise or shake any one down for any real money",
+  "people": [
+   "Oscar DePriest",
+   "Bishop Samuel Fallows",
+   "Illinois State Commission"
+  ],
+  "event_date": "1915-07-23",
+  "notes": "Headline field is from a neighboring item; exposition set for Aug. 22 to Sept. 16 at the Coliseum"
+ },
+ {
+  "id": "new-york-age/1916-01-06/p4/a10",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John Mitchell Jr."
+  ],
+  "event_date": "",
+  "notes": "Baltimore news-items column; routine emancipation celebration in York, Pa., no fifty-year framing"
+ },
+ {
+  "id": "new-york-age/1916-01-06/p5/a7",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Buchanan at Pulaski, Tenn.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Walter S. Buchanan"
+  ],
+  "event_date": "1916-01-01",
+  "notes": "Pulaski 53rd-anniversary emancipation address 'A Generation of Readjustment' surveys fifty-odd years of progress; not fifty-year framed; OCR garbled"
+ }
+]

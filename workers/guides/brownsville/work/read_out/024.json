@@ -1,0 +1,417 @@
+[
+ {
+  "id": "cleveland-gazette/1910-04-30/p2/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Gazette"
+  ],
+  "event_date": "",
+  "notes": "Editor's notes column; one paragraph urging protest of the court of inquiry's refusal to re-enlist all but 14; headline is masthead"
+ },
+ {
+  "id": "baltimore-afro-american/1910-05-07/p6/a4",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "No Objection to Prohibitive Laws Against Miscegenation",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John C. Minkins",
+   "William Monroe Trotter",
+   "Foraker",
+   "N. B. Marshall"
+  ],
+  "event_date": "1910-05",
+  "notes": "Boston Literary and Historical Association meeting report; one sentence on resolution against Brownsville board report thanking Foraker, Daggett, Marshall"
+ },
+ {
+  "id": "baltimore-afro-american/1910-05-14/p6/a6",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Let Full Justice Be Done",
+  "description": "Appeal from the National Independent Political League urging protests to Congress against the court of inquiry's refusal to re-enlist all but 14 soldiers.",
+  "quote": "",
+  "people": [
+   "National Independent Political League",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1910-05",
+  "notes": "Same League call as the Cleveland Gazette paragraph"
+ },
+ {
+  "id": "chicago-defender/1910-05-14/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Report that the 14 exonerated soldiers pledged $500 each to help their discharged comrades and, if successful, to re-enlist and finish their time.",
+  "quote": "We are going to contribute $500 each of our money to assist our brothers-at-arms",
+  "people": [
+   "fourteen exonerated soldiers"
+  ],
+  "event_date": "1910-05",
+  "notes": "Fragment; headline missing; follows a story partly in page_text_before; text is followed by an unrelated obituary"
+ },
+ {
+  "id": "advocate/1910-05-19/p3/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Marvel of Brownsville",
+  "description": "Closing portion of Horace Bumstead's Independent essay doubting the soldiers' guilt and suggesting drunken civilians may have shot up the town.",
+  "quote": "",
+  "people": [
+   "Horace Bumstead"
+  ],
+  "event_date": "1910-05",
+  "notes": "Tail of the Bumstead piece that begins in the neighboring article (a6); followed by unrelated baseball story; OCR garbled at start"
+ },
+ {
+  "id": "advocate/1910-05-19/p3/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Hon. W. P. Hubbard / The Marvel of Brownsville",
+  "description": "Horace Bumstead, ex-president of Atlanta University, marvels at the soldiers' unbroken 'conspiracy of silence' as race loyalty and questions whether any investigation looked beyond them.",
+  "quote": "Not one of them has 'peached.'",
+  "people": [
+   "Horace Bumstead",
+   "Twenty-fifth Infantry",
+   "Josiah Royce"
+  ],
+  "event_date": "",
+  "notes": "Reprinted from the Independent; opening of the essay; heading garbled with a stray 'Hon. W. P. Hubbard' line; continues in a8"
+ },
+ {
+  "id": "baltimore-afro-american/1910-05-21/p6/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Plea for Re-enlistment",
+  "description": "Editorial arguing Brownsville is unsettled, that the discharge lacked legal procedure, and asking why all soldiers are not eligible given no guilt was found.",
+  "quote": "Why should the full quota of soldiers not be eligible for reinstatement since the court of inquiry did not find a true bill against them?",
+  "people": [
+   "Twenty-fifth Infantry",
+   "Booker T. Washington"
+  ],
+  "event_date": "1910-05",
+  "notes": "Also contains unrelated editorial on Brooklyn Eagle advice; Brownsville piece is first half"
+ },
+ {
+  "id": "richmond-planet/1910-06-25/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "More of Brownsville",
+  "description": "Short item that an officer of the regiment will be court-martialed; notes only one of 14 eligible men has been restored.",
+  "quote": "",
+  "people": [
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1910-06",
+  "notes": "Text captured is a tail fragment mixed with ads and local notes; headline from the text field"
+ },
+ {
+  "id": "twin-city-star/1910-06-30/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Seattle and Brownsville",
+  "description": "Contrasts Taft's refusal to remove the 25th Infantry from Fort Lawton on unproved charges with Roosevelt's Brownsville discharge, with local comment favoring Taft's diplomacy.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1910-06",
+  "notes": "First part reprinted from St. Paul Pioneer Press; paper's own comment follows"
+ },
+ {
+  "id": "national-forum/1910-07-23/p1/a9",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "N. B. Marshall",
+   "Foraker",
+   "J. Milton Waldron"
+  ],
+  "event_date": "1910-07",
+  "notes": "Meeting report; Marshall's argument 'threw new light on the Brownsville affair' and audience reacted to Foraker's name; OCR very garbled"
+ },
+ {
+  "id": "richmond-planet/1910-07-23/p8/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Capt. Lyon, F. S. A., Acquitted, Gen. Howe Disapproves",
+  "description": "Report that Gen. Howze disapproved the court-martial acquittal of Capt. Lyon, Company D's commander, over ammunition accounting, closing out the officers' trials.",
+  "quote": "The trial of Capt. Lyon rings down the curtain officially on the whole affair",
+  "people": [
+   "Samuel P. Lyon",
+   "Walter Howze",
+   "Charles W. Penrose",
+   "Edgar A. Macklin",
+   "Young"
+  ],
+  "event_date": "1910-07-16",
+  "notes": "From New York Sun, July 16, 1910; names OCR-garbled (Howze rendered Howe/Hussein)"
+ },
+ {
+  "id": "cleveland-gazette/1910-08-13/p2/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial note listing that Penrose, Macklin and Lyon were court-martialed and none found guilty, urging readers to storm Congress for justice for the Black Battalion.",
+  "quote": "Brownsville shall not down, until justice is done 'The Black Battalion!'",
+  "people": [
+   "Penrose",
+   "Macklin",
+   "Lyon",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1910-08",
+  "notes": "Paragraph in editor's column headed by masthead; other paragraphs unrelated"
+ },
+ {
+  "id": "washington-bee/1910-10-08/p8/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "In Fairness to the 25th",
+  "description": "Plain Dealer editorial noting a company of the 25th praised for fighting Northwest fires and asking why its race is not credited as it was in Brownsville.",
+  "quote": "The Negro makes a brave, patriotic soldier",
+  "people": [
+   "Twenty-fifth Infantry",
+   "Roosevelt"
+  ],
+  "event_date": "1910-10",
+  "notes": "From Cleveland Plain Dealer"
+ },
+ {
+  "id": "baltimore-afro-american/1910-11-19/p4/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Remember Brownsville",
+  "description": "Reports 'Remember Brownsville' as the war cry of New York Black voters against Roosevelt's candidate in 1910, sounded by Du Bois and Jack Johnson.",
+  "quote": "Remember Brownsville was the war cry of many of the Negroes in New York.",
+  "people": [
+   "W. E. B. Du Bois",
+   "Jack Johnson",
+   "Roosevelt"
+  ],
+  "event_date": "1910-11",
+  "notes": "Quoting St. Louis Advance"
+ },
+ {
+  "id": "liberator-los-angeles/1910-12-01/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Short editorial claiming the 1910 Democratic gains by Black independents partly avenged Brownsville and struck a blow at lily-whiteism.",
+  "quote": "Brownsville has been partly avenged and 'Lily Whiteism' has received a body blow.",
+  "people": [
+   "National Negro Independent League"
+  ],
+  "event_date": "1910-11",
+  "notes": "Headline missing; tail of an election editorial"
+ },
+ {
+  "id": "advocate/1911-01-12/p3/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1911-01",
+  "notes": "Washington gossip column; one paragraph says none of the 14 absolved soldiers has re-enlisted"
+ },
+ {
+  "id": "richmond-planet/1911-02-18/p4/a5",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Prof. Du Bois' Observations",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Roosevelt",
+   "Foraker",
+   "Booker T. Washington"
+  ],
+  "event_date": "1911-02",
+  "notes": "Editorial on race feeling; blames Roosevelt's Brownsville order and notes Foraker's fall; mostly about Times-Dispatch and Washington; OCR garbled"
+ },
+ {
+  "id": "richmond-planet/1911-03-04/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dr. Booker T. Washington's Narrative",
+  "description": "John Mitchell blasts Roosevelt's punishment of innocent soldiers and Taft's failure to undo it, responding to Booker T. Washington's account.",
+  "quote": "The injustice of his action is emphasised every time the affair is mentioned.",
+  "people": [
+   "John Mitchell Jr.",
+   "Booker T. Washington",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1911-03",
+  "notes": "Second half of the same editorial begun in a1; text begins mid-sentence; Washington quotes embedded"
+ },
+ {
+  "id": "richmond-planet/1911-03-04/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dr. Booker T. Washington's Narrative",
+  "description": "Planet editorial on Booker T. Washington's World's Work admission that he opposed Roosevelt's discharge order, calling it punishing the innocent with the guilty.",
+  "quote": "This seems to demonstrate to a moral certainty that there is something radically wrong with the distinguished New Yorker.",
+  "people": [
+   "Booker T. Washington",
+   "Roosevelt",
+   "John Mitchell Jr."
+  ],
+  "event_date": "1911-03",
+  "notes": "Starts with masthead and subscription boilerplate before editorial; continues in a2"
+ },
+ {
+  "id": "indianapolis-freeman/1911-03-25/p3/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "How the Case Stands",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Editorial on Taft's appointments; Brownsville mentioned only as the Roosevelt legacy; headline may belong to another piece"
+ },
+ {
+  "id": "richmond-planet/1911-03-25/p7/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Brooklyn Eye editorial dismissing Booker T. Washington's late sympathy for the discharged soldiers as an academic discussion three years after the act.",
+  "quote": "This expressed sympathy is boiled down.",
+  "people": [
+   "Booker T. Washington",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1911-03",
+  "notes": "Reprint credited to Brooklyn Eye; headline is the credit line"
+ },
+ {
+  "id": "new-york-age/1911-04-06/p4/a8",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "South in the Saddle",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Ninth Cavalry"
+  ],
+  "event_date": "1911-04",
+  "notes": "Editorial paragraph notes Taft moved the Ninth Cavalry from San Antonio fearing Brownsville repeat"
+ },
+ {
+  "id": "new-york-age/1911-04-06/p8/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Objected to 'Jim Crowism'",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Ninth Cavalry",
+   "Garner"
+  ],
+  "event_date": "1911-04-04",
+  "notes": "Special on Ninth Cavalry removal to avert a 'repetition of Brownsville'; mostly about Jim Crow in San Antonio; follows unrelated Cornell item"
+ },
+ {
+  "id": "indianapolis-freeman/1911-04-08/p4/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "They Oppose Negro Troops",
+  "description": "Texans use 'Remember Brownsville' as the slogan in mass meetings and telegrams protesting Ninth Cavalry assignments along the border in 1911.",
+  "quote": "'Remember Brownsville' is the slogan of Texans who are fighting the proposed disbandment of the Ninth Cavalry.",
+  "people": [
+   "Ninth Cavalry",
+   "John N. Garner",
+   "Roosevelt"
+  ],
+  "event_date": "1911-04-06",
+  "notes": "Wire dispatch; OCR garbled in places; followed by unrelated Negro Business League notice"
+ },
+ {
+  "id": "richmond-planet/1911-04-15/p5/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Texas Kick at Negro Troops",
+  "description": "Dispatch showing Brownsville facing Black troops again in 1911 as Ninth Cavalry replaces the Third on the border, with Texas protests.",
+  "quote": "",
+  "people": [
+   "John N. Garner",
+   "Ninth Cavalry",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1911-04-05",
+  "notes": "Wire story; OCR errors; continues in next article 'Negroes for Brownsville'"
+ }
+]

@@ -1,0 +1,411 @@
+[
+ {
+  "id": "sedalia-weekly-conservator/1906-11-12/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing fragment of an editorial or news item warning that the whole Brownsville battalion may have to go unless the guilty are named.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Fragment only; headline and start are in the preceding article."
+ },
+ {
+  "id": "new-york-age/1906-11-15/p5/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Roosevelt's Harshness",
+  "description": "Reprinted New York Sun editorial condemning the riot but arguing that punishing the whole battalion ignores the 25th's gallant record at Caney.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "Col. A. S. Daggett"
+  ],
+  "event_date": "",
+  "notes": "Credited to the New York Sun; reprinted in other papers. Continues in next article."
+ },
+ {
+  "id": "new-york-age/1906-11-15/p5/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "President Broke the Law",
+  "description": "Symposium of Black and Northern white press editorials calling the mass discharge lynch law without trial, while Southern papers cheer.",
+  "quote": "It is in flat contravention of that provision of the Constitution which declares that no person shall be deprived of life, liberty or property 'without due process of law.'",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "Taft"
+  ],
+  "event_date": "1906-11",
+  "notes": "OCR garbled in places (e.g. 'Presidential Lynch Law' subhead, 'Reagan' for Roosevelt). Composite of excerpts."
+ },
+ {
+  "id": "new-york-age/1906-11-15/p5/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Roosevelt's Unfairness",
+  "description": "Cleveland Plain Dealer editorial: discharge without trial is unprecedented; compares white Walla Walla jail-storming, where officers were held to account.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Fort Walla Walla"
+  ],
+  "event_date": "",
+  "notes": "Credited to the Cleveland Plain Dealer."
+ },
+ {
+  "id": "new-york-age/1906-11-15/p5/a15",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Roosevelt Turned Southerner",
+  "description": "Exchange column: Baltimore Afro-American Ledger on Roosevelt's desertion, a reader's apology letter, and a hail to Foraker as Sumner's successor.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "J. Douglas Wetmore"
+  ],
+  "event_date": "1906-11-08",
+  "notes": "Mixed column of several items; OCR garbled. Wetmore letter also appears in Atlanta Independent."
+ },
+ {
+  "id": "oklahoma-guide/1906-11-15/p1/a8",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Resolutions of the Oklahoma Negro Press Association",
+  "description": "Press association resolutions denouncing Garlington and Roosevelt's discharge order as unprecedented, among other state-politics resolves.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Roosevelt",
+   "Ben Tillman",
+   "Negro Press Association"
+  ],
+  "event_date": "",
+  "notes": "Brownsville is only part of a longer resolution set; OCR garbled; headline is first words of a resolve."
+ },
+ {
+  "id": "denver-star/1906-11-16/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial protesting that about nine guilty men mean 173 innocent men suffer, and that Roosevelt acted after securing Black votes.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Garlington"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; continues from and into neighbors (Garlington sentence breaks across). Casualty figures are the paper's own."
+ },
+ {
+  "id": "denver-star/1906-11-16/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial gladly defending the soldiers for fighting back and for refusing to inform, congratulating Companies B, C and D as true soldiers.",
+  "quote": "We regret that the colored soldiers got into the trouble at Brownsville, Texas, but we are glad they stood up and fought back and defended themselves.",
+  "people": [
+   "Roosevelt",
+   "Companies B, C, D"
+  ],
+  "event_date": "",
+  "notes": "Unusually approving of the soldiers' silence; continues on p. 4."
+ },
+ {
+  "id": "montana-plaindealer/1906-11-16/p1/a8",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "With the Soldiers",
+  "description": "Exchange column quoting Broad Ax and others on the discharge and the unpunished white man who struck two soldiers.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Broad Ax"
+  ],
+  "event_date": "",
+  "notes": "Headline likely applies to whole exchange column; text starts mid-sentence; continues in next article."
+ },
+ {
+  "id": "montana-plaindealer/1906-11-16/p1/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Conservator editorial reading the discharge as catering to Southern passion and doubting the Texas witnesses were free of race hatred.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Conservator"
+  ],
+  "event_date": "",
+  "notes": "Credited to the Conservator (Chicago); continuation of previous article."
+ },
+ {
+  "id": "montana-plaindealer/1906-11-16/p1/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Exchange editorials arguing the innocent are being sacrificed, likening Roosevelt to the Atlanta rioters and noting he waited until after the election.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Topeka Plaindealer"
+  ],
+  "event_date": "",
+  "notes": "Opens with unrelated Topeka Plaindealer fragment about a telegram to Roosevelt; second piece has no credit."
+ },
+ {
+  "id": "montana-plaindealer/1906-11-16/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dishonorable Discharge of the Twenty-fifth Infantry",
+  "description": "Editorial pleading for the near-retirement veterans and Caney heroes, neither condoning the crime nor condemning those who would not inform.",
+  "quote": "We do not condone the crime which was committed at Brownsville by some of the soldiers, nor do we condemn the men who refused to turn informers on their comrades.",
+  "people": [
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Mentions petitions being sent to the President; followed by exchange opinions."
+ },
+ {
+  "id": "plaindealer/1906-11-16/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial charging Roosevelt delayed the discharge until after the election and warning Taft's presidential hopes, with Colorado Statesman comparison to the Czar.",
+  "quote": "Instead of so many days it was weeks before the President acted, and then he waited until his action could not be heralded to the country before election.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Colorado Statesman"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; begins mid-editorial; includes a Colorado Statesman quotation."
+ },
+ {
+  "id": "atlanta-independent/1906-11-17/p3/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Injustice to the Colored Troops",
+  "description": "Letter to the New York Evening Post praising the soldiers' solidarity and noting Roosevelt withheld the order until election day.",
+  "quote": "",
+  "people": [
+   "J. Douglas Wetmore",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-08",
+  "notes": "Letter dated New York, Nov. 8; text then runs into an unrelated city-editor travel column."
+ },
+ {
+  "id": "atlanta-independent/1906-11-17/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Our Duty Is Plain and We Must Not Fall Beneath Our Opportunity",
+  "description": "Editorial calling Roosevelt's order lynch law, but rejecting Fortune's boycott advice and urging Black men to fill the army's ranks.",
+  "quote": "His new dictum, is lynch-law bold and heartless.",
+  "people": [
+   "Roosevelt",
+   "T. Thomas Fortune",
+   "Tillman",
+   "Vardaman"
+  ],
+  "event_date": "",
+  "notes": "Spills into neighboring article; Atlanta editor Benjamin Davis style; other editorial text follows."
+ },
+ {
+  "id": "cleveland-gazette/1906-11-17/p2/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph blaming Taft's War Department for the dismissal and predicting Foraker will stir up Washington if Roosevelt does not reverse it.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Only one paragraph of a mixed editorial column; editorial 'The President and Our Soldiers' follows as separate piece."
+ },
+ {
+  "id": "st-louis-palladium/1906-11-17/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negro Soldiers Shed Tears When Disarmed",
+  "description": "El Reno wire report of discharged men weeping as they surrendered arms, with editorial urging Congress to restore them.",
+  "quote": "",
+  "people": [
+   "Companies B, C, D",
+   "Maj. Charles J. T. Clarke"
+  ],
+  "event_date": "1906-11-11",
+  "notes": "Globe-Democrat dispatch plus editorial comment; unrelated ads follow."
+ },
+ {
+  "id": "washington-bee/1906-11-17/p5/a5",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Colored Troops Defended",
+  "description": "Washington minister's packed-church address calling the discharge unconstitutional, charging the War Department sent the men south on purpose.",
+  "quote": "The order puts a premium on the traitor.",
+  "people": [
+   "Rev. W. Bishop Johnson",
+   "Roosevelt",
+   "Major Armes"
+  ],
+  "event_date": "1906-11-13",
+  "notes": "Continues into Booker Washington dinner remarks; speech date inferred as the Tuesday before publication."
+ },
+ {
+  "id": "wichita-searchlight/1906-11-17/p1/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Restrained editorial, still trusting Roosevelt, who urges self-reliance and warns discharge is almost a favor given the army's race discrimination.",
+  "quote": "To be discharged is more in the nature of a favor than as a punishment.",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; ends in next article; unusual non-condemning tone."
+ },
+ {
+  "id": "wichita-searchlight/1906-11-17/p1/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Roosevelt and the Negro",
+  "description": "Editorial calling the blanket discharge unprecedented and contrasting soldiers' silence with the anonymity of white Texas lynch mobs.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Text opens with an unrelated court story fragment (Judge Mullowny); continues in next article."
+ },
+ {
+  "id": "new-york-age/1906-11-22/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Race's Idol Shattered and Overthrown",
+  "description": "Charleston, W.Va., Advocate editorial calling the discharge the greatest injustice by a President, recalling Black soldiers' valor at Siboney.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "24th Infantry"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; middle recounts 24th Infantry fever-camp at Siboney; credited to Charleston (W.Va.) Advocate."
+ },
+ {
+  "id": "new-york-age/1906-11-22/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Law in the Case",
+  "description": "New York World editorial questioning the President's legal power to make a discharge dishonorable, citing medals and certificates among those expelled.",
+  "quote": "As Commander-in-Chief of the Army the President has absolute power to discharge any enlisted man without trial, but has he legal authority to make that discharge dishonorable?",
+  "people": [
+   "Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "Credited to the New York World; mentions six Medal of Honor holders per records. Spills into next piece."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-11-22/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial urging mass meetings and resolutions to Roosevelt, calling the order a slap at the race, plus El Reno dispatch fragment.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Fort Reno"
+  ],
+  "event_date": "",
+  "notes": "Headline 'Do It Now' belongs to a subscription ad; start is end of an El Reno dispatch."
+ },
+ {
+  "id": "oklahoma-safeguard/1906-11-22/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Three Companies of Infantry No More",
+  "description": "El Reno dispatch on the discharges, with veterans such as First Sgt. Harris in full dress and men heartbroken about their futures.",
+  "quote": "",
+  "people": [
+   "Charles Dane",
+   "Gerald Israel Harris"
+  ],
+  "event_date": "1906-11-13",
+  "notes": "Dispatch dated Nov. 13; OCR garbles Fort Reno as 'Roswell'; ad clutter in text."
+ },
+ {
+  "id": "montana-plaindealer/1906-11-23/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "No Change in Situation as Regards the Discharged Soldiers of the 25th Infantry",
+  "description": "Weekly editorial summary on protests plus a report of a plan by New York, Chicago and Philadelphia citizens to clothe and feed the discharged.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Secretary of War"
+  ],
+  "event_date": "1906-11-22",
+  "notes": "Claims the Secretary of War suspended the order; text includes wire items about further discharges at Fort Reno."
+ }
+]

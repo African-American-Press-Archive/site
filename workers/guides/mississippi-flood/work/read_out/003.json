@@ -1,0 +1,392 @@
+[
+ {
+  "id": "cleveland-gazette/1927-05-14/p1/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Text is hair-grower and apartment ads; headline 'An Appeal for Flood Sufferers' belongs to a nearby item (Dr. Tippy appeal), not captured here"
+ },
+ {
+  "id": "cleveland-gazette/1927-05-14/p2/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Editorial paragraphs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Dr. Tippy"
+  ],
+  "event_date": "",
+  "notes": "Short editorial paragraph urging readers to read Dr. Tippy's appeal for Southern flood sufferers; rest of text unrelated"
+ },
+ {
+  "id": "louisville-leader/1927-05-14/p8/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Along the Mississippi",
+  "description": "Editorial praising the national relief effort, urging flood control, and chiding Black readers to give to the relief funds in proportion to their numbers.",
+  "quote": "",
+  "people": [
+   "Mississippi River"
+  ],
+  "event_date": "1927-05",
+  "notes": "Flood editorial text is interleaved with masthead and Derby editorial in OCR; repeated in neighboring item"
+ },
+ {
+  "id": "louisville-leader/1927-05-14/p8/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Along the Mississippi",
+  "description": "Fragmentary OCR of the Louisville Leader flood editorial urging Black readers to contribute to relief.",
+  "quote": "",
+  "people": [
+   "Mississippi River"
+  ],
+  "event_date": "",
+  "notes": "Duplicate fragment of the editorial in the previous item (louisville-leader p8 a1); heavily garbled; Derby editorial follows"
+ },
+ {
+  "id": "negro-world/1927-05-14/p8/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Division Appeals for Aid: Many U.N.I.A. Members Victims of Flood",
+  "description": "New Orleans UNIA division appeals worldwide for food, clothing and money for members flooded out along the Mississippi, mentioning St. Bernard Parish and Black Cross Nurses.",
+  "quote": "",
+  "people": [
+   "Universal Negro Improvement Association",
+   "Black Cross Nurses",
+   "R. J. Wall",
+   "S. E. Buchanan"
+  ],
+  "event_date": "1927-04-24",
+  "notes": "Division report; only the first item on a multi-division page"
+ },
+ {
+  "id": "new-york-age/1927-05-14/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mississippi Flood Relief",
+  "description": "Editorial retelling the Pine Bluff refugee camp story and the governor's rescue launch, noting interracial cooperation and urging gifts to the Red Cross.",
+  "quote": "This marks a new era in racial relations in Arkansas, for both races cooperated in the crisis.",
+  "people": [
+   "Red Cross",
+   "R. E. Malone",
+   "Governor Murphree",
+   "Pine Bluff Normal School"
+  ],
+  "event_date": "1927-05",
+  "notes": "Text opens with an unrelated Roosevelt/Booker Washington book review; flood editorial is duplicated in OCR"
+ },
+ {
+  "id": "new-york-age/1927-05-14/p5/a3",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Grace Congregational Church",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Rev. Bolden"
+  ],
+  "event_date": "1927-05",
+  "notes": "Church notice quoting pastor hoping flood will break up slavery and peonage; rest is Mother's Day services"
+ },
+ {
+  "id": "palmetto-leader/1927-05-14/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "New Orleans N.A.A.C.P. Contest to Receive Flood Relief Funds",
+  "description": "",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "",
+  "notes": "Text is South African Native Bills news; ends with headline for the NAACP flood-relief story, which begins in page_text_after (NAACP national office directing flood contributions to New Orleans)"
+ },
+ {
+  "id": "palmetto-leader/1927-05-14/p4/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Editorial column: Great Flood in the Mississippi Valley",
+  "description": "Editorial column on the flood: planters delaying rescue, Yazoo vigilance committees blocking labor agents, refugees tagged like cattle, and a Little Rock lynching.",
+  "quote": "It is just about as important to see that the Constitution hold as it is that the levees do not break.",
+  "people": [
+   "Yazoo, Miss. planters",
+   "Little Rock mob"
+  ],
+  "event_date": "1927-05",
+  "notes": "No headline; flood paragraphs are mid-column among other editorial items; Little Rock lynching paragraph follows"
+ },
+ {
+  "id": "richmond-planet/1927-05-14/p2/a2",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Nation to Relief of Mississippi Homeless",
+  "description": "Photo caption reporting 300 dead and 200,000 homeless and Herbert Hoover assigned to direct relief.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Caption only; wrongly calls Hoover Secretary of Interior; duplicated in next items"
+ },
+ {
+  "id": "richmond-planet/1927-05-14/p2/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Nation to Relief of Mississippi Homeless",
+  "description": "Garbled photo caption on 200,000 homeless and Hoover's relief role.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Same caption as neighbor items; OCR garbled; full caption is in page_text_after"
+ },
+ {
+  "id": "richmond-planet/1927-05-14/p6/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Syndicated column (Brisbane-style); only one paragraph criticizes patchwork flood control spending on the Mississippi; rest unrelated"
+ },
+ {
+  "id": "st-paul-echo/1927-05-14/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Committee to Organize for Flood Sufferers",
+  "description": "St. Paul notice of a May 16 meeting to organize a ladies' committee collecting clothing for flood sufferers.",
+  "quote": "",
+  "people": [
+   "Mrs. R. F. Wilson"
+  ],
+  "event_date": "1927-05-16",
+  "notes": ""
+ },
+ {
+  "id": "twin-city-herald/1927-05-14/p2/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Editorial column",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; contains flood-appeal paragraph (Black people chief sufferers, give to Red Cross) amid unrelated items; the paragraph appears under 'Do Your Bit' in next item"
+ },
+ {
+  "id": "twin-city-herald/1927-05-14/p2/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Do Your Bit",
+  "description": "Editorial calling the flood the greatest disaster in history, noting Black people are the chief sufferers this time, and urging gifts to the Red Cross.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; clean text of the same paragraph is in previous item"
+ },
+ {
+  "id": "twin-city-herald/1927-05-14/p2/a7",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Minneapolis columnist reporting complaints that white camp heads confiscate relief clothing and food meant for Black refugees, advising donors to send goods to church or lodge contacts.",
+  "quote": "White heads of camps confiscate the goods and distribute them among their own race.",
+  "people": [
+   "Chicago paper"
+  ],
+  "event_date": "",
+  "notes": "Flood is one paragraph of a column on Minneapolis churches; headline absent"
+ },
+ {
+  "id": "amsterdam-news/1927-05-18/p2/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "A.M.E. Church Relieving Mississippi Flood Victims",
+  "description": "Associated Negro Press report that the A.M.E. Church Extension Board, based in Memphis under Dr. S. S. Johnson, raised $10,000 and aids refugees.",
+  "quote": "",
+  "people": [
+   "A.M.E. Church",
+   "S. S. Johnson",
+   "John R. Hawkins",
+   "Associated Negro Press"
+  ],
+  "event_date": "1927-05-16",
+  "notes": "Also in Baltimore Afro-American"
+ },
+ {
+  "id": "amsterdam-news/1927-05-18/p5/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Urban League Offers Aid in Flood Area",
+  "description": "Brief report that the National Urban League offered President Coolidge two trained executives for work among Black flood sufferers, and was referred to the Red Cross.",
+  "quote": "",
+  "people": [
+   "National Urban League",
+   "Eugene Kinckle Jones",
+   "Jesse O. Thomas",
+   "T. Arnold Hill",
+   "Calvin Coolidge",
+   "Red Cross"
+  ],
+  "event_date": "1927-05-05",
+  "notes": "Item begins with unrelated court brief; flood item is a short paragraph; unrelated briefs follow"
+ },
+ {
+  "id": "amsterdam-news/1927-05-18/p24/a13",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Answers (letters)",
+  "description": "Reader letter or column arguing the Black flood sufferers will lose most: Red Cross relief last, martial law, forced labor, and a Mississippi 'more extensive Miami after the hurricane.'",
+  "quote": "Mississippi after the flood will be simply a more extensive Miami after the hurricane.",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Start of the piece is in the next item's text (interleaved OCR); also includes argument against ascribing flood to God"
+ },
+ {
+  "id": "amsterdam-news/1927-05-18/p24/a10",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negro Folk Songs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. W. Gordon"
+  ],
+  "event_date": "",
+  "notes": "Text mostly on folk songs; includes interleaved opening of the flood letter 'The biggest loser is the Negro' (see preceding Answers item)"
+ },
+ {
+  "id": "california-eagle/1927-05-20/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negroes in Flood Build 'Noah's Ark'",
+  "description": "Report of Parkin, Arkansas Black residents, urged on by their parson, building a leaky ark that would not float and fleeing to a railway embankment.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05-12",
+  "notes": "Dateline Memphis; continued from page 1 teaser unrelated"
+ },
+ {
+  "id": "seattle-enterprise/1927-05-20/p2/a21",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Dixie Show Features",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Social column; one line about a Seattle/Portland vaudeville Dixie Show benefit for the Flood Sufferers Fund"
+ },
+ {
+  "id": "washington-tribune/1927-05-20/p6/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Shiloh Remembers the Flood Sufferers",
+  "description": "Washington church raised $45 and promised clothing for Mississippi flood sufferers, to be forwarded to the Ministers' Relief Committee at Vicksburg.",
+  "quote": "",
+  "people": [
+   "Rev. Dr. Waldron",
+   "Rev. A. A. Cosey",
+   "Shiloh Baptist Church"
+  ],
+  "event_date": "",
+  "notes": "Followed by unrelated church notices"
+ },
+ {
+  "id": "washington-tribune/1927-05-20/p10/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "An Extra Session for Flood Relief",
+  "description": "Editorial rebuking President Coolidge's refusal to call Congress into extra session, arguing private charity is inadequate and recalling past federal appropriations.",
+  "quote": "In some quarters, a session of Congress is regarded as a greater calamity than flood, pestilence and famine.",
+  "people": [
+   "Calvin Coolidge",
+   "Congress"
+  ],
+  "event_date": "",
+  "notes": "Does not address Black refugees specifically"
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-21/p5/a26",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dixie Farmers Fear They Will Lose Laborers",
+  "description": "Julian Moyse's Memphis report on vigilance committees, guards at camps, refugees ordered back to farms, a fleeing preacher, and Hoover praising Mound Bayou.",
+  "quote": "A Vigilance Committee has been organized to see that all labor is returned to the farms from which it came.",
+  "people": [
+   "Julian Moyse",
+   "Herbert Hoover",
+   "Mound Bayou",
+   "Yazoo City camp"
+  ],
+  "event_date": "1927-05",
+  "notes": "Headline taken from page_text_before; page includes several short flood items (Old Riverman, Refugees Must Return To Farms, Hoover Praises Mound Bayou); OCR garbled in places"
+ }
+]

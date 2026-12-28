@@ -1,0 +1,428 @@
+[
+ {
+  "id": "atlanta-independent/1906-11-24/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Independent (editorial paragraphs)",
+  "description": "Editorial paragraphs condemning the shooters yet denouncing the president's outlawry, and attacking the Constitution's Clark Howell for defending the discharges.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Clark Howell",
+   "Oliver",
+   "Atlanta Constitution"
+  ],
+  "event_date": "",
+  "notes": "Masthead boilerplate precedes editorials; page_text_after begins an editorial 'The Tables Have Turned' comparing the Joe Glenn trial with Brownsville"
+ },
+ {
+  "id": "atlanta-independent/1906-11-24/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial rebutting Acting Secretary Oliver's claim the soldiers were untrustworthy, noting veterans' battlefield service and contrasting Atlanta riot killings left unpunished.",
+  "quote": "The crime of the soldiers does not justify the president in committing a greater crime.",
+  "people": [
+   "Oliver",
+   "Roosevelt",
+   "Atlanta Georgian"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; opening quotes Oliver via the Atlanta Georgian in page_text_before; text truncated mid-sentence"
+ },
+ {
+  "id": "cleveland-gazette/1906-11-24/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial column urging a delegation to call on Roosevelt, praising Taft's hold on the order, rebutting Oliver's 'dangerous' charge, and noting Gen. Miles' silence.",
+  "quote": "They were never \"dangerous\" to decent, respectful, law-abiding citizens anywhere in this country or wherever they have been station.",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Oliver",
+   "Nelson A. Miles",
+   "Ben Tillman"
+  ],
+  "event_date": "",
+  "notes": "Several unrelated paragraphs (Tillman in Chicago, Kansas governor); continues into a1"
+ },
+ {
+  "id": "cleveland-gazette/1906-11-24/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial paragraphs accusing the Associated Press of pressuring Roosevelt against modifying the order, defending the soldiers as provoked by Texas insults, and recalling Spanish-American War treatment.",
+  "quote": "The \"shooting-up\" of Brownsville by our soldiers was not \"scandalous\" as the N. Y. Evening Post and other papers throughout the country characterize it.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Gen. Miles",
+   "Sargent",
+   "N. Y. Evening Post"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a0 (same editorial column); first paragraphs are about Gen. Miles and immigration; 'headline' field is a stray divider; page_text_after is NY Times editorial 'The President Broke the Law'"
+ },
+ {
+  "id": "savannah-tribune/1906-11-24/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "NO REVOCATION OF ORDER",
+  "description": "Roosevelt's cabled refusal from Panama to suspend the discharge unless known facts prove false; reports Taft's suspension of further discharges and lawyers hired for the soldiers.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Gilchrist Stewart",
+   "Constitutional League",
+   "Taft",
+   "Ainsworth"
+  ],
+  "event_date": "1906-11-20",
+  "notes": "Reprinted in Cleveland Gazette and Richmond Planet; neighboring article (page_text_after) reports Bacon and Wetmore hired by Afro-American Council"
+ },
+ {
+  "id": "st-louis-palladium/1906-11-24/p1/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Negro Press Is Speaking Throughout the Country",
+  "description": "Roundup of Black press denunciations of Roosevelt's discharge order, quoting the Interview and Dallas Press, plus a wire report of the soldiers disarmed at Fort Reno.",
+  "quote": "Mr. Roosevelt has changed the logic of the centuries and the morality of ages.",
+  "people": [
+   "Roosevelt",
+   "Dallas Press",
+   "Richmond Planet",
+   "Atlanta Independent",
+   "Chicago Broad Ax"
+  ],
+  "event_date": "1906-11-11",
+  "notes": "Useful index of which Black papers took which stance; page_text_after has Globe-Democrat dispatch from El Reno on disarming, soldiers shedding tears"
+ },
+ {
+  "id": "wichita-searchlight/1906-11-24/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Justice Denied (continued)",
+  "description": "Conclusion of reprinted Kansas City Journal editorial arguing the wholesale dismissal is unjust, punishes veterans for what a few knew, and rests on a secret agent's failure.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a3 'Justice Denied'; credited to Kansas City Journal"
+ },
+ {
+  "id": "wichita-searchlight/1906-11-24/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Justice Denied.",
+  "description": "Editorial on Roosevelt's refusal to rescind the discharge, saying color is beside the point and white soldiers also deserved a fair hearing; credits Taft's intervention.",
+  "quote": "These men were soldiers of the United States, and, black or white, they had a right to a fair hearing before being dismissed in disgrace.",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Continues in a4 (Kansas City Journal)"
+ },
+ {
+  "id": "new-york-age/1906-11-29/p5/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Presidential Lynch Law Censured",
+  "description": "Reprinted editorial on constitutional limits and policy, arguing the order was unprecedented and suggesting Roosevelt now treats the Black vote as negligible next to Southern whites.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "Oberlin M. Carter"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; fragment is the concluding third part of a longer piece (likely NY Evening Post/Times); also in Washington Bee; headline from OCR 'NTIAL LYNCH LAW CENSURED'"
+ },
+ {
+  "id": "oklahoma-safeguard/1906-11-29/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negro Troopers",
+  "description": "Roundup: Afro-American Council attorneys retained for the soldiers, plans for bills barring discharge without trial, veterans seeking pensions, and discharge of Brownsville detainees at San Antonio.",
+  "quote": "",
+  "people": [
+   "Alexander S. Bacon",
+   "J. Douglas Wetmore",
+   "Afro-American Council",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-17",
+  "notes": "Ends with unrelated Jamestown Exposition item; OCR rough; dateline Nov. 17"
+ },
+ {
+  "id": "denver-star/1906-11-30/p1/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Must Face the Situation (conclusion)",
+  "description": "Closing of a correspondent's letter doubting Roosevelt's conviction, blaming Southern-born Gen. Garlington for misleading him, and urging patience for a reversal.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Garlington",
+   "Jefferson Davis"
+  ],
+  "event_date": "1906-11-19",
+  "notes": "Concluding piece of Yonkers special in a1-a3-a4; headline from page; sequence a1, a2, a3, a4, a6"
+ },
+ {
+  "id": "denver-star/1906-11-30/p1/a4",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Must Face the Situation (continued)",
+  "description": "Part of a Yonkers correspondent's essay predicting the order will dampen Black enlistment and patriotism, arguing white troops would never have been so treated.",
+  "quote": "The effect of this action on the Negroes, both in and out of the army, will be to dampen their ardor, to lessen their interest in a country which can supinely submit to the humiliation of its black defenders.",
+  "people": [
+   "Roosevelt",
+   "Col. Pitcher"
+  ],
+  "event_date": "1906-11-19",
+  "notes": "Middle of 'Must Face the Situation' series; headline field is masthead garble"
+ },
+ {
+  "id": "denver-star/1906-11-30/p1/a3",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Must Face the Situation (continued)",
+  "description": "Part of a correspondent's essay warning that Roosevelt's order will feed white prejudice and drive efforts to push Black men out of the army and navy.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Col. Pitcher"
+  ],
+  "event_date": "1906-11-19",
+  "notes": "Overlaps a4 (same text continues); fragmentary, truncated mid-sentence; consider using a4 instead"
+ },
+ {
+  "id": "denver-star/1906-11-30/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Must Face the Situation",
+  "description": "Opening of a Yonkers correspondent's special letter calling Roosevelt's merciless discharge of guilty and innocent alike unlike anything the race has faced before.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-19",
+  "notes": "Best entry point for the series; subhead credits 'a brilliant colored writer'; continues a2, a3, a4, a6"
+ },
+ {
+  "id": "denver-star/1906-11-30/p1/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Must Face the Situation (continued)",
+  "description": "Middle section asking why the secret service did not find the real culprits, and calling the case without parallel in military history.",
+  "quote": "The soldier who would betray his comrade would betray his country, and such a man is unfit to be a soldier.",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-19",
+  "notes": "Short fragment of the same essay; no separate headline"
+ },
+ {
+  "id": "muskogee-cimeter/1906-11-30/p8/a0",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "End of Oklahoma veterans' resolutions condemning Garlington, Inspector Blocksome and Roosevelt's order, and thanking the Constitutional League.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Blocksome",
+   "Roosevelt",
+   "Benjamin Tillman",
+   "Constitutional League"
+  ],
+  "event_date": "",
+  "notes": "Fragment only; opening of resolutions is on an earlier page chunk; committee chaired by E. L. Saddler"
+ },
+ {
+  "id": "plaindealer/1906-11-30/p1/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Column praising Taft for holding up the discharges, noting the soldiers' good record, and reporting a Pueblo mass meeting's resolutions comparing the Fourth Cavalry's lynching.",
+  "quote": "Even boys are bound to secrecy in such matters by a code of honor definite and unchangeable and how much more must men shrink from playing the tattle tale.",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "W. B. Townsend",
+   "Garlington"
+  ],
+  "event_date": "1906-11",
+  "notes": "First part credited to K.C. Independent; Pueblo meeting item follows; same Pueblo meeting reported in Colorado Statesman"
+ },
+ {
+  "id": "seattle-republican/1906-11-30/p5/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Authorities Have Stirred Up Hornets' Nest of Public Indignation.",
+  "description": "Editorial noting broad public sympathy for the discharged companies, including protest letters from West Pointers who say no soldier would peach on comrades.",
+  "quote": "",
+  "people": [
+   "New York Times",
+   "West Pointer"
+  ],
+  "event_date": "",
+  "notes": "Followed by a Springfield Republican reprint (a6)"
+ },
+ {
+  "id": "seattle-republican/1906-11-30/p5/a4",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Sunday Forum resolutions",
+  "description": "Seattle Sunday Forum resolutions petitioning Congress to reinstate the discharged soldiers, condemning the rioters but not the innocent.",
+  "quote": "It is better that ninety-nine guilty go free than an innocent one suffer.",
+  "people": [
+   "Susie Revels Cayton",
+   "Roosevelt",
+   "Sunday Forum of Seattle"
+  ],
+  "event_date": "1906-11-25",
+  "notes": "Resolutions offered at end of the Forum debate described in a1; headline taken from context"
+ },
+ {
+  "id": "seattle-republican/1906-11-30/p5/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Springfield Republican editorial saying the government should have dropped the case or punished the officers rather than the innocent soldiers, given widespread Black indignation.",
+  "quote": "",
+  "people": [
+   "Springfield Republican"
+  ],
+  "event_date": "",
+  "notes": "Credited to Springfield Republican; closing of the Hornets' Nest column"
+ },
+ {
+  "id": "seattle-republican/1906-11-30/p5/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Sunday Forum",
+  "description": "Report of a packed Seattle Forum debate on the discharges, with Black speakers both defending and attacking Roosevelt, and the opening argument that he acted wisely.",
+  "quote": "",
+  "people": [
+   "W. J. Wylie",
+   "Rev. Edmonson",
+   "I. I. Walker",
+   "W. C. Peoples",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-25",
+  "notes": "Continues in page_text_after (Edmonson, Walker) and a4 (resolutions); unusually shows divided local opinion"
+ },
+ {
+  "id": "atlanta-independent/1906-12-01/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Independent (editorial paragraphs)",
+  "description": "Editorial paragraphs hailing Tillman's Chicago speech calling the discharges illegal, faulting Taft for not resigning, and noting a Texas grand jury refused to indict.",
+  "quote": "It looks mighty suspicious for the president to act in a matter when a Texas grand jury refuses to indict a \"nigger.\"",
+  "people": [
+   "Ben Tillman",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1906-11-27",
+  "notes": "Mixed editorial paragraphs; some (Christian religion, race problem) not on topic; masthead boilerplate at top"
+ },
+ {
+  "id": "colorado-statesman/1906-12-01/p1/a1",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "PROTEST.",
+  "description": "Report of a 600-person Pueblo mass meeting at Bethlehem Baptist and its resolutions, blaming Texan insults and Garlington's ex parte report and denouncing a hasty presidential order.",
+  "quote": "",
+  "people": [
+   "W. B. Townsend",
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-29",
+  "notes": "Resolutions run through a2, a25 fragments and a3; OCR columns interleaved; same meeting in Topeka Plaindealer"
+ },
+ {
+  "id": "colorado-statesman/1906-12-01/p1/a3",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Pueblo resolutions (Fifth-Seventh)",
+  "description": "Pueblo resolutions comparing Roosevelt's order to the Czar's and noting the white Fourth Cavalry's lynching brought no mass discharge, and citing the Fifth Amendment.",
+  "quote": "President Roosevelt did not order the troopers killed literally but he ordered them to be killed civilly.",
+  "people": [
+   "Roosevelt",
+   "Garlington"
+  ],
+  "event_date": "1906-11-29",
+  "notes": "Continuation of PROTEST resolutions; ends with unrelated Guggenheim senate item; OCR interleaved"
+ },
+ {
+  "id": "colorado-statesman/1906-12-01/p1/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 1,
+  "headline": "PROTEST. (fragment)",
+  "description": "Garbled fragment of the Pueblo resolutions' Fourth point rejecting the idea that Black people must police their own race's criminals.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1906-11-29",
+  "notes": "OCR garbled with ad text; redundant with a1 and its neighbors; headline field wrong"
+ }
+]

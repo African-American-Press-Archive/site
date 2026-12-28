@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "new-york-age/1924-12-20/p4/a7",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "chicago-defender/1924-12-27/p8/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-01-10/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1925-01-17/p15/a2",
+    "relevance": "mention",
+    "genre": "speech_sermon"
+  },
+  {
+    "id": "amsterdam-news/1925-01-21/p9/a13",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-01-24/p2/a3",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-01-31/p2/a1",
+    "relevance": "no",
+    "genre": "letter"
+  },
+  {
+    "id": "norfolk-journal-and-guide/1925-02-07/p7/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-02-07/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1925-02-28/p13/a11",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "negro-world/1925-02-28/p10/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-02-28/p1/a14",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-02-28/p5/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-02-28/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "inter-state-tattler/1925-03-06/p7/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-03-07/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1925-03-21/p2/a3",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-03-28/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "northwestern-bulletin-appeal/1925-04-11/p2/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1925-04-18/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-04-18/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1925-04-22/p3/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-04-25/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-05-02/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-05-09/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-05-16/p2/a2",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "new-york-age/1925-05-23/p1/a7",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-05-23/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1925-06-13/p4/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-06-13/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1925-06-17/p3/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "norfolk-journal-and-guide/1925-06-20/p7/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-06-20/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "omaha-monitor/1925-06-26/p1/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "omaha-monitor/1925-06-26/p1/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "st-louis-argus/1925-07-03/p5/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "northwestern-bulletin-appeal/1925-07-11/p4/a7",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-07-18/p2/a2",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-07-25/p2/a2",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-08-08/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-08-15/p2/a1",
+    "relevance": "no",
+    "genre": "poem"
+  },
+  {
+    "id": "baltimore-afro-american/1925-08-22/p9/a25",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-08-29/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-09-05/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-09-12/p5/a1",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-09-12/p2/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-10-03/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1925-10-17/p2/a0",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "st-louis-argus/1925-11-27/p5/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "omaha-monitor/1925-12-04/p1/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-12-19/p2/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-12-19/p7/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-12-26/p1/a3",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-12-26/p1/a13",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1925-12-26/p5/a15",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-01-02/p7/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1926-01-06/p16/a17",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1926-01-06/p16/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1926-01-09/p13/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1926-02-17/p16/a5",
+    "relevance": "core",
+    "genre": "letter"
+  },
+  {
+    "id": "amsterdam-news/1926-02-17/p16/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-02-19/p9/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-02-26/p9/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1926-02-27/p2/a0",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-03-05/p9/a19",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "cleveland-gazette/1926-03-06/p2/a1",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-04-16/p7/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1926-05-08/p8/a17",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1926-05-29/p2/a21",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-06-12/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-06-18/p7/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-06-25/p7/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1926-07-03/p7/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "houston-informer/1926-07-03/p8/a0",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "negro-world/1926-07-03/p4/a10",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1926-07-07/p12/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "dallas-express/1926-07-10/p4/a13",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1926-07-17/p4/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1926-07-17/p1/a13",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1926-07-17/p4/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-07-17/p2/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1926-07-23/p10/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1926-07-24/p11/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1926-07-31/p9/a5",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1926-07-31/p9/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-07-31/p2/a1",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "baltimore-afro-american/1926-08-07/p3/a10",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1926-08-07/p3/a12",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1926-08-07/p13/a3",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-08-14/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1926-08-28/p4/a12",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1926-08-28/p1/a5",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1926-09-01/p2/a8",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1926-09-03/p7/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "houston-informer/1926-09-04/p5/a8",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-09-04/p2/a1",
+    "relevance": "no",
+    "genre": "column"
+  },
+  {
+    "id": "washington-tribune/1926-09-10/p7/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-09-11/p2/a1",
+    "relevance": "no",
+    "genre": "poem"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-10-16/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1926-10-23/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1926-10-27/p20/a2",
+    "relevance": "no",
+    "genre": "editorial"
+  },
+  {
+    "id": "arizona-times/1926-12-24/p4/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1926-12-25/p5/a11",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1927-01-01/p8/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1927-01-15/p9/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-01-21/p7/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "negro-world/1927-01-22/p5/a16",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-02-04/p7/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-02-11/p7/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1927-02-12/p2/a25",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1927-02-12/p1/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1927-02-19/p12/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1927-02-26/p1/a17",
+    "relevance": "no",
+    "genre": "speech_sermon"
+  },
+  {
+    "id": "washington-tribune/1927-03-04/p7/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-03-09/p14/a9",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-03-09/p14/a12",
+    "relevance": "core",
+    "genre": "editorial"
+  },
+  {
+    "id": "baltimore-afro-american/1927-03-12/p16/a19",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-03-18/p6/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1927-03-19/p4/a0",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-03-23/p17/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1927-04-09/p16/a17",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1927-04-16/p5/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-04-29/p9/a11",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-05-06/p9/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1927-05-14/p4/a1",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-05-25/p24/a11",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-05-25/p24/a13",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1927-06-03/p1/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1927-07-09/p2/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1927-07-15/p9/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-07-20/p10/a2",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1927-08-10/p13/a13",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1927-08-27/p11/a9",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1927-09-03/p2/a0",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "baltimore-afro-american/1927-09-10/p1/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1927-09-17/p1/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1927-10-01/p2/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "houston-informer/1927-10-08/p5/a0",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1927-10-22/p2/a3",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1927-11-05/p4/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "seattle-enterprise/1927-11-11/p1/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1927-11-12/p8/a1",
+    "relevance": "core",
+    "genre": "letter"
+  },
+  {
+    "id": "baltimore-afro-american/1927-11-19/p17/a15",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1927-11-25/p6/a3",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1927-11-25/p6/a5",
+    "relevance": "mention",
+    "genre": "editorial"
+  },
+  {
+    "id": "chicago-defender/1927-12-03/p5/a21",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1927-12-03/p12/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "western-outlook/1927-12-10/p4/a3",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1927-12-24/p2/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1928-01-07/p9/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1928-01-07/p2/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "omaha-monitor/1928-01-13/p3/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1928-01-14/p3/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "gary-colored-american/1928-01-19/p6/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "palmetto-leader/1928-02-04/p1/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1928-02-15/p7/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1928-02-24/p9/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1928-02-25/p4/a15",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1928-03-10/p1/a4",
+    "relevance": "core",
+    "genre": "political_ad"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1928-03-10/p2/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1928-03-24/p2/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1928-04-07/p16/a11",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "houston-informer/1928-04-21/p8/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1928-05-26/p7/a7",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "houston-informer/1928-05-26/p8/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1928-07-07/p1/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1928-07-11/p10/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1928-07-21/p2/a0",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "washington-tribune/1928-07-27/p3/a3",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1928-08-17/p2/a5",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "wisconsin-enterprise-blade/1928-09-01/p2/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1928-09-05/p16/a0",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1928-09-05/p16/a3",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1928-09-22/p4/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "seattle-enterprise/1928-10-25/p4/a1",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1928-10-27/p3/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "omaha-monitor/1928-11-16/p4/a11",
+    "relevance": "no",
+    "genre": "political_ad"
+  },
+  {
+    "id": "dallas-express/1928-12-01/p4/a7",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1928-12-08/p10/a7",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1928-12-08/p10/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1928-12-08/p10/a13",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1929-01-12/p4/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1929-01-23/p10/a20",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1929-02-01/p6/a14",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1929-02-13/p3/a1",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1929-02-20/p6/a15",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1929-03-15/p5/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1929-04-20/p4/a0",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1929-04-27/p4/a5",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "richmond-planet/1929-05-11/p4/a16",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1929-05-25/p2/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1929-06-01/p1/a17",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1929-06-26/p8/a12",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "inter-state-tattler/1929-08-02/p6/a3",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1929-08-23/p1/a25",
+    "relevance": "core",
+    "genre": "political_ad"
+  },
+  {
+    "id": "amsterdam-news/1929-08-28/p12/a5",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1929-08-30/p4/a18",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1929-08-30/p10/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1929-08-30/p10/a3",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1929-08-31/p7/a8",
+    "relevance": "core",
+    "genre": "political_ad"
+  },
+  {
+    "id": "houston-informer/1929-09-07/p6/a0",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1929-09-21/p6/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "new-york-age/1929-09-21/p4/a2",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1929-11-02/p14/a14",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1929-11-23/p6/a8",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1929-12-14/p15/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "negro-star/1929-12-27/p4/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-01-04/p14/a5",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "washington-tribune/1930-01-10/p3/a7",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-01-11/p3/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-01-25/p19/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "california-eagle/1930-01-31/p6/a19",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1930-02-01/p1/a19",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1930-02-01/p2/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-02-08/p8/a11",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-03-08/p22/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-03-08/p22/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-03-08/p22/a10",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-03-08/p22/a11",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "negro-world/1930-03-08/p8/a6",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-03-15/p11/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-03-22/p3/a1",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1930-03-22/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1930-03-29/p2/a5",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-04-19/p8/a13",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-04-26/p7/a13",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "cleveland-gazette/1930-04-26/p2/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "houston-informer/1930-04-26/p3/a0",
+    "relevance": "mention",
+    "genre": "political_ad"
+  },
+  {
+    "id": "amsterdam-news/1930-04-30/p19/a0",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-05-03/p6/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1930-05-28/p3/a2",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-06-07/p8/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-06-28/p20/a9",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-07-05/p2/a14",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "negro-world/1930-07-05/p5/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-08-23/p7/a0",
+    "relevance": "core",
+    "genre": "news"
+  },
+  {
+    "id": "chicago-defender/1930-09-20/p8/a15",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-10-04/p12/a4",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-10-04/p18/a16",
+    "relevance": "mention",
+    "genre": "political_ad"
+  },
+  {
+    "id": "amsterdam-news/1930-10-15/p16/a0",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-10-18/p1/a15",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "amsterdam-news/1930-11-05/p12/a16",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-11-08/p15/a10",
+    "relevance": "no",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-11-22/p7/a24",
+    "relevance": "mention",
+    "genre": "news"
+  },
+  {
+    "id": "baltimore-afro-american/1930-12-13/p8/a18",
+    "relevance": "no",
+    "genre": "news"
+  }
+]

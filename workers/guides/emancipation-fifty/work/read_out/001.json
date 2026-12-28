@@ -1,0 +1,361 @@
+[
+ {
+  "id": "twin-city-star/1911-04-29/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Gertrude Barber"
+  ],
+  "event_date": "",
+  "notes": "Brief item on rehearsals of the drama 'Fifty Years of Freedom' (From the Cabin to Congress) in a St. Paul social column"
+ },
+ {
+  "id": "colorado-statesman/1911-05-13/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. O. Bradley"
+  ],
+  "event_date": "",
+  "notes": "One paragraph in a 'Race News' roundup: Sen. Bradley's bill for $250,000 for a semi-centennial exposition; 'little likelihood' it will pass"
+ },
+ {
+  "id": "wichita-searchlight/1911-05-13/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Commissioner Leach",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. O. Bradley"
+  ],
+  "event_date": "",
+  "notes": "One paragraph among other items: Bradley bill for semi-centennial exposition; same text as Colorado Statesman"
+ },
+ {
+  "id": "advocate/1911-05-18/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Fiftieth Anniversary of Negro's Freedom Will Be Duly Celebrated Throughout the Country",
+  "description": "Washington report that Congress failed to fund a central 1913 exposition, so the Business League proposes local celebrations in a 'Fiftieth Anniversary Week.'",
+  "quote": "Each State or County Will Observe \"Fiftieth Anniversary Week\" in its own way.",
+  "people": [
+   "National Negro Business League"
+  ],
+  "event_date": "1913-10",
+  "notes": "Continues on another page; reprinted in Indianapolis Freeman; headline from text subhead, 'At the Nation's Capitol' is the column title"
+ },
+ {
+  "id": "twin-city-star/1911-05-27/p1/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ione Gibbs"
+  ],
+  "event_date": "1911-06-02",
+  "notes": "Notice of the drama 'From Cabin to Congress, or Fifty Years of Freedom' at Dania Hall June 2, in a social column"
+ },
+ {
+  "id": "pittsburgh-courier/1911-06-03/p4/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Harrisburg, Pa.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Chas. Moss"
+  ],
+  "event_date": "",
+  "notes": "Harrisburg correspondent suggests the Philadelphia emancipation commission put a Carlisle painter in charge of the art gallery; OCR garbled"
+ },
+ {
+  "id": "twin-city-star/1911-06-10/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Election of Officers",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Sellars"
+  ],
+  "event_date": "",
+  "notes": "Brief note that the drama 'Fifty Years of Freedom' was a success"
+ },
+ {
+  "id": "springfield-forum/1911-06-17/p1/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local Emancipation Proclamation celebration at Lincoln, Ill., no fifty-year framing"
+ },
+ {
+  "id": "nashville-globe/1911-06-23/p1/a10",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Juneteenth, 46th anniversary, San Antonio"
+ },
+ {
+  "id": "st-paul-appeal/1911-06-24/p3/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Minneapolis",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One-line item reporting success of the drama 'Fifty Years of Freedom, or from Cabin to Congress' at Dania Hall in Minneapolis column"
+ },
+ {
+  "id": "clearview-patriarch/1911-06-29/p2/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Show Race's Progress",
+  "description": "Reports the Business League dropping the central exposition for a local 'Fiftieth Anniversary Week' in October 1913, with Congress funds split by state.",
+  "quote": "",
+  "people": [
+   "National Negro Business League",
+   "Booker T. Washington"
+  ],
+  "event_date": "1913-10",
+  "notes": "Same wire story as Advocate May 18 1911; text runs into the next article (a5); headline from text"
+ },
+ {
+  "id": "clearview-patriarch/1911-06-29/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Booker T. Washington urges exhibits for fall 1913; Washington, D.C. plans a mammoth September 1913 Emancipation Day exhibit under Jesse Lawson.",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "Jesse Lawson",
+   "President Taft",
+   "Interdenominational Bible College"
+  ],
+  "event_date": "1913-09",
+  "notes": "Continuation of previous clearview-patriarch article; headline is the previous piece's"
+ },
+ {
+  "id": "nashville-globe/1911-07-14/p4/a5",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Charleston, W.Va. editorial on holding an ordinary Emancipation celebration; no fifty-year framing"
+ },
+ {
+  "id": "richmond-planet/1911-07-29/p1/a24",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Negro National Educational Congress notice; 'nearly half century of freedom' only in passing"
+ },
+ {
+  "id": "chicago-defender/1911-08-05/p1/a3",
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Chicago Defender sports/travel letter; Emancipation anniversary in Windsor is the 46th"
+ },
+ {
+  "id": "denver-star/1911-08-19/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "National Negro Educational Congress Holds Second Annual Meeting",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. Silas Harris",
+   "G. T. Wasson"
+  ],
+  "event_date": "1911-08-12",
+  "notes": "One sentence: Negro National Educational Congress in Denver resolves to hold a national convention in 1915 for the 50th anniversary of the Thirteenth Amendment"
+ },
+ {
+  "id": "st-paul-appeal/1911-09-02/p2/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Gilbert Porter"
+  ],
+  "event_date": "1911-09-22",
+  "notes": "Opening paragraph: Gilbert Porter of Massillon, Ohio, fearing he will not live to the fiftieth anniversary, holds a barbecue for the 48th on Sept. 22"
+ },
+ {
+  "id": "advocate/1911-09-14/p4/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A Tale of Wool",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Editorial on Emancipation Proclamation anniversary buried in an unrelated column; OCR badly garbled, no clear fifty-year framing"
+ },
+ {
+  "id": "springfield-forum/1911-09-14/p1/a8",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local Emancipation anniversary program Sept. 22, 1911 at Irwin's Park; not clearly fifty-year; mixed with social notes"
+ },
+ {
+  "id": "springfield-forum/1911-09-14/p1/a13",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled display ad for Sept. 22 1911 Emancipation celebration at Irwin's Park"
+ },
+ {
+  "id": "springfield-forum/1911-09-14/p1/a11",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled display ad for Sept. 22 1911 Emancipation celebration"
+ },
+ {
+  "id": "iowa-bystander/1911-09-15/p3/a2",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "'Fifty years of freedom' only in passing in an editorial-clippings roundup"
+ },
+ {
+  "id": "pittsburgh-courier/1911-10-07/p6/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Bethel A. M. E. Church",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1911-10-12",
+  "notes": "Ticket notice for the drama 'The Fifty Years of Freedom' at St. James A.M.E., Oct. 12, in Charleroi column"
+ },
+ {
+  "id": "cleveland-gazette/1911-11-18/p2/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Doings of the Race",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Harry W. Bass",
+   "John K. Tener"
+  ],
+  "event_date": "1911-11",
+  "notes": "Item: Harry W. Bass appointed by Gov. Tener to the Pennsylvania commission for the Philadelphia exhibition and celebration of the Emancipation Proclamation's fiftieth anniversary"
+ },
+ {
+  "id": "advocate/1911-11-23/p4/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Georgia State Fair's Ex-Slave Day, where President Wright calls for a semi-centennial celebration in the South showing Black progress since freedom.",
+  "quote": "",
+  "people": [
+   "Wright",
+   "George Hillyer",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1911-10",
+  "notes": "Headline missing; begins mid-article after page_text_before; text says 'fifteenth' but means fiftieth; reprinted in several papers"
+ }
+]

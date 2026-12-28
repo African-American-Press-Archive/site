@@ -1,0 +1,423 @@
+[
+ {
+  "id": "chicago-defender/1918-04-27/p7/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "1918-04-29",
+  "notes": "Club roundup; one paragraph on Negro Fellowship League reading room meetings and Pardon Board appearance for William Smith. OCR garbled."
+ },
+ {
+  "id": "chicago-defender/1918-05-18/p12/a7",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "C. M. E. General Conference Passes Resolutions to Investigate East St. Louis Riots",
+  "description": "Her letter urging the Defender to keep pressing Congress to publish the East St. Louis riot investigation, citing the C.M.E. General Conference resolutions.",
+  "quote": "It is a matter of note that the C.M.E. General Conference ... [asks] congress to publish the result of the investigation of the East St. Louis riots",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "C.M.E. General Conference"
+  ],
+  "event_date": "1918-05-13",
+  "notes": "Letter to editor signed Ida B. Wells-Barnett, followed by conference resolutions; OCR garbled in places. Headline taken from text."
+ },
+ {
+  "id": "chicago-broad-ax/1918-05-25/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League",
+  "description": "Notice of Negro Fellowship League's Sunday lecture series at its reading room and report on members' day jail cases and new jail visitors.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "J. F. Hughes",
+   "Laura Robinson"
+  ],
+  "event_date": "1918-05-26",
+  "notes": "Short NFL notice; following paragraphs about Du Bois appear to belong to a different article."
+ },
+ {
+  "id": "chicago-defender/1918-06-01/p12/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "1918-06-03",
+  "notes": "Club roundup; Alpha Suffrage Club and NFL meeting notices at the Reading Room embedded in long list. OCR garbled."
+ },
+ {
+  "id": "chicago-broad-ax/1918-06-22/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Governor Lowden Reprieves John Cloures for Sixty Days",
+  "description": "Report that Governor Lowden reprieved a condemned Joliet convict after Wells-Barnett's letter asking for clemency, before his lawyer even applied.",
+  "quote": "Application had been made by Mrs. Ida B. Wells Barnett, whose letter asking for reprieve had been considered by the Board and a reprieve was the result.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "John Cloures",
+   "Gov. Frank Lowden",
+   "Daniel Fields"
+  ],
+  "event_date": "1918-06-20",
+  "notes": "Continues into page_text_after with editorial comment on executive clemency."
+ },
+ {
+  "id": "chicago-defender/1918-06-22/p10/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Social column",
+  "description": "Social column item noting her sister Mrs. Lillian Daniel and son visiting the Wells-Barnett home on Rhodes Avenue.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Lillian Daniel"
+  ],
+  "event_date": "",
+  "notes": "Single line in long personal-items column; OCR garbled; headline absent (photo caption of unrelated item precedes)."
+ },
+ {
+  "id": "chicago-broad-ax/1918-07-27/p3/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Brilliant Social Function",
+  "description": "Society report of a 500-guest reception at the F. L. Barnett home honoring a newlywed son and Mrs. Lillian Daniels, with Ida and Alfreda assisting.",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Ida B. Wells-Barnett",
+   "Alfreda Barnett",
+   "Lillian M. Daniels",
+   "C. A. Barnett"
+  ],
+  "event_date": "1918-07",
+  "notes": "Date of event approx (Daniels leaves Aug 1). Headline from page_text_before."
+ },
+ {
+  "id": "chicago-broad-ax/1918-08-17/p3/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League",
+  "description": "NFL meeting notice: arrangements for the National Equal Rights League convention, a school-segregation conference, and president Barnett's reports on the Rock Island branch and aid to an aged woman.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "National Equal Rights League",
+   "Dr. B. J. Davis"
+  ],
+  "event_date": "1918-08-18",
+  "notes": "Followed by unrelated Democratic politics item in same text block."
+ },
+ {
+  "id": "chicago-broad-ax/1918-08-24/p4/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chips",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "F. L. Barnett",
+   "Negro Fellowship League",
+   "Byron Gunner"
+  ],
+  "event_date": "",
+  "notes": "Brief NFL school-board resolution signed by her within a news roundup."
+ },
+ {
+  "id": "wisconsin-weekly-blade/1918-09-05/p1/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "National Movement for Race Representation in Settlement of the War",
+  "description": "Call for delegates to the National Equal Rights League's 1918 Chicago convention, naming Wells-Barnett chair of the arrangements committee.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League",
+   "Byron Gunner",
+   "William Monroe Trotter"
+  ],
+  "event_date": "1918-09-17",
+  "notes": "Same call ran in several papers (reprinted_in list); continues in page_text_after."
+ },
+ {
+  "id": "nashville-globe/1918-09-13/p4/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Chicago Ready for Colored World Democracy Convention",
+  "description": "Preview of the National Equal Rights League convention at Olivet Baptist, with Wells-Barnett chairing the local welcome committee.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League",
+   "Byron Gunner"
+  ],
+  "event_date": "1918-09-17",
+  "notes": "Reprinted in Broad Ax and Omaha Monitor."
+ },
+ {
+  "id": "omaha-monitor/1918-09-14/p4/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Chicago Ready for Colored World Democracy Convention",
+  "description": "Preview of the National Equal Rights League convention, headed by Wells-Barnett's welcome committee (name garbled in OCR).",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League"
+  ],
+  "event_date": "1918-09-17",
+  "notes": "Same as Nashville Globe story but text truncated and interleaved with unrelated notice; name OCR'd 'W. B. W. Barnett'."
+ },
+ {
+  "id": "tulsa-star/1918-09-28/p2/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editor Smitherman Attends Chicago Convention as Tulsa's Delegate",
+  "description": "",
+  "quote": "",
+  "people": [
+   "A. J. Smitherman",
+   "Ida B. Wells-Barnett",
+   "National Equal Rights League"
+  ],
+  "event_date": "1918-09-18",
+  "notes": "Report of NERL convention; single sentence says she led the Houston soldiers memorial session."
+ },
+ {
+  "id": "wisconsin-weekly-blade/1918-11-21/p3/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "A Fair Deal for the Colored Folks",
+  "description": "Editorial (from Life and Labor) quoting her letter that Black women whose men are at war are refused war-industry jobs.",
+  "quote": "\"Colored women ... whose husbands, sons, and brothers are already over there or have been drafted, have been refused an opportunity to work in a way that is almost unbelievable.\"",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Credited to Life and Labor; her quotation is one paragraph."
+ },
+ {
+  "id": "baltimore-afro-american/1918-12-13/p8/a10",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hon. Marcus Garvey",
+  "description": "Advertisement for a Baltimore mass meeting with Marcus Garvey and Wells-Barnett, billed as America's foremost woman orator and UNIA delegate to Versailles.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Marcus Garvey",
+   "UNIA"
+  ],
+  "event_date": "1918-12-18",
+  "notes": "Display ad; the Versailles delegate claim is as advertised."
+ },
+ {
+  "id": "chicago-broad-ax/1919-03-29/p8/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Chicago Tribune",
+  "description": "Broad Ax editorial accusing the Tribune of smearing the Negro Fellowship League and Mrs. Barnett as president over a resolution condemning the mayor.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Chicago Tribune"
+  ],
+  "event_date": "",
+  "notes": "Short; continues into EDITORIAL PAGE text."
+ },
+ {
+  "id": "chicago-broad-ax/1919-06-07/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Hon. Wm. Hale Thompson",
+  "description": "Fragment reporting Mayor Thompson refused to receive Wells-Barnett's committee on home bombings and sent them to the police chief.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William Hale Thompson",
+   "Charles Fitzmorris",
+   "John J. Garrity"
+  ],
+  "event_date": "1919-06",
+  "notes": "Fragmentary and garbled; same event as next story; headline taken from text."
+ },
+ {
+  "id": "chicago-broad-ax/1919-06-07/p4/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mayor William Hale Thompson Absolutely Refused to Permit Mrs. Ida B. Wells-Barnett and Other Members of the Committee to See Him",
+  "description": "Broad Ax attack on Mayor Thompson's silence on South Side home bombings, describing the committee Wells-Barnett joined and the police chief's brush-off.",
+  "quote": "The chief ... exclaimed that he could not put all of the police in Chicago on the south side to protect the homes of colored people.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William Hale Thompson",
+   "Richard E. Parker",
+   "Emma Head",
+   "John J. Garrity"
+  ],
+  "event_date": "1919-06-04",
+  "notes": "Continues in page_text_after; a Walter M. Farmer profile is interleaved in text."
+ },
+ {
+  "id": "richmond-planet/1919-06-21/p6/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mme. Barnett's Declaration",
+  "description": "Richmond Planet editorial rebuking Wells-Barnett's criticism of Black ministers and her handling of the Trotter funding appeal for the National Equal Rights League.",
+  "quote": "Mrs. Ida Wells Barnett means well, but for God's sake find a more practical way of showing it.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William Monroe Trotter",
+   "National Equal Rights League"
+  ],
+  "event_date": "",
+  "notes": "Opening lines are tail of a Sweeney history book review; headline from page_text_before."
+ },
+ {
+  "id": "chicago-defender/1919-07-12/p19/a28",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Barnett Warns",
+  "description": "Her letter to the Defender urging Black soldiers not to let war-risk insurance lapse, relaying Lt. Clifford's appeal.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Garbled OCR; quoted letter blends her words and Lt. Clifford's."
+ },
+ {
+  "id": "chicago-whip/1919-07-19/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Southern Educator to Hold Mass Meeting",
+  "description": "Notice of an Atlanta Normal and Industrial Institution rally at the Negro Fellowship League headquarters, with Wells-Barnett among the speakers.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Richard D. Stinson",
+   "James H. Henderson"
+  ],
+  "event_date": "1919-07-27",
+  "notes": "Whip calls her League secretary."
+ },
+ {
+  "id": "baltimore-afro-american/1919-08-22/p4/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Only Socialist Party Left",
+  "description": "Her letter urging Black voters to divide their vote and give the Socialist party a trial, to force the Republicans to value their loyalty.",
+  "quote": "The history of the Republican party for the past 40 years says that the Negro vote has received scant attention at its hands.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Socialist Party"
+  ],
+  "event_date": "1919-08-18",
+  "notes": "Letter dated Aug 18, 1919 to the Afro-American; headline from page_text_before, which belongs to another piece."
+ },
+ {
+  "id": "chicago-broad-ax/1919-08-23/p4/a12",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Peter H. Mollison"
+  ],
+  "event_date": "",
+  "notes": "Opens with signature block of a letter signed by her as committee president, with no body; the rest is Peter Mollison's statement, not hers."
+ },
+ {
+  "id": "chicago-whip/1919-09-20/p4/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Society item noting visitors from Los Angeles were guests of Mrs. Ida Wells Barnett at the Dill Pickle club.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Charles Myers"
+  ],
+  "event_date": "1919-09",
+  "notes": "One line in a social column; no headline; OCR fine."
+ },
+ {
+  "id": "chicago-defender/1919-09-27/p12/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Woman's Page",
+  "description": "Society line noting a cousin from St. Paul dined with Mr. and Mrs. F. L. Barnett at 3243 Grand Boulevard before an auto drive.",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line in long social column; address garbled."
+ }
+]

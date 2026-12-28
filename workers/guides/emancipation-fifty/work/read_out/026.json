@@ -1,0 +1,278 @@
+[
+ {
+  "id": "kansas-city-sun/1916-09-30/p1/a15",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Historical Pageant",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "King Solomon pageant, not relevant"
+ },
+ {
+  "id": "chicago-broad-ax/1916-10-21/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Edward F. Dunne"
+  ],
+  "event_date": "",
+  "notes": "Campaign meeting for Gov. Dunne showing films of the 1915 Lincoln Jubilee at the Coliseum; passing mention only"
+ },
+ {
+  "id": "savannah-tribune/1916-11-04/p1/a3",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Brunswick, Ga. News",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Jan 1 1917 Emancipation committee"
+ },
+ {
+  "id": "philadelphia-tribune/1916-12-09/p6/a7",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Pennsylvania",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Chester Emancipation planning, 1917"
+ },
+ {
+  "id": "new-york-age/1916-12-14/p3/a10",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Auburn, N.Y.",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Emancipation celebration notice"
+ },
+ {
+  "id": "philadelphia-tribune/1916-12-16/p6/a5",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chester Letter",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine Emancipation parade planning"
+ },
+ {
+  "id": "new-york-age/1916-12-21/p3/a4",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Out of Town Correspondence",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "54th anniversary, routine"
+ },
+ {
+  "id": "new-york-age/1916-12-28/p3/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Hempstead, N.Y.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Dr. Harvey"
+  ],
+  "event_date": "1917-01-01",
+  "notes": "Emancipation celebration oration titled 'Fifty years of our history' (Jan 1917, 54th anniversary); brief"
+ },
+ {
+  "id": "chicago-broad-ax/1916-12-30/p4/a13",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Negro Fellowship League",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "53rd anniversary, no fifty-year framing"
+ },
+ {
+  "id": "kansas-city-sun/1916-12-30/p1/a6",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Day Program at Ebenezer Chapel",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine 1917 program"
+ },
+ {
+  "id": "savannah-tribune/1916-12-30/p1/a4",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Eureka Club's Celebration",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine 1917 program"
+ },
+ {
+  "id": "savannah-tribune/1916-12-30/p1/a14",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Day Parade (continued)",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Routine 54th anniversary program"
+ },
+ {
+  "id": "savannah-tribune/1916-12-30/p1/a13",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Day Parade Monday",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "54th anniversary"
+ },
+ {
+  "id": "philadelphia-tribune/1917-07-07/p2/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Darby Chips",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Rev. Henry Y. Arnett"
+  ],
+  "event_date": "",
+  "notes": "Bio of pastor noting he represented the Emancipation Exposition when the Pennsylvania governor visited"
+ },
+ {
+  "id": "louisville-leader/1917-11-10/p2/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Folk Song Festival a Promising Success",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James A. Mundy",
+   "A. E. Meyzeek"
+  ],
+  "event_date": "",
+  "notes": "Mentions Mundy directed the huge chorus at the Lincoln Jubilee / Emancipation Exposition (Chicago 1915); incidental"
+ },
+ {
+  "id": "baltimore-afro-american/1921-11-04/p6/a14",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Emmeline J. Duncan"
+  ],
+  "event_date": "",
+  "notes": "School ad boasting a student's typewriting demonstration at the 1913 Emancipation Exposition; OCR garbled, mixed ads"
+ },
+ {
+  "id": "negro-world/1922-01-14/p3/a0",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mr. Garvey's Speech",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Jan 1922 Emancipation Day speech on lynching, not fifty-year framed"
+ },
+ {
+  "id": "washington-tribune/1923-03-24/p7/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "\"Emancipation\" Group by Meta V. Warrick Fuller",
+  "description": "Art essay discussing Meta Warrick Fuller's allegorical 'Emancipation' sculpture group, made for the 1913 New York Emancipation Exposition, and how well it represents the theme.",
+  "quote": "",
+  "people": [
+   "Meta Vaux Warrick Fuller"
+  ],
+  "event_date": "1913-10",
+  "notes": "Retrospective 1923; headline taken from page text; text is garbled and continues in page_text_after"
+ },
+ {
+  "id": "california-eagle/1925-03-20/p6/a3",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Study Out the Proposition",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local politics editorial; Star of Ethiopia item is a separate adjacent article (LA N.A.A.C.P. production 1925) starting in page_text_after, not this one"
+ },
+ {
+  "id": "amsterdam-news/1927-10-05/p14/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Krigwa Players / The Krigwa",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Charles Burroughs"
+  ],
+  "event_date": "",
+  "notes": "Du Bois column on Harlem Little Theatre; notes Burroughs staged his Star of Ethiopia four times with 300 to 1,200 actors; incidental"
+ }
+]

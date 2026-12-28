@@ -1,0 +1,430 @@
+[
+ {
+  "id": "colorado-statesman/1909-01-02/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Secret Service Sam",
+  "description": "Satirical editorial on Roosevelt's Secret Service use, mocking the illiterate ex-soldier's alleged confession offered as vindication in the Brownsville affair.",
+  "quote": "Now congress proposes to investigate Secret Service Sam and all of his doings, whether as a spy on Rockefeller or as a \"bunky\" with a discharged Negro soldier",
+  "people": [
+   "Roosevelt",
+   "Secret Service",
+   "Congress"
+  ],
+  "event_date": "",
+  "notes": "Headline inferred; text begins mid-page after another piece. Following item (DISHONORING THE SOLDIERS) is separate."
+ },
+ {
+  "id": "baltimore-afro-american/1909-01-09/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker to Take Brownsville Fight to the Courts",
+  "description": "News item reporting Foraker may act as attorney for discharged soldiers to test the constitutionality of the dismissals after leaving the Senate.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-01-07",
+  "notes": "Headline from OCR is garbled masthead; actual headline not found. Followed by unrelated Winchester, Va. social column."
+ },
+ {
+  "id": "richmond-planet/1909-01-09/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brownsville and the Detectives",
+  "description": "Editorial using Taft's 'confidential' letter and the $15,000 detective cost to argue the burden of proof lay on the government and soldiers will be restored.",
+  "quote": "It must be that President Roosevelt in his desire to have the distinguished President-elect share the responsibility ... has seen fit to request Mr. Taft to remove the veil of secrecy",
+  "people": [
+   "Foraker",
+   "Taft",
+   "Roosevelt",
+   "Luke Wright",
+   "Warren"
+  ],
+  "event_date": "1909-01",
+  "notes": "Continues into page_text_after; headline split across lines."
+ },
+ {
+  "id": "savannah-tribune/1909-01-09/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "What Brownsville Cost",
+  "description": "Short report that the War Department spent $15,000 on private detectives Browne and Baldwin, per Secretary Wright's answer to Foraker's resolution.",
+  "quote": "",
+  "people": [
+   "Luke Wright",
+   "Herbert J. Browne",
+   "W. G. Baldwin",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Brief wire-style item."
+ },
+ {
+  "id": "wichita-searchlight/1909-01-09/p5/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "No Help for Brownsville Negro",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Oscar Reid"
+  ],
+  "event_date": "",
+  "notes": "Brief paragraph within a news digest: Supreme Court dismisses Oscar Reid's case for insufficient amount. Page text otherwise unrelated."
+ },
+ {
+  "id": "baltimore-afro-american/1909-01-16/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Scores the President",
+  "description": "Washington letter on Foraker's Senate speech charging Roosevelt with illegally diverting funds for Brownsville detectives, mixed with the Tillman-Roosevelt quarrel.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Tillman"
+  ],
+  "event_date": "1909-01-12",
+  "notes": "Continues into page_text_after; Brownsville is part of a broader Washington column."
+ },
+ {
+  "id": "wichita-searchlight/1909-01-16/p5/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Senate: Foraker Charges Illegal Diversion of Funds",
+  "description": "Congress roundup reporting Foraker's charge that Roosevelt and Taft illegally used $15,000 for Brownsville detectives, with Lodge's reply.",
+  "quote": "atrocious, shocking and revolting",
+  "people": [
+   "Foraker",
+   "Lodge",
+   "Herbert J. Browne",
+   "Taft"
+  ],
+  "event_date": "1909-01-12",
+  "notes": "Headline is 'The Sixtieth Congress'; roundup piece, Brownsville is the lead item."
+ },
+ {
+  "id": "new-york-age/1909-01-21/p4/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Senator Foraker's Battle",
+  "description": "Reprinted tribute (New York Sun) crediting Foraker alone with the fight to restore the discharged soldiers; sits beside a Taft/Maryland disfranchisement item.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; credited New York Sun; precedes unrelated Maryland disfranchisement piece."
+ },
+ {
+  "id": "chicago-broad-ax/1909-01-23/p1/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Roosevelt and Taft Still in Bad on the Brownsville Affair",
+  "description": "Latter portion of editorial saying the President was tricked by detectives Browne and Baldwin into issuing falsehoods about the soldiers.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Herbert J. Browne",
+   "W. G. Baldwin",
+   "Foraker"
+  ],
+  "event_date": "1909-01",
+  "notes": "Fragment; same article as items a9 and a10 (continuation order a9, a10, a11). OCR garbled box text."
+ },
+ {
+  "id": "chicago-broad-ax/1909-01-23/p1/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "President Roosevelt and William H. Taft Are Still in Bad on the Brownsville Affair",
+  "description": "Opening of a long editorial reviewing Roosevelt's 1906 assertions of certainty and the $15,000 detective contracts exposed by Foraker.",
+  "quote": "The President averred that these charges had been proved by \"scores of eyewitnesses\"",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Foraker",
+   "Herbert J. Browne",
+   "W. G. Baldwin"
+  ],
+  "event_date": "1906-12-16",
+  "notes": "First part of a three-part piece (a9, a10, a11); text appears reprinted from another paper."
+ },
+ {
+  "id": "chicago-broad-ax/1909-01-23/p1/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Middle section tracing Roosevelt's repeated claims of guilt and the 1908 hiring of detectives Browne and Baldwin.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Herbert J. Browne",
+   "W. G. Baldwin"
+  ],
+  "event_date": "1908-04-16",
+  "notes": "Fragment; middle of the Broad Ax piece beginning at a9; box text OCR garbled."
+ },
+ {
+  "id": "richmond-planet/1909-01-30/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "No Further Use for Them",
+  "description": "Editorial welcoming the dismissal of detectives Browne and Baldwin after Foraker's exposure, followed by comment on Taft's Southern tour.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Foraker",
+   "Herbert J. Browne",
+   "W. G. Baldwin"
+  ],
+  "event_date": "1909-01-22",
+  "notes": "Headline from page_text_before is missing; 'No Further Use for Them' from OCR headline; piece begins in prior chunk and covers Taft's Southern tour later."
+ },
+ {
+  "id": "springfield-forum/1909-01-30/p7/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Man of the Hour",
+  "description": "Tribute (from National Baptist Union) hailing Foraker's Jan. 12 Senate speech as the great constitutional battle for the soldiers' right to trial.",
+  "quote": "a man who defied the powers that be to tear, as it were, that provision from the organic law of the nation that guarantees to Negroes ... the rights of trial",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-01-12",
+  "notes": "Reprint credited National Baptist Union; ends before unrelated 'Romeo at Church' poem."
+ },
+ {
+  "id": "nashville-globe/1909-02-05/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "An Editorial Joke",
+  "description": "Editorial ridiculing a Nashville American piece calling for the Brownsville soldiers to be shot, and crediting Foraker with driving Roosevelt from his proof.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Nashville American"
+  ],
+  "event_date": "1909-02",
+  "notes": "Continues in page_text_after."
+ },
+ {
+  "id": "springfield-forum/1909-02-06/p2/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Every Age Has Its Champion",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Charles Sumner"
+  ],
+  "event_date": "1909-03-04",
+  "notes": "Tribute to retiring Senator Foraker; text does not mention Brownsville or the soldiers."
+ },
+ {
+  "id": "indianapolis-freeman/1909-02-13/p3/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brownsville Will Not Down",
+  "description": "Editorial on growing public sympathy, quoting the Washington Star that Sheriff Arnold's affidavit destroyed Conyers' alleged confession and asking fairness for the innocent.",
+  "quote": "Men come before armies.",
+  "people": [
+   "Foraker",
+   "Boyd Conyers",
+   "Sheriff Arnold",
+   "Roosevelt",
+   "Washington Star"
+  ],
+  "event_date": "1909-02",
+  "notes": "Ends mid-sentence, continues in page_text_after."
+ },
+ {
+  "id": "advocate/1909-02-25/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Victory Predicted [Senate passes Aldrich bill]",
+  "description": "Report of the Senate's 56-26 passage of the Aldrich court-of-inquiry bill, hailed as a substantial victory for Foraker.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Aldrich",
+   "Roosevelt"
+  ],
+  "event_date": "1909-02-22",
+  "notes": "Headline taken from unrelated Evanston item preceding; Brownsville portion follows. Reprinted in Nashville Globe."
+ },
+ {
+  "id": "iowa-bystander/1909-02-26/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Editorials [Aldrich bill passes Senate]",
+  "description": "Editorial hoping the Aldrich bill's court of inquiry will return the discharged soldiers to the army with back pay.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Aldrich",
+   "Teller"
+  ],
+  "event_date": "1909-02-23",
+  "notes": "Brownsville is first paragraph of an editorials column; rest unrelated."
+ },
+ {
+  "id": "muskogee-cimeter/1909-02-26/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Teddy and Sen. Foraker Agree on Measure",
+  "description": "Brief wire report that the Aldrich bill, passed 56-26, authorizes a court of inquiry on re-enlistment for the discharged soldiers.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Aldrich",
+   "Teller"
+  ],
+  "event_date": "1909-02-23",
+  "notes": "Headline from text; the OCR headline was a nearby ad. Continues in page_text_after."
+ },
+ {
+  "id": "nashville-globe/1909-02-26/p4/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Baldwin",
+   "Browne"
+  ],
+  "event_date": "1909-02",
+  "notes": "Paragraph in editorial column saying the Aldrich bill means Foraker won and the soldiers are exonerated; mislabels regiment as Twenty-fourth. Rest unrelated."
+ },
+ {
+  "id": "baltimore-afro-american/1909-02-27/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brownsville Bill Passed the Senate",
+  "description": "Detailed account of Senate passage of the bill creating a five-officer commission and restoring pay to cleared soldiers, with Foraker's role.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Daniel",
+   "Aldrich"
+  ],
+  "event_date": "1909-02-23",
+  "notes": "Washington dateline 'Tuesday'. Headline from OCR; minor garbles."
+ },
+ {
+  "id": "new-york-age/1909-03-04/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Brownsville Compromise",
+  "description": "Editorial calling the compromise bill a satisfactory settlement of Roosevelt's blunder and arguing the discharge united Black voters and exposed demagogues.",
+  "quote": "The Brownsville issue, too, has rid the race of its demagogues.",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "1909-03",
+  "notes": "First half is a tribute to Roosevelt's achievements; ends in page_text_after. Text begins mid-editorial."
+ },
+ {
+  "id": "nashville-globe/1909-03-05/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker Won",
+  "description": "Editorial arguing Foraker's fight secured the right to trial and presumption of innocence from Magna Carta to the Aldrich bill, with the soldiers secondary.",
+  "quote": "The soldiers themselves were a secondary consideration.",
+  "people": [
+   "Foraker",
+   "Webster"
+  ],
+  "event_date": "1909-02-27",
+  "notes": "Starts after masthead boilerplate; continues in page_text_after under heading 'Foraker Won'."
+ },
+ {
+  "id": "nashville-globe/1909-03-05/p8/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Address to Alabama Colored Voters",
+  "description": "Address urging Alabama Black Republicans to oppose Taft delegates because he and Roosevelt branded the discharged soldiers 'midnight assassins'.",
+  "quote": "Secretary Taft has proved himself an enemy to the black race.",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Vardaman",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Text written in 1907-08 context (pre-nomination), likely a reprinted 1908-era address; headline garbled from adjacent ad. Date appears inconsistent."
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-06/p1/a9",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Sulzer's Speech for the Soldiers",
+  "description": "Congressman Sulzer's House speech supporting the court-of-inquiry bill so Black soldiers get their day in court and the innocent are re-enlisted.",
+  "quote": "I want to give these Colored soldiers their day in court.",
+  "people": [
+   "William Sulzer",
+   "Bourke Cockran"
+  ],
+  "event_date": "1909-02-27",
+  "notes": "Headline taken from page_text_before fragments; continued on page 2. Starts mid-article."
+ }
+]

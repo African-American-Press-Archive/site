@@ -1,0 +1,415 @@
+[
+ {
+  "id": "muskogee-cimeter/1915-05-15/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Some Historical Facts",
+  "description": "Article by N. Barnett Dodson promoting the Richmond fiftieth-anniversary exposition, naming Giles B. Jackson's association and touting Black agricultural progress.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "N. Barnett Dodson",
+   "Negro Historical Association of Richmond"
+  ],
+  "event_date": "1915-07",
+  "notes": "Headline and byline taken from page_text_before; text is the tail of the piece."
+ },
+ {
+  "id": "muskogee-cimeter/1915-05-15/p4/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Race Pride in Virginia",
+  "description": "Appeal to Virginia Black citizens, fraternal groups and county fairs to back the Richmond 1915 exposition as a matter of race and state pride.",
+  "quote": "",
+  "people": [
+   "Negro Historical and Industrial Association"
+  ],
+  "event_date": "1915-07",
+  "notes": "Ends abruptly; page also has ad clutter."
+ },
+ {
+  "id": "savannah-tribune/1915-05-15/p6/a3",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Charles Colburn",
+   "James F. Adair",
+   "B. W. S. Daniels"
+  ],
+  "event_date": "",
+  "notes": "Odd Fellows thanksgiving address; one passage names three commissioners to represent the order at the Chicago Emancipation Exposition."
+ },
+ {
+  "id": "denver-star/1915-05-22/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "The Chicago Exposition",
+  "description": "Chicago council resolution, signed by Mayor Thompson, declaring a legal holiday for the Lincoln Jubilee and half-century exposition; Wilson invited to open it.",
+  "quote": "",
+  "people": [
+   "William Hale Thompson",
+   "Samuel Fallows",
+   "Oscar De Priest",
+   "Thomas Wallace Swann"
+  ],
+  "event_date": "1915-04-30",
+  "notes": "Text split around a photo caption; holiday date appears as Aug. 22 and 23 (OCR). Also in Cleveland Gazette."
+ },
+ {
+  "id": "mcdowell-times/1915-05-28/p1/a16",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "National Negro Chautauqua",
+  "description": "",
+  "quote": "",
+  "people": [
+   "David B. Bohannon"
+  ],
+  "event_date": "",
+  "notes": "Chautauqua item (credited Bluefield Daily Telegraph) says one day set apart for fiftieth-anniversary celebration, Aug. 15, 1915; rest is Chief Sam and unrelated."
+ },
+ {
+  "id": "chicago-broad-ax/1915-05-29/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Illinois Commission Secretary Swann and Downstate Protest",
+  "description": "Broad Ax reprints charges against commission secretary Swann and downstate Black protests against another $25,000 for the Illinois half-century celebration.",
+  "quote": "Over 75,000 Negroes down the state have been ignored by the bad management of the commission.",
+  "people": [
+   "Thomas Wallace Swann",
+   "Lee F. Osborne",
+   "C. C. Wilson",
+   "Edward F. Dunne",
+   "Jim Porter"
+  ],
+  "event_date": "1915-05",
+  "notes": "Headline missing; quotes Springfield Leader and Cairo Baptist Truth, May 22, 1915. Begins mid-piece."
+ },
+ {
+  "id": "denver-star/1915-05-29/p6/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Giles B. Jackson's Pluck",
+  "description": "Richmond exposition opens July 5; Jackson's petition asks the city council for $10,000, explaining the $55,000 federal grant and lost corporate pledges.",
+  "quote": "We want to show that the Negro is not hindered from making industrial progress in this section.",
+  "people": [
+   "Giles B. Jackson",
+   "Woodrow Wilson",
+   "Negro Historical and Industrial Association"
+  ],
+  "event_date": "1915-07-05",
+  "notes": "Reprinted widely."
+ },
+ {
+  "id": "new-york-age/1915-06-03/p6/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Chicago Tribune",
+   "Thomas Dixon"
+  ],
+  "event_date": "",
+  "notes": "Mostly a rebuttal to a Chicago Tribune defense of The Birth of a Nation; notes a Tribune publisher sits on the Illinois Emancipation Commission. OCR begins mid-sentence."
+ },
+ {
+  "id": "baltimore-afro-american/1915-06-05/p7/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Views of Bishop Fallows",
+  "description": "Bishop Samuel Fallows describes the Chicago Lincoln Jubilee exposition: Wilson expected, honorary officers, twelve departments, and state and Liberian exhibits.",
+  "quote": "",
+  "people": [
+   "Samuel Fallows",
+   "Woodrow Wilson",
+   "Edward F. Dunne",
+   "Thomas Wallace Swann",
+   "Frederick Starr"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Continues in page_text_after (departments, exhibits)."
+ },
+ {
+  "id": "philadelphia-tribune/1915-06-05/p5/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local social column; one line notes the drama 'Fifty Years of Freedom, or From Cabin to Congress' at Mt. Vernon Opera House, May 26."
+ },
+ {
+  "id": "chicago-broad-ax/1915-06-12/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Governor Dunne and the Illinois Commission",
+  "description": "Broad Ax's eavesdropping account of Governor Dunne's conference with commissioners, who admit mismanagement, costs of $81,000 and the Coliseum rent, and talk of abandoning the exposition.",
+  "quote": "The best thing to do would be to call a meeting of the whole Commission and abandon the exposition.",
+  "people": [
+   "Edward F. Dunne",
+   "Edward D. Green",
+   "W. Duff Piercy",
+   "Medill McCormick",
+   "Archibald J. Carey"
+  ],
+  "event_date": "1915-06",
+  "notes": "Headline in page_text_before is absent; continues from preceding article."
+ },
+ {
+  "id": "california-eagle/1915-06-19/p1/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Statement Upon Fifty Years of Freedom",
+  "description": "Director's account of the Los Angeles 'Fifty Years of Freedom' pageant at Shrine Auditorium: chorus, minuet, G.A.R. veterans, and plans to repeat or film it.",
+  "quote": "There is no other people who can be prouder of their last fifty years of educational advance than the Colored Race.",
+  "people": [
+   "Cora Scott Pond-Pope",
+   "Sadie Chandler Cole"
+  ],
+  "event_date": "1915-06-15",
+  "notes": "Pageant date inferred as the Tuesday before; New York Age gives June 13 for the production. Page mixes related committee notices."
+ },
+ {
+  "id": "indianapolis-freeman/1915-06-19/p1/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Light Is Wanted by People of the Nation!",
+  "description": "Washington correspondent warns the Richmond exposition is poorly publicized and too weak a 'county fair' to show fifty years of progress.",
+  "quote": "",
+  "people": [
+   "R. W. Thompson",
+   "Giles B. Jackson",
+   "Woodrow Wilson"
+  ],
+  "event_date": "1915-07",
+  "notes": "OCR heavily garbled, with stray foreign characters; read gist only."
+ },
+ {
+  "id": "iowa-bystander/1915-06-25/p2/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Afro-American Cullings",
+  "description": "Profile of Giles B. Jackson, ex-slave and exposition president, with his funding total and Grant anecdotes; column also carries unrelated items.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "Ulysses S. Grant",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Only first part relevant; the rest is miscellany. Continues in page_text_after (Jackson's Ward story)."
+ },
+ {
+  "id": "cleveland-gazette/1915-06-26/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "No Ohio Exhibit",
+  "description": "Gazette reports Ohio's $5,000 for a Chicago half-century exhibit is blocked by the attorney general's 90-day rule, threatening the state's exhibit.",
+  "quote": "",
+  "people": [
+   "Hallie Q. Brown",
+   "Dora E. Johnson",
+   "William A. Anderson",
+   "Edwin C. Turner",
+   "Frank B. Willis"
+  ],
+  "event_date": "1915-06",
+  "notes": "Follow-up: cleveland-gazette 1915-07-10 'Ohio Will Have an Exhibit.'"
+ },
+ {
+  "id": "springfield-forum/1915-06-26/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Commission to Get $25,000 More",
+  "description": "Brief note that the Illinois Fiftieth Emancipation Commission gets another $25,000 if it raises a matching sum, urging field agents and testimonials.",
+  "quote": "",
+  "people": [
+   "Illinois Emancipation Commission"
+  ],
+  "event_date": "",
+  "notes": "Very short; also in Broad Ax. Trailing ad and list text."
+ },
+ {
+  "id": "new-york-age/1915-07-01/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "July 14 New York Day at Negro Exposition",
+  "description": "New York Day set for July 14 at the Richmond exposition; New York State commission arrangements.",
+  "quote": "",
+  "people": [
+   "New York State Commission"
+  ],
+  "event_date": "1915-07-14",
+  "notes": "OCR badly garbled; headline from page_text_before. Contains AI-garble sentence. Date from headline only."
+ },
+ {
+  "id": "new-york-age/1915-07-01/p2/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Cora Scott Pond-Pope"
+  ],
+  "event_date": "1915-06-13",
+  "notes": "Out-of-town news columns; one Los Angeles item says the play 'Fifty Years of Freedom' was produced at Shrine Auditorium, June 13."
+ },
+ {
+  "id": "plaindealer/1915-07-02/p8/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "A. K. Lawrence",
+   "Arthur Capper"
+  ],
+  "event_date": "",
+  "notes": "Kansas social column; one line says Dr. A. K. Lawrence was named a Kansas commissioner to the Chicago National Half-Century Anniversary of Negro Freedom."
+ },
+ {
+  "id": "mcdowell-times/1915-07-09/p1/a4",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Resolutions of the Fiftieth Anniversary Emancipation Celebration",
+  "description": "McDowell County resolutions adopted at the July 5 Chautauqua emancipation celebration, citing the fifteenth(sic) milestone, the grandfather-clause ruling, and West Virginia's record.",
+  "quote": "We have reduced our illiteracy by more than two-thirds, accumulated billions of dollars worth of property.",
+  "people": [
+   "Joseph F. Parson",
+   "David B. Bohannon",
+   "M. T. Whittico"
+  ],
+  "event_date": "1915-07-05",
+  "notes": "Headline missing; continues on page 4. Text says 'fifteenth' for fiftieth in places (OCR)."
+ },
+ {
+  "id": "mcdowell-times/1915-07-09/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dancy Delivers Great Oration",
+  "description": "Report on John C. Dancy's emancipation-day oration at the McDowell County Chautauqua: Lincoln, Black soldiers, progress since the war, and praise for West Virginia.",
+  "quote": "",
+  "people": [
+   "John C. Dancy",
+   "Joseph F. Parson",
+   "H. J. Capehart"
+  ],
+  "event_date": "1915-07-05",
+  "notes": "Headline from within text; follows a morning session by Dr. Vass. Fiftieth-anniversary framing is in the companion resolutions."
+ },
+ {
+  "id": "mcdowell-times/1915-07-09/p4/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "White House Issues Proclamation",
+  "description": "President Wilson's July 1 proclamation commending the Richmond national Negro exposition, recognizing the $55,000 congressional appropriation.",
+  "quote": "As President of the United States, I bespeak the active interest of the nation in the exposition.",
+  "people": [
+   "Woodrow Wilson",
+   "Robert Lansing"
+  ],
+  "event_date": "1915-07-01",
+  "notes": "Article begins with an unrelated social club item; proclamation continues in page_text_after."
+ },
+ {
+  "id": "st-louis-argus/1915-07-09/p8/a7",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida A. Walker"
+  ],
+  "event_date": "1915-08-16",
+  "notes": "Women's federation call for a conference in Chicago tied to the Lincoln Jubilee and National Half Century Exposition; mostly ads."
+ },
+ {
+  "id": "cleveland-gazette/1915-07-10/p2/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Ohio Will Have an Exhibit",
+  "description": "Ohio's commission will mount a Chicago exposition exhibit despite delay of its $5,000, and the Gazette urges Ohio Black citizens to contribute.",
+  "quote": "",
+  "people": [
+   "Hallie Q. Brown",
+   "Dora E. Johnson",
+   "William A. Anderson",
+   "Edwin C. Turner"
+  ],
+  "event_date": "1915-08-22",
+  "notes": "Second half covers the grandfather-clause ruling and NAACP; continues in page_text_after."
+ },
+ {
+  "id": "philadelphia-tribune/1915-07-10/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Wilson Bespeaks Interest in Richmond Exposition",
+  "description": "Wilson's proclamation urging national interest in the Richmond exposition to mark fifty years of Black achievement, backed by $55,000 from Congress.",
+  "quote": "",
+  "people": [
+   "Woodrow Wilson"
+  ],
+  "event_date": "1915-07-05",
+  "notes": "Embedded in a mixed front-page text; first two items are unrelated."
+ }
+]

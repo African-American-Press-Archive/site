@@ -1,0 +1,418 @@
+[
+ {
+  "id": "liberator-los-angeles/1912-05-31/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Roosevelt \"Smoked Out\" on Brownsville",
+  "description": "Editorial seizing on Roosevelt's 1912 declaration that he would repeat the Brownsville discharge, and noting Taft cabled asking a rehearing.",
+  "quote": "It was Roosevelt's order.",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Joseph B. Foraker",
+   "Gen. Garlington"
+  ],
+  "event_date": "",
+  "notes": "Continues in next article (a2); headline from page_text_before."
+ },
+ {
+  "id": "liberator-los-angeles/1912-05-31/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation attacking Roosevelt's reaffirmation as a challenge to the race's self-respect, and charging his paid Black backers with winning votes on false pretenses.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Rev. Corrothers",
+   "Rev. Talliaferro"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a1; no headline."
+ },
+ {
+  "id": "cleveland-gazette/1912-07-27/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Taft and \"The Black Battalion\"",
+  "description": "Gazette editor mocks Taft's thanks to Black delegates while he refuses to restore the 167 discharged men, and asks whether Roosevelt or Taft is lying.",
+  "quote": "WHO IS LYING\u2014ROOSEVELT OR TAFT?",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt",
+   "National Independent Political League"
+  ],
+  "event_date": "1912-07-19",
+  "notes": "Remainder of article includes unrelated Taft politics."
+ },
+ {
+  "id": "washington-bee/1912-07-27/p1/a3",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Preamble and Resolutions",
+  "description": "League resolutions denouncing Roosevelt for the dismissal without trial, thanking Taft for withholding the order, and urging reinstatement of the soldiers.",
+  "quote": "",
+  "people": [
+   "National Civil and Political Negro League of America",
+   "W. Calvin Chase",
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1912-07",
+  "notes": "Brownsville is one passage in broader campaign resolutions."
+ },
+ {
+  "id": "washington-bee/1912-07-27/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Thanks Negroes",
+  "description": "Report of Taft's White House reception of Black league delegates who asked him to restore the 25th Infantry battalion and back an anti-lynching statute.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "National Civil and Political Negro League"
+  ],
+  "event_date": "1912-07-19",
+  "notes": "Credited to the Tribune Bureau; headline from text; later part of piece continues in page_text_after."
+ },
+ {
+  "id": "advocate/1912-08-08/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Justice for Mingo Saunders",
+  "description": "Taft's executive order gives discharged Brownsville sergeant Mingo Saunders a Interior Department job; Rep. Rodenberg plans bills to reinstate him and all the soldiers.",
+  "quote": "",
+  "people": [
+   "Mingo Saunders",
+   "William H. Taft",
+   "W. A. Rodenberg"
+  ],
+  "event_date": "1912-08",
+  "notes": "Same story as Pittsburgh Courier, St. Paul Appeal."
+ },
+ {
+  "id": "pittsburgh-courier/1912-08-09/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Taft Finds Job for Negro Who Was Let Out",
+  "description": "Brief report of Sergeant Mingo Sanders's appointment as a messenger and Rodenberg's reinstatement bills.",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "William H. Taft",
+   "Rodenberg"
+  ],
+  "event_date": "1912-08",
+  "notes": "Wire/same story as Advocate; short and redundant."
+ },
+ {
+  "id": "st-paul-appeal/1912-08-10/p3/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Short editorial congratulating Taft, Sanders and Rodenberg on Sanders's appointment and planned reinstatement bill.",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "William H. Taft",
+   "Rodenberg"
+  ],
+  "event_date": "1912-08",
+  "notes": "Headline absent; brief item in column of paragraphs."
+ },
+ {
+  "id": "washington-bee/1912-08-10/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Justice for Mingo Saunders",
+  "description": "Editorial praising Taft's appointment of discharged sergeant Saunders and blaming Roosevelt alone for the dismissal while Taft was abroad.",
+  "quote": "The blame is all Theodore Roosevelt's. The praise is all William Howard Taft's.",
+  "people": [
+   "Mingo Saunders",
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Followed by separate editorial 'The Door of Hope' in same text."
+ },
+ {
+  "id": "baltimore-afro-american/1912-08-24/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Criticises Roosevelt for Discharging Soldiers",
+  "description": "Taft campaign manager Charles Hilles denounces Roosevelt's dismissal without trial; the paper notes Taft as war secretary had justified it.",
+  "quote": "no greater outrage was ever perpetrated on the American colored man than that committed by President Roosevelt",
+  "people": [
+   "Charles Hilles",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "1912-08-05",
+  "notes": "Includes editorial rebuttal; continues in after text."
+ },
+ {
+  "id": "liberator-los-angeles/1912-09-06/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Roosevelt Begrudges Mingo Sanders",
+  "description": "Roosevelt attacks Taft for appointing Sanders, arguing Sanders was discharged on his record and reinstated for politics.",
+  "quote": "He is reinstated under Mr. Taft on his political record.",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Mingo Sanders"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; subheads garbled."
+ },
+ {
+  "id": "chicago-defender/1912-09-21/p1/a21",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Soldier Tried for Murder",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James Stine"
+  ],
+  "event_date": "1912-09",
+  "notes": "Murder of a corporal at Fort George Wright; no Brownsville link."
+ },
+ {
+  "id": "twin-city-star/1912-10-12/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Loyal to Roosevelt",
+  "description": "Rare Black defense of Roosevelt's Brownsville action, from the Star, saying he acted wisely and calling the soldiers' silence a lawless compact.",
+  "quote": "Negroes want \"Equality before the Law\" not Immunity from the Law.",
+  "people": [
+   "John R. Lynch",
+   "John W. Harper",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Dissenting view; headline from before text."
+ },
+ {
+  "id": "plaindealer/1912-10-18/p2/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Bishop J. W. Hood",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Praises Foraker for defending the race without naming Brownsville."
+ },
+ {
+  "id": "chicago-defender/1912-10-19/p2/a4",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Rev. R. C. Ransom Says Taft and Roosevelt Are Not Sincere",
+  "description": "Ransom speech charging Taft equally guilty with Roosevelt in the Brownsville affair, and Roosevelt courting the South at the Negro's expense.",
+  "quote": "He is equally partieces criminis with Col. Roosevelt in the Brownsville affair.",
+  "people": [
+   "R. C. Ransom",
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1912-10-18",
+  "notes": "Subheads garbled; Brownsville is one point of a longer speech."
+ },
+ {
+  "id": "indianapolis-freeman/1912-10-19/p1/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1912-10",
+  "notes": "Barnett's remark on Brownsville is one sentence in a political column."
+ },
+ {
+  "id": "washington-bee/1912-10-19/p1/a1",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Senator Foraker Speaks",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "1912-10",
+  "notes": "Foraker letter on the Progressive party; no Brownsville mention in text."
+ },
+ {
+  "id": "new-york-age/1912-10-24/p4/a12",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mingo Sanders",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Brownsville victims and Foraker mentioned in passing in a political editorial."
+ },
+ {
+  "id": "plaindealer/1912-10-25/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Kansas editorial praising Foraker for sacrificing himself for justice in the Brownsville matter and urging Black loyalty to him.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; stray markdown fence; some text slides to page_text_after."
+ },
+ {
+  "id": "washington-bee/1912-10-26/p4/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "An Appeal to the Colored Voters",
+  "description": "Discharged sergeant Mingo Sanders appeals to Black voters to back Taft, citing Roosevelt's Brownsville action as proof of his unfriendliness.",
+  "quote": "Every intelligent colored man must admit that a crisis confronts the whole colored race",
+  "people": [
+   "Mingo Sanders",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "1912-10",
+  "notes": "Companion piece 'Appeal of Mingo Sanders' follows in after text."
+ },
+ {
+  "id": "washington-bee/1912-10-26/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "There Can Be No Defense of Roosevelt's Discharge of Soldiers",
+  "description": "West Virginia editorial rebuking a woman's defense of Roosevelt, calling the discharge without day in court a crime against the law.",
+  "quote": "It is no less a crime because it was done by Roosevelt than if it had been done by one of his subordinates.",
+  "people": [
+   "Julia Mason Layton",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "From the Mountain Leader; opening text is an unrelated McHarg item."
+ },
+ {
+  "id": "cleveland-gazette/1912-11-02/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Theodore \"Brownsville\" Roosevelt",
+  "description": "Gazette editorial tallying Roosevelt's wrongs, from the discharge of 167 innocent men to hounding Foraker out of the Senate.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Rest of text is about the Civil War and Republican party."
+ },
+ {
+  "id": "washington-bee/1912-11-02/p8/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Pegg and Obee in Conflict",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John Grant Pegg",
+   "G. Wade Obee",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1912-10-08",
+  "notes": "Omaha debate; Brownsville cited once in passing."
+ },
+ {
+  "id": "liberator-los-angeles/1912-11-08/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "One-sentence editorial exulting that Roosevelt's 1912 defeat avenges Brownsville.",
+  "quote": "Brownsville has been avenged.",
+  "people": [
+   "Theodore Roosevelt",
+   "Woodrow Wilson"
+  ],
+  "event_date": "1912-11",
+  "notes": "Rest of text is an unrelated Lyceum item; no headline."
+ },
+ {
+  "id": "cleveland-gazette/1912-11-09/p2/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Speaker recounts Roosevelt's dismissal of the battalion, alleging he held back the order until after the New York election.",
+  "quote": "The name of Brownsville should be indelibly impressed upon the memory of every Negro voter in America.",
+  "people": [
+   "Theodore Roosevelt",
+   "Charles Hughes"
+  ],
+  "event_date": "",
+  "notes": "Speaker unidentified; headline from page_text_before is only a masthead; text begins mid-speech."
+ }
+]

@@ -1,0 +1,39 @@
+name = "dangerouspress"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+workers_dev = false
+
+# Custom domains — apex is canonical, www and beta redirect to it (see src/index.ts)
+routes = [
+  { pattern = "dangerouspress.org", custom_domain = true },
+  { pattern = "www.dangerouspress.org", custom_domain = true },
+  { pattern = "beta.dangerouspress.org", custom_domain = true }
+]
+
+# Smart Placement: run the Worker near D1/R2 (both ENAM) when that beats running it at the
+# visitor's edge. Searches make 2-3 sequential round trips to D1/R2, which is what it optimizes.
+# Check the cf-placement response header ("remote-XXX" = placed, "local-XXX" = not).
+[placement]
+mode = "smart"
+
+# Cron: hourly scan of R2 for new OCR files (backstop for webhook).
+# Disabled 2026-09-30: OCR backfill is done, and each run full-scans pages and blocks D1.
+# To re-enable: crons = ["0 * * * *"]
+[triggers]
+crons = []
+
+[assets]
+directory = "./src/public/"
+binding = "ASSETS"
+
+# Schema v2 (src/db/schema.sql). Rollback: the v1 database is untouched —
+# database_name = "dangerouspress-db", database_id = "399bcc68-1807-49c8-8d15-c8cc6ae57f13",
+# used with the Worker code from before the v2 merge (schema-v1.sql).
+[[d1_databases]]
+binding = "DB"
+database_name = "dangerouspress-db-v2"
+database_id = "bb1b901f-a5a7-4b44-8a67-8be0177e23ad"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "african-american-press-archive"

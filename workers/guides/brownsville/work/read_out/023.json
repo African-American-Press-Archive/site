@@ -1,0 +1,411 @@
+[
+ {
+  "id": "indianapolis-freeman/1909-12-04/p3/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Grateful to Mr. Knox",
+  "description": "",
+  "quote": "",
+  "people": [
+   "J. B. Foraker",
+   "George L. Knox"
+  ],
+  "event_date": "",
+  "notes": "Praise of ex-Senator Foraker as friend of the Negro; Brownsville not named in text; headline from page_text_before"
+ },
+ {
+  "id": "colorado-statesman/1909-12-11/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Colored Soldiers Convicted.",
+  "description": "Brief dispatch reporting the Court of Inquiry's reported finding that 25th Infantry men fired on the town, and Southern demands to abolish Black regiments.",
+  "quote": "",
+  "people": [
+   "25th Infantry",
+   "Military Court of Inquiry"
+  ],
+  "event_date": "1909-12",
+  "notes": "Brownsville item is the last paragraph of a mixed column (Guggenheim, Zelaya items unrelated)"
+ },
+ {
+  "id": "colorado-statesman/1909-12-18/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "BROWNSVILLE AGAIN.",
+  "description": "Denver editorial calling the new Court of Inquiry findings a ghost of Banquo, and answering Southern calls to abolish Black regiments with a call to press for opportunity.",
+  "quote": "Why disturb the acrid Southerner in his dream of Negro destruction.",
+  "people": [
+   "25th Infantry",
+   "Southern congressmen"
+  ],
+  "event_date": "1909-12",
+  "notes": "Continues in page_text_after after masthead debris; reprinted in Indianapolis Freeman"
+ },
+ {
+  "id": "colorado-statesman/1909-12-18/p1/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "TAFT'S MESSAGE",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Message editorial; 'Brownsville Again' appears only in the sub-head list"
+ },
+ {
+  "id": "new-york-age/1910-01-06/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "THE REVERSE OF BROWNSVILLE",
+  "description": "Editorial noting that each revival of the Brownsville controversy brings fresh praise for Black regulars, citing the Tenth Cavalry and reports of Twenty-fifth Infantry conduct.",
+  "quote": "",
+  "people": [
+   "Tenth Cavalry",
+   "25th Infantry"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled in the middle; text includes a different item from the preceding Allensworth piece in page_text_before only"
+ },
+ {
+  "id": "advocate/1910-01-20/p5/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Washington column reporting the Court of Inquiry's daily sessions, 132 of 167 men applying for reinstatement, and Gen. Young's touching recognition of witness John Kirkpatrick.",
+  "quote": "",
+  "people": [
+   "Charles R. Howland",
+   "S. B. M. Young",
+   "John Kirkpatrick"
+  ],
+  "event_date": "1910-01",
+  "notes": "Mixed column; Brownsville is first paragraph (in page_text_before), third and fourth paragraphs; Mound Bayou and Bishop Walters paragraphs unrelated; reprinted in Freeman and Oklahoma Guide"
+ },
+ {
+  "id": "chicago-defender/1910-01-22/p1/a12",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "own",
+  "quality": 2,
+  "headline": "In the Brownsville Case to Be Reinstated",
+  "description": "Chicago veteran First Sergeant Kirkpatrick tells the Defender the Court of Inquiry testimony ended and predicts the 25th will be restored April 7.",
+  "quote": "On April 7 the entire command will be restored in good standing to the army.",
+  "people": [
+   "Kirkpatrick",
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1910-01",
+  "notes": "Item begins with unrelated Cuba dispatch; headline from the middle of text; Kirkpatrick's prediction of April 7 proved wrong"
+ },
+ {
+  "id": "baltimore-afro-american/1910-02-05/p3/a8",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Note of Warning In League's Fiat",
+  "description": "Resolutions of the National Independent Political League calling the Brownsville discharge the gravest injustice in the country's history and denouncing Taft's discrimination.",
+  "quote": "No single incident in the country's history represents more injustice to colored citizens than the Brownsville discharge.",
+  "people": [
+   "William Monroe Trotter",
+   "Alexander Walters",
+   "National Independent Political League",
+   "Taft"
+  ],
+  "event_date": "1910-01",
+  "notes": "Brownsville is one of many planks"
+ },
+ {
+  "id": "chicago-defender/1910-04-02/p1/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Disgrace Worse than Death",
+  "description": "Closing argument for the discharged soldiers before the Court of Inquiry, stressing loss of livelihood and the principle that the innocent cannot be punished with the guilty.",
+  "quote": "Better that 100 guilty escape than that one innocent man be punished.",
+  "people": [
+   "Twenty-fifth Infantry",
+   "Court of Inquiry"
+  ],
+  "event_date": "1910-03",
+  "notes": "Opening lost; begins mid-argument; continues in next article; speaker not named in this piece; OCR rough"
+ },
+ {
+  "id": "chicago-defender/1910-04-02/p1/a8",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Declares Evidence Lacking",
+  "description": "Counsel's closing argument that no individual soldier was tied to the shooting and that bullet sounds pointed away from Springfield rifles; Marshall then declines to argue.",
+  "quote": "It can remove the blot wrongly, even if with good intentions, placed on a clean page.",
+  "people": [
+   "U. B. Marshall",
+   "Charles H. Howard",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1910-03",
+  "notes": "Continues previous article; includes Marshall's refusal to argue, continued under 'Basis for Declination'; masthead debris in text; OCR garbled"
+ },
+ {
+  "id": "richmond-planet/1910-04-02/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "TALE OF BLACK DOG ENTERS INTO CASE",
+  "description": "Dispatch on Recorder Howland's six-hour summation using a big black dog said to belong to Company B as evidence the soldiers raided the town.",
+  "quote": "",
+  "people": [
+   "Charles R. Howland",
+   "Company B"
+  ],
+  "event_date": "1910-03-28",
+  "notes": "Continues in page_text_after; Washington dateline"
+ },
+ {
+  "id": "colorado-statesman/1910-04-09/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "BROWNVILLE AGAIN.",
+  "description": "Editorial mocking the Court's 'black dog' theory and mourning Foraker's retirement as the soldiers' strongest champion.",
+  "quote": "Not another scintilla of proof is needed.",
+  "people": [
+   "Foraker",
+   "Charles R. Howland",
+   "Roosevelt"
+  ],
+  "event_date": "1910-03",
+  "notes": "Ends in next article ('But it will require more than a dog.')"
+ },
+ {
+  "id": "colorado-statesman/1910-04-09/p1/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "First sentence is the end of 'Brownville Again'; the rest is Denver prohibition item"
+ },
+ {
+  "id": "richmond-planet/1910-04-09/p4/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "THE BROWNSVILLE FINDINGS",
+  "description": "Editorial saying the Court of Inquiry's adverse finding was no surprise, charging pre-arranged evidence and warning that colored voters may seek revenge at the polls.",
+  "quote": "One side had the money and the influence, and the other side had only its energy.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Court of Inquiry"
+  ],
+  "event_date": "1910-04",
+  "notes": "Early report of the court's verdict"
+ },
+ {
+  "id": "new-york-age/1910-04-14/p4/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Procedure Was Irregular Though Soldiers Were Guilty",
+  "description": "Summary of the Court of Inquiry's report finding against the soldiers on all points but recommending fourteen men for re-enlistment.",
+  "quote": "",
+  "people": [
+   "Army Court of Inquiry",
+   "Foraker"
+  ],
+  "event_date": "1910-04",
+  "notes": "Item opens with an unrelated Louisiana octoroon editorial (NY Times); Brownsville text starts at 'Engle Says...' heading; probable reprint, ends in next article credited to Brooklyn Eagle"
+ },
+ {
+  "id": "new-york-age/1910-04-14/p4/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Brooklyn Eagle comment doubting the soldiers' fair treatment and the President's power to discharge, yet predicting the country will accept the court's finding.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "War Department"
+  ],
+  "event_date": "1910-04",
+  "notes": "Continuation of previous article; credited to Brooklyn Eagle; headline is OCR junk"
+ },
+ {
+  "id": "nashville-globe/1910-04-15/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Military Court's Unjust Findings",
+  "description": "Editorial clipping comparing the Court of Inquiry to Pilate and charging it abused enlisted men after white officers were cleared.",
+  "quote": "",
+  "people": [
+   "J. D. Crenshaw",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1910-04",
+  "notes": "Preceded by unrelated Globe local paragraphs; Brownsville editorial begins at 'EDITORIAL CLIPPINGS'; continues in next article; credited to National Baptist Review"
+ },
+ {
+  "id": "nashville-globe/1910-04-15/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Scathing conclusion to a clipped editorial: the Court cast Negro soldiers guilty without naming any guilty soldier, playing Pilate before Roosevelt's shadow.",
+  "quote": "How in the name of the least common sense can a court say that a certain man committed a certain crime unless it proves that he did commit it?",
+  "people": [
+   "J. D. Crenshaw",
+   "Roosevelt"
+  ],
+  "event_date": "1910-04",
+  "notes": "Continuation of previous article; credited to J. D. Crenshaw in National Baptist Review; reprinted in Richmond Planet; headline is page header"
+ },
+ {
+  "id": "plaindealer/1910-04-15/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Topeka editorial calling the Court of Inquiry's black-dog reasoning an endorsement of a President gone mad and the men branded as murderers.",
+  "quote": "Some day in the far off future right will prevail and justice will be meted out even to black soldiers.",
+  "people": [
+   "Roosevelt",
+   "Court of Inquiry"
+  ],
+  "event_date": "1910-04",
+  "notes": "Headline is the date line"
+ },
+ {
+  "id": "baltimore-afro-american/1910-04-16/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Brief editorial paragraph saying the inquiry ended inconclusively and urging Afro-Americans to someday show appreciation to Foraker.",
+  "quote": "Senator Foraker is still to be remembered for the manly stand he took in the defense of the Negro soldiers.",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "1910-04",
+  "notes": "Brownsville is only the first paragraph; rest concerns suffrage organizing; headline THE SUFFRAGE QUESTION belongs to later paragraphs"
+ },
+ {
+  "id": "cleveland-gazette/1910-04-16/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Our 153 \"Dreyfuses\"",
+  "description": "Gazette editorial column on the Court of Inquiry's 'shameful decision,' quoting the Boston Transcript and Odd Fellows' Journal and predicting history will vindicate the soldiers.",
+  "quote": "History will vindicate them.",
+  "people": [
+   "Harry C. Smith",
+   "U. B. Marshall",
+   "Taft",
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "1910-04",
+  "notes": "Mixed column (census appointments, Rucker removal, Washington vs. DuBois); headline taken from page_text_after; Brownsville paragraphs run through end"
+ },
+ {
+  "id": "richmond-planet/1910-04-16/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "NO INFANTRYMAN VINDICATED",
+  "description": "Report of counsel's final remarks before the court and Capt. Howland's expected closing claim that no examined soldier proved his non-participation.",
+  "quote": "",
+  "people": [
+   "Capt. Howland",
+   "U. B. Marshall",
+   "Secretary Dickinson"
+  ],
+  "event_date": "1910-04",
+  "notes": "Begins mid-article; opening is in page_text_before; bank vault paragraphs are unrelated"
+ },
+ {
+  "id": "richmond-planet/1910-04-16/p5/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Brownsville Decision",
+  "description": "Two reprinted editorials (Boston Guardian, Philadelphia Odd Fellows Journal) arguing the court made the accused prove their innocence and applauding Marshall's refusal to argue.",
+  "quote": "Attorney Marshall did perfectly right in refusing to make any argument before the court.",
+  "people": [
+   "U. B. Marshall",
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1910-04",
+  "notes": "Beginning is Boston Transcript quote continued from previous article; OCR garbled; quote cleaned lightly; origin Boston Guardian and Odd Fellows Journal"
+ },
+ {
+  "id": "richmond-planet/1910-04-16/p5/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "THE BROWNSVILLE SHOOTING",
+  "description": "New York World editorial mocking the Court's verdict that nobody is guilty and therefore everybody is guilty, with only fourteen men excepted.",
+  "quote": "Nobody is guilty, therefore everybody is guilty.",
+  "people": [
+   "Foraker",
+   "Roosevelt",
+   "Court of Inquiry"
+  ],
+  "event_date": "1910-04",
+  "notes": "Credited to New York World; the list of the fourteen approved men is in page_text_before"
+ },
+ {
+  "id": "richmond-planet/1910-04-16/p5/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "The Latest Brownsville Outrage.",
+  "description": "Brief lead-in noting that even the pro-Taft Boston Transcript scorned the Court's report; text continues in next article.",
+  "quote": "",
+  "people": [
+   "Boston Transcript"
+  ],
+  "event_date": "1910-04",
+  "notes": "Fragment; continued in 'The Brownsville Decision' article"
+ }
+]

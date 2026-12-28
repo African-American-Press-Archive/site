@@ -1,0 +1,415 @@
+[
+ {
+  "id": "iowa-bystander/1908-03-13/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Were Wronged",
+  "description": "Account of the Senate minority report arguing no more than seven to twenty could be implicated and urging reinstatement of discharged soldiers on oath.",
+  "quote": "",
+  "people": [
+   "Lodge",
+   "Warren",
+   "Warner",
+   "25th Infantry"
+  ],
+  "event_date": "1908-03",
+  "notes": "OCR heavily garbled; headline from page_text_before; text has corrupted passages"
+ },
+ {
+  "id": "nashville-globe/1908-03-13/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "New York Sun editorial, reprinted, scorning the administration's oath-based reinstatement offer as a vote-getting device and praising Foraker's bill as just.",
+  "quote": "The boot is now on the other leg.",
+  "people": [
+   "Foraker",
+   "New York Sun",
+   "Roosevelt"
+  ],
+  "event_date": "1908-03",
+  "notes": "Credited to New York Sun; article continues in page_text_after"
+ },
+ {
+  "id": "colorado-statesman/1908-03-14/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Editorial column; one paragraph says the discharged soldiers must carry their dishonor after the Senate committee majority upheld the order.",
+  "quote": "",
+  "people": [
+   "Senate Committee on Military Affairs"
+  ],
+  "event_date": "",
+  "notes": "Masthead merged with unrelated editorials; Brownsville paragraph near end"
+ },
+ {
+  "id": "iowa-bystander/1908-03-20/p1/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Soldiers Not Guilty.",
+  "description": "Rejoicing that Roosevelt asked Congress to allow discharged soldiers to re-enlist, crediting Foraker with the vindication and Roosevelt with admitting error.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1908-03",
+  "notes": "Interleaved with Sutherland Millinery ad; reads as optimistic misreading of the news"
+ },
+ {
+  "id": "seattle-republican/1908-03-20/p3/a4",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "TAFT AS SQUARE DEALER.",
+  "description": "Letter defending Taft's nomination, saying he only followed Roosevelt's orders in the discharge, while praising Foraker's stand for the soldiers.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Foraker",
+   "Charles W. Scrutchin"
+  ],
+  "event_date": "",
+  "notes": "Credited to Fortune's Freeman; Brownsville is secondary to Taft candidacy"
+ },
+ {
+  "id": "cleveland-gazette/1908-03-21/p1/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Increasing Interest Brings Retreat No. 2.",
+  "description": "Satirical account of Roosevelt's three 'retreats' from the discharge order, ending in his request for reinstatement legislation before the election.",
+  "quote": "At this rate, the entire battalion may be revived on the White House lawn before the end of June.",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "1908-03",
+  "notes": "Continuation of retreat series from a6; OCR garbled in places; also in Broad Ax and Indianapolis Freeman"
+ },
+ {
+  "id": "cleveland-gazette/1908-03-21/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Brownsville is the fly in Taft's butter",
+  "description": "Boston Traveler piece invoking Sergt. Mingo Saunders, a 28-year veteran, to show how Taft and Roosevelt dishonored a loyal soldier.",
+  "quote": "Brownsville is the fly in Taft's butter.",
+  "people": [
+   "Taft",
+   "Mingo Saunders",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Credited to Boston Traveler; headline supplied; opening of Roosevelt retreat series follows in the same text"
+ },
+ {
+  "id": "new-york-age/1908-03-26/p8/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Letter or column querying why the New York Age defends the administration over the soldiers and snipes at Foraker, citing bishops' interviews left unpublished.",
+  "quote": "",
+  "people": [
+   "New York Age",
+   "Foraker",
+   "A.M.E. bishops"
+  ],
+  "event_date": "",
+  "notes": "OCR very garbled; beginning of piece in page_text_before; author unclear"
+ },
+ {
+  "id": "oklahoma-guide/1908-03-26/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Oklahoma editorial calling Roosevelt's reinstatement-on-proof message election politics that leaves soldiers to prove innocence to the man who condemned them.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker"
+  ],
+  "event_date": "1908-03",
+  "notes": "Continues in page_text_after (A CHANGE OF FRONT WITHOUT A JUST CAUSE)"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-04/p6/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Freeman editorial arguing the race overplayed Brownsville in opposing Taft and should treat the soldiers' case as an incident, not a club; touts Fairbanks.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Fairbanks",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Interrupted by cancer-cure ad; text spills into next column"
+ },
+ {
+  "id": "iowa-bystander/1908-04-10/p3/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "STERLING BILL IS PASSED",
+  "description": "Congressional roundup; one sentence reports a Senate resolution asking the names of discharged 25th Infantry men who had applied to re-enlist.",
+  "quote": "",
+  "people": [
+   "25th Infantry"
+  ],
+  "event_date": "1908-04",
+  "notes": "Brownsville only in last sentence"
+ },
+ {
+  "id": "iowa-bystander/1908-04-17/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Foraker Defends the Colored Soldiers.",
+  "description": "Report of Foraker's April 1908 Senate speech, with Black spectators packing the galleries and his tribute to Black soldiers' loyalty.",
+  "quote": "They ask no favors because they are negroes, but only for justice because they are white.",
+  "people": [
+   "Foraker"
+  ],
+  "event_date": "1908-04-14",
+  "notes": "Continues in page_text_after (Compares the Bills); OCR modest"
+ },
+ {
+  "id": "chicago-broad-ax/1908-04-18/p1/a10",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Platform Decided Upon.",
+  "description": "Excerpts from the Negro protest convention's address demanding reinstatement of the 167 soldiers, passing the Foraker bill, and opposing Roosevelt and Taft.",
+  "quote": "We are in earnest. We cannot be bulldozed. We cannot be bought off, and under God, we will be heard.",
+  "people": [
+   "Foraker",
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "1908-04",
+  "notes": "Also in Cleveland Gazette and Sedalia Weekly Conservator; headline from sub-head; preceded by convention story"
+ },
+ {
+  "id": "chicago-broad-ax/1908-04-18/p1/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "ROOSEVELT AND THE NEGRO VOTE.",
+  "description": "Baptist Truth editorial calling the discharge an executive lynching and vowing not to vote for Roosevelt or Taft while Brownsville stands.",
+  "quote": "Before we would vote for Roosevelt or Taft, the way the Brownsville matter now stands we will not vote at all.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Baptist Truth"
+  ],
+  "event_date": "",
+  "notes": "Credited to Baptist Truth, Cairo, Ill."
+ },
+ {
+  "id": "muskogee-cimeter/1908-04-24/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Short item contrasting Sen. Borah, charged with land fraud yet unconvicted, with soldiers convicted untried because they are black.",
+  "quote": "Borah of course could not be convicted without a trial... he is white. The soldiers... are black.",
+  "people": [
+   "Borah"
+  ],
+  "event_date": "1908-04",
+  "notes": "Short; masthead text at start; Borah-Harry Orchard comparison"
+ },
+ {
+  "id": "atlanta-independent/1908-04-25/p8/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Atlanta Independent editorial predicting a Foraker bill to re-enlist the soldiers on oath, mocking Roosevelt's face-saving and Republican fear of the Black vote.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1908-04",
+  "notes": "Begins mid-article from page_text_before; continues in next block"
+ },
+ {
+  "id": "atlanta-independent/1908-04-25/p8/a3",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Georgia county Republican meeting minutes include a resolution thanking Foraker for his efforts for the 25th Infantry soldiers.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Wimberly",
+   "D. C. Cole"
+  ],
+  "event_date": "1908-04",
+  "notes": "Brownsville only in a fragment of one resolution; mixed with hair-care ad"
+ },
+ {
+  "id": "indianapolis-freeman/1908-04-25/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "SENATOR FORAKER'S GREAT EFFORT",
+  "description": "Account of Foraker's Senate speech, delivered ill, galleries crowded with Black listeners, attacking Garlington and Blocksom; calls him a hero to the race.",
+  "quote": "He has proven a hero in the matter; he appeals to the Negroes as such.",
+  "people": [
+   "Foraker",
+   "Garlington",
+   "Blocksom"
+  ],
+  "event_date": "1908-04",
+  "notes": "Headline from page_text_before; continues from page one"
+ },
+ {
+  "id": "savannah-tribune/1908-04-25/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Idaho Senator Tackles the Brownsville Case in Malden Speech.",
+  "description": "Short report of Idaho Senator Borah's Senate defense of the administration, calling the Brownsville rioting treason.",
+  "quote": "",
+  "people": [
+   "Borah",
+   "Foraker"
+  ],
+  "event_date": "1908-04",
+  "notes": "Wire-style; Agricultural Appropriation items mixed in; headline likely garbled (Maiden)"
+ },
+ {
+  "id": "advocate/1908-04-30/p3/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Washington correspondent on the Foraker versus Warner reinstatement bills, with a race leader urging compromise and warning the president may veto Foraker's.",
+  "quote": "All great successes... come as the result of intelligent compromises.",
+  "people": [
+   "Foraker",
+   "Warner",
+   "Roosevelt"
+  ],
+  "event_date": "1908-04",
+  "notes": "Also in Indianapolis Freeman"
+ },
+ {
+  "id": "oklahoma-guide/1908-04-30/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Oklahoma editorial urging that Warner's bill be amended so discharged soldiers may return at will, objecting to leaving the verdict with the president.",
+  "quote": "Few Judges ever reverse themselves.",
+  "people": [
+   "Warner",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1908-04",
+  "notes": "Paragraph within general editorial column; text breaks mid-sentence"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a8",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Compares Bills",
+  "description": "Excerpt of Foraker's Senate speech comparing his reinstatement bill with Warner's on oath, back pay, and record correction.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Warner"
+  ],
+  "event_date": "1908-04",
+  "notes": "Also in Richmond Planet; part of series; OCR garbled"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "As to Dominguez.",
+  "description": "Foraker's Senate speech arguing the soldiers had no motive to shoot Lt. Dominguez, and describing the Mrs. Evans story and Mayor Combe's warning to Major Penrose.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Dominguez",
+   "Penrose",
+   "Combe"
+  ],
+  "event_date": "1908-04",
+  "notes": "Mixed with sections from adjacent speech excerpts; OCR garbled"
+ },
+ {
+  "id": "cleveland-gazette/1908-05-02/p1/a3",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Could Find No Evidence",
+  "description": "Foraker's speech stressing Garlington found no evidence of a conspiracy of silence, quoting Roosevelt's 'blacker crime' message.",
+  "quote": "No evidence that there was any conspiracy of silence.",
+  "people": [
+   "Foraker",
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "1908-04",
+  "notes": "Headline from internal subhead; Cleveland Gazette column heading THE GAZETTE; also Richmond Planet"
+ },
+ {
+  "id": "richmond-planet/1908-05-02/p3/a7",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "A MOST REMARKABLE ULTIMATION.",
+  "description": "Foraker speech passage on the ultimatum to the battalion and Garlington's finding of no evidence of conspiracy before Roosevelt ordered discharge.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "1908-04",
+  "notes": "Overlaps Cleveland Gazette text; continues in THE PRESIDENT EMBARRASSED"
+ }
+]

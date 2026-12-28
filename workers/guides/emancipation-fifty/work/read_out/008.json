@@ -1,0 +1,387 @@
+[
+ {
+  "id": "chicago-defender/1913-02-22/p3/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorial paragraphs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Harry W. Bass",
+   "Edward F. Dunne"
+  ],
+  "event_date": "",
+  "notes": "Short paragraphs; one on Russian serfs vs Negroes after fifty years; Pennsylvania exposition appropriation item is in the following article"
+ },
+ {
+  "id": "indianapolis-freeman/1913-02-22/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Editorial paragraphs",
+  "description": "Editorial column faulting Pennsylvania exposition promoter Harry Bass for losing track of the $20,000 state appropriation, warning it may doom future state aid.",
+  "quote": "It will be too bad if the very first money appropriated by a state to aid an exposition movement has been foolishly spent.",
+  "people": [
+   "Harry W. Bass"
+  ],
+  "event_date": "1913-02",
+  "notes": "Headline is the paper date line; item is a column of paragraphs"
+ },
+ {
+  "id": "twin-city-star/1913-02-22/p5/a7",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Counsel for Advancement",
+  "description": "Tuskegee Negro Conference resolutions marking fifty years of freedom, urging better schools, literacy and scientific farming as the anniversary's lasting work.",
+  "quote": "\"fifty years after Abraham Lincoln set us free, we rejoice at the evidences we see around us of the progress of the people of our race.\"",
+  "people": [
+   "Tuskegee Negro Conference"
+  ],
+  "event_date": "1913-02",
+  "notes": "Reprinted in Baltimore Afro-American and Broad Ax per reprinted_in"
+ },
+ {
+  "id": "nashville-globe/1913-02-28/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Baptist Convention",
+   "J. W. Johnson"
+  ],
+  "event_date": "1913",
+  "notes": "Fragment of Nashville fight to keep the National Baptist Convention; \"year of jubilee, fifty years of freedom\" cited as reason; starts mid-article"
+ },
+ {
+  "id": "chicago-broad-ax/1913-03-01/p6/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Indications of Real Progress",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Pindar M. Flack"
+  ],
+  "event_date": "",
+  "notes": "Profile of a Louisville surgeon under a \"fifty years of freedom\" framing; anniversary only incidental"
+ },
+ {
+  "id": "colorado-statesman/1913-03-01/p4/a1",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Colorado school segregation editorial; no anniversary content"
+ },
+ {
+  "id": "denver-star/1913-03-01/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Potent Factor in Nation",
+  "description": "Summary of Du Bois on Black achievement in fifty years of freedom: offices held, church property, schools, wealth, population growth.",
+  "quote": "from being owned chattels to ownership of $570,000,000 in property",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Credited to Du Bois NAACP article; reprinted in other papers"
+ },
+ {
+  "id": "iowa-bystander/1913-03-14/p3/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Afro-American Cullings",
+  "description": "Column item on the Pennsylvania Emancipation Proclamation Commission planning its September Philadelphia celebration, featuring farmer Thomas B. Patterson and Harry Bass's $20,000 appropriation.",
+  "quote": "",
+  "people": [
+   "Thomas B. Patterson",
+   "Harry W. Bass"
+  ],
+  "event_date": "1913-09",
+  "notes": "Mixed column of short items; relevant item is the Pennsylvania commission paragraph"
+ },
+ {
+  "id": "iowa-bystander/1913-03-14/p3/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Los Angeles Times item on planned Los Angeles/Chicago fiftieth-anniversary jubilee; garbled opening"
+ },
+ {
+  "id": "twin-city-star/1913-03-14/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "True Meaning of Garrison's Work",
+  "description": "Anthony Mayo argues fiftieth-anniversary celebrations wrongly credit Lincoln alone, and urges the race to honor Garrison and Douglass as true liberators.",
+  "quote": "Our Hercules, however, was not Abraham Lincoln, great and good that he was, but William Lloyd Garrison.",
+  "people": [
+   "Anthony R. Mayo",
+   "William Lloyd Garrison",
+   "Frederick Douglass",
+   "Abraham Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Date in text misprinted as 1918 for Jan. 1, 1913"
+ },
+ {
+  "id": "baltimore-afro-american/1913-03-15/p2/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Destruction of Human Life on the Increase",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Institute School and Mission"
+  ],
+  "event_date": "",
+  "notes": "Column; opening paragraph says the fiftieth year of freedom should be used for an anti-lynching agency rather than expositions"
+ },
+ {
+  "id": "baltimore-afro-american/1913-03-22/p3/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Optimism the Keynote of Series",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James H. Dillard",
+   "Ulrich B. Phillips",
+   "W. Anthony Aery"
+  ],
+  "event_date": "1913-01",
+  "notes": "Phelps-Stokes lectures at UVA; anniversary only mentioned in passing"
+ },
+ {
+  "id": "savannah-tribune/1913-03-29/p4/a1",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Obituary of Ex-Gov. W. J. Northen; headline missing"
+ },
+ {
+  "id": "new-york-age/1913-04-10/p4/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Pointing Out the Way",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Calloway",
+   "H. E. Perry"
+  ],
+  "event_date": "",
+  "notes": "Column; one paragraph cites Standard Life Insurance as proof of progress as Negroes plan to celebrate the fiftieth anniversary"
+ },
+ {
+  "id": "twin-city-star/1913-04-18/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Rev. William N. Holt",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William N. Holt"
+  ],
+  "event_date": "",
+  "notes": "Profile; Holt plans a jubilee-songs book for the fiftieth anniversary; headline taken from page_text_before"
+ },
+ {
+  "id": "chicago-defender/1913-04-19/p1/a14",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Milwaukee to Have Emancipation Celebration",
+  "description": "Milwaukee woman's letter praising plans for a local fiftieth-anniversary celebration and urging women to honor Tubman and Harper.",
+  "quote": "We are celebrating the greatest moral event in the history of the nations on earth.",
+  "people": [
+   "Laura Duncan",
+   "L. C. Valle",
+   "J. S. Woods"
+  ],
+  "event_date": "1913",
+  "notes": "Letter is followed by unrelated Wisconsin/Michigan news"
+ },
+ {
+  "id": "clearview-patriarch/1913-04-19/p2/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Two short items; second mentions Southern California golden jubilee for the Lincoln proclamation, 25,000 expected; same item as Iowa Bystander"
+ },
+ {
+  "id": "denver-star/1913-04-19/p1/a8",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Differ in Opinion",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Edward T. Ware",
+   "Atlanta Constitution"
+  ],
+  "event_date": "",
+  "notes": "Atlanta University president answers Constitution; cites \"fifty years of freedom\" statistics only"
+ },
+ {
+  "id": "philadelphia-tribune/1913-04-19/p4/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Pencil Pusher Points",
+  "description": "Philadelphia columnist recalls the 1871 Fifteenth Amendment celebration led by Joseph Bustill as a model, on the eve of the Emancipation semi-centennial.",
+  "quote": "",
+  "people": [
+   "Joseph C. Bustill",
+   "Andrew J. Jones"
+  ],
+  "event_date": "1871-04-26",
+  "notes": "Headline from page_text_before is a column name, \"Pencil Pusher Points\"; text continues"
+ },
+ {
+  "id": "nashville-globe/1913-04-25/p3/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Dr. I. Garland Penn",
+  "description": "",
+  "quote": "",
+  "people": [
+   "I. Garland Penn"
+  ],
+  "event_date": "",
+  "notes": "Profile fragment, garbled in columns; semi-centennial mentioned in passing"
+ },
+ {
+  "id": "nashville-globe/1913-04-25/p3/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dr. I. Garland Penn",
+  "description": "Profile of Freedmen's Aid Society secretary Penn, organizer of the $500,000 Methodist Jubilee Fund commemorating the semi-centennial of Negro freedom.",
+  "quote": "",
+  "people": [
+   "I. Garland Penn",
+   "Freedmen's Aid Society"
+  ],
+  "event_date": "",
+  "notes": "Continuation of the preceding article; OCR split"
+ },
+ {
+  "id": "twin-city-star/1913-05-02/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Effort to Raise Big School Fund",
+  "description": "American Missionary Association launches a $1,000,000 higher-education fund in honor of the fiftieth anniversary of emancipation.",
+  "quote": "Standing upon the threshold of the fiftieth anniversary year of the emancipation of the colored race",
+  "people": [
+   "Charles A. Hull",
+   "American Missionary Association",
+   "N. Barnett Dodson"
+  ],
+  "event_date": "1912",
+  "notes": "Reprinted in several papers"
+ },
+ {
+  "id": "colorado-statesman/1913-05-03/p6/a5",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Generic editorial paragraphs on race progress and Business League; no anniversary"
+ },
+ {
+  "id": "baltimore-afro-american/1913-05-04/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Fifty Years of Freedom",
+  "description": "Philadelphia Public Ledger piece arguing the nation should aid the Pennsylvania semicentennial celebration despite indifference to its 100,000 Black residents.",
+  "quote": "They are slaves who dare not be in the right with two or three.",
+  "people": [
+   "Philadelphia Public Ledger"
+  ],
+  "event_date": "",
+  "notes": "Credited to the Philadelphia Public Ledger; continues in the next article"
+ },
+ {
+  "id": "new-york-age/1913-05-15/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "New Law Held Up",
+  "description": "Account of the Illinois Half Century Freedom Exposition ceremony with Gov. Dunne, and its origin in Thomas Swann's plan for the 1915 exposition.",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann",
+   "Edward F. Dunne",
+   "Richard T. Greener"
+  ],
+  "event_date": "1913-05",
+  "notes": "Headline unrelated, belongs to other piece; mixed with a Booker T. Washington Virginia tour item"
+ }
+]

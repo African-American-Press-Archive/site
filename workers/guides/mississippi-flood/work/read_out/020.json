@@ -1,0 +1,396 @@
+[
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood Waters Emancipate Peon-Slaves",
+  "description": "News report that the flood is freeing peons on Delta plantations while planters herd refugees into stockades with armed guards to keep their labor.",
+  "quote": "Thousands of Negroes are held as virtual slaves on the various plantations which employ from one thousand to ten thousand Negroes each.",
+  "people": [
+   "Mississippi Delta planters"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continues on page 6 (see next item).",
+  "id": "washington-tribune/1927-05-06/p1/a3"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Flood Waters Emancipate Peon Slaves",
+  "description": "Continuation charging that planters refused to move peons to safety, causing drownings, and now herd refugees in Memphis, Natchez, Vicksburg and New Orleans camps.",
+  "quote": "",
+  "people": [
+   "Memphis",
+   "Vicksburg"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continuation of page 1 story; headline in text.",
+  "id": "washington-tribune/1927-05-06/p6/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Epidemic in Camp",
+  "description": "Brief dispatches from Arkansas on flood refugees: measles and whooping cough in a Blytheville camp, plus drownings of Black flood victims.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-05",
+  "notes": "Mixed column of short items; non-flood Oakland item at end. Dateline odd (May 19 vs. May 6 issue).",
+  "id": "chicago-defender/1927-05-07/p2/a8"
+ },
+ {
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Newspaper Women's Club to Collect Bundles for Flood Victims",
+  "description": "Photo caption naming New York Black newspaperwomen who pledged to collect bundles for Mississippi flood victims at Floyd Snelson's suggestion.",
+  "quote": "",
+  "people": [
+   "Floyd G. Snelson",
+   "Bessye J. Bearden",
+   "Thelma E. Berlack",
+   "Ferol V. Reeves"
+  ],
+  "event_date": "",
+  "notes": "Headline in neighbors is unrelated dance club; flood item is photo caption.",
+  "id": "amsterdam-news/1927-05-18/p9/a7"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Over 500 Ill",
+  "description": "Roundup of refugee camp notes: 498 illnesses at Vicksburg, cheerful refugees, a barge from Bayou Desalines, and refugees returning to plant cotton.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Short items run together; OCR rough.",
+  "id": "baltimore-afro-american/1927-05-28/p16/a18"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Don't Miss This Big Hit! Back-Water Blues",
+  "description": "Columbia ad for Bessie Smith's 'Back-Water Blues', pitched as 'a real blues about the great flood.'",
+  "quote": "A real blues about the great flood that you'll want to have.",
+  "people": [
+   "Bessie Smith"
+  ],
+  "event_date": "",
+  "notes": "Record ad naming flood song.",
+  "id": "chicago-defender/1927-05-28/p6/a2"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Columbia Record 14195",
+  "description": "Columbia ad fragment for Bessie Smith's 'Back-Water Blues' as a flood blues; text garbled.",
+  "quote": "",
+  "people": [
+   "Bessie Smith"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; same ad as previous Defender item (p6 a2), a few lines down.",
+  "id": "chicago-defender/1927-05-28/p6/a5"
+ },
+ {
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Where Tragedy and Comedy Walk Hand in Hand",
+  "description": "Vicksburg dispatch on refugees preparing to leave camp, convict 'heroes of 27,' white abuses of Black refugees, and thieving of donated clothing.",
+  "quote": "The heroism and gallantry of those colored refugees are worthy of the greatest applause, and the abuses and brutality of the whites are worthy of the most violent denunciation.",
+  "people": [
+   "Red Cross",
+   "National Guard"
+  ],
+  "event_date": "1927-05-28",
+  "notes": "Continues in next item; byline not seen.",
+  "id": "amsterdam-news/1927-06-01/p14/a1"
+ },
+ {
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Where Tragedy and Comedy Walk Hand in Hand (continued)",
+  "description": "Continuation describing guard abuse rumors, Greenville men fearing forced work at gunpoint, and the lack of guidance for refugees returning 'to debt and to darkness.'",
+  "quote": "To see them tagged and herded together for the return trip to debt and to darkness is unimaginable.",
+  "people": [
+   "Greenville"
+  ],
+  "event_date": "1927-05-28",
+  "notes": "Continuation of previous item; headline blank.",
+  "id": "amsterdam-news/1927-06-01/p14/a3"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "N.A.A.C.P. Secretary Reports Tenants' Escape From Refugee Camps Is Barred",
+  "description": "Walter White reports Black flood refugees held in peonage and barred from leaving camps without landlords' consent, plus attempts to charge relief against tenants.",
+  "quote": "",
+  "people": [
+   "Walter White",
+   "NAACP"
+  ],
+  "event_date": "1927-06-01",
+  "notes": "Front page masthead garbled; real headline from page_text_after. Same story as Afro and Age items.",
+  "id": "seattle-enterprise/1927-06-03/p1/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Refugees Get Out Only When Plantation Agents Pick Out 'Their Negroes'",
+  "description": "Walter White's NAACP report: peonage in flood camps, men kept on the levee after it was plain it would break, and 40 drowned.",
+  "quote": "",
+  "people": [
+   "Walter White",
+   "NAACP"
+  ],
+  "event_date": "1927-06-01",
+  "notes": "Text begins with unrelated Montalvo baseball item; flood story follows. Headline from the middle of text.",
+  "id": "baltimore-afro-american/1927-06-04/p1/a19"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Flood Reveals Peonage",
+  "description": "Editorial summary of Walter White's findings that Black refugees are held in camps at landlords' will, with a Red Cross medical chief's disavowal.",
+  "quote": "",
+  "people": [
+   "Walter White",
+   "NAACP",
+   "William R. Redden",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "Text partly duplicated within the item; Red Cross statement continues in page_text_after.",
+  "id": "new-york-age/1927-06-04/p4/a6"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Advisory Flood Commission Begins Inspection Tour of Stricken Area",
+  "description": "ANP report on the first Memphis meeting of the Moton-led Negro Advisory Commission appointed by Hoover, and its plans to tour the camps.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Herbert Hoover",
+   "Red Cross"
+  ],
+  "event_date": "1927-06-09",
+  "notes": "OCR garbled in places; ANP story. Dateline reads June 10.",
+  "id": "amsterdam-news/1927-06-08/p3/a0"
+ },
+ {
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Cameraman (Preston News Service)",
+  "description": "Column answering the Daily Worker's charge that Hoover's relief repressed Black peons; defends Hoover and notes peonage is a local Southern evil.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Daily Worker"
+  ],
+  "event_date": "",
+  "notes": "Flood is the subject of a long paragraph in a mixed column; arguably core. Marked reprinted in Chicago Broad Ax. Column continues in page_text_after.",
+  "id": "amsterdam-news/1927-06-08/p22/a9"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Latest OKeh Records",
+  "description": "OKeh ad listing Lonnie Johnson's 'South Bound Water' and 'Back Water Blues', a flood blues record.",
+  "quote": "",
+  "people": [
+   "Lonnie Johnson"
+  ],
+  "event_date": "",
+  "notes": "Record ad naming flood song.",
+  "id": "amsterdam-news/1927-06-15/p3/a1"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "N. Y. Conference Scores Lynching",
+  "description": "A.M.E. Zion conference report mentions its denunciation of treatment of Negroes in the flood area among resolutions.",
+  "quote": "",
+  "people": [
+   "A.M.E. Zion Church"
+  ],
+  "event_date": "1927-06",
+  "notes": "One clause on the flood.",
+  "id": "amsterdam-news/1927-06-15/p7/a7"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hoover Orders Militia From Flood Camps",
+  "description": "ANP report on Hoover meeting the Moton commission in Baton Rouge, with reports of camp abuses at Greenville and a demand to remove armed white militia.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Red Cross"
+  ],
+  "event_date": "1927-06-11",
+  "notes": "OCR garbled; the commission's recommendations continue in the next item.",
+  "id": "baltimore-afro-american/1927-06-18/p3/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Health Excellent",
+  "description": "Moton commission report: camp health good but strong censure of Greenville, where Percy-linked authorities issued orders to Black refugees; Vicksburg whipping inquiry.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "LeRoy Percy",
+   "Greenville"
+  ],
+  "event_date": "1927-06",
+  "notes": "Headline is sub-head; OCR garbled; continuation of previous story.",
+  "id": "baltimore-afro-american/1927-06-18/p3/a2"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Preaching Records Vie With Blues As Best Sellers",
+  "description": "Survey of record shops finding Bessie Smith's 'Back Water Blues' and 'Muddy Water' selling strongly because of the Mississippi flood.",
+  "quote": "Mississippi Flood Increases Calls For 'Muddy Waters' And 'Back Water' Blues",
+  "people": [
+   "Bessie Smith"
+  ],
+  "event_date": "1927-06",
+  "notes": "OCR garbled.",
+  "id": "baltimore-afro-american/1927-06-18/p7/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "These New Race Records: Bessie Smith, Back-Water Blues",
+  "description": "Columbia ad listing Bessie Smith's 'Back-Water Blues' among new race records.",
+  "quote": "",
+  "people": [
+   "Bessie Smith",
+   "Clara Smith"
+  ],
+  "event_date": "",
+  "notes": "Record ad naming flood song; reprinted in Defender; headline blank.",
+  "id": "baltimore-afro-american/1927-06-18/p9/a15"
+ },
+ {
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial column noting 2,000 Black workers held on Mississippi plantations in the flood as proof slavery persists, and Walter White's peonage investigation.",
+  "quote": "",
+  "people": [
+   "Walter White"
+  ],
+  "event_date": "",
+  "notes": "Brief flood references in a Minneapolis weekly's roundup and editorial.",
+  "id": "twin-city-herald/1927-06-18/p2/a1"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "OKeh Electric Records",
+  "description": "OKeh ad promoting Lonnie Johnson's 'South Bound Water' and 'Back Water Blues', a flood blues record.",
+  "quote": "",
+  "people": [
+   "Lonnie Johnson"
+  ],
+  "event_date": "",
+  "notes": "Record ad naming flood song; headline is ad copy.",
+  "id": "amsterdam-news/1927-06-22/p5/a1"
+ },
+ {
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Moorfield Storey Message to NAACP Conference",
+  "description": "NAACP president Moorfield Storey's message cites peonage revealed by the Mississippi floods as proof of near-slavery on delta plantations.",
+  "quote": "",
+  "people": [
+   "Moorfield Storey",
+   "NAACP"
+  ],
+  "event_date": "1927-06",
+  "notes": "Flood is a short passage in a broader message; heading 'Peonage Disclosed by Floods' within text. Reprinted widely.",
+  "id": "omaha-monitor/1927-06-24/p2/a6"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Pacific Record Exchange",
+  "description": "Seattle record-shop ad listing Bessie Smith's 'Back-Water Blues' among new race records.",
+  "quote": "",
+  "people": [
+   "Bessie Smith"
+  ],
+  "event_date": "",
+  "notes": "Record ad naming flood song; small piece of a page of ads.",
+  "id": "seattle-enterprise/1927-06-24/p8/a4"
+ },
+ {
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "'Colored Committee' to Be Catspaw",
+  "description": "Ida B. Wells-Barnett publishes Hoover's reply to her club's protest and rebuts it, citing a Red Cross circular barring relief to Black women and children who would not work the levee.",
+  "quote": "I have appointed a committee of Colored leaders, under the chairmanship of Dr. Moton of Tuskegee Institute.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Herbert Hoover",
+   "Robert R. Moton"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continues past text; quote is from Hoover's reply as quoted.",
+  "id": "chicago-defender/1927-06-25/p1/a0"
+ }
+]

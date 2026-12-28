@@ -1,0 +1,386 @@
+[
+ {
+  "id": "chicago-broad-ax/1911-09-02/p2/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Negro Fellowship League named in passing in church column"
+ },
+ {
+  "id": "iowa-bystander/1911-09-08/p4/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Galesburg, Ill.",
+  "description": "Local note reporting Ida B. Wells-Barnett's lecture at Galesburg's Improvement Hall, holding the audience spellbound despite illness.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1911-09",
+  "notes": "One paragraph in a town column; headline is the dateline"
+ },
+ {
+  "id": "chicago-defender/1911-10-14/p3/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only NFL announcements (Fellowship reading room debate; speaker at the League) in society column"
+ },
+ {
+  "id": "pioneer-press/1911-10-14/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Pioneer Press editor answers Mrs. Wells-Barnett's editorial criticizing him and the Planet's editor over the National Independent Political League, and recalls her attack on Trotter.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William Monroe Trotter",
+   "National Independent Political League",
+   "Fellowship Herald"
+  ],
+  "event_date": "",
+  "notes": "First paragraph of a column; headline OCR lost; rest of column is unrelated"
+ },
+ {
+  "id": "cleveland-gazette/1911-10-21/p2/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "All Eyes on Cleveland",
+  "description": "Quotes Mrs. Wells-Barnett's Fellowship Herald praising Harry C. Smith as Cleveland's Black candidate for the Ohio constitutional convention.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Harry C. Smith",
+   "Fellowship Herald"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; followed by supporting letters and ads; excerpt partly garbled"
+ },
+ {
+  "id": "chicago-defender/1911-11-11/p4/a17",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Nelson and Knack",
+  "description": "Wells-Barnett's Fellowship Herald editorial condemning the 'not guilty' verdict for Officer Knack in the killing of Robert Nelson, blaming the judge's influence on the jury.",
+  "quote": "Somehow it was in the air that the case was predetermined in spite of any testimony and evidence.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Robert Nelson",
+   "Officer Knack",
+   "Judge Pettit"
+  ],
+  "event_date": "",
+  "notes": "Reprinted from the Fellowship Herald; text may continue; headline in text"
+ },
+ {
+  "id": "chicago-defender/1911-11-18/p3/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only an NFL speaker announcement in society personals"
+ },
+ {
+  "id": "chicago-broad-ax/1911-12-16/p2/a5",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Fellowship League Emancipation Celebration",
+  "description": "Negro Fellowship League announces its annual Emancipation Day exercises at Institutional Church, with Gen. A. S. Burt as orator, signed by President I. B. W. Barnett.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Gen. A. S. Burt",
+   "Ford S. Black"
+  ],
+  "event_date": "1912-01-01",
+  "notes": "Church program precedes it; NFL notice is the second half of the item; headline from before text"
+ },
+ {
+  "id": "chicago-defender/1911-12-30/p1/a18",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Herald Hopes Realized in Defender Cartoon",
+  "description": "Defender quotes Mrs. Wells-Barnett's Fellowship Herald urging Black Chicago to emulate Jewish unity against Russia, then notes the Defender's 'Unity' cartoon.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Fellowship Herald",
+   "Chicago Defender"
+  ],
+  "event_date": "",
+  "notes": "Headline spans two lines; quoted editorial dated Dec. 11, 1911"
+ },
+ {
+  "id": "cleveland-gazette/1911-12-30/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gazette editorial praising a white donor's $300 gymnasium for Mrs. Ida B. Wells Barnett's Fellowship League and her appeal for donations.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Miscellany of editorial paragraphs; Wells-Barnett is one paragraph; no real headline"
+ },
+ {
+  "id": "chicago-broad-ax/1912-01-13/p1/a8",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Broad Ax exchange of compliments with the Fellowship Herald; she is only the quoted editor"
+ },
+ {
+  "id": "chicago-broad-ax/1912-01-20/p1/a8",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Broad Ax editor mentions Wells-Barnett's Herald comments on his anniversary edition"
+ },
+ {
+  "id": "chicago-defender/1912-02-17/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Hook story; NFL credited as only Chicago organization to protest, plus a brief Wells-Barnett Record-Herald quotation"
+ },
+ {
+  "id": "chicago-broad-ax/1912-03-23/p3/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Press Bureau",
+  "description": "Colored Press Bureau unanimously elects Mrs. Ida Wells-Barnett of the Fellowship Herald a member.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Colored Press Bureau"
+  ],
+  "event_date": "",
+  "notes": "Short paragraph within a Broad Ax column; headline from text"
+ },
+ {
+  "id": "chicago-defender/1912-03-30/p6/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Colored Press Bureau",
+  "description": "Press Bureau meeting hears Mrs. Barnett, announces NFL's anniversary dinner for NAACP delegates, endorses woman suffrage, and plans to meet at her Rhodes Avenue home.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Julius F. Taylor",
+   "Colored Press Bureau",
+   "Negro Fellowship League",
+   "NAACP"
+  ],
+  "event_date": "1912-03",
+  "notes": "Paragraph in a Defender column"
+ },
+ {
+  "id": "chicago-broad-ax/1912-04-20/p2/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "NFL lecture at 2830 State Street by J. H. Wiley only"
+ },
+ {
+  "id": "chicago-defender/1912-04-27/p4/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only an NFL speaker announcement"
+ },
+ {
+  "id": "chicago-broad-ax/1912-08-03/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mayor Carter H. Harrison and the New Members of the Board of Education",
+  "description": "Broad Ax notes Mrs. Wells-Barnett's Fellowship Herald comment lamenting that Harrison named every nationality to the Board of Education except Black citizens and Chinese.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Carter H. Harrison",
+   "James A. Quinn"
+  ],
+  "event_date": "",
+  "notes": "Wells-Barnett mentioned in one paragraph; rest is Broad Ax commentary"
+ },
+ {
+  "id": "chicago-defender/1912-10-19/p8/a3",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Why I Am for Taft",
+  "description": "Report of Mrs. Barnett's address to the Cook County Woman's Party, 'Why I Am for Taft,' urging Black loyalty to the Republican party despite Brownsville.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "William H. Taft",
+   "Woman's Party of Cook County"
+  ],
+  "event_date": "1912-10",
+  "notes": "OCR badly garbled; reprinted in Indianapolis Freeman and Liberator; headline from text; Inter Ocean cited"
+ },
+ {
+  "id": "chicago-broad-ax/1912-11-16/p2/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "NFL meeting on Jack Johnson affair announced; she presides"
+ },
+ {
+  "id": "cleveland-gazette/1912-11-16/p2/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Quotations from the Fellowship Herald and Wells-Barnett on Roosevelt and Milholland in a clippings column"
+ },
+ {
+  "id": "cleveland-gazette/1912-11-30/p2/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Jack Johnson Persecution",
+  "description": "Mrs. Wells-Barnett's signed statement printing Chicago citizens' resolution against the persecution of Jack Johnson and blaming lax enforcement at his cafe.",
+  "quote": "Had the law been enforced there would be no need now to suggest lynching or driving Jack Johnson away.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jack Johnson",
+   "Gilchrist Stewart"
+  ],
+  "event_date": "1912-11",
+  "notes": "Fragmentary OCR; continuation of item a6; headline supplied from page content"
+ },
+ {
+  "id": "cleveland-gazette/1912-11-30/p2/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Ida Wells Barnett on Why Mrs. Jack Johnson Suicided",
+  "description": "Gazette Chicago dispatch on Jack Johnson's prosecution, Lucile Cameron's release, and Gilchrist Stewart's Constitution League findings, introducing Wells-Barnett's statement.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jack Johnson",
+   "Lucile Cameron",
+   "Gilchrist Stewart"
+  ],
+  "event_date": "1912-11-25",
+  "notes": "Continues in next item (a7)"
+ },
+ {
+  "id": "chicago-broad-ax/1912-12-07/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "An Important Explanation",
+  "description": "Broad Ax editor answers Mrs. Wells-Barnett's complaint that Black papers failed to print resolutions from the League's Jack Johnson mass meeting.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Broad Ax"
+  ],
+  "event_date": "1912-11-16",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1912-12-21/p3/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Only an NFL speaker (Charles Edward Russell) announcement"
+ }
+]

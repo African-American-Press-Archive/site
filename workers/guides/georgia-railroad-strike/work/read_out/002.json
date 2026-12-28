@@ -1,0 +1,410 @@
+[
+ {
+  "id": "cleveland-gazette/1909-06-05/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Georgia Strike Adjustment",
+  "description": "Springfield, Ohio report on the May 29 Atlanta strike settlement terms, calling them manifestly unfair and noting that Black firemen at terminals would be dismissed.",
+  "quote": "",
+  "people": [
+   "Georgia Railroad",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1909-05-29",
+  "notes": "OCR garbled in places; headline from text; local Ohio reaction"
+ },
+ {
+  "id": "cleveland-gazette/1909-06-05/p2/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Future of the Negro",
+  "description": "Gazette reprints a Chicago Tribune editorial arguing the Georgia strike against Black firemen is an effort to block Black advancement, and adds its own warning to white unions.",
+  "quote": "Consider what is going on in the progressive state of Georgia. Its great railroad system is tied up by a strike against Negro labor.",
+  "people": [
+   "Chicago Tribune",
+   "President Taft"
+  ],
+  "event_date": "",
+  "notes": "Credited to Chicago Tribune of May 29; text mixes in unrelated Washington C. H. local news at end"
+ },
+ {
+  "id": "cleveland-gazette/1909-06-05/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Race Needs Help, Not Talk, Mr. President!",
+  "description": "Editorial blasting Taft because federal officials forced the Georgia road to run white firemen to move the mail, and urging a delegation to the president.",
+  "quote": "What President Taft should have done to be sincere and consistent, was to have sent federal troops into Georgia to stop the delay of the mall.",
+  "people": [
+   "William Howard Taft",
+   "Alexander Walters",
+   "National Afro-American Council"
+  ],
+  "event_date": "",
+  "notes": "Georgia strike is the opening argument of a longer Taft editorial; ends with Chicago Tribune excerpt continued in next article"
+ },
+ {
+  "id": "cleveland-gazette/1909-06-05/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mob-Rule Supreme",
+  "description": "Sharp editorial mocking Taft's approval of the Georgia strike settlement as a surrender to mob rule that put political policy above law.",
+  "quote": "The president was afraid that he might have to uphold the principle of every lawful form of government against mob-rule and rabble-violence.",
+  "people": [
+   "William Howard Taft",
+   "Philander Knox"
+  ],
+  "event_date": "",
+  "notes": "Ends before the Beam-Diltz tragedy item; text slightly garbled"
+ },
+ {
+  "id": "indianapolis-freeman/1909-06-05/p2/a6",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The New Law to Eliminate Negroes from Train Service",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Brotherhood of Railroad Trainmen"
+  ],
+  "event_date": "",
+  "notes": "Article is mostly unrelated Freeman local columns; embedded piece on Indiana full-crew law aimed at removing Black porters/trainmen, not the Georgia strike; OCR badly garbled"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Conductor Hatcher in Charge",
+  "description": "Atlanta Constitution account of the first Georgia Railroad passenger train after the strike, fired by veteran Black fireman John Curry before a watching crowd.",
+  "quote": "The crowd of 100 or more who had gathered to see the first passenger train run out, began to speculate whether it would be a white man or negro to occupy the fireman's box.",
+  "people": [
+   "John Curry",
+   "E. A. Ewing",
+   "Charlie White",
+   "Atlanta Constitution"
+  ],
+  "event_date": "1909-05-29",
+  "notes": "Headline taken from text; credited Atlanta Constitution; begins in page_text_before"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p1/a18",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Alexandria murder trial (Schultz); only the headline fragment of the Georgia strike story (Firemen Surly) precedes it"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "President Taft and Higher Education",
+  "description": "Planet editorial calling the strike settlement a partial victory under which Black firemen will eventually be eliminated, and urging Black people to own their own railroads.",
+  "quote": "Colored men, if left alone never precipitate a strike and they are as true as steel to their employers.",
+  "people": [
+   "William Howard Taft",
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Strike discussed in two paragraphs before the Taft/Howard University section; reprinted in Nashville Globe"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a15",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Richmond Times-Dispatch editorial rejecting the strike as race issue, calling it economic, and arguing the South owes Black workers the chance to earn a living.",
+  "quote": "The South owes the negro the chance to earn a living.",
+  "people": [
+   "Times-Dispatch"
+  ],
+  "event_date": "",
+  "notes": "Second half of editorial begun in preceding article; credited Times-Dispatch; headline missing"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Emphatic Statement from Major Cumming",
+  "description": "Georgia Railroad counsel Joseph Cumming rebuts the claim of enforcing Negro equality, explaining Black firemen's lower pay and lack of promotion.",
+  "quote": "The Georgia railroad employs some negro firemen, so does every southern railroad.",
+  "people": [
+   "Joseph B. Cumming",
+   "Mr. Scott",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-21",
+  "notes": "Augusta special; statement continues into next article (Status of White Firemen)"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Hooper Alexander Talks",
+  "description": "End of an Atlanta strikers' mass-meeting report followed by the opening of a Times-Dispatch editorial warning that settlement means ousting Black firemen.",
+  "quote": "The net result of this arrangement will be the final outing of negroes from the locomotives of the Georgia Railroad.",
+  "people": [
+   "Hooper Alexander",
+   "J. L. Mayson",
+   "Governor Hoke Smith",
+   "Times-Dispatch"
+  ],
+  "event_date": "",
+  "notes": "Two pieces run together; editorial continues in next article; Constitution credit"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Deceiving White Men",
+  "description": "Atlanta mass-meeting report in which brotherhood speakers declare Black men unfit for trains and strikebreakers say they were deceived.",
+  "quote": "There is no place on a train for a negro.",
+  "people": [
+   "H. L. Dixon",
+   "F. A. Pigeon",
+   "Vice President Ball",
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Part of a longer Atlanta Constitution meeting report; continues in following article"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "His Cause Was Reasonable",
+  "description": "Report of a strikers' mass meeting in Atlanta where brotherhood officers and speakers argued the Georgia road was pushing Black firemen onto engines.",
+  "quote": "",
+  "people": [
+   "H. O. Teat",
+   "Vice President Ball",
+   "Governor Smith",
+   "Mr. Scott"
+  ],
+  "event_date": "",
+  "notes": "Part of longer Atlanta Constitution meeting report; headline from text"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Burgess Believes Fight Won",
+  "description": "Continuation of the Atlanta strikers' meeting with engineers' official Burgess, trainmen and Atlanta Federation of Trades speakers backing the firemen.",
+  "quote": "",
+  "people": [
+   "Burgess",
+   "Jerome Jones",
+   "F. A. Pigeon",
+   "Mr. Puckett"
+  ],
+  "event_date": "",
+  "notes": "Part of longer meeting report"
+ },
+ {
+  "id": "richmond-planet/1909-06-05/p5/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Situation on April 10 to Be Restored on Road",
+  "description": "Atlanta Constitution summary of the settlement: ten white yard firemen reinstated, Black men on the road stay, and an Erdman Act arbitration board will decide the rest.",
+  "quote": "",
+  "people": [
+   "Martin A. Knapp",
+   "Charles P. Neill",
+   "John Curry",
+   "Governor Smith"
+  ],
+  "event_date": "1909-05-29",
+  "notes": "Credited to Atlanta Constitution"
+ },
+ {
+  "id": "wichita-searchlight/1909-06-05/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "To Arbitrate Color Line",
+  "description": "Brief wire item that the Georgia road and firemen agreed on everything except keeping Black firemen, which would go to arbitration.",
+  "quote": "",
+  "people": [
+   "Charles Neill",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-31",
+  "notes": "Very short; headline from text; neighbors unrelated"
+ },
+ {
+  "id": "wichita-searchlight/1909-06-05/p6/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Settling the Georgia Strike",
+  "description": "One-paragraph roundup saying train service had resumed while officials negotiated the unsettled strike points.",
+  "quote": "",
+  "people": [
+   "Georgia Railroad",
+   "Brotherhood of Firemen"
+  ],
+  "event_date": "1909-06-01",
+  "notes": "Short item in a news-briefs column; other briefs unrelated"
+ },
+ {
+  "id": "new-york-age/1909-06-10/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Strike Issues",
+  "description": "New York Age editorial blaming poor-white crackers and union agitators for the strike, praising Scott, and urging constructive progress.",
+  "quote": "The strike has been but an earlier evidence of the passion and depravity of the poor whites.",
+  "people": [
+   "President Scott",
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled in places; follows convention commentary"
+ },
+ {
+  "id": "nashville-globe/1909-06-11/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Nashville Globe editorial clippings from Richmond Planet, Atlanta Independent and Kentucky Reporter on the Georgia strike, the settlement and arbitrator Hardwick.",
+  "quote": "",
+  "people": [
+   "Hardwick",
+   "Richmond Planet",
+   "Atlanta Independent"
+  ],
+  "event_date": "",
+  "notes": "Composite clippings page; next article is The Georgia Compromise; headline missing"
+ },
+ {
+  "id": "nashville-globe/1909-06-11/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Kentucky Reporter clipping predicting Black firemen will lose out in the end after the strike, while praising railroad officials who favored fair play.",
+  "quote": "",
+  "people": [
+   "Kentucky Reporter"
+  ],
+  "event_date": "",
+  "notes": "Short clip; also embedded in preceding text"
+ },
+ {
+  "id": "colorado-statesman/1909-06-12/p1/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Race Question a Labor Question",
+  "description": "Reprint from The Public arguing the Georgia strike shows the race question is fundamentally a labor question of scarce jobs.",
+  "quote": "The race question is at bottom a labor question and the labor question is at bottom a question of restricted opportunity.",
+  "people": [
+   "The Public"
+  ],
+  "event_date": "",
+  "notes": "Credited to The Public"
+ },
+ {
+  "id": "colorado-statesman/1909-06-12/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Colorado Statesman editorial calling the strike a tempest in a teapot and blaming Northern labor unions, urging Black workers to organize.",
+  "quote": "The recent railroad strike in Georgia was a veritable tempest in a teapot.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; Georgia strike paragraphs sit within an editorial column of unrelated paragraphs"
+ },
+ {
+  "id": "richmond-planet/1909-06-12/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Georgia and the South",
+  "description": "Planet quotes the New York Sun saying the best white Southerners favor Black firemen and the crackers oppose them.",
+  "quote": "The Cracker of the present time hates the progeny of the former slave with all the ancient passion.",
+  "people": [
+   "New York Sun",
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "Credited to New York Sun; also in Cleveland Gazette; continues in next article"
+ },
+ {
+  "id": "richmond-planet/1909-06-12/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation of the New York Sun editorial that mobs at Georgia stations want to banish Black men and that Hoke Smith leads the mob.",
+  "quote": "The mob talks nowadays and the gentry hold their tongues.",
+  "people": [
+   "New York Sun",
+   "Hoke Smith",
+   "Joseph Brown"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding article; headline missing"
+ },
+ {
+  "id": "richmond-planet/1909-06-12/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Planet's comment on the Sun editorial hoping more Georgia strikes will show the North the worth of industrious Black workers.",
+  "quote": "",
+  "people": [
+   "New York Sun",
+   "Richmond Planet"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; next section on Florida lynching is unrelated"
+ }
+]

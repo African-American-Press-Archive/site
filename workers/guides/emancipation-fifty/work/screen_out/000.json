@@ -1,0 +1,1252 @@
+[
+ {
+  "id": "advocate/1911-01-05/p1/a14",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-01-05/p7/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-01-05/p7/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1911-01-06/p1/a0",
+  "relevance": "mention",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "baltimore-afro-american/1911-01-07/p4/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1911-01-07/p3/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1911-01-07/p3/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-01-12/p8/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1911-01-14/p3/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1911-01-14/p3/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-01-19/p1/a8",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "new-york-age/1911-01-19/p3/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1911-01-20/p7/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a1",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a3",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a4",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1911-01-21/p2/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "wichita-searchlight/1911-01-21/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-01-26/p2/a5",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "nashville-globe/1911-01-27/p1/a10",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "advocate/1911-02-02/p4/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-02-04/p2/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-02-09/p4/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-02-09/p4/a15",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1911-02-09/p3/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-02-11/p4/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-02-11/p4/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-02-11/p4/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-02-11/p4/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-02-11/p4/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-02-16/p1/a15",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "nashville-globe/1911-02-17/p8/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1911-02-17/p1/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-02-18/p1/a17",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-03-02/p1/a3",
+  "relevance": "no",
+  "genre": "political_ad"
+ },
+ {
+  "id": "iowa-bystander/1911-03-10/p1/a14",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "iowa-bystander/1911-03-10/p1/a15",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1911-03-11/p1/a7",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-03-11/p1/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "wichita-searchlight/1911-03-11/p1/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1911-03-17/p1/a14",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-03-18/p1/a24",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "pioneer-press/1911-03-18/p1/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1911-03-18/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1911-03-18/p1/a16",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-03-25/p1/a18",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-04-01/p4/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1911-04-01/p11/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-04-06/p1/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-04-08/p1/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1911-04-15/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-04-20/p1/a13",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1911-04-22/p4/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1911-04-29/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-04-29/p2/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-04-29/p3/a12",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1911-04-29/p3/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1911-04-29/p1/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-05-13/p1/a8",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-05-13/p1/a16",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-05-13/p1/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-05-13/p1/a14",
+  "relevance": "no",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "pittsburgh-courier/1911-05-13/p1/a15",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1911-05-13/p1/a15",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "wichita-searchlight/1911-05-13/p1/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-05-18/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-05-18/p1/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-05-27/p1/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-05-27/p1/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-05-27/p1/a20",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1911-05-27/p1/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-05-27/p3/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1911-05-27/p1/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-06-03/p1/a22",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-06-03/p4/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-06-03/p1/a12",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-06-03/p4/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1911-06-03/p6/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-06-10/p4/a15",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-06-10/p1/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "pioneer-press/1911-06-10/p1/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1911-06-10/p3/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1911-06-10/p1/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1911-06-17/p1/a10",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-06-17/p1/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-06-17/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-06-22/p4/a0",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "new-york-age/1911-06-22/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1911-06-23/p1/a10",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "st-paul-appeal/1911-06-24/p3/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "clearview-patriarch/1911-06-29/p2/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "clearview-patriarch/1911-06-29/p2/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1911-06-30/p1/a8",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-07-01/p1/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1911-07-01/p1/a3",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1911-07-01/p1/a6",
+  "relevance": "no",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "advocate/1911-07-06/p1/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-07-13/p5/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1911-07-14/p1/a13",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1911-07-14/p4/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "advocate/1911-07-20/p4/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-07-20/p5/a14",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-07-22/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-07-22/p3/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-07-29/p1/a8",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-07-29/p1/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1911-07-29/p1/a24",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-08-03/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-08-03/p4/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-08-03/p4/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-08-03/p5/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-08-05/p4/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-08-05/p1/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-08-10/p3/a2",
+  "relevance": "mention",
+  "genre": "political_ad"
+ },
+ {
+  "id": "new-york-age/1911-08-10/p3/a4",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "indianapolis-freeman/1911-08-12/p2/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-08-12/p2/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-08-12/p1/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-08-19/p1/a14",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-08-19/p1/a16",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1911-08-19/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1911-08-19/p1/a3",
+  "relevance": "no",
+  "genre": "political_ad"
+ },
+ {
+  "id": "springfield-forum/1911-08-24/p1/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-08-24/p1/a16",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1911-08-25/p1/a10",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1911-08-25/p1/a5",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-08-26/p1/a4",
+  "relevance": "no",
+  "genre": "political_ad"
+ },
+ {
+  "id": "pittsburgh-courier/1911-08-26/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1911-09-02/p2/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-09-07/p1/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-09-14/p4/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-09-14/p3/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-09-14/p1/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-09-14/p1/a11",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-09-14/p1/a13",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1911-09-15/p3/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-09-21/p1/a13",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-09-21/p1/a14",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-09-21/p1/a16",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1911-09-23/p1/a15",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-09-30/p1/a16",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-09-30/p4/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1911-09-30/p4/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-09-30/p4/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-10-07/p6/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-10-19/p1/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "lexington-standard/1911-10-21/p1/a3",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-10-21/p3/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-10-26/p1/a6",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-10-28/p1/a3",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-10-28/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-10-28/p1/a5",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-11-02/p1/a10",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-11-02/p3/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-11-03/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1911-11-03/p4/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-11-04/p1/a8",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1911-11-04/p1/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1911-11-04/p2/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-11-09/p1/a11",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-11-18/p1/a21",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-11-18/p2/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1911-11-18/p1/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1911-11-23/p4/a13",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-11-25/p1/a12",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-11-30/p1/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1911-12-09/p1/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-12-14/p1/a19",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-12-14/p2/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1911-12-14/p1/a7",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1911-12-14/p1/a8",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "chicago-defender/1911-12-16/p1/a22",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1911-12-16/p1/a11",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-12-21/p3/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1911-12-21/p3/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "oklahoma-guide/1911-12-21/p3/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1911-12-23/p9/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-12-28/p1/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-12-28/p2/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1911-12-28/p2/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-12-28/p1/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1911-12-28/p1/a9",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "springfield-forum/1911-12-28/p1/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-12-30/p5/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1911-12-30/p5/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-01-04/p2/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-01-04/p2/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1912-01-04/p3/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "nashville-globe/1912-01-05/p1/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1912-01-05/p6/a5",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "nashville-globe/1912-01-05/p6/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p1/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p1/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p5/a0",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "baltimore-afro-american/1912-01-06/p5/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1912-01-06/p1/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-01-06/p8/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1912-01-06/p2/a15",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1912-01-06/p8/a14",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1912-01-11/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "oklahoma-guide/1912-01-11/p1/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1912-01-12/p2/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "nashville-globe/1912-01-12/p2/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1912-01-12/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1912-01-13/p1/a3",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-01-18/p1/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-01-18/p4/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-01-20/p4/a18",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1912-01-20/p3/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1912-01-20/p8/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1912-01-20/p8/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-01-26/p4/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-01-26/p5/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-02-01/p3/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-02-01/p4/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1912-02-02/p1/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-02-03/p1/a12",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1912-02-03/p1/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-02-03/p4/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1912-02-03/p1/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1912-02-03/p7/a13",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1912-02-10/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1912-02-10/p1/a7",
+  "relevance": "no",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "indianapolis-freeman/1912-02-10/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1912-02-10/p4/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1912-02-10/p4/a9",
+  "relevance": "core",
+  "genre": "political_ad"
+ },
+ {
+  "id": "plaindealer/1912-02-16/p7/a15",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-02-17/p1/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-02-17/p4/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1912-02-17/p3/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1912-02-17/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1912-02-17/p1/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "advocate/1912-02-22/p4/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1912-02-24/p2/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1912-02-24/p4/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1912-02-24/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-02-24/p4/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-02-24/p4/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1912-02-24/p1/a12",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "pittsburgh-courier/1912-02-24/p8/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1912-02-24/p8/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1912-02-24/p1/a15",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1912-02-24/p4/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-03-02/p4/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1912-03-02/p4/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1912-03-07/p1/a18",
+  "relevance": "core",
+  "genre": "news"
+ }
+]

@@ -1,0 +1,374 @@
+{
+ "intro": "Just before midnight on August 13, 1906, gunmen ran through Brownsville, Texas, firing into houses and businesses. A bartender was killed and a police lieutenant wounded. White townspeople blamed the Black soldiers of Companies B, C and D of the 25th Infantry, who had arrived at nearby Fort Brown two weeks earlier. Their officers said every man was accounted for at roll call, and no grand jury indicted anyone. The soldiers would not, or could not, name the guilty. On November 5, President Theodore Roosevelt discharged all 167 men \"without honor,\" barring them from the army, from their pensions and from federal jobs. The White House announced the order only after the midterm elections.\n\nBlack newspapers returned to the affair week after week for years. Many readers had hung pictures of Roosevelt with Booker T. Washington on their walls, and now their papers called the order lynch law. Senator Joseph B. Foraker of Ohio forced a two-year Senate investigation and became a hero to Black readers. In 1908 the affair split Black Republicans over William Howard Taft, Roosevelt's war secretary and successor. \"Remember Brownsville\" was still a rallying cry in 1912, and Black papers kept invoking it through the 1920s. The Army reversed the discharges in 1972, when only one of the men was still alive.\n\nThe pieces below are a small selection from more than 800 articles in the archive. We chose them to show the range of papers, regions and opinions, not just the most-reprinted stories. Descriptions come from machine-read text, so follow the link to read the page itself.",
+ "periods": [
+  {
+   "key": "incident",
+   "context": "The first reports came over the wire from Texas and Washington. Within days, Black papers offered another account, sometimes in the soldiers' own words: the men had been insulted and assaulted in town since they arrived, and white residents had reason to frame them. When the War Department moved the battalion to Fort Reno, Oklahoma, and Roosevelt demanded that the men name the raiders or be discharged, editors urged them to stand firm.",
+   "entries": [
+    {
+     "id": "wichita-searchlight/1906-08-25/p1/a1"
+    },
+    {
+     "id": "richmond-planet/1906-08-25/p4/a4"
+    },
+    {
+     "id": "new-york-age/1906-08-30/p4/a7",
+     "description": "T. Thomas Fortune's paper urges that the troops not be moved, expects the soldiers acted in self-defense, and prints his telegram to Roosevelt."
+    },
+    {
+     "id": "denver-star/1906-08-31/p9/a0",
+     "description": "John Edward Bruce (\"Bruce Grit\") argues Brownsville whites feared armed Black troops, and predicts Texas will next demand repeal of the war amendments."
+    },
+    {
+     "id": "chicago-broad-ax/1906-09-01/p1/a9"
+    },
+    {
+     "id": "colorado-statesman/1906-09-08/p4/a3"
+    },
+    {
+     "id": "new-york-age/1906-10-25/p3/a4",
+     "description": "A.M.E. ministers in conference denounce Roosevelt's ultimatum, warn it invites lynching, and note that white troops in Atlanta went unpunished."
+    },
+    {
+     "id": "new-york-age/1906-10-25/p4/a0"
+    },
+    {
+     "id": "denver-star/1906-10-26/p15/a2"
+    },
+    {
+     "id": "richmond-planet/1906-11-03/p4/a4"
+    }
+   ]
+  },
+  {
+   "key": "discharge",
+   "context": "News of the order spread in the week after the election. Mass meetings, sermons, resolutions and letters followed from Seattle to Savannah. Papers argued over what to do. The New York Age told Black men not to re-enlist, and the Atlanta Independent told them to fill the ranks. Taft briefly suspended the order while Roosevelt was in Panama. Roosevelt defended it in a message to the Senate, and Foraker answered with a resolution calling for an inquiry.",
+   "entries": [
+    {
+     "id": "new-york-age/1906-11-08/p4/a1"
+    },
+    {
+     "id": "rising-son/1906-11-08/p1/a2"
+    },
+    {
+     "id": "richmond-planet/1906-11-10/p4/a3",
+     "description": "John Mitchell's \"monumental blunder\" editorial: only a dozen men could have been involved, the order was held until after the election, and every state should protest."
+    },
+    {
+     "id": "washington-bee/1906-11-10/p4/a1"
+    },
+    {
+     "id": "new-york-age/1906-11-15/p5/a0"
+    },
+    {
+     "id": "atlanta-independent/1906-11-17/p4/a4",
+     "description": "Benjamin J. Davis calls the order lynch law but rejects Fortune's boycott, urging Black men to keep enlisting."
+    },
+    {
+     "id": "washington-bee/1906-11-17/p5/a5"
+    },
+    {
+     "id": "chicago-broad-ax/1906-11-24/p2/a12"
+    },
+    {
+     "id": "st-louis-palladium/1906-11-24/p1/a0"
+    },
+    {
+     "id": "seattle-republican/1906-11-30/p5/a1",
+     "description": "Report of a packed Seattle Sunday Forum debate on the discharge, with Black speakers both defending and attacking Roosevelt."
+    },
+    {
+     "id": "indianapolis-freeman/1906-12-01/p1/a6"
+    },
+    {
+     "id": "colorado-statesman/1906-12-01/p1/a1"
+    },
+    {
+     "id": "st-louis-palladium/1906-12-01/p1/a2"
+    },
+    {
+     "id": "sedalia-weekly-conservator/1906-12-03/p2/a1"
+    },
+    {
+     "id": "indianapolis-freeman/1906-12-08/p1/a1"
+    },
+    {
+     "id": "springfield-forum/1906-12-08/p7/a4"
+    },
+    {
+     "id": "indianapolis-freeman/1906-12-15/p1/a3"
+    },
+    {
+     "id": "richmond-planet/1906-12-22/p4/a2"
+    },
+    {
+     "id": "plaindealer/1906-12-28/p4/a0"
+    },
+    {
+     "id": "iowa-bystander/1906-12-28/p1/a16"
+    },
+    {
+     "id": "richmond-planet/1906-12-29/p4/a2"
+    },
+    {
+     "id": "nashville-globe/1907-01-11/p8/a5"
+    },
+    {
+     "id": "indianapolis-freeman/1907-01-12/p3/a6",
+     "description": "Poem from the New York Sun contrasting 30-year veteran Sgt. Mingo Sanders, discharged without his pension, with Roosevelt's brief service."
+    },
+    {
+     "id": "nashville-globe/1907-01-25/p4/a5"
+    }
+   ]
+  },
+  {
+   "key": "senate",
+   "context": "The Senate Committee on Military Affairs took testimony from February 1907 to March 1908. Discharged soldiers testified, and so did Brownsville residents and ballistics experts. Foraker turned up evidence that pointed away from the men. Black papers followed the hearings closely, endorsed Foraker for president, and opposed Taft. The committee majority upheld Roosevelt in March 1908. Foraker's minority report and his bill to reinstate the soldiers kept the issue alive into the campaign.",
+   "entries": [
+    {
+     "id": "washington-bee/1907-02-02/p4/a3",
+     "description": "The Bee's account of Roosevelt's jibe at Foraker over Brownsville at the Gridiron Club dinner (\"all coons look alike\") and Foraker's retort, with scathing comment."
+    },
+    {
+     "id": "sedalia-weekly-conservator/1907-03-04/p1/a6"
+    },
+    {
+     "id": "nashville-globe/1907-03-29/p1/a0"
+    },
+    {
+     "id": "chicago-broad-ax/1907-04-06/p2/a2"
+    },
+    {
+     "id": "seattle-republican/1907-05-03/p4/a5"
+    },
+    {
+     "id": "cleveland-gazette/1907-05-11/p1/a10",
+     "description": "Ohio resolutions opposing Taft's nomination for condoning disfranchisement and for branding 167 innocent soldiers criminals.",
+     "note": "The Gazette reprinted these resolutions week after week."
+    },
+    {
+     "id": "richmond-planet/1907-06-08/p1/a5"
+    },
+    {
+     "id": "chicago-broad-ax/1907-06-22/p1/a10"
+    },
+    {
+     "id": "springfield-forum/1907-09-21/p7/a1"
+    },
+    {
+     "id": "nashville-globe/1907-11-08/p4/a3"
+    },
+    {
+     "id": "richmond-planet/1907-12-21/p8/a6"
+    },
+    {
+     "id": "washington-bee/1908-02-22/p4/a8"
+    },
+    {
+     "id": "chicago-broad-ax/1908-04-18/p1/a10"
+    },
+    {
+     "id": "indianapolis-freeman/1908-04-25/p4/a6"
+    },
+    {
+     "id": "cleveland-gazette/1908-05-02/p1/a3"
+    },
+    {
+     "id": "chicago-broad-ax/1908-05-23/p1/a2"
+    },
+    {
+     "id": "indianapolis-freeman/1908-05-30/p4/a5"
+    }
+   ]
+  },
+  {
+   "key": "election",
+   "context": "Brownsville divided Black Republicans in the 1908 campaign. Some editors told Black voters to punish Taft. Others defended him and attacked the \"Brownsville agitators,\" among them the New York Age, which was close to Booker T. Washington. Late in the campaign, a discharged soldier and the man who had gathered Foraker's evidence came out for Taft. After the election, Roosevelt sent Congress a report from private detectives claiming a soldier had confessed. Black papers took it apart.",
+   "entries": [
+    {
+     "id": "plaindealer/1908-06-19/p1/a2"
+    },
+    {
+     "id": "advocate/1908-07-31/p3/a4"
+    },
+    {
+     "id": "new-york-age/1908-08-13/p4/a1"
+    },
+    {
+     "id": "chicago-broad-ax/1908-09-05/p2/a2"
+    },
+    {
+     "id": "cleveland-gazette/1908-10-03/p1/a20"
+    },
+    {
+     "id": "chicago-broad-ax/1908-10-10/p2/a6"
+    },
+    {
+     "id": "muskogee-cimeter/1908-10-23/p1/a6"
+    },
+    {
+     "id": "muskogee-cimeter/1908-10-30/p1/a2",
+     "description": "Statement by James Newton, a discharged Company D soldier, that Taft was not responsible for the discharge and the men want him elected."
+    },
+    {
+     "id": "chicago-broad-ax/1908-12-17/p1/a12"
+    },
+    {
+     "id": "nashville-globe/1908-12-18/p4/a3"
+    },
+    {
+     "id": "washington-bee/1908-12-19/p4/a0"
+    },
+    {
+     "id": "indianapolis-freeman/1909-02-13/p3/a6"
+    },
+    {
+     "id": "baltimore-afro-american/1909-02-27/p1/a3"
+    }
+   ]
+  },
+  {
+   "key": "inquiry",
+   "context": "In March 1909, in Foraker's last days in the Senate, Congress passed a compromise bill creating a Court of Military Inquiry to decide which men could re-enlist. Black communities honored Foraker with gifts and speeches. The court sat through 1909 and reported in April 1910 that the soldiers had done the shooting and that only 14 of the 167 could re-enlist.",
+   "entries": [
+    {
+     "id": "new-york-age/1909-03-04/p4/a1"
+    },
+    {
+     "id": "nashville-globe/1909-03-05/p4/a1"
+    },
+    {
+     "id": "washington-bee/1909-03-13/p4/a9",
+     "description": "Armond Scott's address presenting Foraker with a loving cup, retelling Brownsville from the Texas protests to the \"conspiracy of silence\" discharge."
+    },
+    {
+     "id": "cleveland-gazette/1909-03-13/p1/a13"
+    },
+    {
+     "id": "cleveland-gazette/1909-04-17/p1/a20"
+    },
+    {
+     "id": "chicago-defender/1910-04-02/p1/a7"
+    },
+    {
+     "id": "chicago-broad-ax/1910-04-09/p2/a13"
+    },
+    {
+     "id": "richmond-planet/1910-04-09/p4/a13"
+    },
+    {
+     "id": "cleveland-gazette/1910-04-16/p2/a1"
+    },
+    {
+     "id": "advocate/1910-05-19/p3/a6"
+    },
+    {
+     "id": "baltimore-afro-american/1910-11-19/p4/a10"
+    }
+   ]
+  },
+  {
+   "key": "memory",
+   "context": "The 1912 split between Roosevelt and Taft brought Brownsville back. Each campaign blamed the other for the discharge: Taft's managers sent Mingo Sanders around Ohio, and Roosevelt said he would do it again. White Texans also used \"Remember Brownsville\" against stationing Black cavalry on the border.",
+   "entries": [
+    {
+     "id": "richmond-planet/1911-03-04/p4/a2"
+    },
+    {
+     "id": "indianapolis-freeman/1911-04-08/p4/a9"
+    },
+    {
+     "id": "indianapolis-freeman/1911-07-08/p4/a4"
+    },
+    {
+     "id": "liberator-los-angeles/1912-04-05/p1/a1"
+    },
+    {
+     "id": "richmond-planet/1912-05-18/p4/a6"
+    },
+    {
+     "id": "liberator-los-angeles/1912-05-31/p1/a1"
+    },
+    {
+     "id": "twin-city-star/1912-10-12/p4/a4"
+    },
+    {
+     "id": "washington-bee/1912-10-26/p4/a8"
+    },
+    {
+     "id": "cleveland-gazette/1912-11-02/p2/a3"
+    }
+   ]
+  },
+  {
+   "key": "legacy",
+   "context": "After 1912 Brownsville became a shorthand. Black papers used it to test who counted as a friend of the race. Foraker's 1914 comeback (\"Never Forget Brownsville\"), the 1921 fight over Taft as Chief Justice, and endorsements of La Follette and Hamilton Fish all turned on it. After the Houston riot of August 1917, Black editors read Houston as Brownsville repeated, the result of sending Black regulars into hostile Texas towns. When Roosevelt died in 1919, papers weighed Brownsville against the rest of his record. Some refused to honor him at all, and a few readers defended him to the end. The discharged men themselves surface in calls for redress and in obituaries, ending with First Sgt. Mingo Sanders's burial at Arlington in 1929.",
+   "entries": [
+    {
+     "id": "washington-bee/1913-06-14/p8/a6"
+    },
+    {
+     "id": "cleveland-gazette/1914-08-08/p1/a5",
+     "description": "\"Never Forget Brownsville\": the Gazette urges every Black Ohioan to vote for Foraker in the 1914 Senate primary, with a reader's letter calling him the champion of \"The Black Battalion.\""
+    },
+    {
+     "id": "cleveland-gazette/1916-03-18/p2/a12"
+    },
+    {
+     "id": "pioneer-press/1916-04-01/p2/a2"
+    },
+    {
+     "id": "plaindealer/1916-07-28/p1/a16"
+    },
+    {
+     "id": "baltimore-afro-american/1917-05-12/p1/a3"
+    },
+    {
+     "id": "seattle-caytons-weekly/1917-09-01/p1/a1"
+    },
+    {
+     "id": "washington-bee/1917-09-08/p2/a4"
+    },
+    {
+     "id": "philadelphia-tribune/1918-08-17/p1/a2"
+    },
+    {
+     "id": "new-york-age/1919-02-08/p7/a9",
+     "description": "Roundup of Black editors on Roosevelt's death: the Gazette and Plaindealer cite the Black Battalion, while T. Thomas Fortune calls the discharge a mistake of judgment."
+    },
+    {
+     "id": "cleveland-gazette/1919-10-25/p2/a0"
+    },
+    {
+     "id": "black-dispatch/1921-06-10/p6/a9"
+    },
+    {
+     "id": "richmond-planet/1924-02-23/p4/a1",
+     "description": "On Coolidge passing the NAACP's 100,000-signature clemency petition for the imprisoned Houston soldiers to the War Department, with Brownsville as the one blot on Theodore Roosevelt's memory."
+    },
+    {
+     "id": "cleveland-gazette/1924-10-18/p2/a1"
+    },
+    {
+     "id": "new-york-age/1926-07-31/p9/a5"
+    },
+    {
+     "id": "baltimore-afro-american/1926-08-07/p13/a3"
+    },
+    {
+     "id": "houston-informer/1926-09-04/p5/a8"
+    },
+    {
+     "id": "amsterdam-news/1928-09-05/p16/a0"
+    },
+    {
+     "id": "washington-tribune/1929-08-30/p10/a3"
+    },
+    {
+     "id": "chicago-defender/1929-11-02/p14/a14"
+    }
+   ]
+  }
+ ]
+}

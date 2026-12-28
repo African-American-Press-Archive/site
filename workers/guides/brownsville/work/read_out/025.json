@@ -1,0 +1,416 @@
+[
+ {
+  "id": "new-york-age/1911-04-20/p4/a12",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "The Ended Farce",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "From New York Independent; about San Antonio soldiers sent to Brownsville, 1911; mentions old affair in passing"
+ },
+ {
+  "id": "indianapolis-freeman/1911-07-08/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Harping on Brownsville",
+  "description": "Editorial reflecting five years on that the Brownsville agitation brought no relief, yet revealed a newly independent, united Black opposition that startled Roosevelt.",
+  "quote": "Railing at the administration was the unexpected; it meant a species of independence that was hardly thought possible.",
+  "people": [
+   "Roosevelt",
+   "Boston Guardian",
+   "W. H. Lewis"
+  ],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "washington-bee/1911-09-23/p1/a7",
+  "relevance": "mention",
+  "genre": "interview",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Armond Scott",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Armond W. Scott",
+   "Foraker",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Passing reference to Scott's speech presenting Foraker a loving cup for defending the discharged soldiers"
+ },
+ {
+  "id": "liberator-los-angeles/1911-10-20/p1/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "President Taft and His Idea of the Negro's Best Friends",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Calls Taft particeps criminis in the crime of Brownsville; mostly about Taft's racial policy"
+ },
+ {
+  "id": "baltimore-afro-american/1911-11-25/p2/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mrs. Carrie W. Clifford",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Carrie W. Clifford",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Book review of poems 'Race Rumors'; titles include 'Foraker' and 'The Twenty-fifth'; headline from page; text begins mid-article"
+ },
+ {
+  "id": "cleveland-gazette/1912-02-10/p2/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Editorial-page notes; one paragraph says Taft hesitated only hours before carrying out the discharge order and later kept the men out of the Army; OCR headline is masthead"
+ },
+ {
+  "id": "richmond-planet/1912-03-16/p6/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Should Remember Brownsville",
+  "description": "Editorial urging Black voters to remember Brownsville and Foraker's fall if Roosevelt seeks a third-term nomination in 1912.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Penrose"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; begins mid-article with unrelated Roosevelt politics; Brownsville section near end"
+ },
+ {
+  "id": "liberator-los-angeles/1912-04-05/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "Bury Roosevelt at the Primaries and Beat Taft at the Polls",
+  "description": "Continuation of Trotter's Guardian editorial: Roosevelt's Brownsville discharge was brutal injustice, and he punished Foraker for demanding fair hearings.",
+  "quote": "",
+  "people": [
+   "William M. Trotter",
+   "Roosevelt",
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "1912-04",
+  "notes": "Continuation of a8 (same piece, page order reversed); credited to Boston Guardian"
+ },
+ {
+  "id": "liberator-los-angeles/1912-04-05/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Now Is Not the Time to Forget, but to Remember Brownsville",
+  "description": "Boston Guardian editorial by Trotter blasting bishops' manifesto that called the discharge Roosevelt's 'hasty act' and backed him for 1912.",
+  "quote": "Theodore Roosevelt left the presidency deservedly a thoroughly disliked and despised man in the eyes of Colored Americans.",
+  "people": [
+   "William M. Trotter",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1912-04",
+  "notes": "Continues in a7 and a5 (page order jumbled)"
+ },
+ {
+  "id": "liberator-los-angeles/1912-04-05/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing lines of Guardian/Liberator editorial: no mercy for the author of Brownsville, Black voters ready to fight Roosevelt in 1912.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1912-04",
+  "notes": "Conclusion of a8/a7 piece; headline missing"
+ },
+ {
+  "id": "baltimore-afro-american/1912-04-20/p3/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Denton Items",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Rev. S. H. Cooper",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Local Maryland column; one paragraph on Rev. Cooper opposing Roosevelt over the 167 discharged soldiers"
+ },
+ {
+  "id": "baltimore-afro-american/1912-04-27/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Brownsville vs. Taft's Southern Policy",
+  "description": "Concluding part of Afro-American editorial arguing Taft's Southern policy is far worse than the Brownsville order, a hole in the roof versus the storm.",
+  "quote": "Brownsville was an unfortunate mistake, but Taft's Southern policy is a plan carefully evolved with malevolent deliberation.",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Middle of a multi-part split; see a12, a13, a14"
+ },
+ {
+  "id": "baltimore-afro-american/1912-04-27/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brownsville vs. Taft's Southern Policy",
+  "description": "Afro-American-Ledger editorial explaining why it can oppose Taft's Southern policy yet tolerate Brownsville, calling the discharge a reversal of presumed innocence.",
+  "quote": "Roosevelt dismissed the men in disgrace, laying down the rule hitherto unheard of that the accused soldiers must prove themselves innocent.",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Editorial begins here; continues in a6 (a13), a7 (a11), a8 (a14)"
+ },
+ {
+  "id": "baltimore-afro-american/1912-04-27/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation of Afro-American editorial: Roosevelt's order offered a saving clause, unlike Taft's 'For whites only' policy, and sits among his acts of friendship.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Continuation of a12"
+ },
+ {
+  "id": "baltimore-afro-american/1912-04-27/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Final lines of Afro-American editorial calling Brownsville a pigmy to the colossus of Taft's Southern policy.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Conclusion of a12 editorial; followed by unrelated Annapolis local items"
+ },
+ {
+  "id": "chicago-defender/1912-04-27/p1/a19",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Rumor Arises in Presidential Fight",
+  "description": "Defender front-page report that Washington buzzes with talk of using Taft's holding up of the Twenty-fifth Regiment discharge order against Roosevelt.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "1912-04",
+  "notes": "Only the deck; story continues in next article (page 2) and after headline 'Roosevelt Made Politics of It'"
+ },
+ {
+  "id": "chicago-defender/1912-04-27/p2/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Roosevelt Made Politics of It",
+  "description": "Continuation: rumor that Taft as Secretary of War balked and Roosevelt cabled a peremptory order, to be used against the Colonel with Black voters.",
+  "quote": "",
+  "people": [
+   "Taft",
+   "Roosevelt",
+   "Wickersham"
+  ],
+  "event_date": "1912-04",
+  "notes": "Continuation of a19; second half is unrelated Mathews appointment item"
+ },
+ {
+  "id": "cleveland-gazette/1912-05-11/p2/a11",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Memorial Speech of Hon. Joseph C. Manning of Alabama, Against Roosevelt",
+  "description": "Faneuil Hall speech charging Roosevelt delayed the discharge order until after the 1906 election and urging Black voters to remember Foraker and the Black Battalion.",
+  "quote": "There it lay on President Roosevelt's desk until November the 6th.",
+  "people": [
+   "Joseph C. Manning",
+   "Roosevelt",
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "1912-04-26",
+  "notes": "OCR rough; continues in a12; some figures garbled"
+ },
+ {
+  "id": "cleveland-gazette/1912-05-11/p2/a12",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Continuation of Manning's speech quoting Tillman that Roosevelt 'lynched a regiment' and tying the Brownsville order to growing lynching.",
+  "quote": "Roosevelt lynched a regiment.",
+  "people": [
+   "Joseph C. Manning",
+   "Tillman",
+   "Roosevelt"
+  ],
+  "event_date": "1912-04-26",
+  "notes": "Continuation of a11; drifts into disfranchisement"
+ },
+ {
+  "id": "twin-city-star/1912-05-11/p1/a14",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Guardian's Warning Note",
+  "description": "Boston Guardian argument, reprinted, that Brownsville was a lynching by a president and worse than Taft's color-line policy; recalls Foraker's fate.",
+  "quote": "Brownsville was a lynching by a president.",
+  "people": [
+   "Boston Guardian",
+   "Roosevelt",
+   "Taft",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Credited to Boston Guardian; headline in OCR 'Brownvillea' cleaned"
+ },
+ {
+  "id": "pittsburgh-courier/1912-05-18/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Teddy Explains Brownsville Affair",
+  "description": "Courier editorial: after four years' silence Roosevelt answered Ohio critics, citing Taft's own War Department recommendation; argues Taft betrayed the soldiers.",
+  "quote": "He declined to allow Mr. Taft to hide behind his own report.",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1912-05",
+  "notes": "Second half is unrelated Methodist bishop item"
+ },
+ {
+  "id": "richmond-planet/1912-05-18/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Planet editorial on Roosevelt's Ohio speech defending Brownsville and pointing to Taft's recommendation, while condemning his defiance of Black voters.",
+  "quote": "I am not taking back by one finger's breadth any action of mine.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Lorimer"
+  ],
+  "event_date": "1912-05",
+  "notes": "Begins mid-article; headline missing; reprinted in several papers; OCR errors"
+ },
+ {
+  "id": "chicago-broad-ax/1912-05-25/p1/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Broad Ax column ending a defense of Roosevelt's Brownsville handling as sparing soldiers Texas justice and predicting his nomination.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1912-05",
+  "notes": "Continuation of a2; page order reversed; headline missing"
+ },
+ {
+  "id": "chicago-broad-ax/1912-05-25/p1/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Broad Ax column hailing Roosevelt's Ohio primary sweep and defending his Brownsville action as one of his squarest acts, scorning Black critics as mercenary.",
+  "quote": "Everyone now knows that the method adopted by Col. Roosevelt in dealing with the Brownsville episode was one of the best and squarest acts.",
+  "people": [
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1912-05",
+  "notes": "Begins mid-article; headline missing; continues in a3"
+ },
+ {
+  "id": "philadelphia-tribune/1912-05-25/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Tribune editorial on Taft managers sending Mingo Saunders and discharged soldiers through Ohio, countered by Roosevelt men circulating Taft's own recommendation.",
+  "quote": "One was courageous enough to do what he deemed best; the other was cowardly enough to try hide his own official act and lay all the blame on the other fellow.",
+  "people": [
+   "Mingo Saunders",
+   "Roosevelt",
+   "Taft"
+  ],
+  "event_date": "1912-05",
+  "notes": "Gives 24th Infantry in error; headline in OCR is masthead; unrelated Cuba item follows"
+ }
+]

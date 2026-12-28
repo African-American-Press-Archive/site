@@ -1,0 +1,381 @@
+[
+ {
+  "id": "gary-american/1928-05-04/p3/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Madden Obituary Tributes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Martin B. Madden",
+   "Archibald Carey"
+  ],
+  "event_date": "",
+  "notes": "Carey cites Madden's work for the flood relief bill"
+ },
+ {
+  "id": "washington-tribune/1928-05-04/p9/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Vann Column Continued",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Robert L. Vann"
+  ],
+  "event_date": "",
+  "notes": "Hoover's backing of Negro members of the Mississippi flood-relief committee cited as appeal to Black voters; continued from page 1"
+ },
+ {
+  "id": "california-eagle/1928-05-11/p5/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sacramento News",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Sorority missionary program recalls flood work"
+ },
+ {
+  "id": "chicago-defender/1928-05-12/p4/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Friends Urge Dr. Johnson to Run for Bishopric",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Church extension board credited with flood and Florida tornado rehabilitation work"
+ },
+ {
+  "id": "negro-world/1928-05-12/p6/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Al Smith"
+  ],
+  "event_date": "",
+  "notes": "Praises Hoover's fair handling of Negro flood victims in one sentence of a campaign editorial"
+ },
+ {
+  "id": "new-york-age/1928-05-12/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The South's Only Issue",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Heflin",
+   "Blease",
+   "Hoover"
+  ],
+  "event_date": "",
+  "notes": "Flood control named only in a list of issues"
+ },
+ {
+  "id": "richmond-planet/1928-05-12/p6/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "1928 White River flooding and flood-control cost; not the 1927 flood"
+ },
+ {
+  "id": "negro-world/1928-05-19/p2/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Foundation report; one line on counties in flooded areas"
+ },
+ {
+  "id": "richmond-planet/1928-05-19/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Outlook",
+  "description": "Editorial crediting Hoover's 'superb handling' of the Mississippi flood and the roughly $327 million relief measure as a Republican campaign asset, with no lily-white record.",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Al Smith",
+   "John Mitchell Jr."
+  ],
+  "event_date": "1928-05",
+  "notes": "Flood is one paragraph of a wider campaign editorial"
+ },
+ {
+  "id": "baltimore-afro-american/1928-05-26/p6/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Issues and Presidents",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Al Smith"
+  ],
+  "event_date": "",
+  "notes": "Hoover's flood handling cited as basis for Delta reforms in pre-convention campaign column"
+ },
+ {
+  "id": "cleveland-gazette/1928-05-26/p3/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "That Explains It",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Lowden"
+  ],
+  "event_date": "",
+  "notes": "Fragment says Hoover headed agencies to help all suffering humanity; flood implied, not named"
+ },
+ {
+  "id": "houston-informer/1928-06-09/p5/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Allot Money for Mississippi Work",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood-control act allotment of $21,228,000; hoped-for employment"
+ },
+ {
+  "id": "negro-world/1928-06-09/p3/a16",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "$21,228,000 Is Allotted to Flood Control Work",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Secretary of War Davis"
+  ],
+  "event_date": "",
+  "notes": "Flood-control allotment report within a mixed column"
+ },
+ {
+  "id": "omaha-monitor/1928-06-15/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Claims of $13.25 million by Black and white farmers filed against New Orleans for damage from the Caernarvon artificial crevasse cut to save the city.",
+  "quote": "",
+  "people": [
+   "New Orleans"
+  ],
+  "event_date": "",
+  "notes": "Brief item embedded in a column after Mother's Day piece; headline absent"
+ },
+ {
+  "id": "washington-tribune/1928-06-15/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hoover Refuses to Commit Self on Appointments",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Moton",
+   "Holsey",
+   "Barnett",
+   "Homer G. Phillips",
+   "Hoover"
+  ],
+  "event_date": "",
+  "notes": "Tuskegee men tied to Hoover through flood commission seek campaign role"
+ },
+ {
+  "id": "baltimore-afro-american/1928-06-16/p6/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Spend Part of Navy Appropriation on Flood Control and Relief",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Letter urging flood control spending over navy bill"
+ },
+ {
+  "id": "new-york-age/1928-06-16/p7/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Campaign Management Is Vital Consideration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Associated Negro Press"
+  ],
+  "event_date": "",
+  "notes": "ANP said to have gotten in on ground floor with flood coverage; Hoover campaign column"
+ },
+ {
+  "id": "chicago-whip/1928-06-23/p12/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Our Delegates",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover"
+  ],
+  "event_date": "",
+  "notes": "Hoover's flood relief chairmanship listed among his credentials"
+ },
+ {
+  "id": "new-york-age/1928-06-23/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Republican Candidates",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Curtis"
+  ],
+  "event_date": "",
+  "notes": "Hoover's flood relief attitude praised in one sentence"
+ },
+ {
+  "id": "washington-tribune/1928-06-29/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Moton Looms as Political Power",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Albon Holsey",
+   "Hoover"
+  ],
+  "event_date": "",
+  "notes": "Moton, flood advisory committee chairman, seen directing Hoover's Black campaign"
+ },
+ {
+  "id": "baltimore-afro-american/1928-06-30/p6/a22",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Go South, Young Race Intellectual",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood area suggested as literary material"
+ },
+ {
+  "id": "new-york-age/1928-06-30/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Good Strategy",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoover",
+   "Neval Thomas"
+  ],
+  "event_date": "",
+  "notes": "Hoover's Mississippi flood relief cited as proof of efficiency"
+ },
+ {
+  "id": "new-york-age/1928-06-30/p1/a20",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sent to Manager",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John R. Hawkins"
+  ],
+  "event_date": "",
+  "notes": "No flood content"
+ },
+ {
+  "id": "baltimore-afro-american/1928-07-07/p20/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hoover Strong With Weaker Sex Here, Reporter Finds",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Laura Wheatley"
+  ],
+  "event_date": "",
+  "notes": "Baltimore woman cites Hoover's flood relief work"
+ },
+ {
+  "id": "chicago-defender/1928-07-07/p10/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Patrick B. Prescott Jr. / John B. Harris",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John B. Harris"
+  ],
+  "event_date": "",
+  "notes": "Honorary degree for work on flood control legislation"
+ }
+]

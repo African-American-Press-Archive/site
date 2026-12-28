@@ -1,0 +1,374 @@
+[
+ {
+  "id": "cleveland-gazette/1913-10-18/p2/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Gazette editor named delegate to Atlantic City exhibition and NY fiftieth-anniversary celebration"
+ },
+ {
+  "id": "indianapolis-freeman/1913-10-18/p2/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Great Emancipation Jubilee Ends in a Blaze of Glory",
+  "description": "Correspondent's report of a week of jubilee meetings, exhibits and a large industrial and educational parade marking fifty years of freedom in Danville, Kentucky.",
+  "quote": "",
+  "people": [
+   "L. M. Shaw",
+   "J. E. Givens"
+  ],
+  "event_date": "1913-09",
+  "notes": "Headline is the first line of text; date in text garbled (says 1915); rest of item is unrelated gossip"
+ },
+ {
+  "id": "savannah-tribune/1913-10-18/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial defending New York's Emancipation Commission against the New York Age's criticism, urging cooperation rather than knocking over mistakes in planning the exposition.",
+  "quote": "In heralding to the world, the little mistakes of the commission, we fear that our esteemed contemporary is assuming the role of a knocker.",
+  "people": [
+   "New York Age",
+   "Emancipation Commission of New York State"
+  ],
+  "event_date": "",
+  "notes": "Headline missing"
+ },
+ {
+  "id": "new-york-age/1913-10-23/p4/a2",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Unrelated essay on great men's heirs; OCR garbled"
+ },
+ {
+  "id": "mcdowell-times/1913-10-24/p3/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Progress of Negro Race in Fifty Years Shown at Celebration in N. Y.",
+  "description": "Wire report on opening day of the New York exposition at the Twelfth Regiment Armory, describing exhibits and planned pageants and addresses.",
+  "quote": "",
+  "people": [
+   "Abraham Lincoln"
+  ],
+  "event_date": "1913-10-22",
+  "notes": "Headline taken from page_text_before"
+ },
+ {
+  "id": "indianapolis-freeman/1913-10-25/p3/a12",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment of a poem hailing the fiftieth year of Negro freedom as a Golden Jubilee and thanking Lincoln.",
+  "quote": "",
+  "people": [
+   "Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Mixed with unrelated personal items; preceding text on philanthropic gifts to Black education continues from before"
+ },
+ {
+  "id": "indianapolis-freeman/1913-10-25/p3/a10",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Publications",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "indianapolis-freeman/1913-10-25/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Philadelphia Exposition",
+  "description": "Editorial reviewing the Philadelphia emancipation exposition as badly managed and unadvertised, citing a North Carolina delegate's harsh verdict and noting Booker T. Washington's anniversary week.",
+  "quote": "It appeared a close corporation or a private affair, having no desire to have the exposition become public and great.",
+  "people": [
+   "Isaac H. Smith",
+   "Booker T. Washington"
+  ],
+  "event_date": "1913-10",
+  "notes": "Includes second section, The Fiftieth Anniversary of Freedom; text cut off"
+ },
+ {
+  "id": "st-paul-appeal/1913-10-25/p1/a13",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Work of Fifty Years",
+  "description": "Address on fifty years since the Proclamation, tallying Black population growth, a billion dollars in property, 62 banks and falling illiteracy, with claims for full equality.",
+  "quote": "",
+  "people": [
+   "Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-piece; page_text_after has unrelated prayer"
+ },
+ {
+  "id": "st-paul-appeal/1913-10-25/p4/a3",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Secretary of State Schmahl's address at a St. Paul emancipation celebration praising fifty years of Afro-American progress and urging young people to advance in business.",
+  "quote": "In the last fifty years no race has progressed like the Afro-American.",
+  "people": [
+   "Julius A. Schmahl",
+   "Arthur V. Hall",
+   "Rev. George W. Camp"
+  ],
+  "event_date": "",
+  "notes": "Likely the Appeal's celebration (planned for Sept 22); date not stated in text; headline not given"
+ },
+ {
+  "id": "st-paul-appeal/1913-10-25/p5/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Celebration",
+  "description": "Editor John Q. Adams recounts how the Appeal organized a St. Paul entertainment marking the fiftieth anniversary of Emancipation.",
+  "quote": "",
+  "people": [
+   "John Q. Adams"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Continues; see also the fragment in the next item"
+ },
+ {
+  "id": "st-paul-appeal/1913-10-25/p5/a12",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Emancipation Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John Q. Adams"
+  ],
+  "event_date": "",
+  "notes": "Fragmentary editorial paragraphs; heading of Emancipation Celebration piece begins at end; redundant with the fuller item"
+ },
+ {
+  "id": "tulsa-star/1913-10-25/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Painting of Menelik on Exhibit",
+  "description": "Wire note that a $50,000 portrait of Emperor Menelik II is among exhibits at the National Emancipation Exposition opened in New York.",
+  "quote": "",
+  "people": [
+   "Menelik II"
+  ],
+  "event_date": "1913-10-22",
+  "notes": "Headline from text; preceded by unrelated Tulsa item"
+ },
+ {
+  "id": "new-york-age/1913-10-31/p6/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Complaint that the New York exposition's souvenir program insults Black New Yorkers with a list of One Hundred Distinguished Freedmen that omits prominent figures.",
+  "quote": "",
+  "people": [
+   "New York Age"
+  ],
+  "event_date": "1913-10",
+  "notes": "Headline missing; remainder is unrelated reprint on Baltimore segregation"
+ },
+ {
+  "id": "plaindealer/1913-10-31/p8/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Made No Friends",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-10-22",
+  "notes": "Brief paragraph on opening of New York semi-centennial exposition, compared to Nashville"
+ },
+ {
+  "id": "twin-city-star/1913-10-31/p1/a2",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. A. W. Hunton",
+   "Kelly Miller",
+   "Henry Ward Beecher"
+  ],
+  "event_date": "",
+  "notes": "Beecher memorial meeting; passing reference to the fifty years of freedom being celebrated"
+ },
+ {
+  "id": "twin-city-star/1913-10-31/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Epochs in Race Progress",
+  "description": "Notice of the fiftieth anniversary edition of the Negro Year Book, compiled by Monroe Work, documenting economic and social progress since emancipation.",
+  "quote": "",
+  "people": [
+   "Monroe N. Work",
+   "Tuskegee Institute"
+  ],
+  "event_date": "",
+  "notes": "Headline from text; widely reprinted"
+ },
+ {
+  "id": "indianapolis-freeman/1913-11-01/p5/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-10-22",
+  "notes": "Theater column; brief note that an athletic carnival is part of the Emancipation Proclamation exposition"
+ },
+ {
+  "id": "savannah-tribune/1913-11-01/p4/a11",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Don't Miss the 8th State Colored Fair",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-11-04",
+  "notes": "Georgia fair advertised as Big Semi-Centennial of Progress of Georgia Negroes; mostly real-estate ads"
+ },
+ {
+  "id": "savannah-tribune/1913-11-01/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial urging Savannah's Black community to plan a mammoth January 1 fiftieth-anniversary parade of floats, banks, and one hundred lodges.",
+  "quote": "We would like to see one hundred different societies and lodges represented by marching bodies of twenty five or more men each on our next natal day.",
+  "people": [
+   "Emancipation Association"
+  ],
+  "event_date": "1914-01-01",
+  "notes": "Begins mid-sentence; also covers segregation protests"
+ },
+ {
+  "id": "st-paul-appeal/1913-11-01/p3/a5",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Comments of Contemporaries",
+  "description": "Congratulatory notices from the St. Paul press and Secretary of State Schmahl on the Appeal's souvenir edition marking the fiftieth anniversary of emancipation.",
+  "quote": "",
+  "people": [
+   "John Q. Adams",
+   "Julius A. Schmahl"
+  ],
+  "event_date": "1913-10-25",
+  "notes": "Preceded by concert ad and unrelated notices"
+ },
+ {
+  "id": "washington-bee/1913-11-01/p5/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Major George W. Ford"
+  ],
+  "event_date": "",
+  "notes": "Social note: Ford commissioned by Illinois governor to represent the state at the New York Fiftieth Emancipation Celebration"
+ },
+ {
+  "id": "washington-bee/1913-11-01/p5/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Week in Society",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Will Marion Cook"
+  ],
+  "event_date": "",
+  "notes": "Social note on a visitor to the National Emancipation Exposition"
+ },
+ {
+  "id": "washington-bee/1913-11-01/p8/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Coming Events",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Will Marion Cook"
+  ],
+  "event_date": "",
+  "notes": "Folk Song Singers returned from singing at the Emancipation Proclamation Exposition in New York"
+ },
+ {
+  "id": "chicago-broad-ax/1913-11-08/p3/a2",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "National Negro Semi-Centennial Exposition Association",
+  "description": "Advertisement for a reception and dance contest at the 7th Regiment Armory, Chicago, by the semi-centennial exposition association.",
+  "quote": "",
+  "people": [
+   "Julius F. Taylor"
+  ],
+  "event_date": "1913-11-27",
+  "notes": "Advertisement; low informational value"
+ }
+]

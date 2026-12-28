@@ -1,0 +1,390 @@
+[
+ {
+  "id": "baltimore-afro-american/1909-06-12/p6/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Danger of Race Discrimination",
+  "description": "Brooklyn Standard Union editorial warning that white firemen shutting Black men out of railroad work creates a race crisis worse than slavery extension.",
+  "quote": "A national trade organization which shuts out a race which represents 11 per cent of the population from service in that industry which employs more men than any other in the country brings to the front a race issue compared with which the extension of slavery in the new territories was inconsiderable.",
+  "people": [
+   "Brooklyn Daily Standard Union",
+   "Brotherhood of Locomotive Engineers"
+  ],
+  "event_date": "1909-06",
+  "notes": "Headline taken from page_text_before and the article header; also run in Denver Star."
+ },
+ {
+  "id": "chicago-broad-ax/1909-06-12/p2/a3",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "The Status of the American Negro",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Atlanta firemen"
+  ],
+  "event_date": "",
+  "notes": "Speech excerpt on Black labor under Southern prejudice; cites the Georgia firemen strike and wage gap as an example."
+ },
+ {
+  "id": "advocate/1909-06-17/p3/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia firemen"
+  ],
+  "event_date": "",
+  "notes": "Strike appears in one sarcastic paragraph of a column of short items."
+ },
+ {
+  "id": "atlanta-independent/1909-06-19/p4/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Editorial on immigration and Southern labor; only an allusion to \"strikes in June\"; not about the strike."
+ },
+ {
+  "id": "atlanta-independent/1909-06-19/p4/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Georgia Strike",
+  "description": "St. Louis Globe-Democrat editorial calling the strike a race war, noting mail interruption, and blaming Governor Hoke Smith for failing to protect trains.",
+  "quote": "It is a race war that the whites have started.",
+  "people": [
+   "Hoke Smith",
+   "Charles P. Neill",
+   "Augusta Chronicle"
+  ],
+  "event_date": "1909-06",
+  "notes": "Headline not in text; credited Globe-Democrat."
+ },
+ {
+  "id": "cleveland-gazette/1909-06-19/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "A Strike Heroine",
+  "description": "White Augusta woman Margaret Sylvester faces down a mob to shelter Black fireman Joe Bryant, who was attacked just as the strike ended.",
+  "quote": "She told the brutes that if any member tried to enter her house she would shoot him.",
+  "people": [
+   "Margaret Sylvester",
+   "Joe Bryant"
+  ],
+  "event_date": "1909-05-29",
+  "notes": "Closing sentence is OCR-garbled."
+ },
+ {
+  "id": "cleveland-gazette/1909-06-19/p1/a13",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Not Wanted in the Union",
+  "description": "Explains why unorganized Black firemen are wage cutters, were refused union membership, and cannot gain from joining white brotherhoods.",
+  "quote": "",
+  "people": [
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "",
+  "notes": "Fragment; begins in the preceding article (wage figures in page_text_before)."
+ },
+ {
+  "id": "cleveland-gazette/1909-06-19/p1/a14",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Taft Still With Them!",
+  "description": "Short item (from Chicago Tribune) saying the strike was settled by official firmness while Senator Bacon told constituents the president sided with whites.",
+  "quote": "",
+  "people": [
+   "Senator Bacon",
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; official name unclear (Neill?); ends with unrelated ad."
+ },
+ {
+  "id": "st-paul-appeal/1909-06-19/p2/a5",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "One paragraph says the Southern remedy for idle Negroes is to forbid him to work, citing the Georgia strike."
+ },
+ {
+  "id": "new-york-age/1909-06-24/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Closing of an editorial urging the Georgia arbitration board to defend the Black fireman's right to work and the South's progress.",
+  "quote": "",
+  "people": [
+   "Georgia arbitrators"
+  ],
+  "event_date": "1909-06",
+  "notes": "Only the final paragraph; the headline and body are in the preceding text."
+ },
+ {
+  "id": "new-york-age/1909-06-24/p5/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Whites Short Supremacy",
+  "description": "The Independent (New York) reading the strike as poor whites trying to drive Blacks back to the soil, and predicting they will fail.",
+  "quote": "",
+  "people": [
+   "The Independent"
+  ],
+  "event_date": "1909-06",
+  "notes": "Headline noisy; OCR garbled in places."
+ },
+ {
+  "id": "new-york-age/1909-06-24/p5/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "To Settle Big Railroad Controversy in the State of Georgia",
+  "description": "Washington dispatch on difficulty choosing the third arbitrator for the Georgia Railroad dispute under the Erdman Act; Bishop Candler declined.",
+  "quote": "",
+  "people": [
+   "Bishop W. A. Candler",
+   "Hilary Herbert",
+   "Thomas Hardwick",
+   "David C. Barrow",
+   "Charles P. Neill"
+  ],
+  "event_date": "1909-06-22",
+  "notes": "OCR heavily garbled; continues into following article."
+ },
+ {
+  "id": "seattle-republican/1909-06-25/p5/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "A Little of Everything",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Strike mentioned only in a Washington Herald joke about watermelon shipments."
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Atlanta Independent editorial calling the white firemen's arbitration case a plot to bar Black men from work, and noting Black firemen do not take their wages.",
+  "quote": "The money the Negro firemen earn does not come out of the white firemen.",
+  "people": [
+   "Reuben R. Arnold",
+   "Georgia Railroad arbitration board"
+  ],
+  "event_date": "1909-06",
+  "notes": "Headline in page_text_before is missing; article continues in next block."
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p4/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Editorials",
+  "description": "Column of short editorial jabs defending Black firemen's right to work and attacking white firemen's lawyer Reuben Arnold and Governor Smith.",
+  "quote": "",
+  "people": [
+   "Reuben Arnold",
+   "Hoke Smith",
+   "Thomas Hardwick",
+   "President Ball"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Masthead and unrelated items included; several paragraphs on strike."
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p8/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Serve Under Negroes",
+  "description": "Atlanta Journal report of Arnold arguing for firemen that Black firemen block white promotion and that public feeling makes them unsafe.",
+  "quote": "",
+  "people": [
+   "Reuben R. Arnold",
+   "A. P. Kelly",
+   "Hilary Herbert",
+   "J. B. Cumming"
+  ],
+  "event_date": "1909-06-21",
+  "notes": "Begins mid-story; ends with unrelated letter about a father arrested."
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p8/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Request of the Firemen",
+  "description": "Arnold tells the arbitrators Black firemen are rare outside the South and monopolize the best runs.",
+  "quote": "",
+  "people": [
+   "Reuben R. Arnold"
+  ],
+  "event_date": "1909-06-21",
+  "notes": "Begins with ads; hearing report continues in next article."
+ },
+ {
+  "id": "atlanta-independent/1909-06-26/p8/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Reuben R. Arnold States Case of the Firemen",
+  "description": "Arnold's opening statement to the arbitrators: six demands, including no Black firemen on the Georgia road.",
+  "quote": "Public safety demands that Negroes shall not see service as firemen.",
+  "people": [
+   "Reuben R. Arnold",
+   "Brotherhood of Enginemen and Firemen"
+  ],
+  "event_date": "1909-06-21",
+  "notes": "Garbled in places; ad fragment follows."
+ },
+ {
+  "id": "indianapolis-freeman/1909-06-26/p7/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Editorial reflection on racial injustice, prompted by an article on the Georgia firemen trouble."
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p4/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia firemen"
+  ],
+  "event_date": "",
+  "notes": "Strike appears in the final words of a short editorial paragraph, continued in the next article."
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p8/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Road Preferred Ignorant Blacks",
+  "description": "Report of arbitration testimony that Black firemen needed no examinations and that Vice-President Kelly offered white firemen to run the mail trains.",
+  "quote": "",
+  "people": [
+   "A. P. Kelly",
+   "Ball"
+  ],
+  "event_date": "1909-06-22",
+  "notes": "Continues in next article."
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p8/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "End of an arbitration hearing report listing the firemen's six demands and Arnold's argument that non-promotable Black firemen hold the best runs.",
+  "quote": "",
+  "people": [
+   "Reuben R. Arnold"
+  ],
+  "event_date": "1909-06",
+  "notes": "Begins in preceding article; headline missing."
+ },
+ {
+  "id": "richmond-planet/1909-06-26/p8/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "",
+  "description": "Tail of the hearing report: Arnold finished; about 100 subpoenas issued for further testimony on the Georgia Railroad.",
+  "quote": "",
+  "people": [
+   "Reuben R. Arnold"
+  ],
+  "event_date": "1909-06",
+  "notes": "Starts with an unrelated photo caption (Lieut. B. H. Peyton); redundant."
+ },
+ {
+  "id": "savannah-tribune/1909-06-26/p3/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Governor's Message: Georgia Railroad Strike",
+  "description": "Section of Governor Smith's final message saying he refused the road's demand for more action during the strike and proposing a labor arbitration law.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "Thomas Scott"
+  ],
+  "event_date": "1909-06",
+  "notes": "Mixed with unrelated message summary; OCR garbled."
+ },
+ {
+  "id": "savannah-tribune/1909-06-26/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "One editorial paragraph says white firemen's testimony shows only prejudice against Black firemen."
+ }
+]

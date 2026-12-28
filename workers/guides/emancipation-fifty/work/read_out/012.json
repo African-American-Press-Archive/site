@@ -1,0 +1,381 @@
+[
+ {
+  "id": "iowa-bystander/1913-09-19/p1/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. N. Hyde"
+  ],
+  "event_date": "",
+  "notes": "Local news column; one item on soap exhibited at the 'Progress of Fifty Years of Freedom' celebration in Philadelphia/New York"
+ },
+ {
+  "id": "nashville-globe/1913-09-19/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "National Baptist Convention",
+  "description": "Editorial on the Nashville Baptist convention combining its business with the fifty-year emancipation celebration, citing Baptist progress since slavery.",
+  "quote": "",
+  "people": [
+   "E. C. Morris",
+   "R. H. Boyd"
+  ],
+  "event_date": "1913-09",
+  "notes": ""
+ },
+ {
+  "id": "nashville-globe/1913-09-19/p8/a14",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Fragment of Rev. E. C. Morris's presidential address at the Baptist convention, framing the session as a jubilee of fifty years of freedom.",
+  "quote": "",
+  "people": [
+   "E. C. Morris"
+  ],
+  "event_date": "1913-09",
+  "notes": "Fragment; headline missing; text continues in following annual address item"
+ },
+ {
+  "id": "plaindealer/1913-09-19/p5/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Local church news noting delegates leaving for Nashville Baptist convention and 'Fifty Years of Freedom' jubilee"
+ },
+ {
+  "id": "baltimore-afro-american/1913-09-20/p2/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "NOTABLE WORK OF THE BAPTISTS",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. H. Boyd"
+  ],
+  "event_date": "",
+  "notes": "Report on Boyd's publishing board report to Baptist convention 'observing fifty years of freedom'; mainly business progress"
+ },
+ {
+  "id": "baltimore-afro-american/1913-09-20/p7/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Monroe N. Work",
+  "description": "Profile of Monroe N. Work, Tuskegee statistician, and his research role for the New York Emancipation Proclamation commission's exposition.",
+  "quote": "",
+  "people": [
+   "Monroe N. Work",
+   "Emancipation Proclamation commission"
+  ],
+  "event_date": "",
+  "notes": "Headline from text; page also has fragment on exposition; wire-style syndicated copy"
+ },
+ {
+  "id": "chicago-defender/1913-09-20/p4/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "THE FAIR AT LEXINGTON.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Leonard W. Lewis"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; Dr. Lewis hopes Illinois's Fiftieth Anniversary Exposition in 1915 will match Lexington's colored fair"
+ },
+ {
+  "id": "cleveland-gazette/1913-09-20/p2/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "LUNA PARK AGAIN!",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Gazette attacks Luna Park 'emancipation celebration' of Aug 4; not fifty-year framed"
+ },
+ {
+  "id": "denver-star/1913-09-20/p6/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Precepts Adopted by the Tuskegee Negro Conference",
+  "description": "Declarations of Tuskegee farmers' conference marking fifty years since Lincoln, urging schooling, reading, scientific farming and unity for the next fifty years.",
+  "quote": "We therefore urge upon our people everywhere, especially upon our teachers and preachers, to see to it that the masses of our people are given the kind of education that will fit them.",
+  "people": [
+   "Tuskegee Negro Conference",
+   "Abraham Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Followed by unrelated fraternal item"
+ },
+ {
+  "id": "philadelphia-tribune/1913-09-20/p6/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Church notes",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Church news; choir sang in Grand Chorus of the Emancipation Celebration (Philadelphia); Mt. Pisgah item continues in next article"
+ },
+ {
+  "id": "philadelphia-tribune/1913-09-20/p8/a12",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "National Emancipation Exposition",
+  "description": "Advertisement for the New York National Emancipation Exposition, Oct 22-31, 1913, listing its fourteen exhibit classes and pageant with 250 actors.",
+  "quote": "",
+  "people": [
+   "Charles Young"
+  ],
+  "event_date": "1913-10-22",
+  "notes": "Display ad mixed with unrelated ads; headline is OCR spill from neighboring real-estate ad"
+ },
+ {
+  "id": "savannah-tribune/1913-09-20/p2/a3",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "iowa-bystander/1913-09-26/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "AFRO-AMERICAN CULLINGS",
+  "description": "Notice of the New York Emancipation exposition at the Twelfth Regiment Armory, funded by a $25,000 state appropriation, with foreign delegations invited.",
+  "quote": "",
+  "people": [
+   "Emancipation proclamation commission",
+   "Philippe Auguste"
+  ],
+  "event_date": "1913-10-22",
+  "notes": "Reprinted widely; brief paragraph in a column of items"
+ },
+ {
+  "id": "mcdowell-times/1913-09-26/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "THE GREATEST EMANCIPATION CELEBRATION",
+  "description": "Account of a Keystone, W. Va., emancipation celebration drawing 5,000 visitors, with speeches celebrating fifty years of progress.",
+  "quote": "",
+  "people": [
+   "J. E. Parson",
+   "H. P. Graham",
+   "Edward Cooper"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Speech by Cooper continues in following article"
+ },
+ {
+  "id": "mcdowell-times/1913-09-26/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Emancipation Celebration",
+  "description": "Editorial praising the Keystone celebration as a model of orderly mass gathering and heralding a new era for Black West Virginians.",
+  "quote": "",
+  "people": [
+   "McDowell County Colored Republican Organization"
+  ],
+  "event_date": "1913-09",
+  "notes": "OCR garbled; date in text says Sept. 11 but likely Sept. 22"
+ },
+ {
+  "id": "nashville-globe/1913-09-26/p1/a11",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Address of Dr. Washington (continued)",
+  "description": "Booker T. Washington's Baptist convention address comparing fifty years of Black progress with Russian serfs, stressing numbers, property and literacy.",
+  "quote": "After fifty years of freedom the ten million Negroes in the United States have accumulated over $700,000,000 of property.",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "1913-09",
+  "notes": "Continuation of main address item; page-1 stub with continuation on p8"
+ },
+ {
+  "id": "nashville-globe/1913-09-26/p1/a10",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "THE ADDRESS OF DR. WASHINGTON",
+  "description": "Booker T. Washington's address to the National Baptist Convention at Nashville on fifty years of freedom: survival, church influence and remaining injustices.",
+  "quote": "We have proven to the world that we can survive from a physical point of view in a state of freedom.",
+  "people": [
+   "Booker T. Washington",
+   "National Baptist Convention"
+  ],
+  "event_date": "1913-09",
+  "notes": "Continues in next article"
+ },
+ {
+  "id": "nashville-globe/1913-09-26/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Rev. Preston Taylor Delivered the Principal Address at Hopkinsville",
+  "description": "Report of Hopkinsville, Ky., fiftieth-anniversary celebration with Queen, floats, parade and Preston Taylor's address on race progress.",
+  "quote": "",
+  "people": [
+   "Preston Taylor",
+   "Louis Berry"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Headline from page_text_before; celebrated Sept 22 anniversary of preliminary proclamation"
+ },
+ {
+  "id": "chicago-broad-ax/1913-09-27/p2/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Fiftieth Anniversary Week",
+  "description": "Call to observe October 19-26, 1913, as Fiftieth Anniversary Week, with local expositions, county fairs and a Frederick Douglass Home fund drive.",
+  "quote": "I have taken upon myself the responsibility of asking our people to devote the week of October 19th to 26th to the celebration of the Fiftieth Anniversary of our freedom.",
+  "people": [
+   "Frederick Douglass Home"
+  ],
+  "event_date": "1913-10-19",
+  "notes": "Widely reprinted; signer not in visible text; Roddenbery obituary precedes it in the same article"
+ },
+ {
+  "id": "philadelphia-tribune/1913-09-27/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Exposition at Philadelphia",
+  "description": "Tribune account of building the Philadelphia exposition under contractor William J. Robinson and its housing and medical congress days.",
+  "quote": "",
+  "people": [
+   "William J. Robinson",
+   "R. W. Bailey",
+   "R. R. Wright"
+  ],
+  "event_date": "1913-09",
+  "notes": "Headline absent; begins mid-article; combines two stories; reprinted elsewhere"
+ },
+ {
+  "id": "mcdowell-times/1913-10-03/p1/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "FIFTY YEARS OF FREEDOM",
+  "description": "Speech at Wheeling Emancipation Day measuring fifty years of progress against Russian serfs, with figures on land, literacy and business ownership.",
+  "quote": "In fifty years 14,000,000 of Russian serfs have accumulated $500,000,000 worth of property.",
+  "people": [
+   "T. G. Nutter"
+  ],
+  "event_date": "1913-09",
+  "notes": "OCR garbled in places"
+ },
+ {
+  "id": "mcdowell-times/1913-10-03/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "THE EMANCIPATION COMMITTEE",
+  "description": "Governor appoints three West Virginia Black leaders to represent the state at the fiftieth anniversary celebration in Atlantic City, Oct. 6-13.",
+  "quote": "",
+  "people": [
+   "A. G. Froe",
+   "J. R. Clifford",
+   "L. O. Wilson"
+  ],
+  "event_date": "1913-10",
+  "notes": ""
+ },
+ {
+  "id": "twin-city-star/1913-10-03/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Exposition Pageant",
+  "description": "Promotional piece on the New York exposition's pageant of twelve epochs in Negro history and its exhibits and congresses.",
+  "quote": "",
+  "people": [
+   "Emancipation proclamation commission"
+  ],
+  "event_date": "1913-10-22",
+  "notes": "Headline missing; likely commission press release; reprinted"
+ },
+ {
+  "id": "twin-city-star/1913-10-03/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "CIVIC AND SOCIAL EQUALITY.",
+  "description": "Editorial criticizing exclusion of 'notorious' people from an emancipation celebration, followed by the program of The Appeal's fiftieth-anniversary event in St. Paul.",
+  "quote": "We find no record where Lincoln emancipated only slaves of certain character.",
+  "people": [
+   "J. Q. Adams",
+   "Julius C. Schmahl",
+   "John W. Harper"
+  ],
+  "event_date": "1913-09-30",
+  "notes": "Mixed column; the program is the core part"
+ },
+ {
+  "id": "chicago-defender/1913-10-04/p2/a12",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ }
+]

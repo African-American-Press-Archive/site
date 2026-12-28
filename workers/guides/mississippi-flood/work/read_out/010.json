@@ -1,0 +1,444 @@
+[
+ {
+  "id": "seattle-enterprise/1927-09-23/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Lost Three Dogs",
+  "description": "Account of a young Shreveport hiker who says he escaped a Louisiana levee camp where he worked unpaid after being shot, then walked to Boston.",
+  "quote": "",
+  "people": [
+   "Nebraska Williams"
+  ],
+  "event_date": "",
+  "notes": "Headline from article start; opening sentences are in page_text_before. Flood-camp detail is brief."
+ },
+ {
+  "id": "california-eagle/1927-10-07/p9/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Cripples Many Southern Sections",
+  "description": "ANP report on the flood's economic toll on Black farmers: acres, livestock lost, Red Cross rehabilitation, and the Moton commission.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Red Cross",
+   "Coolidge"
+  ],
+  "event_date": "",
+  "notes": "Text begins with an unrelated New York divorce-raid story; flood piece follows. Same ANP story as houston-informer 1927-10-15 a13."
+ },
+ {
+  "id": "chicago-defender/1927-10-15/p4/a14",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood Victim Exposes Acts of Red Cross",
+  "description": "Refugee family's open letter to the Defender describing suffering and neglect in Mississippi Delta Red Cross camps, and thanking Chicago's Sunshine Circle for aid.",
+  "quote": "The suffering can't be told.",
+  "people": [
+   "Mrs. Willies Jones",
+   "Mary Jones",
+   "Chicago Defender",
+   "Red Cross",
+   "Sunshine Circle No. 2"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; letter partly scrambled. Camp names uncertain (Camp Cleveland, Camp Duck)."
+ },
+ {
+  "id": "houston-informer/1927-10-15/p3/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Cripples Many Sections; Effect Is Felt",
+  "description": "ANP analysis of how the flood's lost crops and purchasing power hurt Southern business and Black enterprises, with acreage and livestock loss figures.",
+  "quote": "",
+  "people": [
+   "Red Cross",
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "Same ANP story as california-eagle 1927-10-07; text interleaved with contest rules; continues in page_text_after."
+ },
+ {
+  "id": "new-york-age/1927-10-15/p2/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Governor at Tuskegee",
+  "description": "Notice that Hoover's representative Thomas Campbell visited Tuskegee to confer with Robert Moton on rehabilitation in the flood district.",
+  "quote": "",
+  "people": [
+   "Thomas E. Campbell",
+   "Robert R. Moton",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-10",
+  "notes": "Headline taken from text start ('Governor at Tuskegee'); flood item is the first paragraph of a mixed news column."
+ },
+ {
+  "id": "amsterdam-news/1927-10-26/p14/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Clothing for Flood Sufferers",
+  "description": "Harlem council announces collection of shoes and clothing for flood refugees at Moton's request, for Louisiana representative of the advisory commission.",
+  "quote": "",
+  "people": [
+   "North Harlem Community Council",
+   "Robert R. Moton",
+   "J. S. Clark"
+  ],
+  "event_date": "1927-10-24",
+  "notes": "Only first paragraph is relevant; rest is an unrelated magazine page."
+ },
+ {
+  "id": "new-york-age/1927-10-29/p10/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Ask for Clothing for Flood Sufferers",
+  "description": "Short notice of Harlem collection for flood refugees at Moton's request.",
+  "quote": "",
+  "people": [
+   "North Harlem Community Council",
+   "Robert R. Moton",
+   "J. S. Clark"
+  ],
+  "event_date": "1927-10-24",
+  "notes": "Duplicates the Amsterdam News notice of 1927-10-26; rest is ads."
+ },
+ {
+  "id": "negro-star/1927-11-04/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Federal Departments Assist in Mississippi Flood Relief",
+  "description": "Brief item on federal departments collecting winter clothing and money for flood-area relief through the Red Cross.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-11-03",
+  "notes": "Short; does not mention race."
+ },
+ {
+  "id": "chicago-defender/1927-11-05/p4/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dr. P. G. Snelson Thanks Mayor for Flood Help",
+  "description": "Resolutions of thanks presented to Chicago Mayor William Hale Thompson for aiding flood sufferers, presented by Bishop Carey and Oscar DePriest.",
+  "quote": "",
+  "people": [
+   "P. G. Snelson",
+   "William Hale Thompson",
+   "Oscar DePriest",
+   "A. J. Carey"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; rest of text is unrelated New Orleans crime briefs."
+ },
+ {
+  "id": "houston-informer/1927-12-03/p6/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Flood Sufferers Facing Bitter Wintry Season",
+  "description": "ANP report of named Richland Parish, La., tenants denied Red Cross rations by white planters, and Moton commission agents documenting discrimination.",
+  "quote": "In many cases food and clothing were sent to the people by the Red Cross but the people did not receive them.",
+  "people": [
+   "Robert R. Moton",
+   "J. S. Clark",
+   "John Jackson",
+   "Alexander McNeal",
+   "Joe Carbuck",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Continues in the next article segment (a2); interrupted by ad. Also reprinted in baltimore-afro-american and seattle-enterprise."
+ },
+ {
+  "id": "houston-informer/1927-12-03/p6/a2",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Newspaper-advertising house ad; text includes the continuation of the Richland Parish flood story (see a1)."
+ },
+ {
+  "id": "houston-informer/1927-12-03/p6/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Flood Sufferers Facing Bitter Wintry Season",
+  "description": "Garbled page-header duplicate of the ANP story on destitute flood refugees in Louisiana.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; duplicates houston-informer 1927-12-03 a1."
+ },
+ {
+  "id": "houston-informer/1927-12-10/p7/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Race Refugees in Flood Area Badly Treated",
+  "description": "ANP report that the Colored Advisory Commission protested to Hoover over Red Cross neglect of Black refugees at Melville, La., and listed its members.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "J. S. Clark",
+   "Herbert Hoover",
+   "Claude A. Barnett",
+   "Bishop R. E. Jones",
+   "Eva Bowles"
+  ],
+  "event_date": "1927-12",
+  "notes": "Surrounded by ads."
+ },
+ {
+  "id": "houston-informer/1927-12-10/p7/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Race Refugees in Flood Area Badly Treated",
+  "description": "Garbled duplicate of the Melville protest story, interleaved with an unrelated statement on Black labor.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "J. S. Clark"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; duplicates houston-informer 1927-12-10 a9."
+ },
+ {
+  "id": "amsterdam-news/1927-12-14/p4/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Demand Dismissal of Red Cross Head",
+  "description": "ANP: advisory commission wires Hoover urging removal of Cordelia Townsend over discrimination and neglect of flood sufferers at Melville.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": "Headline from page_text_before."
+ },
+ {
+  "id": "amsterdam-news/1927-12-14/p14/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "January Crisis to Expose Flood Terror",
+  "description": "Notice of the NAACP Crisis investigation of Red Cross camps and National Guard: peonage, delivery of refugees to planters, whippings and unpaid labor.",
+  "quote": "The use of violence on the part of guardsmen toward Negro refugees was thoroughly established in the early days of the disaster.",
+  "people": [
+   "NAACP",
+   "The Crisis",
+   "Red Cross",
+   "National Guard"
+  ],
+  "event_date": "",
+  "notes": "Embedded in a column by Karl F. Phillips; first part is unrelated. Title from the flood item."
+ },
+ {
+  "id": "washington-tribune/1927-12-16/p1/a22",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negroes Neglected",
+  "description": "Report that the commission found Melville, La., conditions intolerable, with Townsend allegedly building homes for whites while neglecting Black victims, and Moton's telegram.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": "Continues the front-page item a21."
+ },
+ {
+  "id": "washington-tribune/1927-12-16/p1/a21",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "No Action Has Yet Been Taken on the Request",
+  "description": "Hoover has not yet acted on the Moton commission's complaint against Townsend; commission met with him in Washington.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Claude A. Barnett",
+   "Albon Holsey",
+   "Cordelia Townsend"
+  ],
+  "event_date": "1927-12",
+  "notes": "Headline from page_text_before."
+ },
+ {
+  "id": "baltimore-afro-american/1927-12-17/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "ANP story on the commission's demand that Cordelia Townsend be removed at Melville, with Moton's telegram.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": "OCR garbled; text begins with unrelated photo caption; duplicated passages."
+ },
+ {
+  "id": "dallas-express/1927-12-17/p5/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "ANP story on Townsend's removal demand at Melville.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": "OCR very garbled; headline is a page header."
+ },
+ {
+  "id": "houston-informer/1927-12-17/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Ask Dismissal of Red Cross Head in Flood Area",
+  "description": "ANP: commission urges removal of Cordelia Townsend over discrimination against Black refugees at Melville, quoting Moton's telegram.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": "OCR garbled."
+ },
+ {
+  "id": "new-york-age/1927-12-17/p5/a28",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Moton telegraphs Hoover recommending removal of Cordelia Townsend for neglecting Black refugees at Melville.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": "Headline is advertising; text garbled; Melville misplaced in Tenn."
+ },
+ {
+  "id": "gary-colored-american/1927-12-22/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Miss Cordelia Townsend to Be Removed",
+  "description": "ANP report with bulletin that Red Cross head Townsend at Melville has been removed after the commission's complaint to Hoover.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-22",
+  "notes": "Headline taken from page_text_before; text cuts off early."
+ },
+ {
+  "id": "baltimore-afro-american/1927-12-24/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Hoover Ousts Woman Worker in Mississippi",
+  "description": "Report of Townsend's removal and the Moton commission's findings to Hoover: landlords withholding or selling free relief supplies and demands for Black Red Cross agents.",
+  "quote": "The Commission found landlords refusing rations and building supplies to their tenants altogether.",
+  "people": [
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Red Cross"
+  ],
+  "event_date": "1927-12",
+  "notes": "Subheads: Landlords Sold Tenants Food And Materials Which Were Free."
+ },
+ {
+  "id": "cleveland-gazette/1927-12-24/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Asks Her Dismissal",
+  "description": "Short ANP report of the commission's request that Hoover remove Cordelia Townsend over discrimination against Black flood sufferers at Melville.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Cordelia Townsend",
+   "Herbert Hoover",
+   "J. S. Clark",
+   "Red Cross"
+  ],
+  "event_date": "1927-12-07",
+  "notes": ""
+ }
+]

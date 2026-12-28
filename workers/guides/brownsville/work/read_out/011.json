@@ -1,0 +1,399 @@
+[
+ {
+  "id": "advocate/1907-03-21/p7/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Washington correspondent dismisses a supposed soldier's 'confession' as a fabricated frame-up and urges the press to expose the conspirators while Foraker's hearing continues.",
+  "quote": "",
+  "people": [
+   "D. G. Gray",
+   "Joseph B. Foraker",
+   "Major Penrose"
+  ],
+  "event_date": "1907-03",
+  "notes": "Brownsville item is the first paragraph only; rest unrelated. OCR garbled; 'Brewsterville' = Brownsville."
+ },
+ {
+  "id": "oklahoma-guide/1907-03-21/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Called to the Stand by Senator Foraker",
+  "description": "Brief dispatch on the Senate military committee's Brownsville hearing and Foraker's plan to call about seventy witnesses.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Major Penrose"
+  ],
+  "event_date": "1907-03",
+  "notes": "Short wire item amid unrelated news; 'Brownville affray'."
+ },
+ {
+  "id": "nashville-globe/1907-03-22/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Brownsville Investigation",
+  "description": "Editorial calling the Galveston 'confession' a newspaper fake and arguing testimony shows Brownsville police and citizens hated the soldiers.",
+  "quote": "The soldiers, it has been shown, were considered as a natural prey for the police.",
+  "people": [
+   "Major Penrose",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline taken from text; masthead boilerplate precedes it."
+ },
+ {
+  "id": "seattle-republican/1907-03-22/p5/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Brownsville Raid Echoes",
+  "description": "Short editorial on the fake 'confession' by a supposedly discharged soldier, and the evidence favoring the soldiers.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "1907-03",
+  "notes": "Headline from header 'BRONWSVILLE RAID ECHOES'."
+ },
+ {
+  "id": "portland-new-age/1907-03-23/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "A Small Revenge",
+  "description": "Editorial arguing Roosevelt snubbed Foraker over a judgeship in revenge for Foraker's Brownsville stand and demand for an investigation.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Starts mid-column; article continues on the next block about the rate bill; headline from the text's section."
+ },
+ {
+  "id": "portland-new-age/1907-03-23/p5/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Registrar W. T. Vernon",
+   "Fannie Barrier Williams"
+  ],
+  "event_date": "",
+  "notes": "Chicago item: Vernon's speech defending Roosevelt's discharge order called unsatisfactory; only a passing mention."
+ },
+ {
+  "id": "savannah-tribune/1907-03-23/p8/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Account of Senate Brownsville hearing testimony that loose Krag and Springfield shells and ammunition were lying around the barracks; committee considers a trip to Brownsville.",
+  "quote": "",
+  "people": [
+   "Henry Watson",
+   "Secretary Taft"
+  ],
+  "event_date": "1907-03",
+  "notes": "Headline DELEGATES FROM GEORGIA is wrong; text begins with Brownsville hearing report; other news items follow."
+ },
+ {
+  "id": "denver-star/1907-03-29/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Justice Begins to Dawn",
+  "description": "Editorial praising Foraker's handling of the Senate hearing and citing testimony that the first shots came from an alley, not the fort.",
+  "quote": "not one of the soldiers was seen to either go out of the reservation or go into it.",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continues in next block (a2) on same page; OCR renders 'Burrowsville'."
+ },
+ {
+  "id": "denver-star/1907-03-29/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Justice Begins to Dawn",
+  "description": "Continuation comparing Foraker to Sumner and warning that the discharge order endangers liberties and could affect the next presidential election.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding editorial; no headline."
+ },
+ {
+  "id": "nashville-globe/1907-03-29/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mayor Combe Met 300 Armed Men on Night of Aug. 13, 1906",
+  "description": "Reports Major Penrose's claim that Mayor Combe stopped a 300-man armed mob heading for the post, warning them of the soldiers' fighting ability.",
+  "quote": "If the soldiers \"shot up\" Brownsville, who were the 300 armed men whom Mayor Combe met?",
+  "people": [
+   "Major Penrose",
+   "Mayor Fred Combe"
+  ],
+  "event_date": "1906-08-13",
+  "notes": "Continues on page; last sentence in page_text_after."
+ },
+ {
+  "id": "savannah-tribune/1907-03-30/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Was Verdict of Courtmartial That Exonerated Major Penrose",
+  "description": "Telegram reporting that Penrose was exonerated, but the court-martial found the Brownsville shooting was done by Twenty-fifth Infantry men.",
+  "quote": "",
+  "people": [
+   "Major Penrose",
+   "Gen. McCaskey"
+  ],
+  "event_date": "1907-03",
+  "notes": "Headline NEGRO TROOPS GUILTY is from the front-page display; Brownsville item sits among unrelated news."
+ },
+ {
+  "id": "plaindealer/1907-04-05/p1/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Major Penrose"
+  ],
+  "event_date": "",
+  "notes": "Text shown is a Kansas lodge story; headline cluster on Brownsville (government case weakening, Penrose says his men did not shoot) belongs to an article not shown."
+ },
+ {
+  "id": "plaindealer/1907-04-12/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial column noting Foraker's defense has rested and that Brownsville witnesses will face cross-examination, asking whether Roosevelt will reinstate the soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1907-04-10",
+  "notes": "Brownsville is second half of column after a Harriman paragraph; headline absent; continues in page_text_after."
+ },
+ {
+  "id": "nashville-globe/1907-04-19/p2/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator Foraker",
+  "description": "Tribute to Foraker for defending the principle of a hearing against the discharge of Companies B, C and D, ranking him with Garrison and Douglass.",
+  "quote": "Ten million Negroes applaud his efforts and they place him along side the illustrious Wendell Phillips.",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline ANNUAL MEETING... is wrong; beginning is in page_text_before; unrelated church notice at the end."
+ },
+ {
+  "id": "washington-bee/1907-04-20/p1/a7",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Open Letter",
+  "description": "Open letter to Roosevelt warning that Black voters will not trade Foraker or the discharged men for the Tyler appointment and may oppose Taft.",
+  "quote": "Three companies of colored soldiers discharged in disgrace and without honor and one Ohio Negro appointed to second-class auditorship.",
+  "people": [
+   "Roosevelt",
+   "Joseph B. Foraker",
+   "Taft",
+   "Ralph W. Tyler"
+  ],
+  "event_date": "",
+  "notes": "Open-letter start is in page_text_before; text ends mid-sentence."
+ },
+ {
+  "id": "oklahoma-guide/1907-04-25/p2/a2",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Southern-born editor's short comment that the Senate hearing shows the shells fell within a few feet and Brownsville citizens staged the shooting.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Brownsville paragraphs follow unrelated filler; 'Things Soldiers Don't Use' is not part of it."
+ },
+ {
+  "id": "denver-star/1907-04-26/p1/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Justified by the Situation",
+  "description": "Editorial on Foraker's Canton speech holding that the hearing record supports him on Brownsville and rate-bill differences with Roosevelt.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1907-04-10",
+  "notes": "Continues in page_text_after (ate red vote); Brownsville only one of three issues."
+ },
+ {
+  "id": "washington-bee/1907-04-27/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Appointment of Ralph W. Tyler",
+  "description": "Editorial calling Tyler's appointment an offset to the discharge of Companies B, C and D and saying only reinstatement would atone.",
+  "quote": "The colored voters of Ohio and the North will not forgive a gross act of injustice for a single federal appointment in the departments in Washington.",
+  "people": [
+   "Roosevelt",
+   "Ralph W. Tyler",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline PUBLISHED AT is OCR junk; paper spells name Tyler and Taylor elsewhere. Reprinted in Wichita Searchlight."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1907-04-29/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker as a Constitutional Defender",
+  "description": "Editorial defending Foraker against charges of sectionalism, comparing him to Sumner and urging that soldiers get a hearing.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled, with a duplicated scrambled block."
+ },
+ {
+  "id": "iowa-bystander/1907-05-03/p1/a11",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Brownsville Investigation",
+  "description": "Summary editorial saying the Senate hearing has proven no soldier guilty and that the soldiers appear unjustly punished.",
+  "quote": "",
+  "people": [
+   "Major Penrose"
+  ],
+  "event_date": "1907-05-14",
+  "notes": "Hearing recess until May 14."
+ },
+ {
+  "id": "seattle-republican/1907-05-03/p4/a5",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker Endorsed",
+  "description": "Washington mass meeting's resolution thanking Foraker for forcing the investigation and urging Black citizens to support him.",
+  "quote": "congratulate the Hon. J. B. Foraker for his manly stand and able conduct of the case",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1907-04-14",
+  "notes": "Resolution passed at Nineteenth Street Baptist Church; other items after it unrelated."
+ },
+ {
+  "id": "rising-son/1907-05-04/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Has the Great Republican Ship Lost Its Anchor?",
+  "description": "Rhetorical piece comparing Roosevelt's discharge of the soldiers to history's despots, warning Black voters of political slavery.",
+  "quote": "With one stroke of the pen Abraham Lincoln struck the chains from the legs of 4 million slaves.",
+  "people": [
+   "Roosevelt",
+   "Crispus Attucks"
+  ],
+  "event_date": "",
+  "notes": "Continuation of article at a1; verbose and OCR-rough."
+ },
+ {
+  "id": "rising-son/1907-05-04/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Has the Great Republican Ship Lost Its Anchor?",
+  "description": "Opening of front-page denunciation of Roosevelt's 'dictatorial pen' and the discharge, asking whether Black voters will accept his candidate.",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Beginning of article; continues in next block (a2)."
+ },
+ {
+  "id": "plaindealer/1907-05-10/p7/a0",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Letter from A. L. Morrison",
+  "description": "Letter from an Irish-born Mexican War veteran calling the discharge a gross injustice, praising Foraker and urging Black voters to stand by him.",
+  "quote": "I cannot remember a more unjust, un-American act of cruelty.",
+  "people": [
+   "A. L. Morrison",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline BISBEE ARIZONA is the dateline; letter is followed by unrelated local news."
+ },
+ {
+  "id": "cleveland-gazette/1907-05-11/p1/a10",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Resolutions",
+  "description": "Ohio meeting resolutions protesting Taft as presidential candidate for condoning disfranchisement and branding the 167 discharged soldiers criminals.",
+  "quote": "Taft branded them as criminals, though they had not been tried",
+  "people": [
+   "William H. Taft"
+  ],
+  "event_date": "1907-05",
+  "notes": "Reprinted in New York Age; meeting related to the Gazette editor's lecture on the Black Battalion; unrelated conference report follows."
+ }
+]

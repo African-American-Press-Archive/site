@@ -1,0 +1,406 @@
+[
+ {
+  "id": "advocate/1909-07-01/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Arbitration Award",
+  "description": "Brotherhood firemen's official A. P. Kelly says the arbitrators did more for Negroes than Lincoln, Grant and Sherman, as white firemen sulk over the award.",
+  "quote": "",
+  "people": [
+   "A. P. Kelly",
+   "Brotherhood of Locomotive Firemen and Enginemen",
+   "Neill",
+   "Herbert",
+   "Barrow"
+  ],
+  "event_date": "1909-06-28",
+  "notes": "Short item embedded amid unrelated editorial paragraphs; same story as Nashville Globe."
+ },
+ {
+  "id": "new-york-age/1909-07-01/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Governor's Message on the Georgia Railroad Strike",
+  "description": "Georgia governor's message recounting the strike over replacing white firemen with Negroes at lower pay and his refusal to send troops at manager Scott's demand.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Headline absent; strike passage is only the opening; rest is Senator Scott's car-manners advice and a Virginia Railroad item. Reprinted in several papers."
+ },
+ {
+  "id": "nashville-globe/1909-07-02/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Georgia Railroad Strike Awarded by Arbitration Board",
+  "description": "Reports the award as satisfactory to road and Brotherhood, firemen's leaders complaining equal pay lets white wages be cut, plus Houston railroad refusing to oust Negro switchmen.",
+  "quote": "Mr. Herbert and Mr. Barrow have done more for the Negro than Lincoln and Grant and Sherman and all the rest ever did.",
+  "people": [
+   "A. P. Kelly",
+   "Ball",
+   "Herbert",
+   "Barrow",
+   "Hardwick"
+  ],
+  "event_date": "1909-06-28",
+  "notes": "Headline taken from page_text_before; includes Houston and Texas Central switchmen item after."
+ },
+ {
+  "id": "atlanta-independent/1909-07-03/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorials",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hardwick",
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "Brief editorial lines: strike 'settled right', Hardwick voted for equal pay."
+ },
+ {
+  "id": "atlanta-independent/1909-07-03/p6/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hoke Smith"
+  ],
+  "event_date": "",
+  "notes": "Correspondent column; one passage attacks Hoke Smith's inaction during the strike."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p1/a9",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Text of the Finding",
+  "description": "Full text of the Erdman Act arbitration board's agreement and award on the Georgia Railroad firemen dispute, naming arbitrators Herbert, Hardwick and Barrow.",
+  "quote": "",
+  "people": [
+   "Hilary A. Herbert",
+   "Thomas W. Hardwick",
+   "David C. Barrow",
+   "Thomas K. Scott",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continues on page 4."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p4/a10",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negro Firemen Hold Positions",
+  "description": "Continuation of the arbitration agreement text on percentage limits for Negro firemen, hostlers' helpers and the ten displaced white hostlers.",
+  "quote": "",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continued from first page; lead of page text before is unrelated."
+ },
+ {
+  "id": "advocate/1909-07-08/p4/a14",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia firemen"
+  ],
+  "event_date": "",
+  "notes": "Brief editorial paragraph claiming strikers were Northern union men; cut off by OCR."
+ },
+ {
+  "id": "new-york-age/1909-07-08/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negroes Make Good Firemen",
+  "description": "Railroad officials testifying in the arbitration say Negro firemen are intelligent and capable, though one doubts they could be engineers.",
+  "quote": "",
+  "people": [
+   "W. K. Smith",
+   "Thomas K. Scott",
+   "Atlantic Coast Line",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-07-05",
+  "notes": "Reprinted in Colorado Statesman."
+ },
+ {
+  "id": "new-york-age/1909-07-08/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Quotes the Montgomery Advertiser's editorial 'A Wise Decision' backing the award and rejecting white firemen's claim that no Negro firemen be employed.",
+  "quote": "",
+  "people": [
+   "Montgomery Advertiser",
+   "Hardwick",
+   "Thomas K. Scott"
+  ],
+  "event_date": "1909-07-06",
+  "notes": "Continuation of the lead article; credited to the Montgomery Advertiser."
+ },
+ {
+  "id": "new-york-age/1909-07-08/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Decision of the Board in Georgia Railroad Strike To Stand",
+  "description": "Atlanta report that Southern papers praised the award as fair and timely, with Negroes elated and white firemen chagrined but unlikely to appeal.",
+  "quote": "In this section of the country the Negroes are not through enthusing over the recent decision of the Arbitration Board in the Georgia railroad strike case",
+  "people": [
+   "Montgomery Advertiser"
+  ],
+  "event_date": "1909-07-06",
+  "notes": "Headline from the text; the article continues in the next entry."
+ },
+ {
+  "id": "new-york-age/1909-07-08/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing of Montgomery Advertiser editorial praising the arbitrators' Southern character, followed by an unrelated Savannah customs collector item.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "Hilary A. Herbert"
+  ],
+  "event_date": "1909-07-06",
+  "notes": "Fragment; the second half is unrelated."
+ },
+ {
+  "id": "plaindealer/1909-07-09/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "For Negro Labor!",
+  "description": "Editorial from the Chronicle hailing the award's importance, noting the firemen's brotherhood had resolved to drive Negroes from Southern locomotives and that the dissenting Hardwick fathered disfranchisement.",
+  "quote": "But, now the questions at issue have been fairly and legally determined, we cannot refrain from pointing out the immense importance of the decision as rendered to the country in general, and to the South in particular.",
+  "people": [
+   "Hilary A. Herbert",
+   "David C. Barrow",
+   "Thomas W. Hardwick",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1909-07",
+  "notes": "Headline taken from page_text_after; editorial continues beyond this chunk. Likely the Chronicle (Plaindealer) own editorial."
+ },
+ {
+  "id": "richmond-planet/1909-07-10/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "One line praises the railroad's defense of Negro firemen among unrelated editorial paragraphs."
+ },
+ {
+  "id": "washington-bee/1909-07-10/p4/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Short news-item column; one sentence says the award may eliminate Negro firemen."
+ },
+ {
+  "id": "new-york-age/1909-07-15/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Decision of Arbitrators: Firemen's Victory",
+  "description": "Survey of Negro press opinion on the award: all call it just, many fear equal pay will lead white men to replace Negro firemen.",
+  "quote": "Every Negro newspaper in the country agrees that the decision was a just one, but in many instances the effect of the decision is questioned.",
+  "people": [
+   "Baptist Truth",
+   "Lodge Journal and Guide"
+  ],
+  "event_date": "1909-07",
+  "notes": "Press roundup; continues past this chunk."
+ },
+ {
+  "id": "new-york-age/1909-07-15/p4/a17",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Chicago Tribune"
+  ],
+  "event_date": "",
+  "notes": "Tail end of a Chicago Tribune editorial regarding Negro labor; Georgia Railroad tie-up mentioned; plus garbled poem."
+ },
+ {
+  "id": "new-york-age/1909-07-15/p4/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. K. Smith",
+   "Thomas K. Scott"
+  ],
+  "event_date": "",
+  "notes": "Column paragraph on railroad officials' testimony about Negro firemen; continues in the following fragment; mostly unrelated business items."
+ },
+ {
+  "id": "advocate/1909-07-22/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Equal Industrial Chances for Negroes in the South",
+  "description": "Atlanta mass meeting of whites and Negroes protests a bill to eliminate Negro railroad men; Northen blames Northerners for the firemen's strike and praises the award.",
+  "quote": "",
+  "people": [
+   "Gov. Northen",
+   "James W. Lee",
+   "Herbert",
+   "Barrow"
+  ],
+  "event_date": "1909-07-18",
+  "notes": "Mixed with an unrelated West Virginia item at end."
+ },
+ {
+  "id": "indianapolis-freeman/1909-07-24/p6/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Column paragraph calling the white unions' Georgia strike a selfish overreach that failed, with the Houston railroad's refusal to oust Negro switchmen.",
+  "quote": "The hand of God was in the firemen's strike and justice was moved to open her eyes in the black man's behalf.",
+  "people": [
+   "Houston and Texas Central Railroad"
+  ],
+  "event_date": "1909-07",
+  "notes": "Only two paragraphs of a long miscellaneous column are relevant."
+ },
+ {
+  "id": "new-york-age/1909-07-29/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Equal Chance for the Negro",
+  "description": "Atlanta mass meeting at Big Bethel keynotes equal industrial opportunity, with white pastor Lee deploring the effort to oust Negro firemen.",
+  "quote": "",
+  "people": [
+   "James W. Lee",
+   "Morris Brown College"
+  ],
+  "event_date": "1909-07-19",
+  "notes": "Continues in page_text_after with Lee's speech."
+ },
+ {
+  "id": "new-york-age/1909-07-29/p4/a13",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "What the Negro Press Has to Say",
+  "description": "Press-roundup paragraph from the Columbia Light says the Georgia arbitrators chose right and urges Negro firemen to be efficient and courteous.",
+  "quote": "The firemen should keep level-headed, and try more than ever to deserve the intent of the award.",
+  "people": [
+   "Columbia Light"
+  ],
+  "event_date": "1909-07",
+  "notes": "Only one paragraph of a clippings column concerns the strike."
+ },
+ {
+  "id": "baltimore-afro-american/1909-07-31/p7/a7",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Taft"
+  ],
+  "event_date": "",
+  "notes": "Strike mentioned in an editorial paragraph criticizing Taft's southern policy."
+ },
+ {
+  "id": "denver-star/1909-07-31/p12/a2",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Equal Opportunities",
+  "description": "Report of Atlanta mass meeting where a white minister, Dr. Lee, deplores the attempt to oust Negro firemen and calls for equal industrial opportunity.",
+  "quote": "",
+  "people": [
+   "James W. Lee",
+   "Morris Brown College"
+  ],
+  "event_date": "1909-07-19",
+  "notes": "Continued; reprint of Chicago Broad Ax."
+ },
+ {
+  "id": "atlanta-independent/1909-08-14/p4/a3",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Bishop Turner Explodes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Bishop Turner",
+   "McMichael"
+  ],
+  "event_date": "",
+  "notes": "Mainly about Bishop Turner; the garbled passage on the McMichael bill refers to compelling locomotive firemen and lodge bills; a later edit may find more."
+ }
+]

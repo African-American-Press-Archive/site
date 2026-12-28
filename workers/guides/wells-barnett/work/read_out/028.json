@@ -1,0 +1,370 @@
+[
+ {
+  "id": "omaha-monitor/1928-08-24/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Western Section Colored Division Gets Into Action",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "John R. Hawkins",
+   "Adelbert H. Roberts"
+  ],
+  "event_date": "1928-08",
+  "notes": "Named only in list of attendees at Appomattox Club meeting for Republican campaign"
+ },
+ {
+  "id": "chicago-defender/1928-09-15/p2/a21",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mrs. Wells is a Household of Ruth officer, not Ida B. Wells-Barnett"
+ },
+ {
+  "id": "new-york-age/1928-09-15/p2/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Roll of Officers",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "National League of Republican Colored Women; she is not named"
+ },
+ {
+  "id": "louisville-leader/1928-11-10/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Republican National Committee Western Division"
+  ],
+  "event_date": "1928-11",
+  "notes": "Fragment of list naming her as a special organizer in 1928 Hoover campaign; text spliced under unrelated murder story"
+ },
+ {
+  "id": "wisconsin-enterprise-blade/1928-11-10/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Woodruff Pleased",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Cary B. Lewis",
+   "Adelbert H. Roberts"
+  ],
+  "event_date": "1928-11",
+  "notes": "Named in lists of speakers and special organizers for the Republican Western Division"
+ },
+ {
+  "id": "inter-state-tattler/1929-01-25/p15/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Violette Anderson Johnson"
+  ],
+  "event_date": "1929-01",
+  "notes": "Name spelled Barnette; one of dinner guests in society column"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Women of All Races Honored at University",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Elizabeth Lindsay Davis",
+   "Mary McLeod Bethune"
+  ],
+  "event_date": "1929-04",
+  "notes": "Called 'mother of clubs' in a procession; headline from continuation on page 4"
+ },
+ {
+  "id": "chicago-defender/1929-04-20/p4/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Women of All Races Honored at University",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1929-04",
+  "notes": "Continuation; named in a long committee list"
+ },
+ {
+  "id": "chicago-defender/1929-04-27/p5/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Officers Installed by Mrs. Ida Wells-Barnett",
+  "description": "Society report of a club installation of officers conducted by Mrs. Ida Wells-Barnett, followed by a program and refreshments.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Mamie Mason-Higgins"
+  ],
+  "event_date": "1929-04",
+  "notes": "OCR badly garbled; the organization is not identifiable; article text partly mixed with a Spelman College item"
+ },
+ {
+  "id": "negro-star/1929-05-03/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Mrs. DeShields",
+   "F. L. Barnett (Wichita)"
+  ],
+  "event_date": "1929-05",
+  "notes": "Wichita birthday dinner; Wells-Barnett apparently invited as out-of-town guest, text cut at 'Bar-' continued on page 4; Barnett is mainly the Wichita educator"
+ },
+ {
+  "id": "louisville-leader/1929-08-24/p1/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Form Committee To Combat Growing Discrimination On Lake Front",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "1929-08",
+  "notes": "Attorney F. L. Barnett chairs Chicago beach discrimination meeting; she does not appear in the excerpt"
+ },
+ {
+  "id": "gary-american/1929-09-20/p1/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Jazz'in The News",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1929-09",
+  "notes": "One rhymed line announcing she will speak at a Gary meeting"
+ },
+ {
+  "id": "chicago-defender/1929-10-12/p10/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Ida B. Wells Club's 36th Anniversary",
+  "description": "Announcement of the Ida B. Wells Club anniversary reception, describing it as Chicago's first women's club and noting Wells-Barnett remains active.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ida B. Wells Club",
+   "Florence Kibble"
+  ],
+  "event_date": "1929-10-12",
+  "notes": "Item embedded in a club-news column; headline says 36th, text says 26th; reception at Zenith club, 4753 South Parkway"
+ },
+ {
+  "id": "chicago-defender/1929-10-19/p4/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "36th Anniversary of Ida B. Wells Club",
+  "description": "Preview of the Ida B. Wells Woman's Club anniversary reception, with history of the club and its guests and program.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club",
+   "Elizabeth Lindsay Davis",
+   "Florence Kibble"
+  ],
+  "event_date": "1929-10",
+  "notes": "OCR very garbled; she herself is not clearly named; club named for her"
+ },
+ {
+  "id": "negro-star/1930-01-10/p1/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Decline of Lynching",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "NAACP",
+   "Tuskegee Institute"
+  ],
+  "event_date": "",
+  "notes": "Editorial credits Ida B. Wells Barnett among individuals who helped turn opinion against lynching"
+ },
+ {
+  "id": "chicago-defender/1930-04-12/p1/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Roberts wins Third district primary",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Adelbert H. Roberts",
+   "Warren B. Douglass"
+  ],
+  "event_date": "1930-04",
+  "notes": "Primary returns give Wells Barnett 110 votes against Roberts 2,758 for state senate; headline lost, text spliced with unrelated story"
+ },
+ {
+  "id": "chicago-defender/1930-04-26/p4/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mrs. Irene M. Gaines Again Heads Republican Women",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Irene M. Gaines",
+   "Women's Republican Clubs of Illinois"
+  ],
+  "event_date": "1930-04",
+  "notes": "Convention banquet honored women candidates including Wells-Barnett, candidate for state senate; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1930-08-09/p1/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Edward H. Wright Dead",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Edward H. Wright"
+  ],
+  "event_date": "1930-08",
+  "notes": "Obituary notes Wright forced appointment of Attorney F. L. Barnett as assistant state's attorney; she does not appear"
+ },
+ {
+  "id": "amsterdam-news/1930-08-13/p11/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Many Leaders Pay Tribute",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Edward H. Wright"
+  ],
+  "event_date": "1930-08",
+  "notes": "Wright funeral report; she is listed among eulogists; headline mislabeled; ANP story"
+ },
+ {
+  "id": "new-york-age/1930-08-16/p10/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Edward H. Wright, Former Political Leader of Chicago, Dies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Edward H. Wright"
+  ],
+  "event_date": "1930-08",
+  "notes": "Obituary mentions only Wright securing F. L. Barnett's appointment"
+ },
+ {
+  "id": "california-eagle/1930-08-22/p15/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Many Leaders Pay Tribute to Ed. Wright",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Edward H. Wright"
+  ],
+  "event_date": "1930-08-18",
+  "notes": "ANP funeral story embedded in a column; she is listed among eulogists"
+ },
+ {
+  "id": "chicago-defender/1930-10-25/p7/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Pay Homage to Traveler at Reception",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Pauline H. Jackson"
+  ],
+  "event_date": "1930-10",
+  "notes": "Wells-Barnett gave a toast for Illinois Federation of Women's clubs at a welcome-home reception"
+ },
+ {
+  "id": "chicago-defender/1930-11-01/p3/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "John D. Hadwin"
+  ],
+  "event_date": "1930-10",
+  "notes": "Brief item: visitor from New Jersey called on Mrs. Ida Wells Barnett; headline belongs to another piece"
+ }
+]

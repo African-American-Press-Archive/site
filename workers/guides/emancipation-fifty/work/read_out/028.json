@@ -1,0 +1,366 @@
+[
+ {
+  "id": "chicago-broad-ax/1920-07-24/p2/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Death and Funeral of Mrs. Birdie Doyle",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Birdie Doyle"
+  ],
+  "event_date": "",
+  "notes": "Obituary; notes she was assistant secretary of the Illinois commission for the 1915 fifty-years-of-freedom celebration"
+ },
+ {
+  "id": "chicago-broad-ax/1920-09-11/p6/a13",
+  "relevance": "mention",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The James Hale Porter Campaign Committee",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James Hale Porter"
+  ],
+  "event_date": "",
+  "notes": "Campaign ad listing Porter as chief field agent of the Lincoln Jubilee and Half Century Exposition; text partly garbled"
+ },
+ {
+  "id": "negro-world/1921-04-30/p10/a16",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alice Dunbar-Nelson",
+   "James Weldon Johnson"
+  ],
+  "event_date": "",
+  "notes": "Review of The Dunbar Speaker and Entertainer; calls Johnson poet laureate of the semi-centennial anniversary; mixed with UNIA ads, OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1921-05-14/p16/a16",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "A Proposal for a National Race Commission",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Continuation of the 1913 plan for a race commission; see Norfolk Journal and Guide same date"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-05-14/p4/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "A Proposal for a National Race Commission (Plan and Purpose, May 1913)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "President Harding",
+   "Kelly Miller",
+   "Archibald Grimke",
+   "Jane Addams"
+  ],
+  "event_date": "1913-05",
+  "notes": "1913 proposal for a presidential commission on a half century of Negro freedom, reprinted 1921 for Harding; not about the jubilee itself; headline taken from page_text_before"
+ },
+ {
+  "id": "new-york-age/1921-09-10/p5/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "A Comparison with Russia",
+  "description": "Recalls the 1913 fiftieth-anniversary comparison of Black property and literacy with Russian serfs after fifty years, used to argue for further economic progress.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Section of a longer essay on Negro social progress; text interrupted by ad; same passage as Norfolk Journal and Guide 1921-09-17"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-09-17/p3/a15",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "A Comparison with Russia",
+  "description": "Cites the 1913 jubilee's comparison of Black accumulation of property and literacy with Russian serfs after fifty years, as evidence of progress and thrift.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Continues on page seven; headline taken from page_text_after; same passage as New York Age 1921-09-10"
+ },
+ {
+  "id": "negro-world/1921-10-15/p11/a4",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Liberty Day in St. Thomas",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "UNIA Liberty Day parade; Star of Ethiopia appears only as a UNIA procession banner"
+ },
+ {
+  "id": "black-dispatch/1921-11-03/p4/a14",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Garvey and Pickens Speak at Autumn Fair",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Marcus Garvey",
+   "William Pickens",
+   "Beresford Gale"
+  ],
+  "event_date": "1921-10",
+  "notes": "Associated Negro Press; compares Philadelphia Autumn Fair only to the Chicago half-century exposition in passing"
+ },
+ {
+  "id": "negro-world/1922-01-14/p3/a8",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Our Forefathers' Love for Us",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "UNIA emancipation anniversary speech, 1922; no fifty-year reference"
+ },
+ {
+  "id": "negro-world/1922-01-14/p3/a11",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Be of Good Cheer",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "UNIA emancipation celebration speeches; no jubilee reference"
+ },
+ {
+  "id": "negro-world/1922-04-01/p9/a12",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Prophetic Outlook of Signs of Times",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "UNIA meeting"
+ },
+ {
+  "id": "negro-world/1922-04-29/p10/a10",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Power of the Mind",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1922-05-12/p7/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "History Day by Day",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Calendar entry for Star of Ethiopia pageant in Philadelphia, 1916"
+ },
+ {
+  "id": "chicago-defender/1922-05-13/p14/a20",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Week in History",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Calendar entry for Star of Ethiopia pageant, 1916; OCR garbled"
+ },
+ {
+  "id": "negro-world/1922-07-15/p12/a12",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Notice to All Divisions of the U.N.I.A.",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1922-08-04/p11/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Star of Ethiopia"
+  ],
+  "event_date": "",
+  "notes": "Fragment: a dancer who directed dances for the Star of Ethiopia pageant; reprinted from Negro World"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1922-09-02/p4/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Spirit of Richard Allen",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Katherine D. Tillman"
+  ],
+  "event_date": "",
+  "notes": "AME pageant; author noted for 'Fifty Years of Freedom' (passing); headline from text"
+ },
+ {
+  "id": "chicago-broad-ax/1922-09-09/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Death of Rt. Rev. Bishop Samuel Fallows",
+  "description": "Obituary of Bishop Fallows, stressing that he chaired the Illinois commission that brought about the 1915 fifty-years-of-freedom celebration.",
+  "quote": "",
+  "people": [
+   "Samuel Fallows"
+  ],
+  "event_date": "1922-09-04",
+  "notes": "Jubilee mentioned in banner subhead; rest is biography"
+ },
+ {
+  "id": "negro-world/1922-09-16/p10/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hon. Dr. B. B. Fairclough and Hon. W. O. Smyers Stir Chapter No. 1",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "UNIA; 'Star of Ethiopia' is Garvey symbolism"
+ },
+ {
+  "id": "chicago-broad-ax/1922-09-23/p1/a5",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Tribute to Bishop Fallows",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Samuel Fallows"
+  ],
+  "event_date": "",
+  "notes": "Headline lost (masthead date); mentions Fallows chaired Illinois commission for 1915 celebration in passing"
+ },
+ {
+  "id": "chicago-broad-ax/1922-09-30/p2/a9",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brilliant Oration on Bishop Samuel Fallows, Deceased",
+  "description": "Memorial oration crediting Fallows's chairmanship of the Illinois commission for an exposition 'perhaps the greatest of the kind', then linking him to fighting the Klan.",
+  "quote": "Through his matchless devotion and ceaseless efforts this Exposition was, perhaps, the greatest of the kind this country has ever seen.",
+  "people": [
+   "Samuel Fallows",
+   "James G. Cotter",
+   "Edward F. Dunne"
+  ],
+  "event_date": "1922-09-24",
+  "notes": "Oration by James G. Cotter at Wendell Phillips High School"
+ },
+ {
+  "id": "chicago-broad-ax/1922-09-30/p2/a4",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Memorial exercises for Bishop Fallows",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Samuel Fallows",
+   "Edward F. Dunne"
+  ],
+  "event_date": "1922-09-24",
+  "notes": "Fragmentary; notes Dunne selected Fallows in 1913 to chair the commission for the 1915 fifty years of freedom; OCR garbled, captions mixed"
+ },
+ {
+  "id": "chicago-broad-ax/1922-12-23/p11/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Governor Sulzer (reminiscence, Chapter III)",
+  "description": "Julius Taylor recalls Governor Sulzer securing $25,000 for New York's fifty-years-of-freedom celebration and naming W. E. B. Du Bois to chair its commission.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "W. E. B. Du Bois",
+   "Julius F. Taylor"
+  ],
+  "event_date": "1913",
+  "notes": "Memoir installment; headline missing; jubilee is one item among Sulzer's acts; Taylor dates the celebration 1913"
+ },
+ {
+  "id": "chicago-defender/1923-02-17/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "James Weldon Johnson",
+  "description": "Notes Johnson's invitation to address the Poetry Society and that his poem 'Fifty Years' was written to commemorate the Emancipation Proclamation's fiftieth anniversary.",
+  "quote": "",
+  "people": [
+   "James Weldon Johnson"
+  ],
+  "event_date": "1923-02-22",
+  "notes": "Short and OCR garbled; the poem 'Fifty Years' is the jubilee link"
+ }
+]

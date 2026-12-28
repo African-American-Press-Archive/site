@@ -1,0 +1,417 @@
+[
+ {
+  "id": "nashville-globe/1909-07-02/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Houston Negro Switchmen Retained",
+  "description": "Wire dispatch: Houston and Texas Central refuses white switchmen's demand to replace Negro yard workers, following the Georgia Railroad's refusal.",
+  "quote": "",
+  "people": [
+   "Houston and Texas Central",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06-27",
+  "notes": "Headline from the article. Text is short wire item; page_text_before has A. P. Kelly quotes."
+ },
+ {
+  "id": "nashville-globe/1909-07-02/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Arbitrators' Award: Dissent by Hardwick",
+  "description": "Text of award points E and F plus Hardwick's dissent, which concedes equal pay will speedily eliminate Negro firemen as cheaper labor.",
+  "quote": "In so far as such finding requires that when negroes are so employed they shall receive wages equal to those paid white men, I concur, believing that such requirement, by removing the principal incentive for their employment, will result in the speedy elimination of this cheaper labor",
+  "people": [
+   "Thomas W. Hardwick",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Headline taken from OCR; real headline probably the page_text_after GEORGIA RAILROAD STRIKE AWARDED... Continues story begun in other articles."
+ },
+ {
+  "id": "nashville-globe/1909-07-02/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Strike Settlement",
+  "description": "Editorial hailing the arbitration award as a signal victory for Negroes, tied to Hoke Smith leaving office, though warning of technical tests.",
+  "quote": "The settlement of the Georgia Railroad strike can well be considered a signal victory for the Negroes of the United States",
+  "people": [
+   "Hoke Smith",
+   "Governor Brown"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Text begins with an unrelated paragraph on the Tennessee Colored Fair; headline is a page dateline. Continues in next article (Right Triumphs)."
+ },
+ {
+  "id": "nashville-globe/1909-07-02/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Right Triumphs",
+  "description": "Editorial warning that the award's stress on intelligence means Negro firemen must prepare for examinations and outwork whites to keep their jobs.",
+  "quote": "The case just settled in Georgia was not decided on sympathy, but merit, and the Negroes were retained, not because they are black firemen, but because they are the best firemen.",
+  "people": [
+   "Negro firemen"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continuation of preceding Nashville Globe editorial; headline from page_text_before."
+ },
+ {
+  "id": "atlanta-independent/1909-07-03/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Settlement of the Strike is Satisfactory",
+  "description": "Atlanta Independent editorial calling the award just, urging white unions to organize Negro workers rather than let capital use them as a club.",
+  "quote": "Organize him and equip him in order to remove him from the side of capital when your industrial differences rise.",
+  "people": [
+   "Hardwick",
+   "Hilary Herbert",
+   "David Barrow",
+   "Erdman Act"
+  ],
+  "event_date": "1909-06",
+  "notes": "Page header in headline field; real headline from first line of text. Long editorial, mixed OCR but readable."
+ },
+ {
+  "id": "baltimore-afro-american/1909-07-03/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Georgia Railroad Arbitration Board Makes Award",
+  "description": "Afro-American report on the award: same pay, no white seniority, Hardwick's dissent, and fears of gradual elimination of Negro firemen.",
+  "quote": "",
+  "people": [
+   "Thomas Hardwick",
+   "Georgia Railroad Arbitration Board"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Headline taken from first lines of text. Dated June 28 dispatch."
+ },
+ {
+  "id": "chicago-broad-ax/1909-07-03/p2/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Georgia Bill Bars Negroes",
+  "description": "Dispatch that firemen and trainmen of the Georgia Railroad are drafting a bill to exclude Negroes as firemen and trainmen; another bill sets educational tests.",
+  "quote": "",
+  "people": [
+   "Georgia legislature",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06-29",
+  "notes": "Text begins with unrelated Chateau Gardens notes; the Georgia bill item is at the end."
+ },
+ {
+  "id": "cleveland-gazette/1909-07-03/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "That Georgia Strike",
+  "description": "Brief note that arbitrators rejected white seniority but stressed intelligence, hoped to eliminate all but the most expert Black firemen.",
+  "quote": "",
+  "people": [
+   "Georgia Railroad arbitration board"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Short item within a column of local items; Bradford, Pa. items surround it."
+ },
+ {
+  "id": "colorado-statesman/1909-07-03/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Negro Firemen Win",
+  "description": "Wire report that the arbitration board sustained the road's right to employ Negro firemen, with Hardwick dissenting and the Erdman Act award binding.",
+  "quote": "",
+  "people": [
+   "Hilary Herbert",
+   "Hardwick",
+   "David Barrow",
+   "Erdman Act"
+  ],
+  "event_date": "1909-06-28",
+  "notes": "Headline absent; wire paragraph follows a reprinted Oklahoma Tribune piece on jim crow cars (not topic)."
+ },
+ {
+  "id": "colorado-statesman/1909-07-03/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Surprising Decision on the Georgia Railroad Strike",
+  "description": "Editorial calling the arbitration award a surprise for Negroes, noting it binds white unions but doubting it will end the feeling behind the strike.",
+  "quote": "",
+  "people": [
+   "Hilary Herbert",
+   "Hardwick",
+   "David Barrow",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-06",
+  "notes": "Headline field is masthead; text has unrelated paragraphs about undershirt-waists and the Elsie Sigel murder; Georgia paragraphs are the second and third."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p1/a16",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Negroes Better Than Whites",
+  "description": "Reprinted Virginia editorial denying white firemen the right to bar Negroes from honest labor, noting managers testified Negroes are better qualified stokers.",
+  "quote": "No calling is of so much dignity that any man qualified to fulfil its requirements should be excluded from its pursuit.",
+  "people": [
+   "Georgia Railroad firemen"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Credited to Petersburg Index-Appeal, June 26 (year misprinted 1809)."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Wages Equal to Those Paid White Firemen Ordered",
+  "description": "Long report of the award: Negroes continue firing, equal wages, white seniority rejected, with the arbitration agreement text.",
+  "quote": "",
+  "people": [
+   "Hilary A. Herbert",
+   "David C. Barrow",
+   "T. W. Hardwick",
+   "Thomas K. Scott"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Garbled and interleaved with a church rally story and parts of agreement; continues at Points Firemen Win in page_text_after."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Firemen",
+  "description": "Editorial seeing a complete vindication of the road's right to hire Negro firemen, rejecting the claim equal pay will eliminate them, blaming a Canadian union official.",
+  "quote": "There is no more reliable or better laborer in the world than may be found among the colored men of the Southland",
+  "people": [
+   "E. A. Ball",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continues in next article; text cut off mid-sentence."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Firemen (continued)",
+  "description": "Concluding editorial paragraphs urging Black firemen to prove merit under industrial equality and to side with whites against labor and the mob.",
+  "quote": "We see no cause though for gloating over the result. These Negro-haters will come again",
+  "people": [
+   "Mr. Ball",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-06",
+  "notes": "Continuation of preceding Richmond Planet editorial; text ends before unrelated lynching item shown in page_text_after."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p4/a11",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Ten Hostlers Cared For",
+  "description": "Agreement text between the Georgia Railroad and the Brotherhood setting arbitration terms, restoring strikers, and protecting ten white hostlers' helpers.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "Hilary Herbert",
+   "Thomas W. Hardwick",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-05-29",
+  "notes": "Legal document, middle part of the arbitration agreement; headline is a run-in subhead."
+ },
+ {
+  "id": "richmond-planet/1909-07-03/p4/a17",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Arbitration Agreement and Award",
+  "description": "Closing clauses of the arbitration agreement with signatures, and the award fixing equal wages for Negro firemen, with Hardwick's dissent beginning.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "E. A. Ball",
+   "Thomas A. Campbell",
+   "H. A. Herbert"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Headline OCR fragment; legal document continuing from previous Planet piece. Dissent continues in page_text_after."
+ },
+ {
+  "id": "savannah-tribune/1909-07-03/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Savannah Tribune on the Georgia Firemen",
+  "description": "Editorial commending arbitrators Herbert and Barrow and warning that a legislative bill requiring fireman examinations aims to eliminate Black firemen.",
+  "quote": "",
+  "people": [
+   "Herbert",
+   "Barrow",
+   "Major Cummings"
+  ],
+  "event_date": "1909-07",
+  "notes": "Text starts with masthead and tariff paragraph; Georgia firemen paragraphs follow. No printed headline."
+ },
+ {
+  "id": "advocate/1909-07-08/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Fruits of Disfranchisement",
+  "description": "Editorial charging white firemen repudiated the award and sought a Georgia law barring Negro railroad employment, blaming disfranchisement for the Negro's powerlessness.",
+  "quote": "Here we have another example of the fatal effects (to the Negro) of disfranchisement.",
+  "people": [
+   "Georgia legislature",
+   "white firemen"
+  ],
+  "event_date": "1909-07",
+  "notes": "Headline from page_text_before? appears in field; opening Georgia paragraph is the lead; editorial continues beyond text and covers other topics."
+ },
+ {
+  "id": "new-york-age/1909-07-08/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Responsibility of the Firemen",
+  "description": "Short editorial urging Negro firemen, now paid like whites, to show ability, industry and conscience to keep their jobs and not disappoint the race.",
+  "quote": "",
+  "people": [
+   "Negro firemen",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-07",
+  "notes": "Headline field is OCR junk; surrounding items unrelated."
+ },
+ {
+  "id": "plaindealer/1909-07-09/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Real Issue in the Georgia Strike",
+  "description": "Editorial argument that the strike was a labor union's attempt to monopolize railroad jobs, not a genuine race issue, citing Ball's admission.",
+  "quote": "the real issue was the effort of a labor union to control and monopollize a certain branch of railroad service in the South",
+  "people": [
+   "E. A. Ball",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-07",
+  "notes": "Reprinted from the Atlanta Chronicle apparently, run in Plaindealer as three parts (see For Negro Labor and its lead-in); this is the final part. Headline is a page dateline; headline supplied."
+ },
+ {
+  "id": "plaindealer/1909-07-09/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "For Negro Labor!",
+  "description": "Editorial reveals the firemen's union resolved in 1908 to drive Negro firemen from Southern railroads and chose the Georgia road for the first test.",
+  "quote": "The Brotherhood ... decided, that the time has arrived when the railroads of the South must be made to discontinue the employment of Negroes as firemen.",
+  "people": [
+   "Brotherhood of Locomotive Firemen",
+   "Hoke Smith"
+  ],
+  "event_date": "1908-09",
+  "notes": "Middle section of Chronicle editorial reprint; begins mid-argument."
+ },
+ {
+  "id": "plaindealer/1909-07-09/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Southern Editorial Praises Arbitration Decision",
+  "description": "Reprinted editorial calling the award the only decision possible, noting Herbert and Barrow, Hardwick's dissent, and that Georgia officials failed to uphold order.",
+  "quote": "The views above expressed were given the effect of a legal decision by a quasi-court in Atlanta Saturday",
+  "people": [
+   "Hilary A. Herbert",
+   "David C. Barrow",
+   "Hardwick",
+   "Hoke Smith"
+  ],
+  "event_date": "1909-06-26",
+  "notes": "Opening section of the Chronicle editorial (originally May 21 extract quoted); no printed headline; supplied. Continues with For Negro Labor."
+ },
+ {
+  "id": "richmond-planet/1909-07-10/p1/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Boycotting the Negro",
+  "description": "Editorial linking the Georgia bill to nullify the arbitration with mob violence and Hoke Smith's attacks, plus Virginia mail-box boycott.",
+  "quote": "",
+  "people": [
+   "Hoke Smith",
+   "Georgia legislature"
+  ],
+  "event_date": "1909-07",
+  "notes": "Probably reprinted from a white Virginia paper, but not credited in text. Second half deals with James City County mail carrier."
+ },
+ {
+  "id": "springfield-forum/1909-07-10/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Congressman Hardwick Dissents",
+  "description": "Notice of Hardwick's dissent from the equal-pay finding and the choice of Herbert, Hardwick and Barrow as arbitrators.",
+  "quote": "",
+  "people": [
+   "Thomas Hardwick",
+   "Hilary Herbert",
+   "David Barrow"
+  ],
+  "event_date": "1909-06",
+  "notes": "Text mixes in local social notes after the first paragraphs; the page_text_before has fireman promotion terms."
+ },
+ {
+  "id": "new-york-age/1909-07-15/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Press Comment on the Georgia Decision",
+  "description": "Roundup of Black press editorials on the Georgia award, including Journal and Guide on the South not being ruled by unions.",
+  "quote": "The South is not yet ready to be ruled by the labor unions",
+  "people": [
+   "Journal and Guide",
+   "Baptist Truth",
+   "Charlotte Afro-American",
+   "Scott"
+  ],
+  "event_date": "1909-07",
+  "notes": "Headline missing; supplied. OCR noisy; quotes from papers. Headline in text begins mid-article from page_text_before."
+ }
+]

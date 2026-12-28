@@ -1,0 +1,361 @@
+[
+ {
+  "id": "omaha-monitor/1920-01-01/p1/a10",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "omaha-monitor/1920-01-01/p3/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1920-01-09/p4/a2",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-broad-ax/1920-01-17/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Riot Cases Nearly Finished",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Ferdinand Barnett defends riot boys; Wells-Barnett not involved"
+ },
+ {
+  "id": "seattle-caytons-weekly/1920-01-17/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "st-louis-argus/1920-01-23/p9/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-01-31/p1/a10",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-01-31/p17/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Miss Barnett Graduates",
+  "description": "Society note on Ida B. Barnett, eldest daughter of Mr. and Mrs. F. L. Barnett, graduating high school as the only Black girl in her class.",
+  "quote": "",
+  "people": [
+   "Ida B. Barnett",
+   "F. L. Barnett"
+  ],
+  "event_date": "1920-01",
+  "notes": "Brief item within a social column; OCR noisy; address given as Grand boulevard"
+ },
+ {
+  "id": "chicago-defender/1920-02-07/p19/a40",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Fight Until Acquitted",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Chicago riot defense; no mention of Wells-Barnett"
+ },
+ {
+  "id": "chicago-defender/1920-02-07/p19/a43",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Riot trial acquittal; headline OCR from neighbor; Barnett legal work only"
+ },
+ {
+  "id": "baltimore-afro-american/1920-02-20/p1/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "new-york-age/1920-02-21/p1/a2",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-02-28/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Report of Mrs. Barnett Sheds Light on Facts Heretofore Uncovered",
+  "description": "Front-page summary of Wells-Barnett's two-week Little Rock investigation for the Defender: Elaine farmers owned land and cotton, protested low prices, and were attacked.",
+  "quote": "Mrs. Barnett spent two weeks in Arkansas gathering first-hand information of the riot situation, and the discoveries regarding the persecution of the prisoners.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Elaine farmers"
+  ],
+  "event_date": "1920-02",
+  "notes": "Companion piece on another page tells of her visit to the prisoners; middle of item is a Mississippi Chinese-schools brief"
+ },
+ {
+  "id": "chicago-defender/1920-02-28/p8/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Ida Wells-Barnett Returns",
+  "description": "Brief note that Wells-Barnett returned from two weeks in Arkansas and joined the Lincoln League sessions, praising Little Rock and Memphis hospitality.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Lincoln League"
+  ],
+  "event_date": "1920-02",
+  "notes": "Short paragraph in a local social column"
+ },
+ {
+  "id": "chicago-defender/1920-03-06/p17/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Only mention is as godmother of a visiting girl, address 3624 Grand boulevard"
+ },
+ {
+  "id": "seattle-caytons-weekly/1920-03-06/p2/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Scanning the Horizon",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One paragraph in a news roundup relays her Elaine findings (cotton prices); not the main subject"
+ },
+ {
+  "id": "chicago-defender/1920-03-13/p13/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Barnett to Speak",
+  "description": "Notice that Negro Fellowship League president Wells-Barnett will report on her Little Rock visit to the Elaine death-sentenced men and how to help them.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1920-03-14",
+  "notes": "Short item within a column"
+ },
+ {
+  "id": "omaha-monitor/1920-03-18/p1/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-03-20/p13/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Do You Want Work?",
+  "description": "Negro Fellowship League employment bureau notice directing job seekers to Mrs. Ida B. Wells Barnett at 3065 South State Street.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League"
+  ],
+  "event_date": "",
+  "notes": "Item among Defender local notes; Claude A. Barnett item adjacent is not relevant; address OCR as 3065 State"
+ },
+ {
+  "id": "st-louis-argus/1920-03-26/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Policeman and Woman in Chicago Case Go to Jail",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Barnett as defense attorney only"
+ },
+ {
+  "id": "st-louis-argus/1920-03-26/p1/a12",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-03-27/p1/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Suspect Held on ...",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Barnett as defense attorney only; headline truncated"
+ },
+ {
+  "id": "st-louis-argus/1920-04-02/p1/a12",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-04-03/p1/a15",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1920-04-03/p1/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Want Chambliss Bonds Lowered",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "J. G. Cotter"
+  ],
+  "event_date": "",
+  "notes": "Barnett as defense attorney only"
+ }
+]

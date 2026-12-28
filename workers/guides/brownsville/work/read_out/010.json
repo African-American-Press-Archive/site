@@ -1,0 +1,406 @@
+[
+ {
+  "id": "portland-new-age/1907-02-09/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Foraker Takes a Fling at Activity of Negro Leader.",
+  "description": "Wire report of Senate hearing testimony from discharged soldiers, with Foraker's jab at Booker T. Washington's Ohio patronage interest.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Luther Thornton",
+   "Winter Washington",
+   "Booker T. Washington",
+   "Overman"
+  ],
+  "event_date": "1907-02-08",
+  "notes": "Unrelated Shanghai item follows in same text; headline from page 1 as given."
+ },
+ {
+  "id": "portland-new-age/1907-02-09/p5/a2",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Will G. Steel Commends Foraker",
+  "description": "Portland man's letter to Foraker praising his defense of the soldiers and condemning Roosevelt as a spoiled, willful politician fanning race war.",
+  "quote": "Formerly I was an intense admirer of Mr. Roosevelt, but the old halo has gradually melted away, leaving on his pedestal of glory a shrewd politician.",
+  "people": [
+   "Will G. Steel",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1906-12-28",
+  "notes": "Letter dated Dec. 28, 1906; text begins with unrelated real estate item; letter may continue."
+ },
+ {
+  "id": "springfield-forum/1907-02-09/p2/a3",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "That Japanese War Cloud not Yet Visible",
+  "description": "Editor recounts Roosevelt's Gridiron Club 'all coons look alike' jibe at Foraker and Foraker's retort; also asks if the 25th Infantry companies would re-enlist in a Japan war.",
+  "quote": "Not only 'all coons,' but all persons look alike to me: the president not excepted.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Gridiron Club"
+  ],
+  "event_date": "1907-02",
+  "notes": "Column on several topics; Brownsville material mainly in the first paragraph; the re-enlistment question is the next item in page_text_after."
+ },
+ {
+  "id": "springfield-forum/1907-02-09/p4/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 3,
+  "headline": "That Battle at Brownsville",
+  "description": "Satirical classroom dialogue mocking the 'battle' of Brownsville as a myth, with soldiers supposedly rising from the ground and a mighty Senate war of words.",
+  "quote": "They are supposed, like the soldiers did at Troy, to have come up out of the ground, through the walls and out of the sea.",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Satire; the text gives the date as June 25, 1906 (actually August 1906). Unrelated obituary follows."
+ },
+ {
+  "id": "washington-bee/1907-02-09/p4/a10",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Open letter to Roosevelt arguing Black voters will stand by Foraker and are not won over by token appointments while disfranchisement goes unaddressed.",
+  "quote": "You cannot convince the colored voters that you are their friend by insulting their friend.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Booker T. Washington",
+   "Senator Carmack"
+  ],
+  "event_date": "1907-02",
+  "notes": "Headline and start of letter in earlier article; signature follows in page_text_after. Mentions Japan school dispute."
+ },
+ {
+  "id": "advocate/1907-02-14/p8/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial saying Senate testimony exposes the earlier Garlington and other investigations as frame-ups, praises Foraker and Sen. Hemenway's view that Company D was clear.",
+  "quote": "A stigma is being removed from the record of many men, who might otherwise have gone to their graves with the stain of national dishonor upon their garments.",
+  "people": [
+   "Joseph B. Foraker",
+   "Mingo Sanders",
+   "James A. Hemenway",
+   "Garlington",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1907-02",
+  "notes": "Reprinted in Indianapolis Freeman; headline missing; last paragraph on Jamestown exposition is unrelated."
+ },
+ {
+  "id": "new-york-age/1907-02-14/p7/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Race Used as Pawns in Political Game?",
+  "description": "Washington correspondent (from the New York Evening Post) argues Republicans' Brownsville stance and Roosevelt's planned Ohio Black appointment aim to embarrass Foraker, not help Black voters.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Nicholas Longworth",
+   "Booker T. Washington"
+  ],
+  "event_date": "1907-02-10",
+  "notes": "Credited to New York Evening Post; OCR garbled in places; first line garbage."
+ },
+ {
+  "id": "muskogee-cimeter/1907-02-15/p5/a1",
+  "relevance": "no",
+  "genre": "poem",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Tribute to Brownsville",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Poem 'Hell in Texas' about Brownsville, Tex. as an old army post; nothing on the 1906 affair beyond a passing line."
+ },
+ {
+  "id": "muskogee-cimeter/1907-02-15/p5/a0",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Leslie's Weekly piece asking whether the discharge will move Black voters, tallying Black voting-age males in Northern states that could swing to Democrats.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Credited to Leslie's Weekly; headline missing; text spans page_text_before/after confusion."
+ },
+ {
+  "id": "savannah-tribune/1907-02-16/p8/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Sworn Statement of Colored Soldier Before Committee--Investigation Regarded as Farce",
+  "description": "Hostile wire dispatch calling the Senate hearing a farce, saying Foraker coaches the soldier witnesses who blame Mexicans and cowboys.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Winter Washington",
+   "First Sergeant Fraser"
+  ],
+  "event_date": "1907-02",
+  "notes": "Opens with unrelated Middlesboro policemen item; text cuts off."
+ },
+ {
+  "id": "denver-star/1907-02-22/p1/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Brief note that news from Major Penrose's trial is scant and predicting acquittal; mainly about Dr. Curtis.",
+  "quote": "",
+  "people": [
+   "Major Penrose"
+  ],
+  "event_date": "1907-02",
+  "notes": "Only one paragraph on Brownsville; page_text_before has Foraker praise."
+ },
+ {
+  "id": "denver-star/1907-02-22/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Investigation",
+  "description": "Editorial insisting the soldiers are innocent and hailing Foraker as a modern Sumner and hero of the ages.",
+  "quote": "And Senator Foraker today stands where Sumner stood 50 years ago, the leader of the forces of right against wrong.",
+  "people": [
+   "Joseph B. Foraker",
+   "Charles Sumner",
+   "Senator Knox"
+  ],
+  "event_date": "1907-02-22",
+  "notes": "Begins mid-sentence; opening is lost; continues from earlier column."
+ },
+ {
+  "id": "savannah-tribune/1907-02-23/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Contradictory Testimony",
+  "description": "Short wire note that Senate hearing testimony from Black and white soldiers conflicted over where the shooting began.",
+  "quote": "",
+  "people": [],
+  "event_date": "1907-02-18",
+  "notes": "Very brief; surrounded by unrelated items."
+ },
+ {
+  "id": "st-louis-palladium/1907-02-23/p4/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph in column calling Roosevelt's dismissal of Companies B, C and D wrong and an insult, and urging Black Republicans to look to Foraker, not party.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Gen. Rice"
+  ],
+  "event_date": "",
+  "notes": "Mostly about St. Louis patronage; Brownsville is one paragraph; no real headline."
+ },
+ {
+  "id": "plaindealer/1907-03-01/p4/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Do Not Harbor Criminals",
+  "description": "Editorial doubting the wisdom of discharging 174 soldiers to punish a few guilty and noting Roosevelt had to revoke part of his order.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Starts mid-article; cut off at end; number 174 as printed."
+ },
+ {
+  "id": "plaindealer/1907-03-01/p4/a14",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Thanks to Senators Foraker, Patterson, Spooner and Penrose for pushing the resolution to take more testimony on the 25th Infantry discharge, and for rebuking Tillman.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Senator Patterson",
+   "Senator Tillman",
+   "Senator Spooner",
+   "Penrose"
+  ],
+  "event_date": "1907-01",
+  "notes": "OCR garbled names (Forther=Foraker, Callman=Tillman); continues in page_text_after; likely a national secretary's statement."
+ },
+ {
+  "id": "savannah-tribune/1907-03-02/p8/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Brownsville Investigation",
+  "description": "Brief note that the Senate Military Affairs Committee adjourned the Brownsville hearings until March 11 awaiting white officers.",
+  "quote": "",
+  "people": [],
+  "event_date": "1907-02-27",
+  "notes": "Short wire item among unrelated Georgia items."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1907-03-04/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Boston Guardian praises discharged soldiers' creditable Senate testimony, saying they paid for ignorance with their uniforms and thanking Foraker and the Constitutional League.",
+  "quote": "But not knowing the persons who had 'shot up' Brownsville they could not hand them over for prosecution, and paid the penalty of their ignorance with their uniform.",
+  "people": [
+   "Joseph B. Foraker",
+   "Major Penrose",
+   "Gilchrist Stewart",
+   "N. B. Marshall",
+   "Constitutional League"
+  ],
+  "event_date": "1907-03",
+  "notes": "Begins mid-article; credited to Boston Guardian; reprinted in Cleveland Gazette and Montana Plaindealer."
+ },
+ {
+  "id": "sedalia-weekly-conservator/1907-03-04/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial quoting Springfield Republican and New York Sun that the soldiers' unshaken testimony points to white Brownsville citizens and makes the president's case doubtful.",
+  "quote": "If they are lying, then it is the most marvelous concert of mendacity which criminal jurisprudence records.",
+  "people": [
+   "Theodore Roosevelt",
+   "Henry Cabot Lodge",
+   "Springfield Republican",
+   "New York Sun"
+  ],
+  "event_date": "1907-03",
+  "notes": "Begins mid-article; continues into page_text_after; the quoted passage is Springfield Republican's."
+ },
+ {
+  "id": "denver-star/1907-03-08/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Farce About Over",
+  "description": "Editorial saying the soldiers' testimony is finished and trusting Foraker to expose the government's effort to break the soldiers' united front.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "P. S. Twister"
+  ],
+  "event_date": "1907-03-08",
+  "notes": "Signed P. S. Twister; also in Plaindealer; the following section starts a different editorial."
+ },
+ {
+  "id": "denver-star/1907-03-08/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Against the Colored Soldier, but the Big Wheel of Time Sets all Things Even",
+  "description": "Editorial warning that Missouri's Sen. Warner, hostile to the soldier witnesses, will be remembered by Black voters.",
+  "quote": "",
+  "people": [
+   "Senator Warner"
+  ],
+  "event_date": "1907-03",
+  "notes": "Headline is from this paragraph's title; short."
+ },
+ {
+  "id": "montana-plaindealer/1907-03-08/p1/a4",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Short clippings from other papers saying evidence suggests citizens fired on the post and that Democrats' praise of Roosevelt hurts him.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Judge Parker"
+  ],
+  "event_date": "1907-03",
+  "notes": "Several clips from Conservator, Birmingham Age Herald, Topeka Plaindealer; unrelated Butte item mixed in."
+ },
+ {
+  "id": "montana-plaindealer/1907-03-08/p1/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "No Jim Crow Cars for Missouri",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mainly about Missouri Jim Crow bill; Brownsville appears only in a garbled Washington Bee clip."
+ },
+ {
+  "id": "montana-plaindealer/1907-03-08/p1/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Garbled duplicate of Washington Bee clip on Brownsville vindicating Foraker, mixed with Montana local items."
+ },
+ {
+  "id": "indianapolis-freeman/1907-03-09/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Freeman rebuts a white preacher Cleaver's speech praising Roosevelt's discharge, pointing to Senate protests and the 25th Infantry's record.",
+  "quote": "Cleaver certainly must have overlooked these documentary evidences of popular feeling that the 25th Infantry had not been given the much-promised and seldom-granted square deal.",
+  "people": [
+   "Cleaver",
+   "Theodore Roosevelt",
+   "25th Infantry"
+  ],
+  "event_date": "1907-03",
+  "notes": "Begins mid-article; the Brownsville part runs across the page-break in page_text_after; Cleaver's attack on Black voters is also quoted."
+ }
+]

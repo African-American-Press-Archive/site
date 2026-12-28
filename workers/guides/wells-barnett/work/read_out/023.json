@@ -1,0 +1,358 @@
+[
+ {
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Week's Record of Happenings in Minnesota's Capital",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ferdinand Barnett"
+  ],
+  "event_date": "",
+  "notes": "Society column; Ferdinand Barnett of Chicago visiting St. Paul on business, guest of cousin Mrs. O. H. Allen; no mention of Ida B. Wells-Barnett",
+  "id": "st-paul-appeal/1922-04-08/p3/a0"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Max Mason"
+  ],
+  "event_date": "1922-04-05",
+  "notes": "Attorney F. L. Barnett in St. Paul on the Max Mason (Duluth lynching) appeal; her husband's legal work, she is not involved",
+  "id": "st-paul-appeal/1922-04-08/p4/a1"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lewis-Jeffress",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Marriage notices; 3624 Grand Boulevard is only a wedding address, no Barnett connection evident",
+  "id": "chicago-defender/1922-04-15/p5/a1"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Marriages of the Week",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Max Mason"
+  ],
+  "event_date": "",
+  "notes": "Garbled Gary/Minnesota news column; one sentence names F. L. Barnett as attorney for Max Mason",
+  "id": "chicago-defender/1922-04-15/p19/a2"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Third Trial for Elaine \"Rioters\"",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine, Arkansas prisoners; she does not appear",
+  "id": "chicago-whip/1922-04-15/p1/a13"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Elaine Rioters Face Trial Second Time",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; she does not appear",
+  "id": "baltimore-afro-american/1922-04-21/p1/a13"
+ },
+ {
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "\"There's a Dam' Yaller Nigger--\"",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "First-person account of Phillips County, Arkansas 1919 by a Chicago newspaper representative (apparently Walter White); she does not appear",
+  "id": "baltimore-afro-american/1922-04-28/p10/a4"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "May Postpone Third Trial of Arkansas Men Charged with Murder",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; she does not appear",
+  "id": "st-louis-argus/1922-04-28/p1/a13"
+ },
+ {
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Candidate for Governor",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett (Omaha)",
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Letter from Omaha F. L. Barnett, not Ferdinand L. Barnett of Chicago",
+  "id": "cleveland-gazette/1922-04-29/p2/a7"
+ },
+ {
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Application for Pardon",
+  "description": "Legal notice that Ida B. Wells-Barnett, as petitioner, will apply to the June pardon board for commutation of a death sentence imposed in Cook County in 1915.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1922-06",
+  "notes": "OCR garbled; the prisoner's name is unreadable; the death-list text that follows is unrelated",
+  "id": "chicago-defender/1922-05-27/p11/a6"
+ },
+ {
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Not an \"Independent\" Candidate.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett (Omaha)",
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Letter signed F. L. Barnett from Detroit/Omaha series supporting Harry C. Smith; not the Chicago Barnett",
+  "id": "cleveland-gazette/1922-06-10/p4/a12"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Harlem Negroes Hold Anti-Lynching March",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Dyer bill march in Harlem; she does not appear",
+  "id": "new-york-age/1922-06-10/p8/a3"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "5,000 Parade in D. C. as Lynching Protest",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Dyer bill protest parade in Washington; she does not appear",
+  "id": "baltimore-afro-american/1922-06-16/p1/a4"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Thousands Watched Parade",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Washington lynching protest parade; she does not appear",
+  "id": "washington-tribune/1922-06-17/p1/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Speaks at Unity Club",
+  "description": "Notice that South African lecturer Sol Plaatje will speak at the Unity Club, with Mrs. Ida Wells Barnett named as organizer.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Sol Plaatje",
+   "James A. Scott",
+   "Annie Fitts"
+  ],
+  "event_date": "",
+  "notes": "Short item inside a Chicago Whip social column; no date given for the lecture",
+  "id": "chicago-whip/1922-06-24/p5/a10"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A New Trial Denied",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Max Mason"
+  ],
+  "event_date": "1922-06",
+  "notes": "Ferdinand Barnett's Max Mason (Duluth) appeal, argued before Minnesota Supreme Court; she is not involved",
+  "id": "minnesota-messenger/1922-06-24/p3/a10"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "R. C. McCullough"
+  ],
+  "event_date": "",
+  "notes": "Continuation of the Max Mason case statement; funding deficit for the appeal; no Ida Wells-Barnett",
+  "id": "minnesota-messenger/1922-06-24/p3/a11"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Chicago Whip Intercollegiate Club Entertains Summer Students",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alfreda Barnett"
+  ],
+  "event_date": "1922-06",
+  "notes": "Miss Alfreda Barnett (possibly her daughter) named among dancers in a club program; not identified as Wells-Barnett's daughter",
+  "id": "chicago-whip/1922-07-08/p2/a11"
+ },
+ {
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alfreda Barnett"
+  ],
+  "event_date": "",
+  "notes": "List of contestants in a popularity contest; Miss Alfreda Barnett appears among many names; garbled",
+  "id": "chicago-whip/1922-07-15/p2/a4"
+ },
+ {
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Your friend, Ferdinand L. Barnett.",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Harry Clay Smith campaign contributions; the letter is from the Omaha F. L. Barnett",
+  "id": "cleveland-gazette/1922-07-15/p2/a9"
+ },
+ {
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Harry Clay Smith campaign letters; signature F. L. Barnett is the Omaha man",
+  "id": "cleveland-gazette/1922-07-15/p4/a2"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lynching Denounced by Law Enforcement League in Georgia",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Georgia lynching conference; she does not appear",
+  "id": "phoenix-tribune/1922-07-22/p1/a1"
+ },
+ {
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Harry Clay Smith campaign letters; Ferdinand L. Barnett letter is datelined Omaha, so the Omaha legislator",
+  "id": "cleveland-gazette/1922-07-29/p4/a2"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Club Women Meet in Richmond, Va.",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Biennial program of the National Association of Colored Women; she is not named in the visible text",
+  "id": "wisconsin-weekly-blade/1922-07-29/p1/a0"
+ },
+ {
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Outstanding Features of the Richmond Biennial",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "NACW biennial program; she is not named",
+  "id": "negro-star/1922-08-04/p2/a2"
+ }
+]

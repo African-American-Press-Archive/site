@@ -1,0 +1,400 @@
+[
+ {
+  "id": "iowa-bystander/1900-01-19/p1/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Through a Woman's Eyes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Chicago correspondent column; her Mothers' Meeting address postponed for Booker T. Washington lecture"
+ },
+ {
+  "id": "iowa-bystander/1900-01-19/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Petition to the Senate against lynching",
+  "description": "Report that Senator Cullom presented a petition from 9,206 Black citizens seeking federal protection against lynching, which Wells-Barnett helped circulate.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Senator Cullom",
+   "J. H. McGee"
+  ],
+  "event_date": "1900-01-16",
+  "notes": "Text continues in following article block (page_text_after); likely wire story"
+ },
+ {
+  "id": "indianapolis-freeman/1900-01-27/p8/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Rev. R. C. Ransom",
+  "description": "Wells-Barnett's signed tribute endorsing Rev. R. C. Ransom as a candidate for bishop, credited from the Christian Recorder.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "R. C. Ransom"
+  ],
+  "event_date": "",
+  "notes": "Continued from first page; OCR garbled; only the closing signed portion is here; credited Christian Recorder"
+ },
+ {
+  "id": "iowa-bystander/1900-02-02/p2/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Through a Woman's Eyes",
+  "description": "Chicago column opening with Wells-Barnett's lecture tour east and a Library of Congress request to collect authors' works for the Paris exhibit.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Bishop Arnett"
+  ],
+  "event_date": "1900-01-24",
+  "notes": "Her item is the opening paragraphs; remainder is Chicago church and literary news; OCR garbled"
+ },
+ {
+  "id": "colored-american/1900-02-10/p17/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One-line item: lectured in Baltimore"
+ },
+ {
+  "id": "colored-american/1900-02-24/p17/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Shreds and Patches",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Alexander Walters",
+   "National Afro-American Council"
+  ],
+  "event_date": "",
+  "notes": "One item: touring North and East raising funds for Council's anti-lynching bureau, headquartered at Bishop Walters's home"
+ },
+ {
+  "id": "chicago-broad-ax/1900-03-03/p1/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: touring east for the Council's anti-lynching bureau"
+ },
+ {
+  "id": "indianapolis-freeman/1900-03-17/p6/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Our Women",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line in Our Women column: New England tour for Council's anti-lynching bureau"
+ },
+ {
+  "id": "daily-american-citizen/1900-03-25/p1/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Notes of Interest",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Richmond Planet"
+  ],
+  "event_date": "",
+  "notes": "Quip from Star of Zion naming her an authority on lynching statistics"
+ },
+ {
+  "id": "colored-american/1900-05-05/p7/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Woman's World",
+  "description": "Wells-Barnett, after a two-month eastern tour, says Northern newspapers and individuals readily adopt the white Southerner's argument against Black people.",
+  "quote": "In New York, Jersey City, New Haven and Boston I was struck anew with the readiness I had already observed in Northern newspapers and individuals to quote the Southern white man's argument.",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Her quoted remarks are one paragraph of a women's column"
+ },
+ {
+  "id": "indianapolis-recorder/1900-06-02/p5/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Marion Flashes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: spoke at Grand Opera House under Ladies Sorosis club (Marion, Ind.)"
+ },
+ {
+  "id": "indianapolis-recorder/1900-08-18/p5/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Cornishian Baptist Church",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: addressed the Sunday school at Cornish Baptist church, Indianapolis"
+ },
+ {
+  "id": "afro-american-advance/1900-09-22/p1/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Afro-American Advance",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: soon to visit the Twin Cities"
+ },
+ {
+  "id": "american-citizen/1900-11-02/p1/a22",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A Glorious Meeting",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "T. Thomas Fortune",
+   "W. A. Pledger"
+  ],
+  "event_date": "",
+  "notes": "Short item: speaker with T. Thomas Fortune and others at Republican rally, Kansas City"
+ },
+ {
+  "id": "cleveland-gazette/1900-12-01/p1/a23",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Closing section of Wells-Barnett's letter debunking the Chicago press account of an attempted lynching of Harry Evans.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Harry Evans",
+   "Belle C. Eskridge"
+  ],
+  "event_date": "1900-11-21",
+  "notes": "Fragment: conclusion of the Evans letter (headline and opening in cleveland-gazette/1900-12-01/p1/a21); signed IDA B. WELLS-BARNETT"
+ },
+ {
+  "id": "cleveland-gazette/1900-12-01/p1/a22",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Middle of Wells-Barnett's letter reporting her investigation of the Freda Guendal assault charge against Harry Evans.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Harry Evans",
+   "Belle C. Eskridge"
+  ],
+  "event_date": "1900-11-21",
+  "notes": "Fragment: middle of the Evans letter (headline and opening in a21, conclusion in a23); signature spliced at top"
+ },
+ {
+  "id": "cleveland-gazette/1900-12-01/p1/a21",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mrs. Ida B. Wells-Barnett 'Runs Down' the Chicago Newspapers' 'Almost a Lynching' Story",
+  "description": "Her letter to a Chicago daily debunking the press claim that a mob nearly lynched Harry Evans, based on her visit to the accuser's home.",
+  "quote": "It is a grave injury to a defenseless man and to the good name of the city for the press to arouse the spirit of lawlessness.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Harry Evans",
+   "Belle C. Eskridge",
+   "Freda Guendal"
+  ],
+  "event_date": "1900-11-21",
+  "notes": "Headline and opening of the letter; middle in a22 and conclusion in a23 of same page, out of order"
+ },
+ {
+  "id": "cleveland-gazette/1900-12-01/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gazette editor credits Wells-Barnett with deserving unstinted praise for her work in the Evans case.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Two-sentence editorial note; refers to page 1 letter"
+ },
+ {
+  "id": "indianapolis-freeman/1901-02-02/p7/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Afro-American Council",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "T. Thomas Fortune",
+   "Alexander Walters"
+  ],
+  "event_date": "",
+  "notes": "Review of a magazine article on Council delegates quotes a writer's critical remark on her mannerisms but crediting her help; text garbled and spliced with Ozono ad"
+ },
+ {
+  "id": "colored-american/1901-08-17/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Report of the Council's 1901 Philadelphia meeting: F. L. Barnett read her anti-lynching bureau resolutions and statistics (91 lynched, 4 burned) in her absence.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ferdinand L. Barnett",
+   "Alexander Walters",
+   "National Afro-American Council"
+  ],
+  "event_date": "1901-08",
+  "notes": "Council report is long; her bureau report is one segment; total continues in next block"
+ },
+ {
+  "id": "st-paul-appeal/1901-08-24/p4/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The World's Fair City Viewed by the Appeal Man",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ferdinand L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: F. L. Barnett proud of new nine-pound daughter (birth announcement of Aleda)"
+ },
+ {
+  "id": "cleveland-gazette/1901-09-07/p1/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Frost for McKinley!",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: Mrs. Ida Wells Barnett has added a girl to her family; rest is roundup (Council lynching statistics)"
+ },
+ {
+  "id": "st-paul-appeal/1901-09-28/p4/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The World's Fair City Viewed by the Appeal Man",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: her brother Mr. Wells visiting from Memphis"
+ },
+ {
+  "id": "indianapolis-freeman/1902-01-04/p8/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "St. Thomas Episcopal Church",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: Woman's North Side Club, of which she is president, held a New Year's reception"
+ },
+ {
+  "id": "indianapolis-freeman/1902-02-08/p1/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "North Side Notes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "One line: presided at Women's club meeting (president)"
+ }
+]

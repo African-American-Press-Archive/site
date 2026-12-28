@@ -1,0 +1,328 @@
+{
+ "intro": "On April 21, 1927, the Mississippi River broke through the levee at Mounds Landing, above Greenville, Mississippi, and poured across the Delta. It was the worst of many breaks that spring between Illinois and the Gulf. By summer the water had driven hundreds of thousands of people from their homes, most of them Black sharecroppers and tenants in Mississippi, Arkansas and Louisiana.\n\nThe Black press made the flood a story about labor and freedom as much as about water. Correspondents and escaped refugees reported men forced at gunpoint to work on the levees, Red Cross camps guarded by the National Guard, and planters who would not let their tenants leave. Secretary of Commerce Herbert Hoover, who ran the relief, answered with a Colored Advisory Commission under Robert R. Moton of Tuskegee. Walter White of the NAACP and Ida B. Wells-Barnett ran their own inquiries, and the papers argued over whether Moton's commission exposed the abuses or covered for them. In 1928 Hoover ran for president, and his flood record became a campaign issue among Black voters.\n\nThe flood also had a life in music. Record companies sold blues about the high water, and the Defender advertised Bessie Smith's \"Back-Water Blues\" as \"a real blues about the great flood.\"",
+ "periods": [
+  {
+   "key": "rising",
+   "context": "News of the flood reached the Black weeklies in late April, after the Mounds Landing break. The first reports came from correspondents at Greenville, Vicksburg and Memphis and from the Associated Negro Press. They told of Black men conscripted to work on the levees, Black refugees left waiting while whites were taken off first, and camps under armed guard. By mid-May the papers had a theme: planters were using the camps to keep their labor from going north. Readers raised money through churches, lodges and newspaper funds, and William Pickens and others asked President Coolidge to put a Black official over relief for Black refugees. At the end of May, Walter White went south to investigate for the NAACP.",
+   "entries": [
+    {
+     "id": "negro-world/1927-03-30/p6/a1"
+    },
+    {
+     "id": "chicago-defender/1927-04-23/p1/a5"
+    },
+    {
+     "id": "washington-tribune/1927-04-29/p10/a0"
+    },
+    {
+     "id": "baltimore-afro-american/1927-04-30/p1/a20"
+    },
+    {
+     "id": "baltimore-afro-american/1927-04-30/p7/a21"
+    },
+    {
+     "id": "chicago-defender/1927-04-30/p1/a7"
+    },
+    {
+     "id": "amsterdam-news/1927-05-04/p1/a7"
+    },
+    {
+     "id": "washington-tribune/1927-05-06/p1/a3"
+    },
+    {
+     "id": "baltimore-afro-american/1927-05-07/p1/a8"
+    },
+    {
+     "id": "baltimore-afro-american/1927-05-07/p16/a3"
+    },
+    {
+     "id": "chicago-defender/1927-05-07/p1/a15"
+    },
+    {
+     "id": "negro-world/1927-05-07/p4/a1"
+    },
+    {
+     "id": "new-york-age/1927-05-07/p1/a19"
+    },
+    {
+     "id": "st-paul-echo/1927-05-07/p1/a19",
+     "region": 80
+    },
+    {
+     "id": "california-eagle/1927-05-13/p1/a5"
+    },
+    {
+     "id": "seattle-enterprise/1927-05-13/p4/a6"
+    },
+    {
+     "id": "washington-tribune/1927-05-13/p4/a7",
+     "description": "A Black woman evacuated from Greenville describes panic on the levee, the tent camp, and hungry men on the steamer to Vicksburg."
+    },
+    {
+     "id": "baltimore-afro-american/1927-05-14/p1/a17"
+    },
+    {
+     "id": "baltimore-afro-american/1927-05-14/p16/a5"
+    },
+    {
+     "id": "palmetto-leader/1927-05-14/p4/a1",
+     "region": 7
+    },
+    {
+     "id": "cleveland-gazette/1927-05-21/p1/a12"
+    },
+    {
+     "id": "omaha-monitor/1927-05-27/p1/a13"
+    },
+    {
+     "id": "baltimore-afro-american/1927-05-28/p16/a20"
+    },
+    {
+     "id": "chicago-broad-ax/1927-05-28/p3/a3"
+    },
+    {
+     "id": "houston-informer/1927-05-28/p1/a10",
+     "region": 38
+    },
+    {
+     "id": "twin-city-herald/1927-05-28/p1/a0"
+    },
+    {
+     "id": "chicago-defender/1927-05-28/p6/a2"
+    }
+   ]
+  },
+  {
+   "key": "camps",
+   "context": "In June the charges of forced labor and peonage hardened. White reported that refugees could leave the camps only when planters came to claim \"their Negroes.\" The Defender's correspondent described a \"work or starve\" rule at Greenville, where W. A. Percy's relief committee required Black men to work for their rations. Hoover named the Colored Advisory Commission, which toured the camps, reported abuses at Greenville and elsewhere, and persuaded Hoover to order the armed militia out. Some papers praised Hoover for it. Others, Wells-Barnett in the Defender among them, called the commission a catspaw. Poems and advertisements for flood blues records ran alongside the news.",
+   "entries": [
+    {
+     "id": "baltimore-afro-american/1927-06-04/p1/a19"
+    },
+    {
+     "id": "chicago-defender/1927-06-04/p1/a6"
+    },
+    {
+     "id": "cleveland-gazette/1927-06-04/p1/a13"
+    },
+    {
+     "id": "cleveland-gazette/1927-06-04/p2/a1"
+    },
+    {
+     "id": "amsterdam-news/1927-06-08/p3/a0"
+    },
+    {
+     "id": "baltimore-afro-american/1927-06-11/p2/a5"
+    },
+    {
+     "id": "chicago-defender/1927-06-11/p1/a5"
+    },
+    {
+     "id": "chicago-defender/1927-06-11/p7/a17"
+    },
+    {
+     "id": "omaha-monitor/1927-06-17/p2/a3"
+    },
+    {
+     "id": "seattle-enterprise/1927-06-17/p1/a17"
+    },
+    {
+     "id": "baltimore-afro-american/1927-06-18/p7/a0"
+    },
+    {
+     "id": "amsterdam-news/1927-06-22/p22/a7"
+    },
+    {
+     "id": "amsterdam-news/1927-06-22/p22/a13"
+    },
+    {
+     "id": "california-eagle/1927-06-24/p4/a5"
+    },
+    {
+     "id": "chicago-defender/1927-06-25/p1/a0"
+    },
+    {
+     "id": "chicago-defender/1927-06-25/p3/a1"
+    },
+    {
+     "id": "new-york-age/1927-06-25/p4/a6"
+    },
+    {
+     "id": "new-york-age/1927-07-02/p2/a18"
+    },
+    {
+     "id": "omaha-monitor/1927-07-08/p4/a7"
+    },
+    {
+     "id": "houston-informer/1927-07-09/p2/a6"
+    },
+    {
+     "id": "negro-world/1927-07-09/p4/a4"
+    },
+    {
+     "id": "amsterdam-news/1927-07-13/p11/a5"
+    },
+    {
+     "id": "amsterdam-news/1927-07-13/p12/a15"
+    },
+    {
+     "id": "chicago-defender/1927-07-16/p1/a0"
+    },
+    {
+     "id": "chicago-defender/1927-07-16/p4/a9"
+    },
+    {
+     "id": "baltimore-afro-american/1927-07-16/p4/a12"
+    },
+    {
+     "id": "cleveland-gazette/1927-07-23/p1/a15"
+    },
+    {
+     "id": "chicago-defender/1927-07-23/p3/a8"
+    },
+    {
+     "id": "louisville-leader/1927-07-23/p3/a9"
+    },
+    {
+     "id": "new-york-age/1927-07-30/p4/a6"
+    },
+    {
+     "id": "seattle-enterprise/1927-08-05/p1/a3"
+    },
+    {
+     "id": "amsterdam-news/1927-08-31/p21/a6"
+    },
+    {
+     "id": "seattle-enterprise/1927-09-23/p1/a9"
+    }
+   ]
+  },
+  {
+   "key": "reports",
+   "context": "As the camps closed, the papers asked whether rehabilitation would help tenants or their landlords. In December the commission protested the Red Cross director at Melville, Louisiana, Cordelia Townsend, for neglecting Black refugees, and Hoover had her removed. The commission's report found that relief often passed through planters and left tenants tied to the plantation credit system. In January and February 1928 The Crisis published the NAACP's own findings of whippings and forced labor in the camps, and Hoover promised a Black Red Cross worker for every white one in the field. By spring, Black Republicans were citing his flood work as a reason to make him president.",
+   "entries": [
+    {
+     "id": "chicago-defender/1927-10-15/p4/a14"
+    },
+    {
+     "id": "houston-informer/1927-12-03/p6/a1"
+    },
+    {
+     "id": "houston-informer/1927-12-10/p7/a9"
+    },
+    {
+     "id": "amsterdam-news/1927-12-14/p14/a2"
+    },
+    {
+     "id": "baltimore-afro-american/1927-12-24/p1/a3"
+    },
+    {
+     "id": "houston-informer/1927-12-24/p11/a2"
+    },
+    {
+     "id": "gary-colored-american/1927-12-29/p2/a3"
+    },
+    {
+     "id": "baltimore-afro-american/1927-12-31/p1/a4"
+    },
+    {
+     "id": "dallas-express/1928-01-07/p4/a3"
+    },
+    {
+     "id": "houston-informer/1928-01-14/p5/a11"
+    },
+    {
+     "id": "gary-colored-american/1928-01-19/p2/a3"
+    },
+    {
+     "id": "dallas-express/1928-01-21/p4/a2"
+    },
+    {
+     "id": "washington-tribune/1928-03-09/p1/a7"
+    },
+    {
+     "id": "seattle-enterprise/1928-03-30/p1/a14"
+    },
+    {
+     "id": "houston-informer/1928-04-21/p8/a1",
+     "region": 9
+    }
+   ]
+  },
+  {
+   "key": "campaign",
+   "context": "In the 1928 presidential race, Hoover's supporters, Moton among them, pointed to the advisory commission and the removal of a biased relief official as proof of fair dealing. Critics, including W. E. B. Du Bois in The Nation, charged that Hoover had first denied discrimination in the camps and then buried his own commission's findings. Late in the campaign Southern Democrats spread a story that Hoover had danced with a Black woman at Mound Bayou during the flood. The Houston Informer called it a canard, and the Negro World attacked Hoover's angry denial as an insult to Black women.",
+   "entries": [
+    {
+     "id": "washington-tribune/1928-05-11/p10/a1"
+    },
+    {
+     "id": "washington-tribune/1928-06-08/p10/a5"
+    },
+    {
+     "id": "baltimore-afro-american/1928-06-23/p6/a8"
+    },
+    {
+     "id": "baltimore-afro-american/1928-06-30/p4/a7"
+    },
+    {
+     "id": "gary-american/1928-07-13/p1/a7"
+    },
+    {
+     "id": "omaha-monitor/1928-09-07/p1/a13"
+    },
+    {
+     "id": "seattle-enterprise/1928-09-13/p1/a4"
+    },
+    {
+     "id": "dallas-express/1928-10-06/p8/a7",
+     "region": 39
+    },
+    {
+     "id": "baltimore-afro-american/1928-10-20/p2/a3"
+    },
+    {
+     "id": "baltimore-afro-american/1928-10-27/p7/a16"
+    },
+    {
+     "id": "houston-informer/1928-10-27/p8/a1"
+    },
+    {
+     "id": "negro-world/1928-10-27/p4/a1"
+    },
+    {
+     "id": "amsterdam-news/1928-10-31/p3/a5"
+    },
+    {
+     "id": "california-eagle/1928-11-09/p6/a12",
+     "region": 52
+    }
+   ]
+  },
+  {
+   "key": "aftermath",
+   "context": "After the election the flood turned up mostly in music and fiction. Record companies kept issuing flood blues, among them Kansas Joe and Memphis Minnie's \"When the Levee Breaks\" in 1929 and Charley Patton's \"High Water Everywhere,\" advertised in 1930. That fall several papers serialized White Laughter, a story about a Chicago student caught in a refugee camp and forced onto a levee gang. The politics lingered too. A speaker quoted from the Daily Worker said planters had put their mules ahead of their workers, and when Hoover took up drought relief in 1930, editors reminded him that Black sufferers had been passed over before.",
+   "entries": [
+    {
+     "id": "baltimore-afro-american/1929-04-20/p9/a9"
+    },
+    {
+     "id": "chicago-defender/1929-08-03/p6/a18"
+    },
+    {
+     "id": "houston-informer/1930-03-29/p1/a10"
+    },
+    {
+     "id": "chicago-defender/1930-04-12/p7/a12"
+    },
+    {
+     "id": "baltimore-afro-american/1930-09-06/p11/a1"
+    },
+    {
+     "id": "negro-world/1930-09-20/p4/a3"
+    }
+   ]
+  }
+ ],
+ "about": "The pieces above are a selection from more than 500 articles about the flood in the archive. Descriptions come from machine-read text, so follow the link to read the page itself. The archive holds no Black Mississippi paper from 1927, so reporting from the Delta comes from correspondents, news services, and refugees who reached the North.\n\nMuch of the news came from the Associated Negro Press and ran in several papers at once. The guide lists one copy and notes how widely it ran. A search for \"flood\" alone also turns up other disasters, including the 1928 Florida hurricane, later floods, and films set on the Mississippi."
+}

@@ -1,0 +1,365 @@
+[
+ {
+  "id": "dallas-express/1920-12-25/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved; Duluth Miller trial"
+ },
+ {
+  "id": "omaha-monitor/1921-01-06/p1/a15",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Women Will Demand Recognition",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett"
+  ],
+  "event_date": "",
+  "notes": "name in long list of women leaders"
+ },
+ {
+  "id": "chicago-defender/1921-01-08/p9/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Abyssinian Knights Face Murder Charge",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved; OCR garbled"
+ },
+ {
+  "id": "omaha-monitor/1921-01-13/p4/a8",
+  "relevance": "mention",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Omaha Asked to Help in Fight for Justice",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved; Duluth defense"
+ },
+ {
+  "id": "chicago-whip/1921-01-15/p6/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club"
+  ],
+  "event_date": "",
+  "notes": "club named only as having failed to submit news"
+ },
+ {
+  "id": "chicago-defender/1921-02-05/p5/a14",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Mrs. Daniels Here to Attend Sick Sister",
+  "description": "Brief society note that Mrs. Ida B. Wells-Barnett's sister Lillian Daniels came from Oakland to nurse her during illness.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Lillian Daniels"
+  ],
+  "event_date": "1921-02",
+  "notes": "Short item inside a local-news column; headline from text"
+ },
+ {
+  "id": "chicago-defender/1921-02-05/p7/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Crowne Addresses Students",
+  "description": "Wendell Phillips graduation report naming Alfreda Barnett, her daughter, as class vice president; State's Attorney Crowe was speaker.",
+  "quote": "",
+  "people": [
+   "Alfreda Barnett",
+   "Robert E. Crowe"
+  ],
+  "event_date": "1921-01-28",
+  "notes": "Wells-Barnett's daughter appears only in a list of class officers; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1921-02-19/p1/a19",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Slayer of Policeman King Gets Life",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved"
+ },
+ {
+  "id": "chicago-whip/1921-03-05/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club"
+  ],
+  "event_date": "",
+  "notes": "club named in a reader poll answer"
+ },
+ {
+  "id": "chicago-whip/1921-03-12/p3/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Escape the Gallows",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved"
+ },
+ {
+  "id": "savannah-tribune/1921-03-12/p1/a12",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Republican women's meeting; Wells-Barnett not named"
+ },
+ {
+  "id": "black-dispatch/1921-04-08/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hell Put to an Open Shame",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "one sentence credits her Elaine investigation; text continues past cutoff"
+ },
+ {
+  "id": "plaindealer/1921-04-08/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Federation of Colored Women's Clubs Announces Its 21st Annual Meeting",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett",
+   "Elizabeth Washington"
+  ],
+  "event_date": "",
+  "notes": "Used only as comparison: local club pioneer is to Kansas what Wells-Barnett is nationally"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-04-23/p4/a3",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "If Night Riders, Why Not Lynchocrats?",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine/Arkansas; she does not appear"
+ },
+ {
+  "id": "st-paul-appeal/1921-04-23/p3/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Anti-Lynching Mass Meeting",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Minnesota anti-lynching bill; she does not appear"
+ },
+ {
+  "id": "chicago-defender/1921-04-30/p1/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Redding and McGavock Reprieved by Gov. Small",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved"
+ },
+ {
+  "id": "chicago-defender/1921-05-07/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Arkansas Men to Fight Death Chair Third Time",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine coverage; she does not appear"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-05-14/p4/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Six Victims of Elaine Riot to be Executed",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; she does not appear"
+ },
+ {
+  "id": "chicago-defender/1921-05-28/p15/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved; short court item in OCR-garbled classified/news page"
+ },
+ {
+  "id": "colorado-statesman/1921-06-11/p4/a7",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Six Negroes Under Death Sentence Get Stay of Execution",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; she does not appear"
+ },
+ {
+  "id": "chicago-defender/1921-06-18/p4/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "City News in Brief",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett legal work only; she is not involved; extradition case item"
+ },
+ {
+  "id": "chicago-defender/1921-06-18/p5/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Music",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Alfreda Barnett"
+  ],
+  "event_date": "",
+  "notes": "daughter named in list of dance recital pupils"
+ },
+ {
+  "id": "cleveland-gazette/1921-06-25/p2/a7",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "More Elaine Rioters' Victims Must Die",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; she does not appear"
+ },
+ {
+  "id": "omaha-monitor/1921-06-30/p1/a19",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Respite for Condemned Men in Arkansas",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "NAACP Elaine release; she does not appear"
+ },
+ {
+  "id": "chicago-whip/1921-07-02/p5/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Idlewild Hotel Notes",
+  "description": "Society note that Mrs. Ida Wells-Barnett was a summer guest of Mrs. B. F. Moseley at Idlewild, Michigan.",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "B. F. Moseley"
+  ],
+  "event_date": "1921-06",
+  "notes": "One line within Idlewild Hotel Notes; page text before is advertising garble"
+ }
+]

@@ -1,0 +1,387 @@
+[
+ {
+  "id": "nashville-globe/1912-10-04/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial urging Black Americans to celebrate the fiftieth anniversary of freedom, contrasting 1862 with Nashville's Meharry-trained doctors and school access today.",
+  "quote": "Fifty years ago Negroes did not own their own hands south of the Mason and Dixon line.",
+  "people": [
+   "Meharry Medical College"
+  ],
+  "event_date": "",
+  "notes": "Headline taken as absent; page_text_after continues the editorial."
+ },
+ {
+  "id": "cleveland-gazette/1912-10-05/p3/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Cleveland Association of Colored Men"
+  ],
+  "event_date": "",
+  "notes": "Brief remark that the Aug. 1 'emancipation celebration' was a financial failure; no fifty-year framing."
+ },
+ {
+  "id": "washington-bee/1912-10-05/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Rev. W. Bishop Johnson on the Emancipation",
+  "description": "Sermon at Second Baptist Church, Washington, asking whether emancipation was a failure and answering that it was the nation's most humane act.",
+  "quote": "It has been asserted by demagogues and pessimists that the emancipation of 4,000,000 slaves was a failure.",
+  "people": [
+   "Rev. W. Bishop Johnson",
+   "Second Baptist Church"
+  ],
+  "event_date": "1912-09-22",
+  "notes": "Continues in page_text_after."
+ },
+ {
+  "id": "iowa-bystander/1912-10-11/p3/a16",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Negro Business League"
+  ],
+  "event_date": "",
+  "notes": "Column noting Philadelphia's planned fiftieth anniversary celebration for 1913 among coming events."
+ },
+ {
+  "id": "pittsburgh-courier/1912-10-18/p1/a9",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Anthony Burns"
+  ],
+  "event_date": "",
+  "notes": "Anthony Burns anecdote prompted by the Sept. 22 fiftieth anniversary, but the piece is about slavery-era church excommunication."
+ },
+ {
+  "id": "pittsburgh-courier/1912-10-18/p6/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Afro-American Cullings",
+  "description": "Paragraph on a bill for a $250,000 federal emancipation exposition, listing fifty years of Black progress in literacy, property and patents.",
+  "quote": "",
+  "people": [
+   "J. J. Fitzgerald",
+   "R. R. Wright"
+  ],
+  "event_date": "",
+  "notes": "Only first paragraph of a miscellany column is relevant; ran in several papers."
+ },
+ {
+  "id": "philadelphia-tribune/1912-10-19/p5/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. R. Wright"
+  ],
+  "event_date": "1912-10-26",
+  "notes": "Media, Pa. notes: Emancipation Proclamation sermon and talk of a 49th anniversary meeting under the County Emancipation Committee on the 26th."
+ },
+ {
+  "id": "chicago-defender/1912-11-16/p8/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Toledo notes with one line on an effort to hold a general fiftieth anniversary celebration Jan. 1."
+ },
+ {
+  "id": "pittsburgh-courier/1912-11-29/p1/a6",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Efforts to Push Work of the Aid Society",
+  "description": "Methodist General Conference resolution making 1913 a semicentennial emancipation jubilee year, with offerings for Freedmen's Aid schools.",
+  "quote": "",
+  "people": [
+   "Freedmen's Aid Society",
+   "Southwestern Christian Advocate"
+  ],
+  "event_date": "",
+  "notes": "Credited to Southwestern Christian Advocate; headline from page_text_before; text opens mid-quote and trails into unrelated news."
+ },
+ {
+  "id": "denver-star/1912-12-07/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Prominent Speaker Coming",
+  "description": "Denver's Jan. 1 emancipation celebration committee brings Robert E. Jones of New Orleans as principal speaker.",
+  "quote": "",
+  "people": [
+   "Robert E. Jones"
+  ],
+  "event_date": "1913-01-01",
+  "notes": ""
+ },
+ {
+  "id": "philadelphia-tribune/1912-12-07/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Emancipation Committee Makes a Clear Statement",
+  "description": "Pennsylvania commission's executive secretary Richard A. Cooper explains the $20,000 appropriation, county associations and plans for a September 1913 Philadelphia exposition.",
+  "quote": "The plan of celebrating the fiftieth anniversary of the Emancipation Proclamation is to hold in Philadelphia an exposition which shall show the industrial, religious, educational and social progress of our people.",
+  "people": [
+   "Richard A. Cooper",
+   "Senator Crow",
+   "R. R. Wright",
+   "Mayor Blankenburg"
+  ],
+  "event_date": "1913-09",
+  "notes": "Headline from item a1 and page_text_after; OCR partly garbled; continues on page 8."
+ },
+ {
+  "id": "philadelphia-tribune/1912-12-07/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Emancipation Committee Makes a Clear Statement",
+  "description": "Badly garbled duplicate of Richard A. Cooper's statement on the Pennsylvania emancipation exposition commission.",
+  "quote": "",
+  "people": [
+   "Richard A. Cooper"
+  ],
+  "event_date": "1913-09",
+  "notes": "OCR very garbled; redundant with fuller version a0."
+ },
+ {
+  "id": "philadelphia-tribune/1912-12-07/p4/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Booker T. Washington letter to Negro Business Leagues; North Philadelphia notes mention the drama 'Fifty Years of Freedom' staged on Thanksgiving."
+ },
+ {
+  "id": "philadelphia-tribune/1912-12-07/p8/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Continuation of Cooper's statement on the Pennsylvania exposition: costs, 50-cent memberships, safeguarding funds, and the aim to show Black skills.",
+  "quote": "Not one cent of the $20,000 from the State was sent to Philadelphia.",
+  "people": [
+   "Richard A. Cooper",
+   "Bishop J. S. Caldwell"
+  ],
+  "event_date": "",
+  "notes": "Headline is an unrelated ad; continuation from front page; some OCR errors."
+ },
+ {
+  "id": "st-paul-appeal/1912-12-07/p3/a3",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Fiftieth Anniversary of Abraham Lincoln's Great Emancipation Proclamation",
+  "description": "Fragmentary announcement for a St. Paul fiftieth anniversary celebration with the governor and mayor speaking.",
+  "quote": "",
+  "people": [
+   "A. O. Eberhart",
+   "W. T. Francis",
+   "S. L. Ransom"
+  ],
+  "event_date": "1913-01-09",
+  "notes": "OCR truncated; fuller version in the Dec. 14 ad."
+ },
+ {
+  "id": "new-york-age/1912-12-12/p3/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "George E. Cannon",
+   "Solomon Porter Hood"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "New Jersey column announcing a Jan. 1, 1913 anniversary celebration; mostly church and social news."
+ },
+ {
+  "id": "denver-star/1912-12-14/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Make the Celebration a Big Event",
+  "description": "Denver Star editorial urging an all-embracing Jan. 1 celebration of fifty years of freedom rather than a clique of ministers and lodges.",
+  "quote": "Compared with history, our fifty years of freedom have shown unequaled progress.",
+  "people": [
+   "Denver Star"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Headline taken from text."
+ },
+ {
+  "id": "richmond-planet/1912-12-14/p5/a4",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Booker T. Washington's Carnegie Hall address on the approaching semi-centenary, recounting his own slave childhood and fifty years of Black progress.",
+  "quote": "Now my son, we are free.",
+  "people": [
+   "Booker T. Washington",
+   "Rabbi Stephen Wise"
+  ],
+  "event_date": "1912-12-08",
+  "notes": "Headline in page_text_before is garbled; text says Jan. 13 (probably Jan. 1)."
+ },
+ {
+  "id": "st-paul-appeal/1912-12-14/p3/a2",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fiftieth Anniversary of Abraham Lincoln's Great Emancipation Proclamation",
+  "description": "Ad for a Jan. 9, 1913 St. Paul celebration at Hiawatha Temple with speeches by the governor and mayor.",
+  "quote": "",
+  "people": [
+   "A. O. Eberhart",
+   "H. P. Keller",
+   "W. T. Francis"
+  ],
+  "event_date": "1913-01-09",
+  "notes": "Advertisement; same as Dec. 7 version, clearer."
+ },
+ {
+  "id": "washington-bee/1912-12-14/p1/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Fiftieth Anniversary of Emancipation Proclamation",
+  "description": "Editorial from the Harlem Valley Times listing Black achievements since 1863 and apologizing for press focus on Black crime.",
+  "quote": "Only fifty years have passed, and he has performed wonders.",
+  "people": [
+   "Harlem Valley Times"
+  ],
+  "event_date": "",
+  "notes": "Credited to Harlem Valley Times; second half continues in page_text_after."
+ },
+ {
+  "id": "iowa-bystander/1912-12-20/p5/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Celebration",
+  "description": "Editorial calling for Jan. 1, 1913 to be a golden jubilee day of thanksgiving and praise for the race's progress.",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-01-01",
+  "notes": ""
+ },
+ {
+  "id": "denver-star/1912-12-21/p1/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. E. Jones"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Denver church and concert notes with a call to attend the Jan. 1 fiftieth celebration at Calvary Baptist, with Dr. R. E. Jones speaking."
+ },
+ {
+  "id": "denver-star/1912-12-21/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Fiftieth Anniversary of Our Freedom Should Interest All of Us Deeply",
+  "description": "Denver's Jan. 1 celebration plans: blue-and-gold Lincoln buttons at 25 cents fund the speaker.",
+  "quote": "The race has no real conception of the vast distance it has traveled from the chains of the chattel to the homes, the churches, the schools and the businesses of the citizen.",
+  "people": [
+   "Calvary Baptist Church"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Continues in page_text_after."
+ },
+ {
+  "id": "twin-city-star/1912-12-21/p4/a8",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Garbled Odd Fellows Hall ad for a fiftieth anniversary emancipation celebration, Jan. 1, in Minneapolis.",
+  "quote": "",
+  "people": [
+   "W. T. Francis",
+   "A. O. Eberhart"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "OCR fragmentary; headline taken from an unrelated cafe ad."
+ },
+ {
+  "id": "iowa-bystander/1912-12-27/p1/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "George H. Woodson"
+  ],
+  "event_date": "1913-01-01",
+  "notes": "Des Moines column urging purchase of tickets for the Golden Jubilee Emancipation banquet with George H. Woodson speaking."
+ }
+]

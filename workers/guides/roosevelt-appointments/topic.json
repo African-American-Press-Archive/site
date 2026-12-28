@@ -1,0 +1,97 @@
+{
+  "slug": "roosevelt-appointments",
+  "title": "Roosevelt's Black Appointments: Indianola and Charleston, 1901–1912",
+  "date_from": "1901-09-01",
+  "date_to": "1912-12-31",
+  "aftermath_years": 18,
+  "fts_queries": [
+    "\"Dr. Crum\"",
+    "Crum collector",
+    "Crum Charleston",
+    "Crum Senate",
+    "Indianola postoffice",
+    "Indianola \"post office\"",
+    "Indianola Cox",
+    "\"Minnie Cox\"",
+    "\"Mrs. Cox\" postmistress",
+    "\"door of hope\"",
+    "\"negro appointments\"",
+    "\"negro appointees\"",
+    "\"colored appointees\"",
+    "\"negro office holders\"",
+    "\"negro officeholders\"",
+    "\"negro postmaster\"",
+    "\"colored postmaster\"",
+    "\"lily white\"",
+    "\"lily-white\"",
+    "\"Southern policy\" Taft",
+    "Roosevelt \"Booker Washington\" dinner",
+    "\"Charles W. Anderson\" collector",
+    "\"Judge Terrell\"",
+    "\"Ralph W. Tyler\""
+  ],
+  "embed_queries": [
+    "President Roosevelt appoints Dr. Crum, a colored man, collector of the port of Charleston",
+    "The Senate refuses to confirm the nomination of Dr. Crum",
+    "The President closes the Indianola post office rather than remove the colored postmistress",
+    "Mrs. Minnie Cox driven from her office by the white people of Indianola, Mississippi",
+    "The President says he will not close the door of hope to the colored man",
+    "Southern white men protest against the appointment of Negroes to federal office",
+    "The lily white Republicans seek to drive colored men out of the party in the South",
+    "President Taft announces he will not appoint colored men to office where the white people object",
+    "Booker T. Washington dines at the White House with President Roosevelt",
+    "Colored men appointed to federal office under the Roosevelt administration"
+  ],
+  "anchor_terms": "crum|indianola|cox|appoint|postmast|postmistress|postoffice|post office|collector|office.?hold|lily|door of hope|dinner|nominat|southern policy",
+  "tiers": [
+    {
+      "tier": "A",
+      "all": [
+        "crum|indianola|minnie cox|door of hope|lily.?white|negro appoint|colored appoint|negro office.?hold|colored office.?hold|negro postmast|colored postmast|southern policy"
+      ]
+    },
+    {
+      "tier": "B",
+      "all": [
+        "appoint|postmast|postmistress|collector|office|nominat|confirm|recorder|register|auditor",
+        "negro|colored|race|roosevelt|taft"
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "key": "dinner",
+      "label": "The White House dinner and the first appointments, 1901–1902",
+      "from": "1901-09-01",
+      "to": "1902-10-31"
+    },
+    {
+      "key": "indianola",
+      "label": "Indianola and Charleston, 1902–1903",
+      "from": "1902-11-01",
+      "to": "1903-12-31"
+    },
+    {
+      "key": "holding",
+      "label": "Holding the line, 1904–1908",
+      "from": "1904-01-01",
+      "to": "1908-12-31"
+    },
+    {
+      "key": "taft",
+      "label": "Taft's Southern policy, 1909–1912",
+      "from": "1909-01-01",
+      "to": "1912-12-31"
+    },
+    {
+      "key": "aftermath",
+      "label": "Remembering Roosevelt's appointments, 1913–1930",
+      "from": "1913-01-01",
+      "to": "1930-12-31"
+    }
+  ],
+  "period_screen_notes": {
+    "aftermath": "In this period Roosevelt's and Taft's terms are over. Core items are pieces that recall Roosevelt's Black appointments (Crum, the Indianola post office, Minnie Cox, the 'door of hope'), Crum's later career and death, and comparisons between Roosevelt's record on appointments and Wilson's or later presidents'. Wilson-era removals of Black officeholders are core only when they are compared with Roosevelt's record."
+  },
+  "triage_context": "President Theodore Roosevelt (1901–1909) began with a gesture that enraged the white South: he dined at the White House with Booker T. Washington in October 1901. He then kept some Black men and women in federal office in the South against white protest. Two cases became national fights. At Indianola, Mississippi, whites forced out the Black postmistress, Minnie M. Cox, in late 1902; Roosevelt refused to accept her resignation and closed the post office instead (January 1903). In November 1902 he nominated Dr. William D. Crum, a Black physician, as collector of the port of Charleston, South Carolina. Southern senators blocked confirmation for more than two years; Roosevelt kept him in office by recess appointments until the Senate confirmed him in 1905. Roosevelt said he would not 'close the door of hope' to any man because of his color. Other appointees in the press include Charles W. Anderson (collector of internal revenue in New York), Judge Robert H. Terrell (Washington), and Ralph W. Tyler. Under Taft, who announced he would not appoint Black men where local whites objected, Crum resigned in 1909. Black editors argued over whether these appointments were real gains or patronage that masked Roosevelt's retreat, and the lily-white Republican movement fought to drive Black men out of the Southern party. Core: pieces about these appointments and the fights over them, the White House dinner, Black federal officeholding in the South, the lily-white movement, and Taft's Southern policy. Mention: a passing reference. NOT the topic: appointments with no racial dimension, other people named Crum or Cox, Indianola, Iowa, and routine lists of officeholders with no comment."
+}

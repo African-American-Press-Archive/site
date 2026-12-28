@@ -1,0 +1,388 @@
+[
+ {
+  "id": "chicago-defender/1927-05-21/p2/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mobilize Refugees to Work on Farms",
+  "description": "Continuation of a flood report: panic as a levee broke at Melville, La., and National Guard and convicts set to work on the levees.",
+  "quote": "",
+  "people": [
+   "National Guard"
+  ],
+  "event_date": "",
+  "notes": "Continues from page 1; OCR garbled; surrounding items are unrelated."
+ },
+ {
+  "id": "cleveland-gazette/1927-05-21/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Refuse to Sell R. R. Tickets",
+  "description": "Report that refugees on the Greenville levees were barred from buying rail tickets north, and that the levee camps were chosen partly to keep them from leaving.",
+  "quote": "Our refugees were located on the levees for two reasons, first, because the levees are high enough to keep them out of the water, and, second, because it makes it easy to guard and keep them from getting away.",
+  "people": [],
+  "event_date": "",
+  "notes": "Only the first paragraph is flood-related; rest of text is unrelated filler items."
+ },
+ {
+  "id": "new-york-age/1927-05-21/p4/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hundred Per Cent. Benefit",
+  "description": "Praise for Harlem's Lafayette Theatre benefit that raised over $2,500 for Red Cross flood relief with no expenses deducted.",
+  "quote": "",
+  "people": [
+   "Frank Schiffmann",
+   "Lafayette Theatre",
+   "American Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Headline taken from the editorial; OCR fine."
+ },
+ {
+  "id": "new-york-age/1927-05-21/p9/a0",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Pullman student porters column; no flood content."
+ },
+ {
+  "id": "palmetto-leader/1927-05-21/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Samuel White",
+   "New Orleans Times-Picayune"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; one paragraph on Samuel White rescuing 25 white families in the flood; also see Broad Ax."
+ },
+ {
+  "id": "richmond-planet/1927-05-21/p6/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Photo caption of white tenant family at the levee awaiting a Red Cross boat; Red Cross still asking for funds."
+ },
+ {
+  "id": "st-paul-echo/1927-05-21/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Boxes Ready to Send to Needy in Flood Area",
+  "description": "St. Paul women collect over 300 garments and 85 pairs of shoes for Black flood sufferers in Louisiana and Arkansas.",
+  "quote": "",
+  "people": [
+   "Mrs. R. F. Wilson"
+  ],
+  "event_date": "",
+  "notes": "Local relief news."
+ },
+ {
+  "id": "twin-city-herald/1927-05-21/p1/a19",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Refugee Donations",
+  "description": "Minneapolis volunteers send 800 garments and 100 pairs of shoes via Phyllis Wheatley House to Black flood sufferers.",
+  "quote": "",
+  "people": [
+   "W. Gertrude Brown",
+   "Phyllis Wheatley House"
+  ],
+  "event_date": "",
+  "notes": "Text begins with an unrelated lodge item; reprinted in St. Paul Echo style item."
+ },
+ {
+  "id": "twin-city-herald/1927-05-21/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Phyllis Wheatley House"
+  ],
+  "event_date": "",
+  "notes": "Settlement-house notes; one paragraph on a flood relief committee collecting clothing."
+ },
+ {
+  "id": "california-eagle/1927-05-27/p7/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Local Elks to Stage Mammoth Benefit for Flood Sufferers",
+  "description": "Los Angeles Elks plan a June 2 benefit at the Exposition Park Armory with all proceeds for Mississippi Valley flood relief.",
+  "quote": "",
+  "people": [
+   "Golden West Lodge No. 86",
+   "Elks"
+  ],
+  "event_date": "1927-06-02",
+  "notes": "Flood item is the first few paragraphs; rest is baseball and church notices."
+ },
+ {
+  "id": "omaha-monitor/1927-05-27/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Walter White in Flood Area Investigates for N. A. A. C. P.",
+  "description": "NAACP's Walter White probes peonage in the flood area; a Red Cross medical officer disavows landlords using relief to bind tenants.",
+  "quote": "The Red Cross emphatically disapproves of any attempts to use this disaster by landlords to enslave further Negro tenant-farmers and share-croppers.",
+  "people": [
+   "Walter White",
+   "NAACP",
+   "William R. Redden",
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Widely reprinted press release."
+ },
+ {
+  "id": "seattle-enterprise/1927-05-27/p4/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mound Bayou and Segregated Refugee Camps",
+  "description": "Editorial notes on Mound Bayou sheltering over a thousand refugees and on separate camps for whites, Blacks and Mexicans.",
+  "quote": "Heroism and service are not confined to the white race.",
+  "people": [
+   "Mound Bayou",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; flood is two paragraphs of a multi-topic editorial column (also Carter lynching, Darrow)."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-28/p10/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Tragedy in the Mississippi Valley",
+  "description": "Editorial urging the nation to share the burden of over 200,000 displaced Mississippi Valley people and watch plantation conditions.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "OCR badly garbled in places."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-28/p16/a20",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Red Cross Denies Mistreatment",
+  "description": "Red Cross relief director in Vicksburg denies charges that Black refugees were discriminated against and forced to work unpaid.",
+  "quote": "",
+  "people": [
+   "Margaret Butler",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Headline begins after ad text; OCR rough; text cut at end."
+ },
+ {
+  "id": "baltimore-afro-american/1927-05-28/p17/a14",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Louisiana Convicts on the Levees",
+  "description": "Lilian Lottier column praising 600 Louisiana convicts trusted without guards to work threatened levees.",
+  "quote": "",
+  "people": [
+   "Lilian Lottier"
+  ],
+  "event_date": "",
+  "notes": "Headline is the byline; column continues in page_text_after."
+ },
+ {
+  "id": "chicago-broad-ax/1927-05-28/p3/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "No Color Line",
+  "description": "Editorial on Samuel White rescuing 25 white families near New Orleans, asking whether white gratitude will outlast the flood.",
+  "quote": "Will the gratitude and praise they are now expressing for these black samaritans help to save some unfortunate son of Ham from the hands of an angry mob?",
+  "people": [
+   "Samuel White"
+  ],
+  "event_date": "",
+  "notes": "Palmetto Leader ran the same story in a column."
+ },
+ {
+  "id": "chicago-broad-ax/1927-05-28/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Two Are Drowned Near Lake Village",
+  "description": "Brief report of two siblings drowned in floodwaters in Chicot County, Ark., where a Red Cross official blamed carelessness.",
+  "quote": "",
+  "people": [
+   "Harry E. Cook",
+   "J. C. Gillison"
+  ],
+  "event_date": "1927-05-24",
+  "notes": "Preston News Service; races not stated."
+ },
+ {
+  "id": "houston-informer/1927-05-28/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Negroes in Flood Districts Work at Point of Guns",
+  "description": "ANP report of Black men forced to labor by armed white men in Arkansas, witnessed by Liberty Life officers Bousfield and Dickerson.",
+  "quote": "Get on up the road. We need you up there.",
+  "people": [
+   "M. O. Bousfield",
+   "Earl A. Dickerson",
+   "Associated Negro Press"
+  ],
+  "event_date": "1927-05",
+  "notes": "Text starts with unrelated items; flood story appears twice, garbled and clean."
+ },
+ {
+  "id": "houston-informer/1927-05-28/p8/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Negroes Suffering in Flood District",
+  "description": "Editorial relaying reports of Black refugees held by soldiers at planters' behest, forced to work levees unpaid, and assaulted.",
+  "quote": "Colored refugees have been shot and killed ruthlessly and without provocation by soldiers.",
+  "people": [
+   "National Guard"
+  ],
+  "event_date": "",
+  "notes": "Text is duplicated; allegations are reported secondhand."
+ },
+ {
+  "id": "louisville-leader/1927-05-28/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "He Asks If They Must Rest Solely Upon Cold Wings of Charity",
+  "description": "Attorney S. D. Redmond asks Coolidge for a special Congress session to aid sharecroppers and tenants, 80 percent of sufferers.",
+  "quote": "Is it that this more than a quarter of a million American citizens of the richest nation on the face of the earth must rest solely upon the cold wings of charity?",
+  "people": [
+   "S. D. Redmond",
+   "Calvin Coolidge"
+  ],
+  "event_date": "1927-05-27",
+  "notes": "Continues on page 8; ANP."
+ },
+ {
+  "id": "louisville-leader/1927-05-28/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood Victims Treated Like Criminals",
+  "description": "Short Memphis report of Black refugees held under guard at the Fair Grounds, tagged and shipped in box cars.",
+  "quote": "Colored flood sufferers are treated terribly here at the Fair Grounds where they are held as prisoners with guards stationed over them.",
+  "people": [
+   "Memphis Fair Grounds"
+  ],
+  "event_date": "1927-05-27",
+  "notes": "Very short; rest of text is ad copy."
+ },
+ {
+  "id": "louisville-leader/1927-05-28/p8/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Discrimination in Flood Relief",
+  "description": "Editorial on reports that Black refugees, 80 percent of camp residents, get little relief, appealing to Hoover and urging Black giving.",
+  "quote": "Surely Director Hoover and the leading Red Cross, federal and state officials are too big-hearted to condone discriminatory methods.",
+  "people": [
+   "Herbert Hoover",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; second half unrelated (Mayor Thompson)."
+ },
+ {
+  "id": "louisville-leader/1927-05-28/p8/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negro Flood Sufferers Complain",
+  "description": "Garbled duplicate of the Leader editorial on discrimination against Black flood refugees in relief distribution.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; redundant with 21."
+ },
+ {
+  "id": "louisville-leader/1927-05-28/p8/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Masthead block with garbled fragments of the flood relief editorial; redundant."
+ },
+ {
+  "id": "new-york-age/1927-05-28/p1/a17",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Asking Clothing to Be Sent to Sufferers from Floods in Mississippi River Levee Camps",
+  "description": "New York relief news on rumors that relief supplies were diverted, causing hesitancy to give to the Red Cross; inquiry made to Southern University.",
+  "quote": "",
+  "people": [
+   "Cecilia Cabanis Saunders",
+   "Dr. Clark",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; text field is mostly a patrolman story and fragmentary."
+ }
+]

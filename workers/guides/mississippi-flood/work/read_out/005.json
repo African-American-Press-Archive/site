@@ -1,0 +1,394 @@
+[
+ {
+  "id": "palmetto-leader/1927-05-28/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial warning of reports that planters are tagging and guarding Black refugees as laborers, and calling for a Black agency to investigate peonage in the camps.",
+  "quote": "It is reported that the Negro laborers from the various plantations are tagged like wild cattle were branded with the names of their employers",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Headline missing; editorial begins after a paragraph on a Little Rock lynching."
+ },
+ {
+  "id": "st-paul-echo/1927-05-28/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Victim Of Flood Area Escapes Levee Camp Slavery, Using Underground Slavery Method",
+  "description": "Minneapolis refugee describes escaping forced, unpaid levee labor near Lake Providence, La., where Black men were guarded by armed whites and shot if they refused.",
+  "quote": "Only Negroes are forced to work on the levee; the whites act only as guards and bosses.",
+  "people": [
+   "Lake Providence"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continues in next article (Cruelly Treated)."
+ },
+ {
+  "id": "st-paul-echo/1927-05-28/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Cruelly Treated.",
+  "description": "Continuation of an escapee's account of levee camp conditions: clubs, rifles, and a plank bed on stilts above the water for Black laborers.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-05",
+  "notes": "Continuation of previous article; same story."
+ },
+ {
+  "id": "st-paul-echo/1927-05-28/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "God and Preachers",
+  "description": "Editorial attacking a Chicago preacher's claim that God sent the flood to punish whites, and predicting forced labor and new debts for Black refugees.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled, mixed with unrelated Sunday-driver filler; duplicated in next item."
+ },
+ {
+  "id": "st-paul-echo/1927-05-28/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "God and Preachers (continued)",
+  "description": "Garbled second OCR of the same editorial on the flood, preachers, and forced refugee labor.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "OCR extremely garbled; duplicate of previous item; headline is from page_text_before of the wrong neighbor ('in Evening of Life' is not the real headline)."
+ },
+ {
+  "id": "twin-city-herald/1927-05-28/p1/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Escaped Flood Refugee Tells Pitiful Story (continued)",
+  "description": "Second half of a refugee's account: debts for Red Cross food charged by planters, conscripted Black levee labor, and an editor's note defending the report.",
+  "quote": "Editor's Note-This story is told not for the purpose of arousing feeling but to tell the truth",
+  "people": [
+   "Louisiana National Guard",
+   "Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Continuation of the story beginning in the next-numbered article; unrelated Masonic concert item appended."
+ },
+ {
+  "id": "twin-city-herald/1927-05-28/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Escaped Flood Refugee Tells Pitiful Story",
+  "description": "Interview with a man who fled a Lake Providence plantation, describing box car housing, peonage, and National Guard assaults on Black women.",
+  "quote": "The real conditions of the flood sufferers, especially the Negro refugees is not being told in full by the daily press.",
+  "people": [
+   "Lake Providence",
+   "Louisiana National Guard"
+  ],
+  "event_date": "1927-05",
+  "notes": "Text breaks off mid-sentence; continues in next item. Contains a slur."
+ },
+ {
+  "id": "twin-city-herald/1927-05-28/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Local Men Wire Coolidge",
+  "description": "Minneapolis notables telegraph Coolidge urging Black welfare workers on Hoover's flood committee; includes the Red Cross reply claiming no racial distinction.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Calvin Coolidge",
+   "Thomas F. Wallace",
+   "National Urban League",
+   "Red Cross"
+  ],
+  "event_date": "1927-05-23",
+  "notes": "Telegram texts included."
+ },
+ {
+  "id": "seattle-enterprise/1927-06-03/p6/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Pageant Increases Flood Fund $80.75",
+  "description": "Seattle pageant benefit for the flood fund brings Black residents' total contributions to $248.45.",
+  "quote": "",
+  "people": [
+   "Rev. T. F. Jones",
+   "Seattle Red Cross"
+  ],
+  "event_date": "1927-05",
+  "notes": "Includes unrelated forgery sentencing item."
+ },
+ {
+  "id": "washington-tribune/1927-06-03/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Funds to Sufferers",
+  "description": "Announcement that Howard Theatre midnight vaudeville benefit receipts will go to Mississippi Flood Sufferers, with donated talent.",
+  "quote": "",
+  "people": [
+   "Neval H. Thomas",
+   "Howard Theatre"
+  ],
+  "event_date": "1927-06-07",
+  "notes": ""
+ },
+ {
+  "id": "washington-tribune/1927-06-03/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "N. A. A. C. P. and Howard Theatre Management to Give Flood-Benefit, Tues.",
+  "description": "Washington NAACP and Howard Theatre announce a midnight vaudeville benefit for flood sufferers with volunteer stage stars.",
+  "quote": "",
+  "people": [
+   "NAACP",
+   "Howard Theatre",
+   "Miller and Lyles",
+   "Evelyn Preer"
+  ],
+  "event_date": "1927-06-07",
+  "notes": "Cast list continues in next article."
+ },
+ {
+  "id": "chicago-defender/1927-06-04/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Relief Bodies Issue Work or Starve Rule",
+  "description": "Defender correspondent at Greenville reports white relief bodies making each Black refugee dependent on a white man for food and clothing.",
+  "quote": "Race hatred is continuing in the flood area",
+  "people": [
+   "J. Winston Harrington",
+   "Red Cross"
+  ],
+  "event_date": "1927-06-03",
+  "notes": "OCR garbled; continues under 'Must Work for Food'. Byline Defender staff correspondent."
+ },
+ {
+  "id": "chicago-defender/1927-06-04/p2/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Deny Food and Clothing to Refugees in Mississippi",
+  "description": "Greenville report of segregation in relief, filth dumped in Black neighborhoods, conscription of husbands, and ministers pressed to urge refugees to stay.",
+  "quote": "",
+  "people": [
+   "Greenville"
+  ],
+  "event_date": "1927-06",
+  "notes": "Beginning of article missing; OCR garbled; headline from article text on page."
+ },
+ {
+  "id": "chicago-defender/1927-06-04/p2/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Estimate Flood Damage",
+  "description": "Crop board estimate of Mississippi flood acreage and livestock losses; a brief item on petitioning clemency for flood-labor prisoners.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-06-03",
+  "notes": "Agricultural data, not about Black people; mixed with short unrelated items."
+ },
+ {
+  "id": "cleveland-gazette/1927-06-04/p1/a13",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "\"Deep River Blues\"",
+  "description": "Lyrics of a flood blues sung by W. C. Handy's daughter, with note that flood songs like 'Muddy Waters' were multiplying.",
+  "quote": "Deep river, deep river, Mississippi river so deep and wide",
+  "people": [
+   "W. C. Handy",
+   "Lucile Handy"
+  ],
+  "event_date": "",
+  "notes": "Also ran in Baltimore Afro-American; unrelated Consul Hunt item appended."
+ },
+ {
+  "id": "cleveland-gazette/1927-06-04/p1/a20",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Crowded Refugee Camps Guarded by Soldiers",
+  "description": "Fragment of a long expos\u00e9 on refugees held by soldiers, forced to work under planters' orders, quoting Dr. Redden on planter control of vaccination.",
+  "quote": "Some of the Negroes did not even know that their own bodies belonged to them",
+  "people": [
+   "Dr. Redden"
+  ],
+  "event_date": "1927-06",
+  "notes": "Headline fragments garbled; article begins on prior text; OCR scrambled; planting-in-water item appended."
+ },
+ {
+  "id": "cleveland-gazette/1927-06-04/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Those Southern \"Crackers\"",
+  "description": "Cleveland editorial denouncing charges for Red Cross aid, forced work without pay, and camps holding Black refugees at planters' command under a Republican administration.",
+  "quote": "Charging our flood sufferers for Red Cross aid, treating them like slaves in and out of levee camps",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "negro-world/1927-06-04/p6/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "UNIA New Orleans division meeting report ending with an appeal for flood relief funds and supplies for suffering members.",
+  "quote": "",
+  "people": [
+   "UNIA",
+   "R. J. Walls"
+  ],
+  "event_date": "1927-05-15",
+  "notes": "Mostly meeting minutes; flood appeal is a short final paragraph; no headline."
+ },
+ {
+  "id": "twin-city-herald/1927-06-04/p1/a15",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mayor Leach"
+  ],
+  "event_date": "",
+  "notes": "Text is Minneapolis mayoral political advertisement; actual headline 'W. White Makes Report on Flood Zone' begins in page_text_after as a separate article."
+ },
+ {
+  "id": "twin-city-herald/1927-06-04/p3/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "N. A. A. C. P. Forwards $145.78 Flood Relief to New Orleans",
+  "description": "NAACP sends donations from a New York church and Oakland students to the New Orleans branch for flood relief.",
+  "quote": "",
+  "people": [
+   "NAACP",
+   "Dr. George W. Lucas"
+  ],
+  "event_date": "1927-05-27",
+  "notes": "Short; ad text appended."
+ },
+ {
+  "id": "baltimore-afro-american/1927-06-11/p2/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Flood Disaster A \"Help\" To Negro Peons",
+  "description": "William Pickens column quoting Red Cross headquarters that refugees fared better than in normal times, and mocking relief rules tying rations to white certification.",
+  "quote": "Evidently the \"normal condition\" is plain hell!",
+  "people": [
+   "William Pickens",
+   "Henry M. Baker",
+   "Red Cross",
+   "Calvin Coolidge"
+  ],
+  "event_date": "",
+  "notes": "OCR duplicated and garbled; headline OCR-clean."
+ },
+ {
+  "id": "baltimore-afro-american/1927-06-11/p3/a23",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Inspection by Flood Body Under Way",
+  "description": "ANP report on Moton's Colored Advisory Commission meeting in Memphis, its members, and plans to inspect camps and report to Hoover.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Claude A. Barnett",
+   "Herbert Hoover",
+   "Eugene Kinckle Jones",
+   "Red Cross"
+  ],
+  "event_date": "1927-06",
+  "notes": "Reprinted in several papers; ANP story; OCR garbled in places."
+ },
+ {
+  "id": "chicago-defender/1927-06-11/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Issue \"Work\" Order",
+  "description": "Defender report on W. A. Percy's Greenville labor notice declaring able Black residents vagrants if they refuse work at $1 a day.",
+  "quote": "All Negroes in Greenville outside of the levee camp who are able to work should work.",
+  "people": [
+   "W. A. Percy"
+  ],
+  "event_date": "1927-06",
+  "notes": "Beginning of story is on page one; OCR garbled."
+ },
+ {
+  "id": "chicago-defender/1927-06-11/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Work or Starve Rule (Greenville)",
+  "description": "Defender dispatch on the 'work or starve' order forcing Black refugees to rebuild Greenville, with Percy's vagrancy edict.",
+  "quote": "",
+  "people": [
+   "W. A. Percy",
+   "Greenville"
+  ],
+  "event_date": "1927-06-10",
+  "notes": "Opening paragraph is unrelated Boston prom story (School Girls Fight); OCR garbled."
+ },
+ {
+  "id": "chicago-defender/1927-06-11/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "\"Work or Starve\" Rule Perils Race",
+  "description": "Continuation fragment describing flooded roads around Greenville and memorial services for flood dead.",
+  "quote": "",
+  "people": [
+   "Greenville"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continued from page 1; fragmentary; Beat Refugee With Gun begins in page_text_after."
+ }
+]

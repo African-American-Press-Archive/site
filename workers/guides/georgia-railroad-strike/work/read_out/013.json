@@ -1,0 +1,121 @@
+[
+ {
+  "id": "houston-informer/1928-08-04/p3/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Brotherhoods Strive to Oust Race Trainmen",
+  "description": "ANP report that the Big Four brotherhoods sought Frisco contracts barring Black firemen and trainmen, and that Black railroad workers planned a Birmingham convention to resist.",
+  "quote": "",
+  "people": [
+   "Luther Foster",
+   "R. L. Mays",
+   "J. E. Hutchinson",
+   "Oscar W. Adams",
+   "Big Four Brotherhoods",
+   "Frisco Railroad"
+  ],
+  "event_date": "1928-07",
+  "notes": "OCR heavily garbled; same ANP story as the Seattle Enterprise item; ad text follows"
+ },
+ {
+  "id": "seattle-enterprise/1928-08-23/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Ouster Move Is Fought By Negro Railroad Workers",
+  "description": "Report that Black railmen rallied in Birmingham against Big Four Brotherhood demands that the Frisco bar Negro firemen, trainmen and yardmen.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "J. E. Hutchinson",
+   "Big Four Brotherhoods",
+   "Interstate Order of Colored Locomotive Firemen"
+  ],
+  "event_date": "1928-08-21",
+  "notes": "Railroad item is only the first three paragraphs; rest of text is unrelated items (Judge Atwell); headline from page context/also reprinted in Omaha Monitor"
+ },
+ {
+  "id": "omaha-monitor/1928-08-24/p1/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Reported Movement Ousting Negroes in Railroad Service",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Big Four Brotherhoods",
+   "Frisco System"
+  ],
+  "event_date": "",
+  "notes": "Only the headline/deck appears (Big Four demanding Frisco contracts barring Negro firemen and trainmen); article body missing; text is political commentary and Dunbar Bank story"
+ },
+ {
+  "id": "houston-informer/1928-08-25/p7/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Railroad Workers Hold Convention in Alabama City",
+  "description": "ANP account of the Birmingham convention of Black railroad workers resisting displacement by white brotherhoods, with Frisco management promising no color bar.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Oscar W. Adams",
+   "Interstate Order of Colored Firemen",
+   "Frisco Railway"
+  ],
+  "event_date": "1928-08",
+  "notes": "OCR badly garbled; ads follow"
+ },
+ {
+  "id": "chicago-defender/1928-11-17/p2/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Railroad Men Organize to Fight Discrimination",
+  "description": "St. Louis conference of Black railway employee groups planning to resist a program replacing Black firemen, brakemen and shopmen with whites.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Interstate Order of Locomotive Firemen"
+  ],
+  "event_date": "1928-11",
+  "notes": "Railroad item is first two paragraphs only; remainder is an unrelated obituary filler; Memphis meeting planned Dec. 16-17"
+ },
+ {
+  "id": "amsterdam-news/1929-08-21/p19/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Frisco Railway Workers Protest Discrimination",
+  "description": "ANP report of Black firemen, switchmen and brakemen drafting a protest to the Frisco over white seniority preference and discriminatory hiring.",
+  "quote": "",
+  "people": [
+   "Frisco Railway"
+  ],
+  "event_date": "1929-08",
+  "notes": "Embedded in a Commercial News Items column; railroad story begins after the business notes and is cut off"
+ },
+ {
+  "id": "houston-informer/1929-08-24/p7/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "R. R. Trainmen Charge Labor Discrimination",
+  "description": "ANP story of Black railmen's bill of particulars to the Frisco over seniority and hiring, part of R. L. Mays's year-long effort.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Frisco Railway Company"
+  ],
+  "event_date": "1929-08",
+  "notes": "Same ANP story as Amsterdam News 1929-08-21; truncated, ad text follows"
+ }
+]

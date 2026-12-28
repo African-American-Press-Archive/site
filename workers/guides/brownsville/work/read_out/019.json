@@ -1,0 +1,412 @@
+[
+ {
+  "id": "savannah-tribune/1908-10-31/p4/a9",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Brownsville?",
+  "description": "Register of the Treasury Lyons tells Black voters there is no Brownsville issue in the campaign, blaming Democrats and urging support for Taft days before the election.",
+  "quote": "There is no Brownsville in this campaign.",
+  "people": [
+   "Judson Lyons",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Speaker identified only as Mr. Lyons in the excerpt; headline from page text. Begins mid-interview."
+ },
+ {
+  "id": "wichita-searchlight/1908-11-07/p4/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Brownsville Case December 7.",
+  "description": "Brief wire item: Supreme Court sets Dec. 7 argument in discharged soldier Oscar Reid's suit.",
+  "quote": "",
+  "people": [
+   "Oscar Reid"
+  ],
+  "event_date": "1908-12-07",
+  "notes": "One paragraph within a roundup of unrelated wire briefs."
+ },
+ {
+  "id": "colorado-statesman/1908-11-14/p1/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Race News",
+  "description": "Short item that the Supreme Court set Dec. 7 to hear discharged soldier Oscar Reid's suit for pay.",
+  "quote": "",
+  "people": [
+   "Oscar Reid"
+  ],
+  "event_date": "1908-12-07",
+  "notes": "Brownsville item is one paragraph in a Race News column; segmented under an unrelated wedding headline."
+ },
+ {
+  "id": "colorado-statesman/1908-11-21/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Post-election editorial saying the Brownsville charges against Taft left lingering doubt among Black voters, but arguing he could not criticize Roosevelt's order and will be just.",
+  "quote": "Mr. Taft could not consistently discuss the soldier incident in the campaign because it was entirely a matter within the judgement of his chief, the President.",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Segmented under the subscription-rates box; Brownsville editorial is in the middle of the editorial column."
+ },
+ {
+  "id": "nashville-globe/1908-12-04/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Joseph B. Foraker",
+  "description": "Editorial defending Senator Foraker against attacks, noting Black soldiers had saved Roosevelt's regiment and that Charles P. Taft was chosen to unseat him.",
+  "quote": "He asked that certain charges brought against certain men of a certain color be thoroughly investigated.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Charles P. Taft"
+  ],
+  "event_date": "",
+  "notes": "Ends in page_text_after (praise of Foraker; separate item on Tennessee school follows)."
+ },
+ {
+  "id": "baltimore-afro-american/1908-12-12/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "To Re-enlist the Innocent",
+  "description": "Summary of Foraker's bill letting discharged 25th Infantry men re-enlist with back pay and annulled records if they swear they took no part and know nothing.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1908-12",
+  "notes": "Continues into page_text_after (provision for the dead); text opens with trailing page-break marks."
+ },
+ {
+  "id": "advocate/1908-12-17/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Brownsville Incident",
+  "description": "Reprint from the Charleston Mail quoting the New York World against Roosevelt's special message, arguing the Conyers confession is slender evidence for punishing innocent and guilty alike.",
+  "quote": "Certainly the United States Senate, if it has any regard for law and justice, cannot let this case rest where Mr. Roosevelt leaves it.",
+  "people": [
+   "Theodore Roosevelt",
+   "Boyd Conyers",
+   "New York World"
+  ],
+  "event_date": "1908-12",
+  "notes": "Begins with end of a lay sermon on neglected children (not relevant)."
+ },
+ {
+  "id": "advocate/1908-12-17/p6/a2",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Special Message.",
+  "description": "Text of Roosevelt's December 1908 special message to Congress presenting the Browne-Baldwin report and urging that men who tell the truth be reinstated.",
+  "quote": "I believe we can afford to reinstate any of these men who now truthfully tell what has happened.",
+  "people": [
+   "Theodore Roosevelt",
+   "Herbert J. Browne",
+   "W. G. Baldwin",
+   "Boyd Conyers"
+  ],
+  "event_date": "1908-12-14",
+  "notes": "Headline from page_text_before area; also in Richmond Planet. Message partly paraphrased in press."
+ },
+ {
+  "id": "chicago-broad-ax/1908-12-17/p1/a12",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "President Roosevelt's Latest Message on the Brownsville Affair",
+  "description": "Broad Ax prints a hostile account of Roosevelt's detective investigation, mocking its sole witness Conyers and the illiterate informant Lawson who relayed his drunken story.",
+  "quote": "Apologies are made by the private detective because his man Lawson is illiterate, cannot even write his own name, and relies wholly on his memory.",
+  "people": [
+   "Boyd Conyers",
+   "William Lawson",
+   "James Powell",
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1908-12-17",
+  "notes": "Headline from page_text_before banner (OCR cut). Continues on page 2; likely reprint of a daily-paper editorial; source not named in this piece."
+ },
+ {
+  "id": "chicago-broad-ax/1908-12-17/p1/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Roosevelt Attempts to Make Soldiers Prove Their Innocence",
+  "description": "Boston Herald editorial reprinted in the Broad Ax: assertion of guilt is not proof, since a grand jury, two courts-martial and a Senate committee found none.",
+  "quote": "Repeated accusation and assertion of the guilt of these soldiers by the President is not equivalent to proof.",
+  "people": [
+   "Theodore Roosevelt",
+   "Boston Herald",
+   "Joseph B. Foraker",
+   "Warner"
+  ],
+  "event_date": "1908-12-17",
+  "notes": "Headline taken from page_text_before banner; OCR scrambled at start of text (overlaps with item a12 at its opening)."
+ },
+ {
+  "id": "new-york-age/1908-12-17/p2/a1",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "",
+  "description": "Senate speech defending the discharge as military discipline and urging that no race issue be made of it, while claiming sympathy for Black Americans.",
+  "quote": "I speak, therefore, as their friend when I say that no greater misfortune has happened to them in late years than this effort to make a race issue out of a case of military discipline.",
+  "people": [
+   "Henry Cabot Lodge (probable)",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Speaker not named in this excerpt; reference to a Force-bill report suggests Lodge. Date of speech unclear. OCR garbled in places; no headline."
+ },
+ {
+  "id": "iowa-bystander/1908-12-18/p5/a14",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The President Still Wrong",
+  "description": "Des Moines Register and Leader editorial calling Roosevelt's reinstate-if-you-confess plan a premium on perjury and demanding the companies be restored.",
+  "quote": "To publicly disgrace innocent men, and then offer the premium for convicting themselves or their fellows, is so un-American.",
+  "people": [
+   "Theodore Roosevelt",
+   "Register and Leader"
+  ],
+  "event_date": "",
+  "notes": "Credited to Register and Leader, Des Moines, at end."
+ },
+ {
+  "id": "nashville-globe/1908-12-18/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Foraker Calls for Information",
+  "description": "Nashville Globe praise for Foraker's Dec. 15 resolution demanding the detectives' evidence, which Senator Warren blocked.",
+  "quote": "Were we as a race to tire of giving Senator Foraker credit for what he has and is doing, we would not only be ungrateful.",
+  "people": [
+   "Joseph B. Foraker",
+   "Warren"
+  ],
+  "event_date": "1908-12-15",
+  "notes": "Segmented under a headline fragment; item then switches to Negro Doll Company commentary (unrelated)."
+ },
+ {
+  "id": "nashville-globe/1908-12-18/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Brownsville Ghost",
+  "description": "Editorial charging that Roosevelt sent detectives to hound discharged soldiers from Maine to California for a grandstand message.",
+  "quote": "There is a hankering desire, a consuming one, on the part of the President to brand those men, fair or foully.",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1908-12",
+  "notes": "Continues in garbled column text in page_text_after."
+ },
+ {
+  "id": "atlanta-independent/1908-12-19/p6/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Too Much Brownsville",
+  "description": "Atlanta Independent argues the president's continued hunt for proof after punishment weakens his case and makes the public think the soldiers innocent.",
+  "quote": "It is not the genius of American jurisprudence to first determine a case, or execute a victim, and then hunt down the proof.",
+  "people": [
+   "Theodore Roosevelt",
+   "Boyd Conyers",
+   "Sheriff Arnold"
+  ],
+  "event_date": "",
+  "notes": "Item also includes an unrelated Tuskegee/industrial education piece at end; headline taken from article opening."
+ },
+ {
+  "id": "baltimore-afro-american/1908-12-19/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "At Brownsville Affair",
+  "description": "Second half of Afro-American editorial on Roosevelt's message, arguing the reinstatement terms require soldiers to prove their innocence.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Segmented continuation of item a2; same article, fragment of it."
+ },
+ {
+  "id": "baltimore-afro-american/1908-12-19/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Afro-American editorial notes dismissing Roosevelt's new evidence as a toy balloon that failed to catch Foraker napping.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Brownsville is two paragraphs among other editorial notes (Ananias Club, Christmas); headline blank."
+ },
+ {
+  "id": "baltimore-afro-american/1908-12-19/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "At Brownsville Affair",
+  "description": "Editorial on Roosevelt's special message and detective evidence, citing Foraker's remark that it was 'shooting in the back' and the demand that soldiers prove innocence.",
+  "quote": "The procedure of the President in thus pursuing the discharged Negroes was very appropriately designated by Senator Foraker as nothing less than shooting in the back.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Opening is a Christmas charity note; Brownsville text continues into item a3."
+ },
+ {
+  "id": "baltimore-afro-american/1908-12-19/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Spirit of Christmas",
+  "description": "Christmas editorial that opens with a line saying Roosevelt knows the country feels he denied the soldiers a square deal.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Only the first sentence concerns Brownsville."
+ },
+ {
+  "id": "indianapolis-freeman/1908-12-19/p4/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Senator Foraker's New Bill",
+  "description": "Foraker's amendment would create a tribunal of retired officers to hear the soldiers' cases, citing detectives dogging discharged men.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Henry Cabot Lodge"
+  ],
+  "event_date": "1908-12",
+  "notes": "Headline taken from the article text; the assigned Christmas headline is wrong. Opens with a sentence about Lodge on presidential power."
+ },
+ {
+  "id": "indianapolis-freeman/1908-12-19/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Brownsville \"Shoot Up\" Case",
+  "description": "Freeman's guarded editorial sympathizes with Roosevelt's court-like stance on a death but insists the innocent should not suffer, and doubts the conspiracy evidence.",
+  "quote": "But with all this concession to the court, we hold with most people that the innocent have no right to suffer.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continues in page_text_after (pay and indemnity point)."
+ },
+ {
+  "id": "savannah-tribune/1908-12-19/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Newsy Paragraphs",
+  "description": "Roundup paragraphs on Roosevelt's message naming Georgia ex-soldiers Conyers and Holloman as ringleaders and saying Foraker encouraged false testimony.",
+  "quote": "",
+  "people": [
+   "Boyd Conyers",
+   "John Holloman",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Herbert J. Browne",
+   "W. G. Baldwin"
+  ],
+  "event_date": "1908-12",
+  "notes": "Brownsville is the last two paragraphs of a general news column; also in Richmond Planet."
+ },
+ {
+  "id": "washington-bee/1908-12-19/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Brownsville Again",
+  "description": "Washington Bee accepts the Conyers confession as likely true and rebukes Black critics of Roosevelt for rashness.",
+  "quote": "It makes a fool of so many of our race who have been denouncing the President so bitterly.",
+  "people": [
+   "Theodore Roosevelt",
+   "Boyd Conyers",
+   "W. Calvin Chase"
+  ],
+  "event_date": "",
+  "notes": "Brownsville editorial is at start of the masthead-led segment; followed by unrelated editorial on the color line."
+ },
+ {
+  "id": "colorado-statesman/1908-12-26/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Colorado Statesman editorial calls the secret investigation a hounding and says no administration should reinstate the men if they are presumed guilty.",
+  "quote": "There are not one hundred Negroes in all these United States who could conduct a conspiracy as successfully as the administration theory requires.",
+  "people": [
+   "Theodore Roosevelt",
+   "Luke Wright",
+   "Boyd Conyers"
+  ],
+  "event_date": "1908-12-14",
+  "notes": "Starts with an unrelated Zionism paragraph; headline blank."
+ },
+ {
+  "id": "colorado-statesman/1908-12-26/p4/a4",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Mr. Banquo of Brownsville",
+  "description": "Likely Statesman editorial on Brownsville, but OCR is garbled advertising and fragments.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; text is column fragments and ads. Same material as item a1 appears elsewhere on this page."
+ }
+]

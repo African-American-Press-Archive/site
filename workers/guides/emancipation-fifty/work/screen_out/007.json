@@ -1,0 +1,1237 @@
+[
+ {
+  "id": "pioneer-press/1914-03-14/p1/a3",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-03-14/p3/a5",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1914-03-20/p8/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-03-21/p1/a15",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-03-21/p3/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-03-26/p4/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1914-03-28/p2/a4",
+  "relevance": "mention",
+  "genre": "letter"
+ },
+ {
+  "id": "philadelphia-tribune/1914-03-28/p5/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1914-04-03/p3/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1914-04-04/p4/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-04-10/p4/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1914-04-11/p1/a11",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-04-11/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-04-11/p1/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-04-18/p1/a1",
+  "relevance": "mention",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "denver-star/1914-04-18/p1/a14",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1914-04-18/p2/a17",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1914-04-24/p5/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-04-25/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-04-25/p1/a13",
+  "relevance": "no",
+  "genre": "poem"
+ },
+ {
+  "id": "savannah-tribune/1914-04-25/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-04-30/p1/a13",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "metropolis-weekly-gazette/1914-05-01/p2/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-05-02/p8/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1914-05-02/p1/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-05-02/p1/a7",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "indianapolis-freeman/1914-05-02/p3/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-05-07/p5/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-05-09/p1/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-05-09/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-05-09/p4/a0",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-05-16/p1/a7",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-05-16/p4/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-05-16/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-05-16/p4/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-05-23/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-05-23/p1/a20",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-05-30/p8/a12",
+  "relevance": "mention",
+  "genre": "other"
+ },
+ {
+  "id": "new-york-age/1914-06-04/p1/a4",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-06-06/p7/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-06-06/p4/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-06-06/p4/a12",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-06-06/p7/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-06-06/p1/a5",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-06-06/p1/a1",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-06-06/p1/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-06-06/p1/a19",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-06-06/p8/a23",
+  "relevance": "mention",
+  "genre": "other"
+ },
+ {
+  "id": "st-paul-appeal/1914-06-06/p4/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-06-13/p1/a9",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "st-paul-appeal/1914-06-13/p4/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-06-18/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-20/p1/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-defender/1914-06-20/p4/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-06-20/p3/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1914-06-20/p3/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "st-paul-appeal/1914-06-20/p4/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "tulsa-star/1914-06-20/p1/a13",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p1/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p1/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p1/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p2/a1",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1914-06-27/p2/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "cleveland-gazette/1914-06-27/p2/a13",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1914-06-27/p1/a16",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-06-27/p3/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1914-07-03/p1/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-04/p1/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-04/p1/a8",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "denver-star/1914-07-04/p2/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-07-04/p4/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1914-07-04/p1/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-11/p1/a2",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-11/p1/a4",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-11/p1/a5",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "chicago-defender/1914-07-11/p7/a2",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-07-11/p7/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-07-25/p3/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-07-25/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-07-25/p1/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-07-25/p1/a17",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-07-25/p1/a24",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "washington-bee/1914-07-25/p4/a9",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "mcdowell-times/1914-07-31/p1/a2",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1914-07-31/p1/a3",
+  "relevance": "core",
+  "genre": "editorial"
+ },
+ {
+  "id": "twin-city-star/1914-07-31/p4/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-08-06/p1/a16",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-08-06/p1/a18",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1914-08-07/p2/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-08-08/p2/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-08-08/p7/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-08-08/p7/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-08-08/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-08-08/p6/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1914-08-08/p4/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-08-08/p6/a8",
+  "relevance": "core",
+  "genre": "letter"
+ },
+ {
+  "id": "new-york-age/1914-08-13/p1/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-08-13/p1/a18",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-08-13/p1/a19",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-08-13/p4/a9",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "chicago-defender/1914-08-15/p8/a8",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "washington-bee/1914-08-15/p1/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-08-15/p1/a7",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1914-08-21/p2/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1914-08-22/p3/a5",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1914-08-22/p3/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-08-22/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-08-22/p1/a26",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-08-22/p4/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-08-22/p1/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-08-22/p1/a4",
+  "relevance": "core",
+  "genre": "resolution"
+ },
+ {
+  "id": "atlanta-independent/1914-08-29/p7/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-08-29/p2/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-08-29/p7/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-08-29/p3/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1914-09-04/p1/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "plaindealer/1914-09-04/p5/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-09-05/p4/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-09-05/p1/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-09-10/p1/a9",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-09-10/p1/a10",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-09-12/p6/a13",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-09-12/p1/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-09-12/p1/a4",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-09-12/p1/a14",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-09-12/p1/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-09-12/p2/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-09-19/p8/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-09-19/p1/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "kansas-city-sun/1914-09-19/p1/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-09-26/p6/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-09-26/p4/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1914-09-26/p5/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-09-26/p1/a3",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-09-26/p1/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-09-26/p1/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-09-26/p2/a9",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1914-09-26/p8/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1914-09-26/p1/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1914-09-26/p1/a14",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-10-01/p5/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-10-02/p2/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1914-10-02/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "atlanta-independent/1914-10-03/p3/a23",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-10-03/p1/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-10-03/p1/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-10-03/p2/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1914-10-03/p1/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "springfield-forum/1914-10-03/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-10-09/p2/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-10-10/p5/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-10-10/p1/a22",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-10-10/p1/a23",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-10-10/p3/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-10-16/p2/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-10-17/p7/a9",
+  "relevance": "mention",
+  "genre": "letter"
+ },
+ {
+  "id": "savannah-tribune/1914-10-17/p4/a6",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "twin-city-star/1914-10-17/p1/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-10-22/p1/a7",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-10-24/p7/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-10-24/p4/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-10-24/p7/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-10-30/p2/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1914-10-31/p5/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-10-31/p2/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-10-31/p2/a3",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-10-31/p4/a11",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "savannah-tribune/1914-10-31/p5/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1914-10-31/p5/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-11-07/p1/a19",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-11-14/p4/a1",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "california-eagle/1914-11-14/p2/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-11-14/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-11-14/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-11-14/p1/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1914-11-14/p4/a7",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "twin-city-star/1914-11-20/p4/a8",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-11-21/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "colorado-statesman/1914-11-21/p1/a10",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-11-21/p1/a16",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-11-21/p7/a7",
+  "relevance": "no",
+  "genre": "column"
+ },
+ {
+  "id": "new-york-age/1914-11-26/p6/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1914-11-28/p1/a7",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1914-11-28/p1/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-04/p2/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-12-05/p2/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-12-05/p3/a13",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1914-12-05/p1/a0",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "new-york-age/1914-12-10/p8/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1914-12-11/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1914-12-11/p1/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-12-12/p1/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-defender/1914-12-12/p4/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-12-12/p5/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-12-12/p5/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "richmond-planet/1914-12-12/p8/a2",
+  "relevance": "mention",
+  "genre": "letter"
+ },
+ {
+  "id": "savannah-tribune/1914-12-12/p1/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-18/p5/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "cleveland-gazette/1914-12-19/p2/a4",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "denver-star/1914-12-19/p4/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1914-12-24/p2/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-25/p1/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-25/p1/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-25/p1/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-25/p1/a16",
+  "relevance": "mention",
+  "genre": "column"
+ },
+ {
+  "id": "baltimore-afro-american/1914-12-26/p8/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-12-26/p8/a7",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1914-12-26/p8/a8",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1914-12-26/p3/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1914-12-26/p3/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1914-12-26/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-12-26/p1/a10",
+  "relevance": "mention",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "washington-bee/1914-12-26/p1/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-12-26/p5/a6",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "washington-bee/1914-12-26/p5/a13",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1915-01-01/p2/a2",
+  "relevance": "mention",
+  "genre": "editorial"
+ },
+ {
+  "id": "baltimore-afro-american/1915-01-02/p1/a17",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1915-01-02/p1/a19",
+  "relevance": "no",
+  "genre": "news"
+ },
+ {
+  "id": "baltimore-afro-american/1915-01-02/p2/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1915-01-02/p1/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1915-01-02/p1/a11",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1915-01-02/p4/a17",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1915-01-02/p1/a0",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1915-01-02/p1/a1",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1915-01-02/p1/a14",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p1/a23",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p1/a25",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p2/a4",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p2/a0",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p2/a2",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p2/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "new-york-age/1915-01-07/p2/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "mcdowell-times/1915-01-08/p1/a5",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a0",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a1",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a2",
+  "relevance": "core",
+  "genre": "speech_sermon"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a3",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1915-01-09/p1/a9",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1915-01-09/p1/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1915-01-09/p1/a11",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "chicago-broad-ax/1915-01-09/p1/a12",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "denver-star/1915-01-09/p1/a1",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1915-01-09/p1/a14",
+  "relevance": "core",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1915-01-09/p3/a7",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "indianapolis-freeman/1915-01-09/p3/a13",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "philadelphia-tribune/1915-01-09/p8/a10",
+  "relevance": "mention",
+  "genre": "news"
+ },
+ {
+  "id": "savannah-tribune/1915-01-09/p4/a3",
+  "relevance": "mention",
+  "genre": "news"
+ }
+]

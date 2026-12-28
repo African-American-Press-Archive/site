@@ -1,0 +1,410 @@
+[
+ {
+  "id": "cleveland-gazette/1919-02-01/p3/a7",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "CLEVELAND Social and Personal",
+  "description": "Gazette's local-column jab that Roosevelt, though prominent, was no great man, since he never reversed the Brownsville discharge after the soldiers were shown innocent.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Brief item in a social column; same line quoted in New York Age roundup 1919-02-08"
+ },
+ {
+  "id": "new-york-age/1919-02-08/p7/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Negro Press on Roosevelt",
+  "description": "Black editors' tributes to the dead Roosevelt; Gazette and Plaindealer cite the Black Battalion discharge, Fortune calls it a mistake of judgment.",
+  "quote": "It is a significant fact that the bitterness caused by his dismissal of an entire battalion of race soldiers some years ago had, at the time of his death, almost entirely disappeared.",
+  "people": [
+   "Theodore Roosevelt",
+   "T. Thomas Fortune",
+   "Cleveland Gazette",
+   "Chicago Plaindealer"
+  ],
+  "event_date": "1919-01",
+  "notes": "Press-excerpt roundup; headline partly from OCR; continues in next article (Fortune quote)"
+ },
+ {
+  "id": "new-york-age/1919-02-08/p7/a10",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 1,
+  "headline": "",
+  "description": "Continuation of the Roosevelt obituary roundup: T. Thomas Fortune lists the Brownsville discharge order among Roosevelt's mistakes of judgment.",
+  "quote": "",
+  "people": [
+   "T. Thomas Fortune",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Fragment; completes the Fortune quote begun at end of preceding article"
+ },
+ {
+  "id": "cleveland-gazette/1919-03-01/p1/a13",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Roosevelt and Taft",
+  "description": "Oregon reader's letter praising the Gazette for keeping the truth about Foraker alive and condemning Roosevelt and Taft for persecuting the Black Battalion.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "OCR is rough; subheads include 'Lynched' and 'The Black Battalion'"
+ },
+ {
+  "id": "richmond-planet/1919-03-15/p5/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Senator Chamberlain's Protest",
+  "description": "Editorial arguing that the Army's Brownsville and Houston treatment of Black troops now reappears against white soldiers: wronging Black men ends up wronging whites.",
+  "quote": "",
+  "people": [
+   "George Chamberlain",
+   "John Mitchell"
+  ],
+  "event_date": "1919-03-10",
+  "notes": "Editorial page with masthead noise; Brownsville is the framing paragraph"
+ },
+ {
+  "id": "omaha-monitor/1919-03-29/p2/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Omaha editorial note saying Taft's White House hopes are doomed because Black voters remember his role in the Brownsville sentence he recommended to Roosevelt.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline is a neighboring church ad; Taft item begins before text starts"
+ },
+ {
+  "id": "new-york-age/1919-08-16/p7/a17",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Foraker and Roosevelt",
+  "description": "Cincinnati Union item saying Roosevelt later expressed deep regret over the Brownsville dismissals and reconciled with Foraker.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Credited to Cincinnati Union; headline from text; surrounded by ad copy"
+ },
+ {
+  "id": "cleveland-gazette/1919-09-13/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Gazette sarcasm tags Roosevelt as 'Brownsville' and Taft as 'Black Battalion' while mocking Black praise for Baker and Pershing.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Newton D. Baker"
+  ],
+  "event_date": "",
+  "notes": "Only the last lines are relevant; editorial page"
+ },
+ {
+  "id": "cleveland-gazette/1919-10-25/p2/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Roosevelt Memorial Association",
+  "description": "Editorial telling Black readers not to join the Roosevelt Memorial Association: he 'lynched' the innocent Black Battalion and persecuted Foraker.",
+  "quote": "The \"Negro\" who joins the Roosevelt Memorial Association or contributes to it in any way must have \"a cast-iron stomach.\"",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Same paragraph reprinted in Gazette 1919-11-01 local column; headline taken from the paragraph's subject"
+ },
+ {
+  "id": "cleveland-gazette/1919-11-01/p3/a7",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Repeat of the Gazette's call to shun the Roosevelt Memorial Association because of Brownsville and the persecution of Foraker.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Duplicate of the 1919-10-25 editorial paragraph, inside a long local-news column"
+ },
+ {
+  "id": "cleveland-gazette/1919-12-27/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dr. James E. Gregg Wrong",
+  "description": "Gazette rebuts a Hampton press release saying Americans love Roosevelt: many Black Americans, recalling Brownsville, do not.",
+  "quote": "",
+  "people": [
+   "James E. Gregg",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Brownsville only in closing paragraph"
+ },
+ {
+  "id": "cleveland-advocate/1920-04-10/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Harding's Texas Visit Under Lily-White Auspices Stirs Colored People",
+  "description": "Texas dispatch saying Harding's lily-white tour has angered Black Texans as nothing since Brownsville and Houston, contrasting him with Foraker.",
+  "quote": "Colored people here are also contrasting the action of Senator Harding, who was one time the chief lieutenant for the revered late Senator Foraker, coming South to aid our enemies.",
+  "people": [
+   "Warren G. Harding",
+   "Joseph B. Foraker",
+   "H. F. MacGregor"
+  ],
+  "event_date": "1920-04-05",
+  "notes": "Dispatch from Houston; headline reconstructed from subheads; continues on next article"
+ },
+ {
+  "id": "cleveland-advocate/1920-04-10/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Second part of the Texas dispatch: unrest among Black Texans since Brownsville, Waco and the Houston executions has deepened with Harding's lily-white visit.",
+  "quote": "",
+  "people": [
+   "Warren G. Harding",
+   "H. F. MacGregor"
+  ],
+  "event_date": "1920-04-05",
+  "notes": "Continuation of 1920-04-10 article; Brownsville in single sentence"
+ },
+ {
+  "id": "chicago-defender/1920-06-19/p1/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "G.O.P. Standard-Bearers",
+  "description": "Defender profile of Harding's nomination says he began under Foraker, whose friendship to Black Americans showed in the Brownsville case.",
+  "quote": "",
+  "people": [
+   "Warren G. Harding",
+   "Joseph B. Foraker",
+   "Calvin Coolidge",
+   "A. N. Fields"
+  ],
+  "event_date": "1920-06",
+  "notes": "OCR garbled (Foraker's name); Brownsville in one sentence of larger convention story"
+ },
+ {
+  "id": "cleveland-advocate/1920-07-24/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Johnson to Direct Colored Vote",
+  "description": "Report on GOP's Black bureau under Henry Lincoln Johnson, explaining why New York keeps him off: his 1908 speech declaring the Brownsville soldiers guilty.",
+  "quote": "",
+  "people": [
+   "Henry Lincoln Johnson",
+   "William H. Taft",
+   "Will Hays"
+  ],
+  "event_date": "1920-07-19",
+  "notes": "Headline garbled OCR; Brownsville is background in one paragraph"
+ },
+ {
+  "id": "new-york-age/1920-09-04/p2/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Archibald Humphrey",
+   "Constitution League"
+  ],
+  "event_date": "",
+  "notes": "Biographical sketch crediting a Constitution League man with restoring rights of Brownsville soldiers; passing credential"
+ },
+ {
+  "id": "cleveland-gazette/1920-09-11/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gazette backs Harding and Coolidge, ranking Harding second only to Foraker, whose Senate fight for the Black Battalion will live in memory.",
+  "quote": "",
+  "people": [
+   "Warren G. Harding",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; Brownsville invoked in one clause, used as a loyalty standard"
+ },
+ {
+  "id": "black-dispatch/1921-06-10/p6/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Taft's Elevation to the Supreme Court Opposed by Negroes",
+  "description": "ANP report that Black opposition to Taft as Chief Justice traces from the Brownsville Affair through his presidency.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Warren G. Harding"
+  ],
+  "event_date": "1921-06-10",
+  "notes": "ANP wire; also in Phoenix Tribune, Savannah Tribune and St. Louis Argus"
+ },
+ {
+  "id": "new-york-age/1921-06-11/p5/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Comment by the Age Editors",
+  "description": "Age notes that Taft's judicial temperament tried to prevent the sweeping injustice of Roosevelt's Brownsville action, tempering the case against him.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Single paragraph in a comment column; contrasts with other papers' hostility to Taft"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1921-06-25/p7/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Kenbridge Citizens Ask President Not to Appoint Taft",
+  "description": "Virginia citizens' petition to Harding against Taft as Chief Justice, citing the Brownsville discharge as proof he was never a friend.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Warren G. Harding",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1921-06",
+  "notes": "Petition reprinted with Journal and Guide clipping; Roosevelt claim of Taft's responsibility is as stated in text"
+ },
+ {
+  "id": "washington-tribune/1921-07-02/p8/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Taft Undesirable",
+  "description": "Editorial calling Taft undesirable as Chief Justice, dating opposition to the Brownsville incident and his pledge not to appoint Black officials.",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Warren G. Harding"
+  ],
+  "event_date": "",
+  "notes": "Text embedded in long editorial page; Taft piece near end; same ANP text as Black Dispatch story"
+ },
+ {
+  "id": "washington-tribune/1921-07-02/p8/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Taft Undesirable",
+  "description": "Garbled duplicate of the editorial opposing Taft for Chief Justice, tracing objection back to Brownsville.",
+  "quote": "",
+  "people": [
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled; duplicate of preceding item"
+ },
+ {
+  "id": "washington-bee/1921-10-01/p2/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "For Prof. Kerlin's Book",
+  "description": "Appeal to buy white ally Prof. Kerlin's book, holding up Foraker's last fight for the discharged soldiers as the model of costly white friendship.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Robert T. Kerlin"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; article starts mid-letter under unrelated ad text; ends in next item"
+ },
+ {
+  "id": "washington-bee/1921-10-01/p2/a9",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Close of the Kerlin appeal praising Foraker's final Senate fight for the shamefully dismissed Black soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Robert T. Kerlin"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding item; text mixed with a catarrh ad"
+ },
+ {
+  "id": "omaha-monitor/1922-01-27/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "In Behalf of the Twenty-Fourth Infantry",
+  "description": "Omaha notice of Attorney T. W. Bell's speaking tour to free imprisoned soldiers, tying their cause to the Brownsville riot.",
+  "quote": "",
+  "people": [
+   "T. W. Bell"
+  ],
+  "event_date": "1922-01",
+  "notes": "Text links Twenty-fourth Infantry prisoners (Houston) with Brownsville"
+ }
+]

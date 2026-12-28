@@ -1,0 +1,388 @@
+[
+ {
+  "id": "wisconsin-weekly-blade/1917-01-04/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Pummer City Co. 1911",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Calvary Baptist Church"
+  ],
+  "event_date": "",
+  "notes": "Sunday school sent to Lincoln Jubilee 1915; passing mention"
+ },
+ {
+  "id": "baltimore-afro-american/1917-01-06/p4/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William Pickens"
+  ],
+  "event_date": "",
+  "notes": "Review of Pickens's The New Negro, which has a chapter 'Fifty Years after Emancipation'; headline missing"
+ },
+ {
+  "id": "denver-star/1917-02-24/p2/a5",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Carl Diton",
+   "Coleridge Taylor"
+  ],
+  "event_date": "",
+  "notes": "Church notices; recital pieces first performed by Chicago Jubilee Chorus"
+ },
+ {
+  "id": "springfield-forum/1917-03-03/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Views of the Ethiopian Empire",
+  "description": "Report that J. H. Ballard showed lantern views of the 1915 Chicago Lincoln Jubilee, alongside Ethiopian and Egyptian views, at two churches in 1917.",
+  "quote": "",
+  "people": [
+   "J. H. Ballard"
+  ],
+  "event_date": "1917-02",
+  "notes": "Very short; headline OCR garbled"
+ },
+ {
+  "id": "iowa-bystander/1917-04-13/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "A Colored Boy Wins First Prize",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Stephen Sheats"
+  ],
+  "event_date": "",
+  "notes": "Boy won first prize at Half Century Negro Exposition in Chicago; passing mention"
+ },
+ {
+  "id": "plaindealer/1917-06-15/p4/a13",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Agents wanted",
+  "description": "Agent ad selling a Lincoln Jubilee Album of views of the 1915 Chicago Emancipation exposition, offered as a keepsake for every Black home.",
+  "quote": "",
+  "people": [
+   "Frey's Jobbing Agency"
+  ],
+  "event_date": "",
+  "notes": "Classified ad; embedded in Kansas correspondence"
+ },
+ {
+  "id": "washington-bee/1917-09-08/p5/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Women's Heritage",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Race Congress"
+  ],
+  "event_date": "",
+  "notes": "Pageant on progress in a half century of freedom planned for 1917 National Race Congress; forward-looking, not retrospective"
+ },
+ {
+  "id": "nashville-globe/1918-01-18/p5/a7",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Seeing the Golden West",
+  "description": "Travel narrative recalling a 1915 visit to the Chicago Lincoln Jubilee at the Coliseum, with Lincoln relics and Black-made exhibits.",
+  "quote": "",
+  "people": [
+   "Mrs. H. A. Boyd",
+   "National Baptist Publishing Board",
+   "Meharry Medical College"
+  ],
+  "event_date": "1915-09",
+  "notes": "Jubilee is one paragraph of a longer travelogue"
+ },
+ {
+  "id": "chicago-defender/1918-03-02/p2/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Bob Jackson Wins Over De Priest",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Bob Jackson",
+   "Oscar De Priest"
+  ],
+  "event_date": "",
+  "notes": "Jackson's record lists his bill appropriating $50,000 for the emancipation exposition"
+ },
+ {
+  "id": "wisconsin-weekly-blade/1918-05-02/p1/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Program, Wisconsin Day: Half Century Anniversary of Negro Freedom",
+  "description": "Printed program of Wisconsin Day at the 1915 Chicago exposition, listing speakers, music and children's operetta, run in 1918 amid a dispute over the state report.",
+  "quote": "",
+  "people": [
+   "Samuel Fallows",
+   "S. A. Cook",
+   "G. H. De Reef",
+   "Mrs. O. W. Horton"
+  ],
+  "event_date": "",
+  "notes": "Program only; context in companion article on the Commission report"
+ },
+ {
+  "id": "wisconsin-weekly-blade/1918-05-02/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Report of Commission To The Emancipation Celebration",
+  "description": "Editorial attacking Wisconsin's official report on the Chicago exposition as slighting Black speakers and slanting the record, a rare critical look back at the jubilee.",
+  "quote": "They savor of a deliberate attempt to belittle some things and unduly emphasize others.",
+  "people": [
+   "Wisconsin Commission",
+   "S. A. Cook",
+   "Philipp"
+  ],
+  "event_date": "",
+  "notes": "Mid-page insertion of a separate paragraph about lynching in text after article"
+ },
+ {
+  "id": "chicago-defender/1918-05-25/p5/a11",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Medill McCormick",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Medill McCormick"
+  ],
+  "event_date": "",
+  "notes": "McCormick profile; he helped secure Illinois appropriation for half-century celebration"
+ },
+ {
+  "id": "chicago-broad-ax/1918-07-13/p2/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hon. Medill McCormick Possesses All of the Qualifications",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Medill McCormick"
+  ],
+  "event_date": "",
+  "notes": "Campaign puffery; McCormick voted for half-century anniversary appropriation and served as commissioner"
+ },
+ {
+  "id": "chicago-broad-ax/1918-07-20/p2/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chicago Federation of Colored Women's Clubs Centennial",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. J. S. Porter"
+  ],
+  "event_date": "",
+  "notes": "Centennial exhibit by colored women's clubs; urges attendance since people missed seeing all of the Lincoln Jubilee"
+ },
+ {
+  "id": "omaha-monitor/1918-07-27/p4/a9",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The August Crisis",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Crisis contents note; Star of Ethiopia mention is a magazine cover/poem, not the pageant"
+ },
+ {
+  "id": "chicago-defender/1918-08-10/p12/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs to Host Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Samuel Fallows"
+  ],
+  "event_date": "",
+  "notes": "Centennial celebration; Bishop Fallows noted as Lincoln Jubilee Commission president"
+ },
+ {
+  "id": "chicago-broad-ax/1918-08-24/p1/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Medill McCormick",
+   "Edward F. Dunne"
+  ],
+  "event_date": "",
+  "notes": "Speaker introduced as 1913 state commissioner for fifty years of freedom celebration"
+ },
+ {
+  "id": "chicago-broad-ax/1918-09-07/p14/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Julius F. Taylor",
+   "William Sulzer",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Taylor recalls Governor Sulzer's $25,000 appropriation for 1913 fifty years of freedom celebration and Du Bois as chairman"
+ },
+ {
+  "id": "kansas-city-advocate/1919-01-03/p2/a6",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Kansas City Advocate",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Plans 1919 exhibit of Negro progress in fifty years of freedom tied to 300th anniversary of 1619; new commemoration, no back-reference to 1913-16"
+ },
+ {
+  "id": "chicago-broad-ax/1919-01-25/p1/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Col. Brewington",
+   "Archibald Carey"
+  ],
+  "event_date": "",
+  "notes": "Satirical swipe at Brewington and others for milking the Legislature in 1913 for fifty years celebration funds"
+ },
+ {
+  "id": "cleveland-advocate/1919-06-28/p8/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "To Honor Race at Centenary",
+  "description": "Announcement that Du Bois's pageant The Star of Ethiopia would be staged on Negro Day at the Columbus, Ohio, Methodist Centenary in July 1919.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "1919-07-07",
+  "notes": "Brief item among news briefs"
+ },
+ {
+  "id": "chicago-defender/1919-11-29/p18/a26",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. Wendell Gaskin"
+  ],
+  "event_date": "",
+  "notes": "Penman had exhibits at Lincoln Jubilee; passing mention"
+ },
+ {
+  "id": "chicago-defender/1920-02-14/p9/a13",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Challenge to America",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Thomas Wallace Swann"
+  ],
+  "event_date": "",
+  "notes": "Testimonial list names Thomas Wallace Swann as founder of Illinois Half-Century Exposition; passing mention"
+ },
+ {
+  "id": "black-dispatch/1920-04-16/p1/a7",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Climbing the Hill",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James Weldon Johnson"
+  ],
+  "event_date": "",
+  "notes": "Notes that James Weldon Johnson wrote poem 'Fifty Years' for the emancipation anniversary"
+ },
+ {
+  "id": "chicago-whip/1920-06-26/p6/a2",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "White Agitator Arrested",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Star Order of Ethiopia"
+  ],
+  "event_date": "",
+  "notes": "Unrelated Abyssinian mission group"
+ }
+]

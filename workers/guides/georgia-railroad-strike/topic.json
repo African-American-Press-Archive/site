@@ -1,0 +1,79 @@
+{
+  "slug": "georgia-railroad-strike",
+  "title": "The Georgia Railroad Strike of 1909",
+  "date_from": "1909-01-01",
+  "date_to": "1909-12-31",
+  "fts_queries": [
+    "\"Georgia Railroad\" strike",
+    "\"Georgia Railroad\" firemen",
+    "\"Georgia Railroad\" negro",
+    "\"negro firemen\"",
+    "\"colored firemen\"",
+    "\"white firemen\"",
+    "\"black firemen\"",
+    "\"Locomotive Firemen\"",
+    "firemen strike Augusta",
+    "firemen strike negro",
+    "firemen arbitration",
+    "Erdman firemen",
+    "\"Georgia Railroad\" arbitration",
+    "\"Georgia Railroad\" mob"
+  ],
+  "embed_queries": [
+    "White firemen on the Georgia Railroad strike against the employment of Negro firemen",
+    "Mobs drag colored firemen from engines along the line of the Georgia Railroad",
+    "The arbitration board decides the Negro firemen must receive the same wages as white firemen",
+    "Brotherhood of Locomotive Firemen demands that Negroes be removed from the engines",
+    "Colored firemen are being driven from the railroads of the South",
+    "The railroad strike in Georgia shows the white workingman's hatred of Negro labor",
+    "Negro locomotive firemen shot and killed by white men who want their jobs",
+    "Equal pay for Negro firemen means they will be replaced by white men"
+  ],
+  "anchor_terms": "firem|georgia railroad|locomotive|strike|arbitrat|erdman|brotherhood",
+  "tiers": [
+    {
+      "tier": "A",
+      "all": [
+        "georgia railroad|negro firem|colored firem|black firem|white firem|locomotive firem|firem[ae]n.{0,60}strik|strik.{0,60}firem[ae]n"
+      ]
+    },
+    {
+      "tier": "B",
+      "all": [
+        "firem[ae]n|engineer|locomotive|railroad|railway",
+        "negro|colored|race|white man|white men|strike|brotherhood"
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "key": "strike",
+      "label": "The strike, May 1909",
+      "from": "1909-01-01",
+      "to": "1909-06-06"
+    },
+    {
+      "key": "award",
+      "label": "Arbitration and the award, June–December 1909",
+      "from": "1909-06-07",
+      "to": "1909-12-31"
+    },
+    {
+      "key": "after",
+      "label": "Queen and Crescent and the full crew bills, 1910–1917",
+      "from": "1910-01-01",
+      "to": "1917-12-31"
+    },
+    {
+      "key": "aftermath",
+      "label": "Equal pay, the Labor Board and the Mississippi killings, 1918–1930",
+      "from": "1918-01-01",
+      "to": "1930-12-31"
+    }
+  ],
+  "period_screen_notes": {
+    "aftermath": "In this period the Georgia strike is over. Core items are pieces on the continuing campaign by white railroad brotherhoods to drive Black firemen, brakemen and trainmen off Southern railroads (later strikes such as the 1911 Queen and Crescent strike, shootings of Black firemen, union rules and contracts, the federal Railroad Administration and Labor Board), Black railroad workers' own organizations, and pieces that recall the 1909 Georgia strike. City fire departments are NOT the topic."
+  },
+  "triage_context": "In May 1909 white locomotive firemen on the Georgia Railroad, which ran from Augusta to Atlanta, struck to protest the company's use of Black firemen, whom it paid less and who sometimes held better runs by seniority. Along the line, white crowds attacked trains and pulled Black firemen from engines. Federal officials mediated under the Erdman Act, and the dispute went to an arbitration board, which ruled that Black firemen should be paid the same as whites. Many Black observers read equal pay as a device to replace them with white men. The strike was one episode in a long campaign by white railroad brotherhoods to push Black workers off Southern locomotives. Core: pieces about the strike, the mob violence, the arbitration and award, Black firemen's jobs and wages, editorials and letters on the meaning of the strike for Black labor, and later fights over Black firemen and trainmen. Mention: the strike named in passing. NOT the topic: city fire departments and their firemen (firefighters), other strikes that don't involve Black railroad workers, and the Georgia Railroad in unrelated news (accidents, excursions, schedules).",
+  "aftermath_years": 21
+}

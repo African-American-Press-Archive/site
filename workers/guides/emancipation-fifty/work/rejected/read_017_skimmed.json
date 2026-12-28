@@ -1,0 +1,390 @@
+[
+ {
+  "id": "mcdowell-times/1914-07-31/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Presbyterian editorial rebutting the Standard's fear that Richmond's Emancipation exposition would raise prejudice, arguing it will spur Black progress.",
+  "quote": "",
+  "people": [
+   "Afro-American Presbyterian",
+   "Charlotte Standard"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-article; headline missing; credited to Afro-American Presbyterian"
+ },
+ {
+  "id": "washington-bee/1914-08-08/p6/a8",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Didn't Mean That",
+  "description": "Giles B. Jackson explains his remark to Senator Martin that the exposition's backers sought no political office, while pressing for the $55,000 appropriation.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "Thomas S. Martin",
+   "Francis White"
+  ],
+  "event_date": "1914-07",
+  "notes": "Letter continues in page_text_after"
+ },
+ {
+  "id": "washington-bee/1914-08-22/p1/a4",
+  "relevance": "mention",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Resolutions",
+  "description": "",
+  "quote": "",
+  "people": [
+   "National Association of Colored Women"
+  ],
+  "event_date": "1914-08-08",
+  "notes": "NACW resolutions; one resolution endorses cooperation with the Illinois Commission on the 1915 Chicago half-century exposition; rest unrelated"
+ },
+ {
+  "id": "iowa-bystander/1914-10-30/p2/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Federal $55,000 appropriation for the Richmond emancipation-anniversary exposition goes to a Virginia-designated agent with no federal accounting required.",
+  "quote": "",
+  "people": [
+   "W. W. Warwick",
+   "Giles B. Jackson"
+  ],
+  "event_date": "1914-10",
+  "notes": "Embedded in miscellany column; relevant paragraphs mid-text"
+ },
+ {
+  "id": "twin-city-star/1914-11-20/p4/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "President Wilson Asked to Speak on Opening Day, July 4, 1915",
+  "description": "Delegation led by Giles B. Jackson invites President Wilson to open the Richmond exposition showing fifty years of Negro progress.",
+  "quote": "Should you accept this invitation we will show you the product of the race, which will be astounding.",
+  "people": [
+   "Giles B. Jackson",
+   "Woodrow Wilson",
+   "Negro Historical and Industrial Association"
+  ],
+  "event_date": "1914-11",
+  "notes": "Headline taken from text; preceded by unrelated joke; exposition location garbled (Fort Lee)"
+ },
+ {
+  "id": "colorado-statesman/1914-11-21/p1/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Woodrow Wilson",
+   "Giles B. Jackson",
+   "Judson W. Lyons"
+  ],
+  "event_date": "1914-11-11",
+  "notes": "Only the first short paragraph is relevant (Wilson promises to speak at Richmond); rest unrelated news"
+ },
+ {
+  "id": "iowa-bystander/1914-12-04/p2/a1",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Miscellany column on farming and NAACP; no relevant content seen"
+ },
+ {
+  "id": "mcdowell-times/1914-12-11/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Col. Giles B. Jackson Appeals to Negro Editors",
+  "description": "Jackson urges Black editors to publicize and support the 1915 Richmond emancipation exposition, citing the federal appropriation and the Industrial Advocate.",
+  "quote": "A failure to make this exposition what it should be would be a blunder over which the race will not be able to survive.",
+  "people": [
+   "Giles B. Jackson",
+   "Negro Historical and Industrial Association"
+  ],
+  "event_date": "1914-12",
+  "notes": "Headline from page_text_before; OCR noisy"
+ },
+ {
+  "id": "denver-star/1914-12-12/p5/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Emancipation Celebration",
+  "description": "",
+  "quote": "",
+  "people": [
+   "People's Sunday Alliance"
+  ],
+  "event_date": "1915-01-01",
+  "notes": "Brief local notice of 51st anniversary celebration; not fifty-year framing; mixed local-news column"
+ },
+ {
+  "id": "savannah-tribune/1914-12-26/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "President B. F. Allen to Be the Speaker",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Benjamin F. Allen"
+  ],
+  "event_date": "1914-12-31",
+  "notes": "Routine 52nd-anniversary celebration"
+ },
+ {
+  "id": "savannah-tribune/1915-01-02/p1/a1",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Benjamin F. Allen"
+  ],
+  "event_date": "1915-01-01",
+  "notes": "Routine 52nd-anniversary address"
+ },
+ {
+  "id": "savannah-tribune/1915-01-02/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation Parade Big Event",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Benjamin F. Allen"
+  ],
+  "event_date": "1915-01-01",
+  "notes": "Routine 52nd-anniversary celebration"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a1",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Willis O. Tyler"
+  ],
+  "event_date": "1915-01-01",
+  "notes": "Part of Tyler address; 52nd anniversary"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a2",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Willis O. Tyler"
+  ],
+  "event_date": "1915-01-01",
+  "notes": "Part of Tyler address; 52nd anniversary"
+ },
+ {
+  "id": "california-eagle/1915-01-09/p1/a0",
+  "relevance": "no",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Willis O. Tyler's Notable Address at Mt. Zion Church",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Willis O. Tyler"
+  ],
+  "event_date": "1915-01-01",
+  "notes": "Start of Tyler address; 52nd anniversary"
+ },
+ {
+  "id": "iowa-bystander/1915-01-15/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Governor George W. Clarke",
+  "description": "Iowa's governor recommends a state appropriation for the Chicago half-century celebration of Negro freedom, praising the race's progress since slavery.",
+  "quote": "Not in all the history of the world has any other people made the progress he has made in that time.",
+  "people": [
+   "George W. Clarke"
+  ],
+  "event_date": "1915-01",
+  "notes": "Quote is lightly paraphrased in OCR; headline from page_text_after context"
+ },
+ {
+  "id": "denver-star/1915-01-16/p4/a6",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "The Early Fight Against Slavery",
+  "description": "History of emancipation tied to Giles B. Jackson's Richmond fifty-years-of-freedom exposition, with timeline from German Quakers to the Thirteenth Amendment.",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "Abraham Lincoln"
+  ],
+  "event_date": "",
+  "notes": "Date errors in OCR text; headline in page_text_before"
+ },
+ {
+  "id": "metropolis-weekly-gazette/1915-01-29/p1/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Pastor's accounting of the Lincoln Memorial Society's 1912 fiftieth-anniversary celebration and the $1,504 debt he personally bore after it failed.",
+  "quote": "",
+  "people": [
+   "Lincoln Memorial Society"
+  ],
+  "event_date": "1912-08",
+  "notes": "Part of longer personal defense; paper/place of society unclear"
+ },
+ {
+  "id": "california-eagle/1915-02-06/p1/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Fifty Years of Freedom",
+  "description": "Los Angeles YMCA auxiliary organizes 300 participants for historical scenes depicting fifty years of Black progress.",
+  "quote": "",
+  "people": [
+   "Y.M.C.A. Woman's Auxiliary",
+   "T. A. Green"
+  ],
+  "event_date": "1915-02-09",
+  "notes": "Headline on record belongs to an unrelated Clansman story; notice's own headline is Fifty Years of Freedom"
+ },
+ {
+  "id": "denver-star/1915-02-06/p5/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Notice to the Public",
+  "description": "Colorado delegation seeks state appropriation for exhibits on Black advancement for the Chicago National Half-Century Anniversary.",
+  "quote": "",
+  "people": [
+   "James A. Washington"
+  ],
+  "event_date": "1915-02-09",
+  "notes": "Short item in city news column; headline is from an unrelated ad"
+ },
+ {
+  "id": "st-louis-argus/1915-02-12/p3/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "R. L. Logan",
+   "E. W. Major"
+  ],
+  "event_date": "1915-02",
+  "notes": "Notes Editor Logan's appointment to the Missouri commission for the Chicago Half Century of Freedom; gossip column"
+ },
+ {
+  "id": "california-eagle/1915-02-13/p4/a6",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Honoring the Memory of Lincoln",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Abraham Lincoln",
+   "Frederick Douglass"
+  ],
+  "event_date": "",
+  "notes": "Lincoln Day editorial citing 52 years; no fifty-year framing"
+ },
+ {
+  "id": "denver-star/1915-02-13/p4/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Rise in Capital of Old Dominion",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Giles B. Jackson",
+   "Maggie L. Walker",
+   "John Mitchell Jr."
+  ],
+  "event_date": "1915-02",
+  "notes": "Richmond Black banking piece; exposition only glancing (Jackson praised)"
+ },
+ {
+  "id": "new-york-age/1915-02-18/p1/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Many Notable Programs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Charles W. Anderson",
+   "James Weldon Johnson",
+   "J. Rosamond Johnson"
+  ],
+  "event_date": "1915-02",
+  "notes": "Lincoln Day programs; Johnson read his poem composed for the 1913 half-century of the Proclamation"
+ },
+ {
+  "id": "new-york-age/1915-02-18/p3/a3",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Yonkers society column; Lincoln-Douglass celebration, not fifty-year"
+ }
+]

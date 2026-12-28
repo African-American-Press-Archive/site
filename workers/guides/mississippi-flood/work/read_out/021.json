@@ -1,0 +1,378 @@
+[
+ {
+  "id": "negro-world/1927-06-25/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorial Opinion",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood mentioned only in passing (lynchings and peonage 'while the waters of the flood were still devastating'); headline taken from first paragraph is unrelated"
+ },
+ {
+  "id": "houston-informer/1927-07-09/p11/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Dr. Moton, Tuskegee Principal, Heads Negro Flood Relief Work",
+  "description": "ANP report of Louisiana Black insurance and fraternal leaders meeting with Moton in New Orleans to pledge support for Red Cross rehabilitation.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "A. L. Holsey",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled and interleaved with unrelated items; headline from page_text_before area"
+ },
+ {
+  "id": "amsterdam-news/1927-07-13/p12/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Red Cross Replies to Walter White",
+  "description": "Red Cross vice-chairman Fieser answers NAACP's Walter White on charges that planters used relief camps to hold Black refugees, promising field orders against forced detention.",
+  "quote": "",
+  "people": [
+   "James L. Fieser",
+   "Walter White",
+   "NAACP",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "Only first paragraph relevant; rest is unrelated lodge news"
+ },
+ {
+  "id": "omaha-monitor/1927-07-15/p1/a5",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "Education",
+  "description": "",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "",
+  "notes": "NAACP conference address; one sentence says peonage was carried out with armed guards and militia during the Mississippi flood"
+ },
+ {
+  "id": "baltimore-afro-american/1927-07-16/p4/a12",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Crackers Resented Commission Visit to Flood Camps",
+  "description": "Commission member's ANP account of inspecting Red Cross camps, finding armed militia and untrained local officials hostile to the Black advisory commission's visit.",
+  "quote": "A half dozen white militia men armed with rifles stood about the commissary as we approached.",
+  "people": [
+   "Albert Anderson",
+   "Colored Advisory Commission",
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "ANP dispatch; text cuts off mid-sentence, continuation not in neighbors; headline from page_text_before"
+ },
+ {
+  "id": "chicago-defender/1927-07-16/p1/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "See Attempt to Hide Facts as Committee Starts Flood Probe",
+  "description": "Ida B. Wells-Barnett on the Hoover Colored Commission, reporting her talk with Claude Barnett and charging that facts about the camps are being concealed.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Claude Barnett",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled and duplicated; text truncated after opening paragraph; refers to Hoover letter in the June 23 Defender"
+ },
+ {
+  "id": "amsterdam-news/1927-07-20/p11/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment naming members of the Colored Advisory Commission under Moton, appointed to investigate complaints and advise on Negro problems in flood areas.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "R. E. Jones",
+   "R. L. Holsey",
+   "J. S. Clark",
+   "C. A. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Fragment starts mid-article; rest of text is unrelated New Jersey social news; no real headline"
+ },
+ {
+  "id": "negro-world/1927-07-23/p6/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Millions of Fishes Stranded by Flood",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood effect on fish; nothing about Black people"
+ },
+ {
+  "id": "new-york-age/1927-07-23/p2/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Red Cross names three Black advisers (from Southern University, Rust College and USDA extension) to aid inter-racial cooperation in Louisiana, Mississippi and Arkansas reconstruction.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "L. M. McCoy",
+   "H. C. Ray",
+   "Red Cross",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-07-12",
+  "notes": "Headline in metadata is wrong (summer school item from page_text_before); continues in page_text_after"
+ },
+ {
+  "id": "new-york-age/1927-07-23/p4/a19",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "",
+  "description": "Reprint of a Miami paper's comment that peonage pervades Southern plantations and that flood refugees see the flood as a better emancipator than Lincoln.",
+  "quote": "Many of these Negro refugees consider the flood as a more effective emancipator than was Lincoln.",
+  "people": [
+   "Florida East Coast Dispatch"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; no headline; credited to Florida East Coast Dispatch (Miami)"
+ },
+ {
+  "id": "richmond-planet/1927-07-23/p2/a5",
+  "relevance": "mention",
+  "genre": "cartoon_caption",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Bridge Is Open",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mayor Thompson on Chicago waterways and flood control conference; no Black refugee content"
+ },
+ {
+  "id": "houston-informer/1927-08-06/p3/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Business League to Hear Fieser",
+  "description": "ANP item: Red Cross relief head Fieser invited by Moton to tell the National Negro Business League about the flood relief effort.",
+  "quote": "",
+  "people": [
+   "James L. Fieser",
+   "Robert R. Moton",
+   "National Negro Business League"
+  ],
+  "event_date": "1927-08",
+  "notes": "Headline taken from page header; names OCR-garbled"
+ },
+ {
+  "id": "houston-informer/1927-08-06/p6/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Colored Victims in Flooded Area Held in Bondage",
+  "description": "Dispatch on tenant farmers wiped out by the flood, sinking deeper into planter debt and peonage as relief is handled.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "OCR garbled; intermixed ads; dateline Louisiana"
+ },
+ {
+  "id": "inter-state-tattler/1927-09-16/p5/a11",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Harlem music shop record ad listing 'Back Water Blues' among blues records.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Record ad; flood song title only, performer not shown; no headline"
+ },
+ {
+  "id": "chicago-defender/1927-09-24/p3/a12",
+  "relevance": "mention",
+  "genre": "cartoon_caption",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Farmer's Weekly",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Photo caption: Chicago mayor Thompson returns from trip for flood relief; Black refugees not mentioned"
+ },
+ {
+  "id": "inter-state-tattler/1927-10-28/p5/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Morris Music Shop",
+  "description": "Harlem music shop record list including 'Back Water Blues' (blues fox trot).",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Record ad; flood song title only, performer not shown"
+ },
+ {
+  "id": "baltimore-afro-american/1927-12-17/p6/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mr. Coolidge",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "One-line criticism that Coolidge's message ignored peonage and mistreatment of Mississippi flood sufferers"
+ },
+ {
+  "id": "baltimore-afro-american/1927-12-24/p6/a4",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Do You Know?",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Flood control and 'flood of tears' metaphor only; Times-Picayune ads"
+ },
+ {
+  "id": "baltimore-afro-american/1927-12-31/p1/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Members of the Commission",
+  "description": "Photo caption naming members of Hoover's Colored Advisory Commission on flood rehabilitation, gathered at Tuskegee.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Claude A. Barnett",
+   "Bishop R. E. Jones",
+   "A. L. Holsey",
+   "J. S. Clark",
+   "L. M. McCoy",
+   "T. M. Campbell"
+  ],
+  "event_date": "",
+  "notes": "Headline in metadata is garbled; caption OCR is jumbled"
+ },
+ {
+  "id": "new-york-age/1927-12-31/p9/a8",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Washington, D. C.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Claude A. Barnett",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "One line: Moton, Holsey and Barnett of the flood commission in session with Hoover"
+ },
+ {
+  "id": "gary-colored-american/1928-01-05/p3/a11",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "NAACP"
+  ],
+  "event_date": "",
+  "notes": "NAACP branch report; New Orleans branch served as flood relief distributing agency and investigated peonage, reporting to Hoover. Headline wrong"
+ },
+ {
+  "id": "chicago-defender/1928-01-07/p6/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Year-in-review chronology with entries like 'Use troops in flood area to rescue farm hands' and Sugar Bowl flooding on April 23"
+ },
+ {
+  "id": "chicago-defender/1928-01-07/p6/a7",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Year-in-review chronology with entry 'At Greenville, Miss., flood sufferers are denied food'"
+ },
+ {
+  "id": "new-york-age/1928-02-11/p2/a7",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Negro History Week Is Being Observed",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Passing note on a USDA agent sent to assist colored flood sufferers in Mississippi and Louisiana"
+ },
+ {
+  "id": "amsterdam-news/1928-03-28/p3/a6",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Student debate on the press; mentions press role in flood relief and exposing peonage"
+ }
+]

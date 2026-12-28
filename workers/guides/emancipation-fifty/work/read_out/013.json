@@ -1,0 +1,395 @@
+[
+ {
+  "id": "cleveland-gazette/1913-10-04/p2/a6",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Celebration",
+  "description": "Cadiz, Ohio, Emancipation Day program where editor Harry C. Smith surveyed Black history and progress since 1863, with local white citizens attending.",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "W. H. Lucas",
+   "R. R. Beetham"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Headline taken from page_text_before; text is OCR-garbled; billed as fifty-first anniversary; same event as cleveland-gazette 1913-10-18 p2/a8"
+ },
+ {
+  "id": "colorado-statesman/1913-10-04/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Million Negroes Expected in New York on Oct. 22",
+  "description": "Announcement that the New York emancipation exposition commission has spent its $25,000 state appropriation and expects a million Black visitors to the armory opening.",
+  "quote": "",
+  "people": [
+   "William Sulzer",
+   "commission of nine Negroes"
+  ],
+  "event_date": "1913-10-22",
+  "notes": "Wire-style item"
+ },
+ {
+  "id": "indianapolis-freeman/1913-10-04/p1/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Dayton, Ohio",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1913-09-22",
+  "notes": "Dayton column describing a September 22 emancipation day program at the fair grounds; no fifty-year framing in the legible text"
+ },
+ {
+  "id": "indianapolis-freeman/1913-10-04/p7/a2",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negro Runner Makes Record",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Howard P. Drew"
+  ],
+  "event_date": "",
+  "notes": "Sports page items; mentions athletic games staged by the emancipation proclamation committee in Philadelphia; text begins with a patent-medicine ad"
+ },
+ {
+  "id": "philadelphia-tribune/1913-10-04/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Letter to the Public",
+  "description": "Harry W. Bass's letter closing the Philadelphia Emancipation Proclamation Celebration and Exposition, thanking organizations and the public; text also includes congress and Maryland Day notes.",
+  "quote": "",
+  "people": [
+   "Harry W. Bass",
+   "Philadelphia Emancipation Exposition"
+  ],
+  "event_date": "1913-09-30",
+  "notes": "Text mixes the exposition account with an Ambler social column; OCR garbled; 'fifteenth' is OCR for fiftieth"
+ },
+ {
+  "id": "richmond-planet/1913-10-04/p1/a21",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Letter to Hon. Theodore Roosevelt",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James R. Gillespie",
+   "Eastern Carolina Colored Fair Association",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1913-11",
+  "notes": "Letter inviting Roosevelt to speak at New Bern, N.C. fair combined with a celebration of fifty years of freedom; surrounded by wedding notices"
+ },
+ {
+  "id": "richmond-planet/1913-10-04/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "President Morris' Address",
+  "description": "Editorial praising Rev. E. C. Morris's National Baptist Convention address, quoting its tally of Black Baptist churches and schools after fifty years of freedom.",
+  "quote": "",
+  "people": [
+   "E. C. Morris",
+   "National Baptist Convention"
+  ],
+  "event_date": "",
+  "notes": "Continues in richmond-planet/1913-10-04/p4/a3; masthead date OCR-garbled as 1914"
+ },
+ {
+  "id": "richmond-planet/1913-10-04/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "President Morris' Address",
+  "description": "Closing portion of editorial on Morris's address, noting his recommendation of a 1915 Jubilee Celebration and a fifty-year Baptist progress statistics committee.",
+  "quote": "",
+  "people": [
+   "E. C. Morris",
+   "National Baptist Convention"
+  ],
+  "event_date": "",
+  "notes": "Continuation of richmond-planet/1913-10-04/p4/a1; headline taken from that piece; mostly the end of Morris quotation"
+ },
+ {
+  "id": "st-paul-appeal/1913-10-04/p3/a6",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Emancipation Celebration",
+  "description": "St. Paul Appeal-sponsored fiftieth anniversary celebration adopting resolutions protesting federal-department discrimination, thanking Senator Clapp for his inquiry, after a telegram from a Chicago pastor.",
+  "quote": "We the American citizens of Minnesota assembled at the Emancipation Celebration at St. Paul ... do earnestly protest against the unnecessary discrimination in the departments of the government at Washington, D. C.",
+  "people": [
+   "Moses E. Clapp",
+   "J. W. Harper",
+   "The Appeal"
+  ],
+  "event_date": "1913-09-30",
+  "notes": "Reprinted in Chicago Defender and Nashville Globe; OCR somewhat garbled"
+ },
+ {
+  "id": "tulsa-star/1913-10-04/p1/a15",
+  "relevance": "mention",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Captain T. D. Jackson",
+  "description": "",
+  "quote": "",
+  "people": [
+   "T. D. Jackson"
+  ],
+  "event_date": "1913-10-13",
+  "notes": "Speech excerpt on democracy and property ownership; ends with a notice of a week-long fiftieth anniversary program at Tulsa's First Baptist church from Oct. 13"
+ },
+ {
+  "id": "new-york-age/1913-10-09/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Exposition at 'Philly' Was a Dismal Failure",
+  "description": "Correspondent's harsh review of the Philadelphia emancipation exposition: few exhibits, poor planning, stranded state commissioners, and hope that the failure will teach the race.",
+  "quote": "The exhibit was a dismal, gloomy and disappointing failure and no honest person can use any other words in characterizing it.",
+  "people": [
+   "Philadelphia Emancipation Exposition"
+  ],
+  "event_date": "1913-10",
+  "notes": "Headline taken from text; continues in the next article; dateline 'Philadelphia, Va.' is an OCR error"
+ },
+ {
+  "id": "new-york-age/1913-10-09/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Exposition at 'Philly' Was a Dismal Failure",
+  "description": "Second part of the review of the Philadelphia exposition: no real exhibits, congresses overshadowed by evident failure, and commissioners complaining of poor arrangements.",
+  "quote": "",
+  "people": [
+   "Philadelphia Emancipation Exposition"
+  ],
+  "event_date": "1913-10",
+  "notes": "Continuation of new-york-age/1913-10-09/p1/a6; headline taken from that piece"
+ },
+ {
+  "id": "iowa-bystander/1913-10-10/p3/a0",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Afro-American Cullings",
+  "description": "Description of the Philadelphia emancipation exposition exhibits: inventions, a library of Black authors, a Liberty Bell model, and a working newspaper plant for the Emancipation News.",
+  "quote": "Simmons cast the exact model of the Liberty Bell, which is one of the first exhibits seen by visitors as they enter the grounds.",
+  "people": [
+   "S. R. Simmons",
+   "John Hayes",
+   "Emancipation News"
+  ],
+  "event_date": "1913-10",
+  "notes": "Reprinted in several papers; first part is the exhibition story, followed by unrelated filler items"
+ },
+ {
+  "id": "twin-city-star/1913-10-10/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Loyal Sons of Africa",
+  "description": "Notice of a new society of Black and African leaders, and of the directors of pageant, music and dance for the New York emancipation exposition.",
+  "quote": "",
+  "people": [
+   "John E. Bruce",
+   "Arthur A. Schomburg",
+   "Charles Burroughs",
+   "Daisy Tapley"
+  ],
+  "event_date": "1913-10",
+  "notes": "Exposition portion is the second half; first part concerns the society; headline from text"
+ },
+ {
+  "id": "chicago-defender/1913-10-11/p1/a5",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Suffrage League",
+  "description": "",
+  "quote": "",
+  "people": [
+   "John Mitchell Jr.",
+   "New England Suffrage League"
+  ],
+  "event_date": "1913-10-10",
+  "notes": "New England Suffrage League meeting protesting Washington segregation; mentions the fiftieth anniversary of emancipation only in passing"
+ },
+ {
+  "id": "philadelphia-tribune/1913-10-11/p4/a2",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "New Leaders Wanted",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Daniel A. Payne",
+   "B. T. Tanner",
+   "William Washington Browne"
+  ],
+  "event_date": "",
+  "notes": "Editorial on leadership opens by noting expositions marking fifty years of freedom, then turns to need for new leaders"
+ },
+ {
+  "id": "richmond-planet/1913-10-11/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation Jubilee at New Haven",
+  "description": "Account of New Haven's three-day emancipation jubilee exposition, with exhibits, a sociological conference and an oration by NAACP organizer Dr. M. C. B. Mason.",
+  "quote": "",
+  "people": [
+   "M. C. B. Mason",
+   "W. H. Ferris",
+   "NAACP"
+  ],
+  "event_date": "1913-09-26",
+  "notes": "Headline supplied from text; page headline 'From New York' is a column heading"
+ },
+ {
+  "id": "iowa-bystander/1913-10-17/p3/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Afro-American Cullings",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Miscellany column on Black education and wealth gains in the fifty years since emancipation, plus a note on a Philadelphia parade of Black progress"
+ },
+ {
+  "id": "twin-city-star/1913-10-17/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "All Ready for the Exposition",
+  "description": "Preview of the New York emancipation exposition's religious congress, arguing the Black church has been state, school and social center in the fifty years since Lincoln.",
+  "quote": "To the American freedman as to the wandering israelite the church has been the state.",
+  "people": [
+   "Negro church",
+   "New York Emancipation Exposition"
+  ],
+  "event_date": "1913-10-23",
+  "notes": "Continuation; headline from twin-city-star/1913-10-17/p1/a4; reprinted in Baltimore Afro-American"
+ },
+ {
+  "id": "twin-city-star/1913-10-17/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "All Ready for the Exposition",
+  "description": "Opening of a preview of the New York exposition's religious congress, comparing Jewish and Black histories; text starts with an unrelated Episcopal conference item.",
+  "quote": "",
+  "people": [
+   "New York Emancipation Exposition"
+  ],
+  "event_date": "1913-10-23",
+  "notes": "Article text is mostly an Episcopal church workers item; the exposition story begins at the end and continues in twin-city-star/1913-10-17/p1/a8"
+ },
+ {
+  "id": "baltimore-afro-american/1913-10-18/p1/a3",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dr. Grimke Speaks",
+  "description": "Continuation of Francis Grimke's 'Our Fifty Years of Freedom' address: measured progress, rising sensitivity to lost rights, and criticism of repressive laws and silent whites.",
+  "quote": "",
+  "people": [
+   "Francis J. Grimke"
+  ],
+  "event_date": "1913-10-17",
+  "notes": "Continuation of baltimore-afro-american/1913-10-18/p1/a2; headline from that piece; also covers conference business"
+ },
+ {
+  "id": "baltimore-afro-american/1913-10-18/p1/a2",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Dr. Grimke Speaks",
+  "description": "Rev. Francis Grimke's address 'Our Fifty Years of Freedom' weighing the race's educational and economic gains against persistent poverty and discrimination.",
+  "quote": "We are still poor; we still have to struggle to make ends meet in order to keep the wolf from the door, but there can be no doubt that we are better off than we were fifty years ago.",
+  "people": [
+   "Francis J. Grimke"
+  ],
+  "event_date": "1913-10-17",
+  "notes": "Continues in baltimore-afro-american/1913-10-18/p1/a3"
+ },
+ {
+  "id": "chicago-defender/1913-10-18/p4/a15",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "A Star or Two From a Brilliant Address by Rev. E. E. Lawrence",
+  "description": "Excerpts of a Black minister's address to a white Congregational council calling 1913 a jubilee year while arguing the nation's attitude toward the Negro has not changed.",
+  "quote": "The emancipation proclamation issued fifty years ago not only meant freedom to the slaves, but it also marked the turning point in the affairs of the civil war.",
+  "people": [
+   "E. E. Lawrence"
+  ],
+  "event_date": "1913-10",
+  "notes": "Headline is the deck from the text; begins with an unrelated subscriber letter; OCR garbled in places"
+ },
+ {
+  "id": "cleveland-gazette/1913-10-18/p2/a10",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Correspondents Wanted",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Newspaper wants ad plus a Lincoln 1863 letter quotation; no anniversary framing"
+ },
+ {
+  "id": "cleveland-gazette/1913-10-18/p2/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Lincoln Set Slaves Free",
+  "description": "Cadiz, Ohio, Black community's semi-centennial program with songs, speeches by Beetham and Harry C. Smith, ball game and roller skating; credited to the Cadiz Republican.",
+  "quote": "",
+  "people": [
+   "Harry C. Smith",
+   "W. H. Lucas",
+   "R. R. Beetham",
+   "B. S. Lee"
+  ],
+  "event_date": "1913-09-22",
+  "notes": "Reprinted from Cadiz (O.) Republican; same event as cleveland-gazette/1913-10-04/p2/a6"
+ }
+]

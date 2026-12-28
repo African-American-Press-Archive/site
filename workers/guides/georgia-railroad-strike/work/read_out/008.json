@@ -1,0 +1,394 @@
+[
+ {
+  "id": "baltimore-afro-american/1916-11-18/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph on the AFL's indifference to Black labor, citing the Georgia firemen's strike: no equal pay won, Black firemen still earn less.",
+  "quote": "",
+  "people": [
+   "American Federation of Labor"
+  ],
+  "event_date": "",
+  "notes": "Strike mention is one paragraph at start of text; headline in page_text_before is missing; follows Georgia strike recalled 'several years ago'"
+ },
+ {
+  "id": "st-louis-argus/1917-02-09/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negroes Manning Switch Engines",
+  "description": "Colored engineers, firemen and brakemen replace a striking white crew at a St. Louis steel plant, with officials promising the jobs are permanent.",
+  "quote": "",
+  "people": [
+   "Scullin-Gallagher"
+  ],
+  "event_date": "1917-02",
+  "notes": "Text also runs an unrelated Jim Crow courtroom story after it"
+ },
+ {
+  "id": "nashville-globe/1917-03-16/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Railroad Employees and the Threatened Strike",
+  "description": "Black railroad men in Nashville weigh the threatened 1917 brotherhood strike; a veteran Negro employee warns promotions during a strike will not outlast it.",
+  "quote": "",
+  "people": [
+   "Louisville and Nashville",
+   "Pullman porters"
+  ],
+  "event_date": "1917-03",
+  "notes": "Fragmentary; interleaved with other columns; headline missing"
+ },
+ {
+  "id": "nashville-globe/1917-03-16/p1/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Negro Railroad Employees and the Threatened Strike",
+  "description": "Continuation on Black engineers and firemen's ties to the Brotherhood and how the 1917 strike would unfold across Southern roads.",
+  "quote": "",
+  "people": [
+   "Brotherhood of Locomotive Engineers and Firemen",
+   "Louisville and Nashville"
+  ],
+  "event_date": "1917-03",
+  "notes": "Fragmentary, OCR garbled; continuation of another article; headline missing"
+ },
+ {
+  "id": "richmond-planet/1917-07-21/p14/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Gompers and the Negro Firemen",
+  "description": "Richmond Planet quotes a Florida Times-Union editorial attacking Gompers for opposing Black migration and for Black firemen's strike settlements, hailing a Southern paper's stand.",
+  "quote": "The crime alleged is that of seeking to earn an honest living by honest work.",
+  "people": [
+   "Samuel Gompers",
+   "Times-Union",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1917-07",
+  "notes": "Headline from preceding text lost; credited to the Jacksonville Times-Union"
+ },
+ {
+  "id": "plaindealer/1917-08-03/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Union Pacific Fair to Negroes",
+  "description": "Plaindealer praises the Union Pacific for promoting Black brakemen despite white brakemen's protests, and contrasts its fairness with Southern roads.",
+  "quote": "",
+  "people": [
+   "Union Pacific"
+  ],
+  "event_date": "",
+  "notes": "Only first paragraph relevant; rest is Fort Riley local news"
+ },
+ {
+  "id": "cleveland-gazette/1918-03-02/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Charges Discrimination",
+  "description": "Brotherhood of Firemen and Enginemen head says colored men filling vacated posts at lower wages; union's wage appeal attacks railroads for the color discrimination.",
+  "quote": "",
+  "people": [
+   "Timothy Shea",
+   "Brotherhood of Firemen and Enginemen"
+  ],
+  "event_date": "1918-03",
+  "notes": "Short brief"
+ },
+ {
+  "id": "st-louis-argus/1918-05-24/p1/a23",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Canadian Railroad to Import Negroes from the South",
+  "description": "Canadian road plans to bring Southern Black men to train as firemen because of wartime shortage, unsure how brotherhoods will react.",
+  "quote": "",
+  "people": [
+   "Pere Marquette Railroad",
+   "Michigan Central",
+   "Wabash"
+  ],
+  "event_date": "1918-05-15",
+  "notes": ""
+ },
+ {
+  "id": "baltimore-afro-american/1918-05-31/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Equal Pay for Colored Railroad Workers",
+  "description": "Editorial welcoming McAdoo's equal-pay order for Black railroad workers, recalling the Georgia strike ended with Black firemen kept at lower wages.",
+  "quote": "The Georgia Railroad strike was settled after it had been agreed to retain some colored firemen at a lower wage than that paid whites.",
+  "people": [
+   "William G. McAdoo"
+  ],
+  "event_date": "1918-05",
+  "notes": "Headline in text is for another article (Council of Defense); relevant paragraphs are in the middle"
+ },
+ {
+  "id": "philadelphia-tribune/1918-06-01/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "McAdoo Approves Wage Findings",
+  "description": "Director General McAdoo adopts wage commission findings including eight-hour day and equal pay for Negro firemen, trainmen and women.",
+  "quote": "",
+  "people": [
+   "William G. McAdoo",
+   "Railroad Wage Commission"
+  ],
+  "event_date": "1918-05-25",
+  "notes": "Headline Dates Back to January belongs to this item; OCR slightly garbled"
+ },
+ {
+  "id": "new-york-age/1918-06-08/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "An Equal Standard",
+  "description": "Editorial explaining that Southern roads paid Black firemen, trainmen and switchmen about two-thirds of white pay and hailing McAdoo's equal-pay ruling.",
+  "quote": "These laborers received about two-thirds of the wage paid to white labor in the same capacity.",
+  "people": [
+   "William G. McAdoo"
+  ],
+  "event_date": "1918-06",
+  "notes": ""
+ },
+ {
+  "id": "kansas-city-advocate/1918-09-20/p4/a0",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "chicago-defender/1918-11-30/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "To Northwestern Railroads",
+  "description": "Regional Railroad Administration order warning roads not to extend Black employment as firemen, hostlers, switchmen and brakemen or replace whites.",
+  "quote": "",
+  "people": [
+   "R. H. Aishton",
+   "United States Railroad Administration"
+  ],
+  "event_date": "1918-11-29",
+  "notes": "Only first lines; full order continues in page_text_after"
+ },
+ {
+  "id": "baltimore-afro-american/1918-12-13/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "McAdoo Not Advised",
+  "description": "NAACP publishes McAdoo's reply that he knew nothing of the Northwestern order barring wider Black employment as firemen, hostlers and switchmen.",
+  "quote": "",
+  "people": [
+   "John R. Shillady",
+   "W. G. McAdoo",
+   "R. H. Aishton",
+   "NAACP"
+  ],
+  "event_date": "1918-12-06",
+  "notes": ""
+ },
+ {
+  "id": "dayton-forum/1918-12-20/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "NAACP Letter to McAdoo",
+  "description": "Shillady thanks McAdoo for withdrawing the Northwestern order, and calls the brotherhoods' stand on Black employment un-American and indefensible.",
+  "quote": "We are aware, of course, of the attitude of railroad brotherhoods toward the employment of Negroes, an attitude which we declare to be un-American and indefensible.",
+  "people": [
+   "John R. Shillady",
+   "W. G. McAdoo",
+   "NAACP"
+  ],
+  "event_date": "1918-12-11",
+  "notes": "Headline missing; letter begins in page_text_before"
+ },
+ {
+  "id": "nashville-globe/1918-12-27/p5/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "McAdoo Withdraws Order",
+  "description": "Reports McAdoo rescinded a regional director's order restricting Black railroad jobs, after Ernest Attwell raised it, and links it to union agitation.",
+  "quote": "",
+  "people": [
+   "W. G. McAdoo",
+   "Ernest T. Attwell"
+  ],
+  "event_date": "1918-12",
+  "notes": ""
+ },
+ {
+  "id": "new-york-age/1919-01-25/p7/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Birth of a Nation"
+  ],
+  "event_date": "1919-01",
+  "notes": "Mentions Memphis railroad strike demanding removal of Black employees only briefly within labor warning column"
+ },
+ {
+  "id": "cleveland-gazette/1919-02-01/p2/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "That R. R. Strike at Memphis",
+  "description": "NAACP telegram protesting the Memphis switchmen's strike against Black co-workers; brotherhoods first objected to lower Black wages, now to equal wages.",
+  "quote": "Prior to Order No. 27 white brotherhood men objected to colored men because they receive less wages and that now they object to their receiving equal wages.",
+  "people": [
+   "NAACP",
+   "Walker D. Hines",
+   "William G. McAdoo"
+  ],
+  "event_date": "1919-01-20",
+  "notes": "Headline from text; OCR garbled; ad text at start; same telegram as Dallas Express items"
+ },
+ {
+  "id": "dallas-express/1919-02-01/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Director Walter D. Hines Called to Task on Memphis Strike",
+  "description": "NAACP wires Hines to maintain McAdoo's equal-wage Order 27 against Memphis strike by white men targeting Colored switchmen, noting brotherhoods bar Black members.",
+  "quote": "",
+  "people": [
+   "John R. Shillady",
+   "Walker D. Hines",
+   "NAACP"
+  ],
+  "event_date": "1919-01-20",
+  "notes": "Telegram text is partly cut by unrelated local news"
+ },
+ {
+  "id": "dallas-express/1919-02-01/p1/a14",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Hines Called in Memphis Strike",
+  "description": "Garbled duplicate of the NAACP telegram to Hines on Memphis switchmen strike and equal pay.",
+  "quote": "",
+  "people": [
+   "NAACP",
+   "John R. Shillady"
+  ],
+  "event_date": "1919-01-20",
+  "notes": "OCR badly garbled; duplicates Dallas Express item above"
+ },
+ {
+  "id": "omaha-monitor/1919-02-01/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Union Labor Fighting Negroes",
+  "description": "White switchmen on three Memphis roads walk out against the employment of Negro switchmen with white crews; more than 100 on strike.",
+  "quote": "",
+  "people": [
+   "Illinois Central",
+   "Yazoo and Mississippi Valley",
+   "St. Louis and San Francisco"
+  ],
+  "event_date": "1919-01-30",
+  "notes": ""
+ },
+ {
+  "id": "wisconsin-weekly-blade/1919-02-06/p1/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1919-02",
+  "notes": "Brief roundup item: Memphis switchmen end strike and return pending Railroad Administration review"
+ },
+ {
+  "id": "philadelphia-tribune/1919-02-08/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Dixon's Play Causes Strike",
+  "description": "Report that Birth of a Nation prompted Memphis white railroad yard workers to strike against Black switchmen, firemen and helpers.",
+  "quote": "",
+  "people": [
+   "Birth of a Nation"
+  ],
+  "event_date": "1919-02-02",
+  "notes": "OCR very garbled"
+ },
+ {
+  "id": "seattle-caytons-weekly/1919-02-22/p3/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "1919-01-11",
+  "notes": "Roundup paragraph: white switchmen at Nonconnah yards refuse to work with Black men; opening part of text is from preceding paragraph"
+ },
+ {
+  "id": "omaha-monitor/1919-07-03/p1/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Pioneer Organization of Colored Railway Workers Plan Program",
+  "description": "Officers of the Railroad Men's International Industrial Association, an organization of Black railway workers, meet to secure jobs and enforce Railroad Administration rulings.",
+  "quote": "",
+  "people": [
+   "R. L. Mays",
+   "Railroad Men's International Industrial Association"
+  ],
+  "event_date": "1919-07",
+  "notes": "Preceded by unrelated speech item; continues in page_text_after"
+ }
+]

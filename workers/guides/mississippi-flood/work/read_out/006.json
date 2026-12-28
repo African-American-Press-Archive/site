@@ -1,0 +1,401 @@
+[
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Beat Refugee with Gun",
+  "description": "Report from Louisiana that a white overseer struck a 19-year-old Black levee laborer, nearly provoking a mob, until National Guardsmen intervened; workers paid 20 cents an hour.",
+  "quote": "",
+  "people": [
+   "James Bohann",
+   "Block Turner"
+  ],
+  "event_date": "1927-06-09",
+  "notes": "OCR garbled; headline from text; dateline Gelismar (Gilsmar?), La.",
+  "id": "chicago-defender/1927-06-11/p2/a10"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Rising High Water Blues",
+  "description": "Paramount Records advertisement for Blind Lemon Jefferson's blues record inspired by the Mississippi flood, showing the flood's instant commercial and musical afterlife.",
+  "quote": "",
+  "people": [
+   "Blind Lemon Jefferson",
+   "Paramount Records"
+  ],
+  "event_date": "",
+  "notes": "Advertisement; also lists other records",
+  "id": "chicago-defender/1927-06-11/p7/a17"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Resume Cotton Planting in Stricken Districts as Flood Waters Recede",
+  "description": "Pacific Coast News Bureau report on Black farmers replanting cotton in mud without tools or stock, acreage flooded, and refugees returning in Arkansas and Missouri.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-06-10",
+  "notes": "Article continues in next item (a6); text interleaved with unrelated Tenth Cavalry Band and Louisville business items",
+  "id": "louisville-leader/1927-06-11/p1/a5"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mostly the continuation of the cotton-planting flood story (see a5) plus unrelated Tenth Cavalry Band item; no headline for flood part",
+  "id": "louisville-leader/1927-06-11/p1/a6"
+ },
+ {
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "New Orleans, La.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "U. N. I. A."
+  ],
+  "event_date": "",
+  "notes": "UNIA division report acknowledging donations to flood sufferers; fragment, continued from page 3",
+  "id": "negro-world/1927-06-11/p9/a9"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Brief editorial note welcoming Hoover's naming of R. R. Moton to head an advisory committee on colored refugee camps, citing stories of cruelty.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "R. R. Moton"
+  ],
+  "event_date": "",
+  "notes": "One paragraph in a column of editorial notes; no headline",
+  "id": "palmetto-leader/1927-06-11/p4/a1"
+ },
+ {
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Apathy",
+  "description": "Column note saying pressure over treatment of Black flood victims led Hoover to name a Moton-led committee for women and girls.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Era D. Bowles",
+   "Bishop R. E. Jones"
+  ],
+  "event_date": "",
+  "notes": "Flood item is the first paragraph of a mixed column; headline APATHY belongs to something else",
+  "id": "twin-city-herald/1927-06-11/p2/a7"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Modern Noah's Ark Refuses to Float",
+  "description": "Short item on Black residents near Parkin, Arkansas, who built an ark at their pastor's urging as the flood approached; it leaked and failed.",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Brief and wry; tone is gently mocking",
+  "id": "western-outlook/1927-06-11/p4/a4"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Flood Miseries Down Racial Barriers",
+  "description": "Report that white and Black refugees now share camps and mess lines, with Black women and children given places beside whites.",
+  "quote": "",
+  "people": [],
+  "event_date": "1927-06-17",
+  "notes": "Optimistic take on camp conditions; same story in Cleveland Gazette",
+  "id": "negro-star/1927-06-17/p1/a10"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Advisory Commission on Flood Is At Work",
+  "description": "Describes Moton's Colored Advisory Commission, its members and plan to visit all 25 Red Cross camps in Mississippi, Arkansas and Louisiana.",
+  "quote": "",
+  "people": [
+   "Robert R. Moton",
+   "Claude A. Barnett",
+   "Eva Bowles",
+   "Eugene Kinckle Jones",
+   "Red Cross",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-06",
+  "notes": "Spliced: id/headline is a Washington peonage item; the flood article is interleaved with page header text and member list in page_text_before; true headline recovered from header fragments",
+  "id": "omaha-monitor/1927-06-17/p1/a8"
+ },
+ {
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Governor Protests Redmond Appointment",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Dennis Murphree",
+   "S. D. Redmond",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-06-16",
+  "notes": "Mainly an Omaha school board letter; a short item on Governor Murphree's telegram against Redmond is spliced in and ends in page_text_after",
+  "id": "omaha-monitor/1927-06-17/p1/a5"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Benighted Mississippi",
+  "description": "Editorial ridiculing Mississippi's governor for protesting Hoover's naming of Black lawyer S. D. Redmond to the flood rehabilitation commission, when nearly 90 percent of sufferers are Black.",
+  "quote": "Since nearly 90 per cent of the flood sufferers are Negroes, and the work of rehabilitation is going to be a gigantic task, it would seem fitting that a man like Mr. Redmond should have a place upon the commission.",
+  "people": [
+   "Dennis Murphree",
+   "S. D. Redmond",
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Start of editorial in page_text_before",
+  "id": "omaha-monitor/1927-06-17/p2/a3"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Hoover Meets Advisory Flood Commission; Abuses To Be Corrected; Red Cross Helps",
+  "description": "ANP report on the Moton commission's findings to Hoover: abuses at Greenville and other camps blamed on local Red Cross committees, armed militia removal, and orders for correction.",
+  "quote": "In those camps where unfair treatment was met out, the commission placed the blame squarely on the shoulders of the local Red Cross committees.",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "James L. Fieser",
+   "Red Cross"
+  ],
+  "event_date": "1927-06-11",
+  "notes": "Opening split from the front-page headline; Kelly Miller Jr. item prepended; continues on 'No White Envoy' section; also in Amsterdam News, Afro-American, Houston Informer, St. Paul Echo",
+  "id": "seattle-enterprise/1927-06-17/p1/a17"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Mississippi Governor Opposes Flood Commission",
+  "description": "ANP report on Governor Murphree's telegram to Hoover protesting Black lawyer S. D. Redmond's appointment, noting about 80 percent of flood sufferers are Black.",
+  "quote": "",
+  "people": [
+   "Dennis Murphree",
+   "S. D. Redmond",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-06-16",
+  "notes": "Flood item is one of several short items in the text (Felton peonage story, a Georgia case, also precedes it); not the main topic of the id",
+  "id": "seattle-enterprise/1927-06-17/p1/a8"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Hoover Meets Advisory Flood Commission; Abuses To Be Corrected; Red Cross Helps",
+  "description": "Opening of the ANP report on Hoover hearing the flood commission's findings.",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-06-11",
+  "notes": "Only first sentence; the rest is unrelated Howard University news; full text is in the Seattle Enterprise a17 item",
+  "id": "seattle-enterprise/1927-06-17/p1/a14"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mississippians Run Amuck; Burn Two",
+  "description": "Continuation of Defender story saying thousands of Black Mississippians, including flood refugees, were heading North after a lynching in Alabama.",
+  "quote": "",
+  "people": [
+   "Walter Burley"
+  ],
+  "event_date": "1927-06",
+  "notes": "OCR garbled; continued from page 1; mixes several short items; flood tie is the exodus",
+  "id": "chicago-defender/1927-06-18/p2/a9"
+ },
+ {
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Back Water Blues",
+  "description": "OKeh Records advertisement for Lonnie Johnson's 'Back Water Blues' and 'South Bound Water', two flood songs.",
+  "quote": "",
+  "people": [
+   "Lonnie Johnson",
+   "OKeh Records"
+  ],
+  "event_date": "",
+  "notes": "Advertisement; very short",
+  "id": "chicago-defender/1927-06-18/p7/a4"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment charging that Mississippi relief favors whites over Blacks, with NAACP branches sending aid.",
+  "quote": "",
+  "people": [
+   "N. A. A. C. P."
+  ],
+  "event_date": "",
+  "notes": "OCR very garbled; text ends in unrelated filler",
+  "id": "houston-informer/1927-06-18/p2/a1"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "",
+  "description": "Associated Negro Press report on Governor Murphree's telegram opposing S. D. Redmond on the flood rehabilitation commission.",
+  "quote": "",
+  "people": [
+   "Dennis Murphree",
+   "S. D. Redmond",
+   "Herbert Hoover"
+  ],
+  "event_date": "1927-06-16",
+  "notes": "OCR badly garbled; mixed with filler items; same ANP story as other papers",
+  "id": "houston-informer/1927-06-18/p10/a0"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Important!",
+  "description": "Editorial denouncing a Greenwood report that Red Cross rations go to Black women only if they have no man and that Black men are conscripted to work.",
+  "quote": "",
+  "people": [
+   "Red Cross"
+  ],
+  "event_date": "",
+  "notes": "OCR heavily garbled; headline guessed from text; followed by unrelated Pickens review of Stoddard",
+  "id": "houston-informer/1927-06-18/p12/a2"
+ },
+ {
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Hoover Gains Knowledge",
+  "description": "ANP account of Hoover telling the Moton commission he saw the plantation tenant system as uneconomic and unfair and promising rehabilitation aid outside planters' control.",
+  "quote": "His efficient mind saw through the whole plantation, tenant and small land owner system.",
+  "people": [
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Red Cross",
+   "Joseph S. Clark"
+  ],
+  "event_date": "1927-06",
+  "notes": "Continues from the commission report; member list in page_text_after",
+  "id": "st-paul-echo/1927-06-18/p1/a20"
+ },
+ {
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Letters from Helena, Arkansas thanking St. Paul donors for clothing and shoes sent to flood refugees.",
+  "quote": "",
+  "people": [
+   "O. L. Moody",
+   "Lula S. Bryant",
+   "Mrs. R. F. Wilson"
+  ],
+  "event_date": "1927-06-08",
+  "notes": "Letters embedded in classified ads; thanks for boxes of clothing",
+  "id": "st-paul-echo/1927-06-18/p4/a3"
+ },
+ {
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Proof of the Pudding",
+  "description": "Editorial noting the NAACP's flood-area investigation turned up peonage and that Pickens would speak in St. Paul.",
+  "quote": "",
+  "people": [
+   "William Pickens",
+   "N. A. A. C. P."
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; flood part is one paragraph",
+  "id": "twin-city-herald/1927-06-18/p2/a6"
+ },
+ {
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The South's Fairness Explains It",
+  "description": "William Pickens column using Governor Murphree's telegram against Redmond to argue Black people must have a say in flood rehabilitation, since they will do the forced labor.",
+  "quote": "Negroes will do about all the hard, forced, conscripted labor of this rehabilitation; they must slave and sicken and die at it.",
+  "people": [
+   "William Pickens",
+   "Dennis Murphree",
+   "S. D. Redmond"
+  ],
+  "event_date": "",
+  "notes": "Also in Afro-American and Houston Informer; column mixed with unrelated items",
+  "id": "amsterdam-news/1927-06-22/p22/a13"
+ },
+ {
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The South's Fairness Explains It",
+  "description": "Garbled column-scan duplicate of Pickens' piece on Murphree's protest against Redmond.",
+  "quote": "",
+  "people": [
+   "William Pickens",
+   "Dennis Murphree"
+  ],
+  "event_date": "",
+  "notes": "OCR column-scrambled duplicate of a13 text; use a13 instead",
+  "id": "amsterdam-news/1927-06-22/p22/a12"
+ }
+]

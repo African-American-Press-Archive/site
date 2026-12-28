@@ -1,0 +1,90 @@
+{
+  "slug": "wells-barnett",
+  "title": "Ida B. Wells-Barnett in the Black Press, 1900–1930",
+  "date_from": "1900-01-01",
+  "date_to": "1930-12-31",
+  "fts_queries": [
+    "\"Ida B. Wells\"",
+    "\"Ida Wells\"",
+    "Wells-Barnett",
+    "\"Mrs. F. L. Barnett\"",
+    "\"Mrs. Ferdinand Barnett\"",
+    "\"Mrs. Ida Barnett\"",
+    "\"Ida B. Barnett\"",
+    "\"Mrs. Barnett\" Chicago",
+    "\"Mrs. Barnett\" lynching",
+    "\"Mrs. Barnett\" suffrage",
+    "\"Alfreda Barnett\"",
+    "\"Miss Alfreda\" Barnett",
+    "\"Negro Fellowship League\"",
+    "\"Fellowship League\" Chicago",
+    "\"Alpha Suffrage\"",
+    "\"Ida B. Wells Club\"",
+    "\"3234 Rhodes\"",
+    "\"3624 Grand\"",
+    "\"2830 State\"",
+    "\"F. L. Barnett\"",
+    "\"Ferdinand L. Barnett\""
+  ],
+  "embed_queries": [
+    "Mrs. Ida B. Wells-Barnett, the noted anti-lynching crusader, addressed the meeting",
+    "Mrs. Barnett went to Cairo to investigate the lynching and confronted the sheriff",
+    "The Negro Fellowship League reading room on State Street helps newcomers find work and lodging",
+    "Alpha Suffrage Club organized by Mrs. Barnett to get colored women to register and vote",
+    "Mrs. Wells-Barnett refused to march at the rear of the suffrage parade in Washington",
+    "Mrs. Barnett investigated the East St. Louis riot and the condition of the refugees",
+    "Mrs. Wells-Barnett went to Arkansas to aid the men condemned after the Elaine riot",
+    "Mrs. Ida B. Wells-Barnett is a candidate for state senator from the Third district",
+    "Miss Alfreda Barnett, daughter of Mrs. Ida B. Wells-Barnett, entertained at her home",
+    "Attorney F. L. Barnett and his wife, the well-known race woman, of Chicago"
+  ],
+  "anchor_terms": "wells|barnett|fellowship league|alpha suffrage|alfreda|3234 rhodes|3624 grand|2830 state",
+  "tiers": [
+    {
+      "tier": "A",
+      "all": [
+        "ida b\\.? wells|ida wells|wells.?barnett|negro fellowship league|alpha suffrage|ida b\\.? wells club|alfreda barnett|miss alfreda|3234 rhodes|3624 grand|2830 state|mrs\\.? (f\\.? ?l\\.?|ferdinand) barnett|mrs\\.? ida barnett|ida b\\.? barnett"
+      ]
+    },
+    {
+      "tier": "B",
+      "all": [
+        "barnett",
+        "chicago|lynch|club|suffrage|fellowship|probation|ferdinand|f\\. ?l\\.|race woman|clubwoman|women"
+      ]
+    }
+  ],
+  "periods": [
+    {
+      "key": "clubwoman",
+      "label": "Chicago clubwoman and crusader, 1900–1908",
+      "from": "1900-01-01",
+      "to": "1908-12-31"
+    },
+    {
+      "key": "fellowship",
+      "label": "Cairo, the NAACP and the Negro Fellowship League, 1909–1912",
+      "from": "1909-01-01",
+      "to": "1912-12-31"
+    },
+    {
+      "key": "suffrage",
+      "label": "Suffrage and politics, 1913–1916",
+      "from": "1913-01-01",
+      "to": "1916-12-31"
+    },
+    {
+      "key": "war",
+      "label": "War and East St. Louis, 1917–1919",
+      "from": "1917-01-01",
+      "to": "1919-12-31"
+    },
+    {
+      "key": "twenties",
+      "label": "Elaine, the clubs and a last campaign, 1920–1930",
+      "from": "1920-01-01",
+      "to": "1930-12-31"
+    }
+  ],
+  "triage_context": "Ida B. Wells-Barnett (1862–1931), journalist and anti-lynching crusader, lived in Chicago from 1895 with her husband, attorney Ferdinand L. Barnett. The press calls her Ida B. Wells, Mrs. Ida B. Wells-Barnett, Mrs. F. L. Barnett, Mrs. Barnett or Ida Barnett. Her daughter Alfreda Barnett also appears, and the family lived at 3234 Rhodes Avenue and later 3624 Grand Boulevard. Her organizations included the Ida B. Wells Club, the Negro Fellowship League (founded 1908, reading room and employment bureau at 2830 State Street) and the Alpha Suffrage Club (1913). Key episodes: the 1909 Cairo, Illinois lynching investigation; the founding of the NAACP; her refusal to march at the back of the 1913 Washington suffrage parade; her work as a probation officer; East St. Louis (1917); her protest of the Houston soldiers' executions and the Secret Service threat (1917); the 1919 Chicago riot; her campaign for the Elaine, Arkansas prisoners (1920–22); club and Republican women's politics; and her 1930 run for the Illinois state senate. Core: pieces where she, her family or her organizations are the subject or a principal actor, including her own writings and letters, reports of her speeches, and society items about her household. Mention: her name in a long list of attendees or officers. NOT the topic: other people named Barnett (especially Claude A. Barnett of the Associated Negro Press, from 1919, and other Mrs. Barnetts), other Wellses, and Ferdinand Barnett's legal or political work when she is not involved (count it as mention)."
+}

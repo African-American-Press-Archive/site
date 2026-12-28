@@ -1,0 +1,78 @@
+{
+ "amsterdam-news": {
+  "place": "New York, New York",
+  "title": "Amsterdam News"
+ },
+ "baltimore-afro-american": {
+  "place": "Baltimore, Maryland",
+  "title": "The Afro-American"
+ },
+ "california-eagle": {
+  "place": "Los Angeles, California",
+  "title": "California Eagle"
+ },
+ "chicago-broad-ax": {
+  "place": "Chicago, Illinois",
+  "title": "The Broad Ax"
+ },
+ "chicago-defender": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Defender"
+ },
+ "cleveland-gazette": {
+  "place": "Cleveland, Ohio",
+  "title": "The Gazette"
+ },
+ "dallas-express": {
+  "place": "Dallas, Texas",
+  "title": "Dallas Express"
+ },
+ "gary-american": {
+  "place": "Gary, Indiana",
+  "title": "Gary American"
+ },
+ "gary-colored-american": {
+  "place": "Gary, Indiana",
+  "title": "The Gary Colored American"
+ },
+ "houston-informer": {
+  "place": "Houston, Texas",
+  "title": "Houston Informer"
+ },
+ "louisville-leader": {
+  "place": "Louisville, Kentucky",
+  "title": "The Louisville Leader"
+ },
+ "negro-world": {
+  "place": "New York, New York",
+  "title": "The Negro World"
+ },
+ "new-york-age": {
+  "place": "New York, New York",
+  "title": "New York Age"
+ },
+ "omaha-monitor": {
+  "place": "Omaha, Nebraska",
+  "title": "The Monitor"
+ },
+ "palmetto-leader": {
+  "place": "Columbia, South Carolina",
+  "title": "The Palmetto Leader"
+ },
+ "seattle-enterprise": {
+  "place": "Seattle, Washington",
+  "title": "The Enterprise"
+ },
+ "st-paul-echo": {
+  "place": "St. Paul, Minnesota",
+  "title": "St. Paul Echo"
+ },
+ "twin-city-herald": {
+  "place": "Minneapolis, Minnesota",
+  "title": "Twin-City Herald"
+ },
+ "washington-tribune": {
+  "place": "Washington, D.C.",
+  "title": "Washington Tribune"
+ }
+}

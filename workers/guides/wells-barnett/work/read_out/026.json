@@ -1,0 +1,375 @@
+[
+ {
+  "id": "cleveland-gazette/1924-11-15/p2/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "POLITICAL PREPAREDNESS / ELECTED JUDGE",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Albert B. George"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett named only as earlier municipal judge election; Ida absent"
+ },
+ {
+  "id": "chicago-broad-ax/1924-12-27/p2/a12",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Mr. and Mrs. F. L. Barnett, Jr. in society list; the son, not Ida"
+ },
+ {
+  "id": "negro-star/1925-01-02/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; Ida absent"
+ },
+ {
+  "id": "st-louis-argus/1925-01-02/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; Ida absent"
+ },
+ {
+  "id": "washington-tribune/1925-01-03/p4/a9",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; Ida absent"
+ },
+ {
+  "id": "amsterdam-news/1925-01-21/p9/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; Ida absent"
+ },
+ {
+  "id": "cleveland-gazette/1925-01-24/p1/a16",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; Ida absent"
+ },
+ {
+  "id": "chicago-defender/1925-01-31/p2/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "GIVEN FAREWELL DINNER",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Attorney F. L. Barnett in a court case; Ida not involved; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1925-01-31/p3/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Ida B. Wells-Barnett Pleads for Prisoner's Parole",
+  "description": "Report that Ida B. Wells-Barnett appeared before the Joliet penitentiary parole board for Isaac Bond, convicted in a 1914 murder case.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Isaac Bond"
+  ],
+  "event_date": "1925-01",
+  "notes": "OCR garbled; headline absent; prisoner name garbled as Isaac Hands/Bond; text partly unreadable"
+ },
+ {
+  "id": "st-louis-argus/1925-02-06/p1/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; Ida absent"
+ },
+ {
+  "id": "chicago-broad-ax/1925-02-14/p3/a2",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lincoln celebration / Anthropological Society",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Anthropological Society"
+  ],
+  "event_date": "",
+  "notes": "Brief note she was once vice president of the Anthropological Society"
+ },
+ {
+  "id": "amsterdam-news/1925-04-22/p7/a0",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Black women biography paper; Ida not mentioned in text"
+ },
+ {
+  "id": "new-york-age/1925-05-02/p10/a8",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Stop Lynching League, Eleanor Johnson; Ida absent"
+ },
+ {
+  "id": "chicago-broad-ax/1925-07-04/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Republican rally",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Short talk at Republican rally"
+ },
+ {
+  "id": "amsterdam-news/1925-11-25/p9/a4",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "David E. Tobias, Agitator, Scholar and Former Editor, Dies in Poverty",
+  "description": "",
+  "quote": "",
+  "people": [
+   "David E. Tobias",
+   "Ida B. Wells"
+  ],
+  "event_date": "",
+  "notes": "Obituary says Tobias toured England and Scotland with Ida B. Wells in her lynching campaign"
+ },
+ {
+  "id": "chicago-broad-ax/1925-11-28/p2/a1",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "LARGELY ATTENDED COMMUNITY MEETING AT THE HOPE PRESBYTERIAN CHURCH",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Charles S. Deneen"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett named as first colored assistant State's Attorney (1896); Ida absent"
+ },
+ {
+  "id": "chicago-defender/1925-12-12/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Judge Frees Woman Beaten Severely by Jail Matron",
+  "description": "Ida B. Wells Club, alerted by Ida B. Wells-Barnett, pressed for dismissal of a county jail matron who had Theresa Allen beaten; judge freed Allen.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Ida B. Wells Club",
+   "Theresa Allen",
+   "Judge Thomas J. Lynch"
+  ],
+  "event_date": "1925-12",
+  "notes": "Some OCR garbling"
+ },
+ {
+  "id": "chicago-broad-ax/1925-12-26/p2/a10",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Entertainment",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett",
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Name in society gown list and guest list"
+ },
+ {
+  "id": "chicago-broad-ax/1925-12-26/p6/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Appomattox Club history",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett only as past president of Appomattox Club; Ida absent"
+ },
+ {
+  "id": "chicago-broad-ax/1926-01-02/p1/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Society reception",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett"
+  ],
+  "event_date": "",
+  "notes": "Name in society gown list"
+ },
+ {
+  "id": "chicago-broad-ax/1926-01-16/p2/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Douglass School Community Center",
+  "description": "Ida B. Wells-Barnett, as program committee chair, presided at the opening of the Douglass Community Center and invited community support.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Mosby",
+   "Douglass School"
+  ],
+  "event_date": "1926-01-11",
+  "notes": "Item is the second part of page 2 editorial column; headline taken from text"
+ },
+ {
+  "id": "wisconsin-enterprise-blade/1926-05-01/p1/a21",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Bessie Coleman Accident Fatal",
+  "description": "Brief notice of Bessie Coleman's funeral in Chicago noting Ida Wells Barnett would deliver one of the eulogies.",
+  "quote": "",
+  "people": [
+   "Bessie Coleman",
+   "Ida Wells Barnett"
+  ],
+  "event_date": "1926-05",
+  "notes": "Headline 'Accident Fatal'; Ida only in last line"
+ },
+ {
+  "id": "baltimore-afro-american/1926-05-15/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Bessie Coleman Funeral Draws 2,000 in Chicago",
+  "description": "Report that Ida Wells Barnett and Col. Otis B. Duncan gave eulogies at the Chicago funeral of aviator Bessie Coleman.",
+  "quote": "",
+  "people": [
+   "Bessie Coleman",
+   "Ida Wells Barnett",
+   "Otis B. Duncan"
+  ],
+  "event_date": "1926-05",
+  "notes": "Headline is photo caption; Ida in one sentence"
+ },
+ {
+  "id": "chicago-defender/1926-05-15/p2/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Chicago Pays Parting Tribute to \"Brave Bessie\" Coleman",
+  "description": "Funeral report with Mrs. Barnett as mistress of ceremonies, recalling Bessie Coleman's visit to her home to thank Chicago.",
+  "quote": "",
+  "people": [
+   "Bessie Coleman",
+   "Ida B. Wells-Barnett",
+   "Rev. H. K. Hill"
+  ],
+  "event_date": "1926-05",
+  "notes": "OCR very garbled; Barnett's role inferred from fragments; names garbled"
+ },
+ {
+  "id": "california-eagle/1926-07-30/p1/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "CALIFORNIA FEDERATION OF COLORED WOMEN'S CLUBS MAKE PREPARATIONS",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Name in list of expected delegates at Oakland convention"
+ }
+]

@@ -1,0 +1,420 @@
+[
+ {
+  "id": "portland-new-age/1907-01-12/p1/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Senate Compromise on Brownsville Investigation",
+  "description": "Wire digest of Foraker and Lodge nearing a compromise resolution for a Senate military affairs probe of the Brownsville affray, plus Slayden's bill to end Black enlistment.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Henry Cabot Lodge",
+   "Slayden",
+   "Culberson"
+  ],
+  "event_date": "1907-01-08",
+  "notes": "Headline is a date line; page_text_before unrelated. Starts mid-article; house appropriation items are not Brownsville."
+ },
+ {
+  "id": "portland-new-age/1907-01-12/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial siding with Foraker: Roosevelt exceeded his authority, discharged men without trial, and Brownsville authorities made no effort to arrest the real rioters.",
+  "quote": "It is no wonder that colored citizens generally—for they are citizens—and very many prominent white people too, regard this arbitrary act of the president as a great injustice to these soldiers and to the race.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continuation of editorial begun in a4; later paragraphs (Oregon legislature, railroads) are unrelated."
+ },
+ {
+  "id": "portland-new-age/1907-01-12/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial arguing the Brownsville shooting was likely staged with castoff uniforms and that testimony against Black soldiers is cheap in the South.",
+  "quote": "Any number of men down south could be procured to swear anything against a negro, whom they regard as of no more consequence and having no more rights than a lower animal.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Start of the same editorial as a5; opening sentence is tail of a Mississippi riot item; paper's own editorial."
+ },
+ {
+  "id": "richmond-planet/1907-01-12/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial column mocking Southern senators and Roosevelt's 'square deal' as Foraker presses for a board of inquiry for the dismissed soldiers.",
+  "quote": "They admittedly punished the innocent with the guilty, demanding that the whole criminal form of our procedure be reversed and that soldiers be required to prove themselves both innocent and guilty.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Culberson",
+   "Daniel",
+   "Slayden",
+   "Tillman"
+  ],
+  "event_date": "1907-01",
+  "notes": "Starts mid-paragraph (Foraker challenge sentence in page_text_before); ends with Hunnicut anecdote continued in next article."
+ },
+ {
+  "id": "richmond-planet/1907-01-12/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "PRESIDENT ROOSEVELT VINDICTIVE",
+  "description": "Editorial calling the order sending all Black regiments to the Philippines retaliation, and charging Roosevelt with a 'star chamber' probe and threatening vetoes.",
+  "quote": "President Roosevelt has not only punished innocent men in the companies dismissed from the service, but every colored soldier in the United States Army is made to feel the effect of this unjust decision.",
+  "people": [
+   "Theodore Roosevelt",
+   "Milton D. Purdy",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1907-01-05",
+  "notes": "Opens with end of prior editorial (Hunnicut anecdote); headline OCR 'VINDIC TIVE'; text cuts off, next piece 'President Roosevelt and His Policy'."
+ },
+ {
+  "id": "savannah-tribune/1907-01-12/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "LODGE IN BREACH: President's Bulwark in Senate Defends His Act in Discharging Negroes",
+  "description": "Report of Lodge's Senate speech separating the question of fact from the law of the president's power, with Foraker's rebuttal.",
+  "quote": "",
+  "people": [
+   "Henry Cabot Lodge",
+   "Joseph B. Foraker",
+   "Constitutional League"
+  ],
+  "event_date": "1907-01-07",
+  "notes": "Wire special; text truncated before Foraker's reply. Date '1806' in text is OCR for 1906."
+ },
+ {
+  "id": "washington-bee/1907-01-12/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "HE PLEASES THE SOUTH",
+  "description": "Editorial charging that sending Black troops to the Philippines is a bargain with the South and urging Black voters to defeat Lodge, Spooner and Roosevelt's heir.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Henry Cabot Lodge",
+   "John C. Spooner"
+  ],
+  "event_date": "",
+  "notes": "OCR badly garbled and partly duplicated; read carefully before quoting."
+ },
+ {
+  "id": "wisconsin-weekly-advocate/1907-01-17/p1/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "SPOONER STINGS TILLMAN HARDEST",
+  "description": "Report of Senator Spooner defending Roosevelt's power to dismiss the Black soldiers while sharply rebuking Tillman on the Senate floor.",
+  "quote": "",
+  "people": [
+   "John C. Spooner",
+   "Benjamin Tillman",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1907-01-15",
+  "notes": "Washington special; continues in next article ('Ingratitude')."
+ },
+ {
+  "id": "american-citizen/1907-01-18/p4/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Wire summary of Roosevelt's special message with exhibits, calling the soldiers 'midnight assassins', revoking the civil-employment bar, and Foraker's reply.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1907-01",
+  "notes": "Only first paragraph is Brownsville; rest (Peirce, seal lease) is unrelated. Reprinted per reprinted_in."
+ },
+ {
+  "id": "nashville-globe/1907-01-18/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "THE PRESIDENT AND THE SOLDIERS",
+  "description": "Editorial dissecting Purdy's report as one-sided evidence gathered for 'the chief prosecutor and executioner' Roosevelt, and objecting to proof-of-innocence re-enlistment.",
+  "quote": "The sworn statements made by the citizens of Brownsville... show that with time to think, the affiants have done all in their power to make evidence for the chief prosecutor and executioner, Mr. Theodore Roosevelt.",
+  "people": [
+   "Milton D. Purdy",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "",
+  "notes": "Continues in next article; first column text is masthead boilerplate."
+ },
+ {
+  "id": "plaindealer/1907-01-18/p1/a2",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Tillman's Speech",
+  "description": "Excerpts of Tillman's Senate speech blaming Roosevelt's order for Black social-equality claims, including his remark that Sgt. Mingo Sanders could not safely return to South Carolina.",
+  "quote": "Because the suspicion that might prevail as to who really did the killing would make it mighty unhealthy for him down there.",
+  "people": [
+   "Benjamin Tillman",
+   "Mingo Sanders",
+   "Joseph B. Foraker",
+   "Nelson",
+   "Money"
+  ],
+  "event_date": "1907-01",
+  "notes": "OCR noisy; short editorial intro then speech excerpts; headline not given; page_text_before is tail of another article."
+ },
+ {
+  "id": "plaindealer/1907-01-18/p1/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "TILLMAN VS. ROOSEVELT!",
+  "description": "Editorial mocking Roosevelt for revoking the civil-service bar on the discharged soldiers and for sharing ground with Tillman on his overstepping.",
+  "quote": "He has now discovered that he made a mistake in ordering that the dismissed soldiers of the Twenty fifth infantry should be forever barred from holding positions in the civil service.",
+  "people": [
+   "Theodore Roosevelt",
+   "Benjamin Tillman",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; subhead about Vardaman unrelated; continues in a1."
+ },
+ {
+  "id": "plaindealer/1907-01-18/p1/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial concluding Roosevelt is wrong, noting Texas and one Southern legislature endorsing him as proof, and that Foraker will not let up.",
+  "quote": "The president is wrong, and the American people know it Senator Foraker and that class of senators who for years have been fighting to uphold the constitution... know that he is wrong.",
+  "people": [
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Continuation of 'Tillman vs. Roosevelt!'; ends mid-sentence."
+ },
+ {
+  "id": "plaindealer/1907-01-18/p4/a15",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Resolution of a local Sunday Forum urging its congressman to back Roberts's bill to rehabilitate the dismissed soldiers, endorsed by lodges and societies.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Roberts",
+   "F. D. G. Harvey",
+   "Mary J. Dillard"
+  ],
+  "event_date": "1906-12-16",
+  "notes": "Locale not clear (Kansas/Oklahoma area); mostly local social items after the resolution; OCR garbled; congressman's name garbled."
+ },
+ {
+  "id": "indianapolis-freeman/1907-01-19/p4/a5",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Column noting that high-ranking Black office-holders have stayed silent on the discharge, with a defense of why silence was their only dignified course.",
+  "quote": "The only dignified and consistent attitude left for them, in this particular instance, was one of silence.",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Opening line likely a caption or fragment ('milk in the Brownsville cocoanut'); item begins after tail of an editorial favoring a congressional investigation; continues in page_text_after. Reprinted in Nashville Globe."
+ },
+ {
+  "id": "portland-new-age/1907-01-19/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial under a banner endorsing Foraker for president, describing Tillman's speech as hatred of Black citizenship while conceding Roosevelt erred at Brownsville.",
+  "quote": "He concedes that the president was wrong in discharging the colored troops at Brownsville, that it was wrong to punish men without giving them a chance to defend themselves.",
+  "people": [
+   "Benjamin Tillman",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Booker T. Washington"
+  ],
+  "event_date": "",
+  "notes": "Begins with masthead text; banner 'Our Candidate for President Joseph Benson Foraker of Ohio'; continues in next article."
+ },
+ {
+  "id": "portland-new-age/1907-01-19/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial continuing on Tillman, arguing white troops are as often disorderly yet never punished, and that such men are working toward race war.",
+  "quote": "",
+  "people": [
+   "Benjamin Tillman"
+  ],
+  "event_date": "",
+  "notes": "Continuation of preceding editorial; short."
+ },
+ {
+  "id": "richmond-planet/1907-01-19/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial backing Foraker's demand for a hearing, noting the Constitution gives no power to punish, and that Roosevelt's revocation of the civil-service bar admits error.",
+  "quote": "But when it comes to meting a penalty to 167 men for alleged offenses of ten or twenty of them, the moral sensibilities of the nation are shocked.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Milton D. Purdy"
+  ],
+  "event_date": "1907-01",
+  "notes": "Begins mid-article with Foraker quotation; text cut off at 'Swor...' and continues on page_text_after."
+ },
+ {
+  "id": "savannah-tribune/1907-01-19/p8/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Tillman Lambasts Roosevelt Anent Brownsville Affair",
+  "description": "Report of Tillman's violent Senate speech calling the discharge 'lynching' and blaming Roosevelt's treatment of Black men for the crisis.",
+  "quote": "The president's action in dismissing these men was nothing more nor less than lynching.",
+  "people": [
+   "Benjamin Tillman",
+   "Theodore Roosevelt",
+   "Booker T. Washington"
+  ],
+  "event_date": "1907-01",
+  "notes": "Subheads 'Wields His Pitchfork'; Washington wire; text ends mid-speech."
+ },
+ {
+  "id": "washington-bee/1907-01-19/p1/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Open letter to Cortelyou warning the Republicans that Black voters will oppose any Roosevelt nominee, citing the Afro-American Council's decision to back Foraker.",
+  "quote": "At a meeting of the Executive Committee of the Afro-American Council, held Thursday, January 10, it was unanimously decided to support Senator J. B. Foraker against the President.",
+  "people": [
+   "George B. Cortelyou",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "Afro-American Council",
+   "Benjamin Tillman"
+  ],
+  "event_date": "1907-01-10",
+  "notes": "Second half of the 'Open Letter: Some Cold Facts' piece (a0); also mentions transfer of Black troops to the Philippines."
+ },
+ {
+  "id": "washington-bee/1907-01-19/p1/a0",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "OPEN LETTER: SOME COLD FACTS",
+  "description": "Open letter to Postmaster General Cortelyou predicting Black voters will not support Roosevelt's chosen successor after the dismissal of the 25th Infantry companies.",
+  "quote": "The American people have enough of Rooseveltism.",
+  "people": [
+   "George B. Cortelyou",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continues in a1; OCR garbled; company letters misprinted (A, B, C for B, C, D)."
+ },
+ {
+  "id": "iowa-bystander/1907-01-25/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "ROOSEVELT AND BROWNSVILLE AFFAIR",
+  "description": "Moderate editorial faulting Black papers' extreme attacks on Roosevelt while agreeing he exceeded his authority and believing he acted in good faith.",
+  "quote": "We firmly believe that he has exceeded his authority in at least several instances, as time has already proven.",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Text begins with unrelated ads; Brownsville editorial starts at 'Editorials'; continues in a3."
+ },
+ {
+  "id": "iowa-bystander/1907-01-25/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial concluding that dismissal without trial endangers liberty, urging Roosevelt to revoke the order, and praising public men and dailies taking a manly stand.",
+  "quote": "Honest discussion and agitation is good, but gross misrepresentations and color cry ought not enter.",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Continuation of 'Roosevelt and Brownsville Affair'; trailing 'Cummins Inaugurated' is a new article."
+ },
+ {
+  "id": "iowa-bystander/1907-01-25/p2/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "Committee Will Begin Brownsville Investigation, Feb. 4",
+  "description": "Short wire item saying the Senate military affairs committee will begin Brownsville testimony Feb. 4, with Foraker conducting for the soldiers.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1907-02-04",
+  "notes": "Item is embedded in an article mostly on Senator Bailey charges (not relevant); OCR garbled."
+ },
+ {
+  "id": "iowa-bystander/1907-01-25/p5/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "ORDERS BROWNSVILLE PROBE",
+  "description": "Wire item reporting the Senate passed the compromise Foraker resolution authorizing a military affairs probe without questioning the president's act.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1907-01-22",
+  "notes": "Embedded in a general news roundup; the leading Buffalo storm text and other briefs are unrelated."
+ }
+]

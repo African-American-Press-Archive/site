@@ -1,0 +1,296 @@
+[
+ {
+  "id": "chicago-broad-ax/1908-09-05/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "William H. Taft and the Springfield Riot",
+  "description": "Detroit Informer editorial contrasting Taft's acquiescence in punishing Brownsville soldiers with no proof against the white Springfield rioters; argues the soldiers were probably innocent.",
+  "quote": "Not a single eye witness as to the guilt of the Colored soldiers at Brownsville, however, was ever produced.",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Credited to The Informer, Detroit; quotes Detroit News. Mostly about Springfield riot comparison."
+ },
+ {
+  "id": "chicago-broad-ax/1908-10-10/p2/a6",
+  "relevance": "core",
+  "genre": "interview",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Senator Foraker, in campaign-season interview, calls the discharge an unmatched injustice, says no self-respecting Black man can vote for Taft, and vows to renew his fight.",
+  "quote": "There was not a scintilla of evidence against these soldiers upon which the president could base his finding.",
+  "people": [
+   "Joseph B. Foraker",
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1908-10",
+  "notes": "Headline and start of interview are in page_text_before; text also contains a Republican-for-Bryan statement from an unrelated piece."
+ },
+ {
+  "id": "denver-star/1908-11-28/p1/a6",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Colorado Democratic congressman-elect Rucker's letter calling Roosevelt's Brownsville order despotic, saying Taft held it 36 hours, and vouching for the 25th Infantry's conduct at Fort Logan.",
+  "quote": "",
+  "people": [
+   "A. W. Rucker",
+   "Theodore Roosevelt",
+   "William H. Taft"
+  ],
+  "event_date": "1908-10-17",
+  "notes": "Second half of letter; first half is item denver-star/1908-11-28/p1/a5. Headline 'Colored Soldiers Good Neighbors' in neighbor."
+ },
+ {
+  "id": "denver-star/1908-11-28/p1/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colored Soldiers Good Neighbors; Pledged to Negroes for a Square Deal",
+  "description": "Democratic candidate Rucker's letter to the Negro Bryan-Kern bureau pledging to seek reopening of the Brownsville case if elected to Congress.",
+  "quote": "",
+  "people": [
+   "A. W. Rucker",
+   "C. W. Buord"
+  ],
+  "event_date": "1908-10-17",
+  "notes": "Headline from page_text_before; continues in next article."
+ },
+ {
+  "id": "chicago-broad-ax/1909-01-09/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial citing Conyers' repudiation of his supposed confession and the $15,000 detective contract, with Foraker's Senate attack on secret government investigation.",
+  "quote": "Shooting a man out of the dark, and in the back, is the most cowardly and indefensible procedure of which I have any conception.",
+  "people": [
+   "Boyd Conyers",
+   "Joseph B. Foraker",
+   "Luke Wright",
+   "William H. Taft",
+   "Oscar Reid",
+   "Oliver Wendell Holmes"
+  ],
+  "event_date": "1909-01",
+  "notes": "Beginning of piece is in page_text_before; Foraker quote ends in page_text_after, which also covers Holmes ruling on Oscar Reid. Text opens with OCR junk."
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-06/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "The Blackest Spot in President Roosevelt's Administration",
+  "description": "Detroit Informer editorial condemning Roosevelt's use of detectives and bogus confessions, and crediting Foraker's Jan. 12 speech with demolishing them.",
+  "quote": "The part played by the president is the blackest spot in his entire career, but not the only one.",
+  "people": [
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1909-01-12",
+  "notes": "Credited to The Informer, Detroit; trailing Lexington, Ky. item is unrelated."
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-06/p2/a2",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Senator J. B. Foraker's Brownsville Bill Passes Through Both Houses of Congress",
+  "description": "Account of the House debate passing Foraker's bill, with Rep. Hobson's speech that Roosevelt scattered the men and denied them any chance to prove innocence.",
+  "quote": "This action of the President prevented the establishment of the guilt of the guilty and prevented the innocent from establishing their innocence.",
+  "people": [
+   "Richard P. Hobson",
+   "William Sulzer",
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1909-03",
+  "notes": "Continued from page 1; headline included in text; continues in next item."
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-06/p2/a3",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Hobson's closing appeal for justice and the opening text of Senate Bill 5729 creating a court of inquiry for the discharged men.",
+  "quote": "Whether the heavens fall or the earth melt away, while we live let us be just.",
+  "people": [
+   "Richard P. Hobson",
+   "William Bourke Cockran",
+   "Adair"
+  ],
+  "event_date": "1909-03",
+  "notes": "Continuation of Foraker bill story; bill text continues in page_text_after."
+ },
+ {
+  "id": "denver-star/1909-03-06/p12/a0",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Albuquerquean Invited to Participate",
+  "description": "Committee's letter inviting subscribers to a national silver loving cup for Senator Foraker for his Brownsville fight, to be presented at Metropolitan A.M.E. Church.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "John W. Cromwell",
+   "Daniel Murray",
+   "James Washington"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Credited to Albuquerque Journal."
+ },
+ {
+  "id": "baltimore-afro-american/1909-03-13/p3/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Inaugural Week in Washington",
+  "description": "Washington column describing the Foraker loving cup (inscribed with companies B, C, D) and Black Washington's praise of Democrats who backed the Brownsville bill.",
+  "quote": "They ask no favors because they are Negroes, but only for justice because they are men.",
+  "people": [
+   "Joseph B. Foraker",
+   "Richard P. Hobson",
+   "William Sulzer",
+   "Bourke Cockran",
+   "Oliver Randolph"
+  ],
+  "event_date": "1909-03-06",
+  "notes": "Headline in record is a photo caption; text is fragmentary mid-column, mostly inaugural social news."
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-13/p2/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Tardy Justice for the Negro Soldiers",
+  "description": "Brief New York World editorial calling Senate passage of the relief bill tardy justice that cannot undo Roosevelt's injustice to innocent men.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1909-03",
+  "notes": "Credited to New York World; leading fragment is unrelated. Foraker loving cup news is in page_text_before as separate article."
+ },
+ {
+  "id": "chicago-broad-ax/1909-12-11/p2/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "Proof Convicts Negro Troopers",
+  "description": "Chicago Tribune dispatch reporting that the court of inquiry found bullet holes and traced the line of fire to the barracks, likely reviving the fight.",
+  "quote": "",
+  "people": [
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1909-12-09",
+  "notes": "Headline taken from body text; surrounded by unrelated jeweler ad and railway association item. Credited to Chicago Tribune."
+ },
+ {
+  "id": "chicago-broad-ax/1910-04-09/p2/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Findings of the Court",
+  "description": "Text of the Court of Inquiry's findings: soldiers did the shooting, officers failed, and only 14 men recommended for reinstatement; Foraker's denunciation follows.",
+  "quote": "Such a report is a greater disgrace to the American army than anything charged against this battalion of the Twenty-fifth infantry.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Schwan",
+   "Samuel B. M. Young",
+   "Joseph P. Fanger",
+   "Frank Natus"
+  ],
+  "event_date": "1910-04-06",
+  "notes": "Foraker reaction continues in page_text_after; trailing jokes unrelated. Companion story 'Blame Put on Officers' in page_text_before."
+ },
+ {
+  "id": "cleveland-gazette/1912-05-11/p2/a9",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "William H. Taft",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1912-05",
+  "notes": "OCR badly garbled; anti-Taft ministers' appeal for Roosevelt that cites Brownsville in passing."
+ },
+ {
+  "id": "denver-star/1912-07-20/p2/a2",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Platform declarations (headline wrongly Mme. Hackley's Recital)",
+  "description": "Resolutions thanking Foraker for his Brownsville fight, calling the discharge the blackest crime in army annals, and demanding Congress pass the Foraker soldier bill.",
+  "quote": "The blackest crime in the annals of our army.",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William H. Taft",
+   "W. M. Crane",
+   "Bulkeley"
+  ],
+  "event_date": "1912-07",
+  "notes": "Headline is for an unrelated recital item; resolutions begin in page_text_before; same text reprinted in four papers."
+ },
+ {
+  "id": "chicago-broad-ax/1912-10-12/p1/a9",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Fragment of a Roosevelt indictment charging he withheld the Brownsville decision until after the New York election.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Alexander Walters"
+  ],
+  "event_date": "1912-10",
+  "notes": "Fragmentary, interleaved with Bishop Walters bio; see companion article a8 for fuller text."
+ },
+ {
+  "id": "chicago-broad-ax/1912-10-12/p1/a8",
+  "relevance": "core",
+  "genre": "speech_sermon",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Bishop Walters' Chicago banquet speech for Wilson, quoting an attack on Roosevelt for holding back the Brownsville dismissal until after the Hughes election.",
+  "quote": "The name of Brownsville should be indelibly impressed upon the memory of every Negro voter in America.",
+  "people": [
+   "Alexander Walters",
+   "Theodore Roosevelt",
+   "Woodrow Wilson",
+   "Charles Evans Hughes",
+   "Richard T. Greener"
+  ],
+  "event_date": "1912-10",
+  "notes": "Article text interleaves banquet report with Brownsville quotation; Brownsville passage ends in page_text_after."
+ }
+]

@@ -1,0 +1,430 @@
+[
+ {
+  "id": "nashville-globe/1907-01-25/p1/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "",
+  "description": "Washington column on Senate Republicans seeking Roosevelt's help against the Blackburn resolution, with Roosevelt furious over Brownsville and suspecting corporate interests are behind it.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Blackburn",
+   "Lodge"
+  ],
+  "event_date": "1907-01",
+  "notes": "Headline missing; begins mid-article, continues in page_text_after"
+ },
+ {
+  "id": "nashville-globe/1907-01-25/p2/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Misrepresented",
+  "description": "Correction: the National Industrial Association denies it endorsed Roosevelt's dismissal of the Brownsville soldiers, despite dispatches saying so.",
+  "quote": "",
+  "people": [
+   "National Industrial Association of America",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01-18",
+  "notes": "Headline taken from page_text_before; text begins mid-sentence"
+ },
+ {
+  "id": "nashville-globe/1907-01-25/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "National Theatre",
+  "description": "Satirical editorial casting the Senate as a national theatre staging 'The Brownsville Affair and Its Sequel,' with Roosevelt, Taft, Tillman and Foraker as players.",
+  "quote": "The third act will be devoted to an investigation of the Brownsville affair. As to the fourth act there is some doubt. It may have its finale at the polls in 1908.",
+  "people": [
+   "Roosevelt",
+   "Taft",
+   "Tillman",
+   "Garlington",
+   "Blocksom",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; text starts after a line about Tennessee's legislature"
+ },
+ {
+  "id": "atlanta-independent/1907-01-26/p4/a9",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial defending the Republican senators' vote for the Foraker inquiry against a Democratic paper, and urging Black voters to use the ballot over both parties' heads.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Tillman",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01",
+  "notes": "Beginning of editorial lost; headline unknown; continues from a prior paragraph"
+ },
+ {
+  "id": "chicago-broad-ax/1907-01-26/p1/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Tillman Again on Exhibition",
+  "description": "Reprinted Richmond Times-Dispatch editorial mocking Tillman's racial harangue in the Senate debate over discharging the Twenty-fifth Infantry.",
+  "quote": "",
+  "people": [
+   "Tillman",
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01",
+  "notes": "Credited to Richmond Times-Dispatch; headline from page_text_before; follows Foraker resolution passage"
+ },
+ {
+  "id": "cleveland-gazette/1907-01-26/p2/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "The Gazette",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Tillman",
+   "Spooner",
+   "Foraker"
+  ],
+  "event_date": "",
+  "notes": "Editorial column of short items; Brownsville appears in two paragraphs (Foraker resolution, Columbus affray comparison); mostly masthead and other topics"
+ },
+ {
+  "id": "cleveland-gazette/1907-01-26/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Jubilant column crediting Foraker with winning the Senate inquiry, claiming his Jan. 17 speech cleared Companies B, C and D, and calling him the next president.",
+  "quote": "Great indeed is Ohio's senior senator, the Hon. Joseph Benson Foraker, the next president of the United States.",
+  "people": [
+   "Foraker",
+   "Companies B, C and D",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1907-01-17",
+  "notes": "Begins with an unrelated Alabama disfranchisement item; Brownsville in second and third paragraphs"
+ },
+ {
+  "id": "colorado-statesman/1907-01-26/p1/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Brief editorial defending Foraker's sincerity against Tillman's South Carolina politics.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Tillman"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; short clipping with N.Y. World and Seattle Republican material"
+ },
+ {
+  "id": "portland-new-age/1907-01-26/p4/a0",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Tillman and the Negroes",
+  "description": "Detroit News editorial on Tillman's Senate speeches during the Brownsville debate, warning of Southern race feeling and post-disfranchisement violence.",
+  "quote": "",
+  "people": [
+   "Tillman",
+   "Detroit News"
+  ],
+  "event_date": "1907-01",
+  "notes": "Credited to Detroit News; masthead text precedes; continues in page_text_after"
+ },
+ {
+  "id": "richmond-planet/1907-01-26/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Planet editorial using Tillman's Senate remarks to ask why Black soldiers were not treated like white regulars at Athens, Ohio, and what the fight has revealed about Roosevelt's 'square deal.'",
+  "quote": "One thing more has been done. It has shown the hollowness of Mr. Roosevelt's exploitation of 'a square deal.'",
+  "people": [
+   "Tillman",
+   "Roosevelt",
+   "Daniel",
+   "Vardaman",
+   "Jeff Davis"
+  ],
+  "event_date": "1907-01",
+  "notes": "Opening of piece is in page_text_before; continues after; headline field is a stray sentence"
+ },
+ {
+  "id": "savannah-tribune/1907-01-26/p1/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Bouquet for Teddy",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Southern Cotton Association",
+   "McCreary"
+  ],
+  "event_date": "1907-01",
+  "notes": "Cotton association convention story; Brownsville appears only in one resolution commending Roosevelt"
+ },
+ {
+  "id": "savannah-tribune/1907-01-26/p1/a2",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "President Is Rebuked",
+  "description": "News report on the Senate tabling the Mallory and Culberson resolutions endorsing Roosevelt's Brownsville discharge while passing Foraker's inquiry, read as a rebuke.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Mallory",
+   "Culberson",
+   "Tillman",
+   "Blackburn"
+  ],
+  "event_date": "1907-01-22",
+  "notes": "Washington special; headline from text"
+ },
+ {
+  "id": "savannah-tribune/1907-01-26/p8/a13",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "",
+  "description": "Telegram to Roosevelt reporting the Farmers' Union convention at Atlanta voted by rising vote to endorse the Brownsville discharges, on Tom Watson's motion.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Thomas R. Watson",
+   "Farmers' Union"
+  ],
+  "event_date": "1907-01",
+  "notes": "OCR joins this item to an unrelated robbery story; no headline"
+ },
+ {
+  "id": "springfield-forum/1907-01-26/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Brownsville Affair",
+  "description": "Weekly's moderate view: Roosevelt had legal authority to discharge the soldiers but was hasty and unwise to call them 'midnight assassins.'",
+  "quote": "",
+  "people": [
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Short"
+ },
+ {
+  "id": "wichita-searchlight/1907-01-26/p1/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial calling the Brownsville affair a political game, with Foraker's attack cast as a diversion from anti-trust reform by shifting to race.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01",
+  "notes": "Beginning is in page_text_before; unusual anti-Foraker take"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1907-01-28/p4/a15",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial reprint (N.Y. Sun) defending Foraker against charges of personal or political motives and stressing his demand for a trial of the soldiers.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Lodge",
+   "Taft",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01",
+  "notes": "First paragraph is an unrelated Jim Crow car item; continues as next article; credited to N.Y. Sun"
+ },
+ {
+  "id": "sedalia-weekly-conservator/1907-01-28/p4/a17",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Senator Foraker",
+  "description": "Concluding half of N.Y. Sun editorial: Foraker asked only for a trial and the facts, noting the Texas grand jury found no grounds to indict.",
+  "quote": "He has called for the facts, and for all of the facts.",
+  "people": [
+   "Foraker",
+   "McDonald"
+  ],
+  "event_date": "1907-01",
+  "notes": "Continuation of previous item; page contains ad OCR noise"
+ },
+ {
+  "id": "iowa-bystander/1907-02-01/p1/a5",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Washington correspondent's letter doubting the soldiers' guilt, citing 560 lynchings since 1901 to explain why Black Americans are so stirred.",
+  "quote": "",
+  "people": [
+   "Garlington",
+   "Roosevelt"
+  ],
+  "event_date": "1907-01",
+  "notes": "OCR badly garbled; headline '(Special to Bystander)'; continues into a wealth table"
+ },
+ {
+  "id": "muskogee-cimeter/1907-02-01/p4/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Notice asking readers who know the addresses of discharged Twenty-fifth Infantry soldiers to send them to Senator Foraker.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "",
+  "notes": "Short notice after unrelated Oklahoma politics; text begins mid-word"
+ },
+ {
+  "id": "plaindealer/1907-02-01/p2/a17",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editorial noting the irony of Tillman, hostile to Roosevelt and Black people, conceding a fair trial in the Brownsville case, likened to Paul's conversion.",
+  "quote": "Keep on, Brother Tillman, you remember Paul of Tarsus who went to Damascus to persecute the Christians.",
+  "people": [
+   "Tillman",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Embedded in a column of local notes; no headline"
+ },
+ {
+  "id": "atlanta-independent/1907-02-02/p5/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Letter from Massachusetts Defense Fund committee asking editors to urge readers to send addresses of discharged soldiers to Foraker for the Constitution League.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Constitution League",
+   "Massachusetts Defense Fund",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1907-01-28",
+  "notes": "Follows Atlanta social notes; continues in page_text_after; no headline"
+ },
+ {
+  "id": "portland-new-age/1907-02-02/p4/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Broke Up the Club",
+  "description": "Account of Roosevelt and Foraker clashing over Brownsville at the Gridiron Club dinner, spoiling the evening's merriment.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Gridiron Club"
+  ],
+  "event_date": "1907-01",
+  "notes": "Headline from page_text_before; Fulton item precedes"
+ },
+ {
+  "id": "new-york-age/1907-02-07/p4/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Oklahoma and Arkansas Threaten to Enact Bad Laws",
+  "description": "Afro-American Council secretary Jordan, after visiting Foraker, urges quick contributions for the soldiers' defense before the Senate investigation.",
+  "quote": "Let all differences of denomination or churches, past successes or failures of any racial organization be forgotten in this hour of our racial death grapple.",
+  "people": [
+   "Foraker",
+   "Jordan",
+   "Afro-American Council",
+   "Flipper",
+   "Whittaker",
+   "Dreyfus"
+  ],
+  "event_date": "1907-02-04",
+  "notes": "Appears in In the Public Eye column; OCR mixed; also covers Oklahoma and Arkansas laws; reprinted in Atlanta Independent, Nashville Globe, Washington Bee"
+ },
+ {
+  "id": "denver-star/1907-02-08/p1/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial hoping the Senate Brownsville investigation clears the soldiers and warning against bickering over credit to Foraker.",
+  "quote": "",
+  "people": [
+   "Foraker",
+   "Twenty-fifth Infantry"
+  ],
+  "event_date": "1907-02",
+  "notes": "Short editorial; headline missing"
+ },
+ {
+  "id": "atlanta-independent/1907-02-09/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial reserving judgment on Roosevelt's Brownsville action until the Foraker investigation reports, after a long discussion of miscegenation and the president.",
+  "quote": "",
+  "people": [
+   "Roosevelt",
+   "Foraker",
+   "Howell"
+  ],
+  "event_date": "1907-02",
+  "notes": "Mixed piece; Brownsville only in last paragraph; heading RACIAL INTEGRITY in page_text_after"
+ }
+]

@@ -1,0 +1,391 @@
+[
+ {
+  "id": "washington-tribune/1923-03-10/p7/a9",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Emancipation and the Freed in American Sculpture",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Kenyon Cox"
+  ],
+  "event_date": "",
+  "notes": "Serialized monograph on emancipation sculpture, written early 1913; notes no adequate representation yet at fifty years; not about the commemorations"
+ },
+ {
+  "id": "washington-tribune/1923-03-31/p7/a11",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Emancipation group by Meta Vaux Fuller",
+  "description": "Installment of an art monograph on Meta Vaux Fuller's emancipation sculpture shown at the Exposition, commissioned by the Emancipation Commission; recalls its hurried plaster execution.",
+  "quote": "",
+  "people": [
+   "Meta Vaux Fuller",
+   "Emancipation Commission"
+  ],
+  "event_date": "",
+  "notes": "Headline absent; series title from page_text_before. Exposition presumably the 1913 New York one but year not stated in this excerpt; continued"
+ },
+ {
+  "id": "negro-world/1923-12-01/p7/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "UNIA chapter ceremony; Star of Ethiopia is a UNIA emblem"
+ },
+ {
+  "id": "chicago-broad-ax/1924-04-05/p3/a3",
+  "relevance": "core",
+  "genre": "political_ad",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Vote for Jas. Hale Porter",
+  "description": "Campaign endorsement crediting candidate James Hale Porter with making the 1915 Half Century Exposition at the Coliseum possible.",
+  "quote": "",
+  "people": [
+   "James Hale Porter"
+  ],
+  "event_date": "1924-04-08",
+  "notes": "Brief; headline from page_text_before/own heading"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1924-06-07/p12/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chance to Exercise Power",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Clarkson",
+   "Robert Lincoln",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Recalls 1912 Clarkson letter urging a Robert Lincoln vote in commemoration of the emancipation semicentennial; about 1912 convention, not the jubilee events"
+ },
+ {
+  "id": "negro-world/1924-06-14/p15/a18",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Star of Ethiopia used metaphorically"
+ },
+ {
+  "id": "california-eagle/1924-08-15/p6/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Junior N.A.A.C.P. Meets Sunday, Aug. 24",
+  "description": "Los Angeles Junior NAACP announces it will take up staging Du Bois's Star of Ethiopia pageant, a later revival of the jubilee-era work.",
+  "quote": "",
+  "people": [
+   "Junior NAACP",
+   "W. E. B. Du Bois",
+   "Naida McCullough"
+  ],
+  "event_date": "1924-08-24",
+  "notes": ""
+ },
+ {
+  "id": "california-eagle/1924-08-27/p4/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Young People's N.A.A.C.P. meeting",
+  "description": "Report of a Los Angeles young people's NAACP meeting noting plans to stage Du Bois's Star of Ethiopia pageant; mostly Garvey debate.",
+  "quote": "",
+  "people": [
+   "Claude Hudson",
+   "Du Bois"
+  ],
+  "event_date": "1924-08-24",
+  "notes": "Pageant a minor item; headline missing"
+ },
+ {
+  "id": "california-eagle/1925-02-13/p6/a1",
+  "relevance": "no",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Lincoln and Douglass Days",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": ""
+ },
+ {
+  "id": "california-eagle/1925-02-13/p6/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Editorial column",
+  "description": "Editorial column congratulating Los Angeles Junior NAACP on its daring plan to stage Du Bois's Star of Ethiopia, predicting great racial value.",
+  "quote": "",
+  "people": [
+   "Junior NAACP",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "Pageant comment is first paragraph of a miscellany column"
+ },
+ {
+  "id": "california-eagle/1925-02-13/p6/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Los Angeles Junior N.A.A.C.P. to Stage Gigantic Race Play",
+  "description": "Announces the Los Angeles Junior NAACP's June staging of Du Bois's pageant, urging the city to match its earlier successes in New York, Philadelphia and Washington.",
+  "quote": "To the white world the pageant will be a tremendous revolution.",
+  "people": [
+   "W. E. B. Du Bois",
+   "Junior NAACP"
+  ],
+  "event_date": "1925-06",
+  "notes": "Reference to earlier productions is in page_text_after"
+ },
+ {
+  "id": "california-eagle/1925-02-20/p1/a7",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 1,
+  "headline": "A Paper with a Heart and Soul",
+  "description": "Letter from Noah D. Thompson enclosing a check for the Star of Ethiopia guarantee fund, hoping the pageant follows Roland Hayes's triumph.",
+  "quote": "",
+  "people": [
+   "Noah D. Thompson",
+   "Roland Hayes"
+  ],
+  "event_date": "1925-02-18",
+  "notes": "Date in letter garbled as 1955; headline belongs to adjacent item"
+ },
+ {
+  "id": "california-eagle/1925-02-20/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Star of Ethiopia pageant: cast and guarantee fund",
+  "description": "Los Angeles pageant committee appeal for guarantee-fund subscribers, hoping the city shows the enthusiasm of New York, Washington and Philadelphia productions.",
+  "quote": "",
+  "people": [
+   "Junior NAACP"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; story continues from item a5; overlaps same-issue items"
+ },
+ {
+  "id": "california-eagle/1925-02-20/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Junior N.A.A.C.P. Issues First Call for Talent, 1000 Needed",
+  "description": "Casting call for 500 to 1,000 participants in Los Angeles staging of Du Bois's Star of Ethiopia, describing its dances, music and scenes.",
+  "quote": "",
+  "people": [
+   "Fay Jackson",
+   "W. E. B. Du Bois",
+   "Junior NAACP"
+  ],
+  "event_date": "1925-06",
+  "notes": ""
+ },
+ {
+  "id": "st-louis-argus/1925-02-27/p10/a10",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Squibbs",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Junior NAACP",
+   "William Still"
+  ],
+  "event_date": "",
+  "notes": "One sentence on the pageant within a music-news column"
+ },
+ {
+  "id": "chicago-broad-ax/1925-02-28/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hon. William Sulzer, As Governor in 1913, Signed Bill Creating the Fifteenth Regiment",
+  "description": "Recalls that Governor Sulzer signed bills in 1913 including a New York commission to celebrate the Fifty Years of Freedom exposition.",
+  "quote": "",
+  "people": [
+   "William Sulzer"
+  ],
+  "event_date": "1913",
+  "notes": "Mostly about Fifteenth Regiment and Sulzer's friendship; jubilee commission is one clause; headline very long"
+ },
+ {
+  "id": "california-eagle/1925-03-06/p6/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Star of Ethiopia Backed by Citizens of Los Angeles; Studio Tea",
+  "description": "Report on Los Angeles pageant fundraising, a studio tea, and a mass meeting for Du Bois's Star of Ethiopia.",
+  "quote": "",
+  "people": [
+   "Juanita N. Ellsworth",
+   "Junior NAACP",
+   "C. A. Spear-Bass"
+  ],
+  "event_date": "1925-03-08",
+  "notes": "Dollar figure OCR-garbled"
+ },
+ {
+  "id": "california-eagle/1925-03-13/p1/a3",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Young People Hold Mass Meeting",
+  "description": "Mass meeting for the Los Angeles Junior NAACP's Star of Ethiopia, with editor Mrs. Bass stressing youth and white-press recognition.",
+  "quote": "",
+  "people": [
+   "Fay Jackson",
+   "C. A. Bass",
+   "Junior NAACP"
+  ],
+  "event_date": "1925-03-08",
+  "notes": "Mixed church-news column follows"
+ },
+ {
+  "id": "california-eagle/1925-03-20/p5/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "What Is a Pageant?",
+  "description": "Explainer defining a pageant and noting the Star of Ethiopia is one, with Junior NAACP meeting notices.",
+  "quote": "",
+  "people": [
+   "Junior NAACP"
+  ],
+  "event_date": "",
+  "notes": "Mixed notices; weak"
+ },
+ {
+  "id": "california-eagle/1925-03-20/p6/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Star of Ethiopia Moving Forward",
+  "description": "Short report that planning for the Junior NAACP's June staging of Du Bois's pageant is moving ahead with growing patron lists.",
+  "quote": "",
+  "people": [
+   "W. E. B. DuBois",
+   "Junior NAACP"
+  ],
+  "event_date": "",
+  "notes": "Fragmentary, OCR duplicated"
+ },
+ {
+  "id": "california-eagle/1925-04-03/p5/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "What Is a Pageant?",
+  "description": "Social-column explainer defining a pageant and calling the Star of Ethiopia one, ahead of the Los Angeles staging.",
+  "quote": "",
+  "people": [
+   "Junior NAACP"
+  ],
+  "event_date": "",
+  "notes": "Headline missing; fragmentary; duplicates item a12"
+ },
+ {
+  "id": "california-eagle/1925-04-10/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Notice for Musicians",
+  "description": "Notice calling musicians to an orchestra meeting for the Star of Ethiopia pageant.",
+  "quote": "",
+  "people": [
+   "Naida McCullough"
+  ],
+  "event_date": "1925-04-18",
+  "notes": "Within miscellany column"
+ },
+ {
+  "id": "california-eagle/1925-04-10/p4/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Rehearsals for Pageant Begun",
+  "description": "Du Bois and casting director Henry Burroughs will personally direct the Los Angeles Star of Ethiopia, to be staged probably at Hollywood Bowl.",
+  "quote": "",
+  "people": [
+   "W. E. B. Du Bois",
+   "Henry Burroughs"
+  ],
+  "event_date": "1925-06",
+  "notes": "Headline taken from text; preceded by fashion column"
+ },
+ {
+  "id": "california-eagle/1925-04-10/p4/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Who's Who in the Production Pageant: Miss Naida McCullough",
+  "description": "Profile of Naida McCullough, who supervises the musical score for the Los Angeles Star of Ethiopia.",
+  "quote": "",
+  "people": [
+   "Naida McCullough",
+   "W. E. B. Du Bois"
+  ],
+  "event_date": "",
+  "notes": "OCR garbled; first of a series"
+ },
+ {
+  "id": "baltimore-afro-american/1925-04-11/p5/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "To Stage DuBois Pageant",
+  "description": "Brief note that Du Bois will direct his Star of Ethiopia in Los Angeles in June at Hollywood Bowl.",
+  "quote": "",
+  "people": [
+   "W. E. B. DuBois",
+   "Junior NAACP"
+  ],
+  "event_date": "",
+  "notes": "Brief item in theatrical gossip column"
+ }
+]

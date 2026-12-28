@@ -1,0 +1,277 @@
+[
+ {
+  "id": "chicago-defender/1929-06-22/p4/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Greenville Is on Verge of Another Flood",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Greenville"
+  ],
+  "event_date": "",
+  "notes": "June 1929 levee threat at Greenville; recalls the city's earlier inundation (OCR gives 1827, i.e. 1927); mixed with unrelated West Virginia item"
+ },
+ {
+  "id": "chicago-defender/1929-08-03/p6/a18",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "When the Levee Breaks",
+  "description": "Columbia Records ad for Kansas Joe and Memphis Minnie's 'When the Levee Breaks', a blues record about the flood.",
+  "quote": "",
+  "people": [
+   "Kansas Joe",
+   "Memphis Minnie"
+  ],
+  "event_date": "",
+  "notes": "Record ad; article text is an unrelated carnival item, ad text sits in page_text_after; OCR garbled"
+ },
+ {
+  "id": "baltimore-afro-american/1929-08-10/p3/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Church Must Save Negro or Lose Its Own Soul",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Welfare A. Battle"
+  ],
+  "event_date": "",
+  "notes": "Welfare Battle's list of what discourages Black Southerners starts with boll weevil and floods, apparently noting flood relief did not reach Negro sufferers; text cut off by ad OCR"
+ },
+ {
+  "id": "chicago-defender/1929-10-12/p4/a3",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover"
+  ],
+  "event_date": "",
+  "notes": "Article (Hoover and the Negro, likely a defense of Hoover) mentions his flood relief role in passing; text starts mid-article"
+ },
+ {
+  "id": "houston-informer/1930-03-29/p1/a10",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Clark Urged to Accept Liberia Post by Hoover",
+  "description": "News report recalling how Southern University's J. S. Clark proposed the colored advisory commission to Hoover during 1927 flood relief, and the tri-state commission.",
+  "quote": "He saw that in Louisiana, particularly the problem of relief work was almost wholly a problem of the Negro.",
+  "people": [
+   "J. S. Clark",
+   "Herbert Hoover",
+   "Robert R. Moton",
+   "Albon Holsey"
+  ],
+  "event_date": "1930-03",
+  "notes": "Flood part is the middle paragraphs; OCR has Moton as 'Motor', Holsey as 'Halsey'; continues on page 4; story shares page with unrelated items"
+ },
+ {
+  "id": "chicago-defender/1930-04-12/p7/a12",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "High Water Everywhere",
+  "description": "Paramount ad promoting Charley Patton's blues record 'High Water Everywhere', a song about the Mississippi flood.",
+  "quote": "",
+  "people": [
+   "Charley Patton",
+   "Paramount"
+  ],
+  "event_date": "",
+  "notes": "Record ad in the Defender's entertainment column; ad does not describe the flood, song identified by title only"
+ },
+ {
+  "id": "houston-informer/1930-04-26/p8/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hooverism and Lily-Whiteism",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Herbert Hoover",
+   "John J. Parker"
+  ],
+  "event_date": "",
+  "notes": "Editorial on Hoover's lily-white Southern policy; flood relief 1927 cited only as why Black supporters expected sympathy"
+ },
+ {
+  "id": "baltimore-afro-american/1930-09-06/p11/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "White Laughter (Installment I)",
+  "description": "Opening installment of a serial novel in which a Chicago student is held in a flood refugee camp and forced to haul sandbags for an overseer.",
+  "quote": "Boy, they kin do anything they's big enough to do. An' they's too big for us'ns.",
+  "people": [
+   "William T. Smith"
+  ],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; fictionalized Mississippi flood, refugee camp, forced levee labor; OCR scrambled at start; same serial in Gary American and Richmond Planet"
+ },
+ {
+  "id": "baltimore-afro-american/1930-09-06/p11/a0",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 1,
+  "headline": "White Laughter (Installment I)",
+  "description": "Opening of the serial 'White Laughter', set in a Mississippi flood refugee camp.",
+  "quote": "",
+  "people": [
+   "William T. Smith"
+  ],
+  "event_date": "",
+  "notes": "Duplicate/garbled OCR of the same installment as 7 (title page and repeated first paragraphs)"
+ },
+ {
+  "id": "gary-american/1930-09-06/p8/a3",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "White Laughter (Installment I, continued)",
+  "description": "Serial fiction continuing the story of a Chicago student drafted to carry sandbags in a flood refugee camp, pushed by an armed overseer.",
+  "quote": "",
+  "people": [
+   "William T. Smith"
+  ],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; text starts mid-installment; page continues on same-page neighbor"
+ },
+ {
+  "id": "baltimore-afro-american/1930-09-13/p11/a1",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "White Laughter (Installment II)",
+  "description": "Serial fiction: a refugee-camp levee worker escapes a gang boss's pistol by floating down the flooded Mississippi on a tree; opening recap covers the camp labor.",
+  "quote": "",
+  "people": [
+   "William T. Smith"
+  ],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; synopsis plus escape scene"
+ },
+ {
+  "id": "houston-informer/1930-09-13/p2/a3",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "White Laughter (Installment II)",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; escapees say they fled 'flood-camps'; plantation scene, OCR garbled"
+ },
+ {
+  "id": "houston-informer/1930-09-13/p2/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Carl Takes a Risk",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; escape scene floating on the flood; OCR garbled; little about camps"
+ },
+ {
+  "id": "richmond-planet/1930-09-13/p9/a8",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Carl Takes a Risk",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; trek through flood-damaged woods after the escape; no camp or relief content"
+ },
+ {
+  "id": "richmond-planet/1930-09-13/p9/a4",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; escape on a floating tree past marooned flood victims; synopsis of camp labor in page_text_before; OCR out of order"
+ },
+ {
+  "id": "richmond-planet/1930-09-20/p9/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "His Chicago Sweetheart",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; Installment III, narrator fears a peonage plantation worse than the refugee camp"
+ },
+ {
+  "id": "richmond-planet/1930-09-20/p9/a0",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "White Laughter (Installment Three)",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; Installment III opening, one reference to the refugee camp"
+ },
+ {
+  "id": "richmond-planet/1930-09-27/p4/a6",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "The Way of All Men",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Theater ad for a Douglas Fairbanks Jr. film whose characters face death in a Mississippi flood; fictional film, not the 1927 relief story"
+ },
+ {
+  "id": "richmond-planet/1930-09-27/p7/a5",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "White Laughter (Synopsis)",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Serialized fiction 'White Laughter' by William T. Smith; synopsis of earlier installments including camp labor; installment text moves to plantation work"
+ }
+]

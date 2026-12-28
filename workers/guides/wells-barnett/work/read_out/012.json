@@ -1,0 +1,427 @@
+[
+ {
+  "id": "chicago-broad-ax/1917-10-27/p4/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Wells-Barnett letter to the Broad Ax urging Black readers to fund Dr. Bundy's East St. Louis defense, saying prayers and protests must now give way to dollars.",
+  "quote": "Fifty cents apiece from each protestor would furnish sufficient with which to fight,—as it is I am going empty handed.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Dr. Leroy N. Bundy",
+   "Negro Fellowship League",
+   "National Equal Rights League",
+   "Julina F. Taylor"
+  ],
+  "event_date": "1917-10-24",
+  "notes": "Headline missing; letter begins at end of page_text_before (dated Oct. 24, 1917, signature not in text; identified by Negro Fellowship League and Belleville trip). Also reprinted in Seattle Cayton's Weekly."
+ },
+ {
+  "id": "chicago-defender/1917-11-03/p11/a4",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Dr. L. N. Bundy"
+  ],
+  "event_date": "1917-11",
+  "notes": "Club notes column; one NFL meeting notice for Bundy. Text is garbled OCR."
+ },
+ {
+  "id": "chicago-defender/1917-11-03/p12/a10",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Bundy Case",
+  "description": "Defender editorial defending Dr. Bundy as a framed Black leader and reporting that Mrs. Barnett spent three days investigating his case at Belleville.",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett",
+   "Dr. L. N. Bundy",
+   "Governor Lowden"
+  ],
+  "event_date": "1917-11",
+  "notes": "OCR garbled; Barnett is named only partly (Mrs. Barnett)."
+ },
+ {
+  "id": "cleveland-gazette/1917-11-10/p1/a13",
+  "relevance": "no",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Letter to Gazette's St. Louis representative about East St. Louis trials; Wells-Barnett not in this text. The headline in page_text_before belongs to her appeal (see next item)."
+ },
+ {
+  "id": "cleveland-gazette/1917-11-10/p1/a16",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mrs. Ida B. Wells-Barnett's Appeal for Funds to Help Defend Our People",
+  "description": "Wells-Barnett's appeal from Belleville for funds for East St. Louis defendants, describing a hand-cuffed, insane Dr. King, victim of both mob and law.",
+  "quote": "He sat there, hand-cuffed, a maniac, the victim of a mob, a sacrifice to law.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Dr. Leroy N. Bundy",
+   "Dr. Horace King",
+   "Mrs. L. N. Bundy"
+  ],
+  "event_date": "1917-11",
+  "notes": "Text opens with tail of a letter about East St. Louis dead; appeal starts at 'Belleville, Ill.'. Page headline in page_text_before."
+ },
+ {
+  "id": "seattle-caytons-weekly/1917-11-10/p2/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Dr. Bundy"
+  ],
+  "event_date": "",
+  "notes": "Short paragraph in a column of brief notes: she is trying to raise $2,000 for Bundy's defense. Same item set as the Seattle column."
+ },
+ {
+  "id": "chicago-broad-ax/1917-11-24/p3/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League",
+  "description": "Negro Fellowship League notice signed by Wells-Barnett as president: Willis Huggins address, fund for Negro books for children, knitting committee.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Willis Huggins",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1917-11-25",
+  "notes": "Text is interleaved with an S. A. T. Watkins political column; NFL notice is the tail piece signed Ida B. Wells-Barnett, President. Headline from page_text_before."
+ },
+ {
+  "id": "chicago-broad-ax/1917-12-08/p3/a8",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Negro Fellowship League",
+  "description": "Negro Fellowship League announces its new officers, with Wells-Barnett re-elected president, Christmas bags for soldiers, and its ninth annual New Year's celebration.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Negro Fellowship League",
+   "Dr. E. S. Miller"
+  ],
+  "event_date": "1917-12-09",
+  "notes": "Same NFL column as the Dec. 15 Broad Ax item."
+ },
+ {
+  "id": "chicago-defender/1917-12-08/p8/a14",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Ida Wells-Barnett",
+   "Negro Fellowship League",
+   "Dr. E. S. Miller"
+  ],
+  "event_date": "1917-12-09",
+  "notes": "Wells-Barnett appears only in a list of NFL officers inside a Defender club-notes column."
+ },
+ {
+  "id": "wisconsin-weekly-blade/1917-12-13/p1/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Chicago Federation",
+  "description": "Report of the Chicago City Federation of Colored Women's Clubs: Wells-Barnett carries a general's request for soldiers' Christmas boxes and chairs the committee.",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Martha Walton",
+   "Malvern Hill Barnum",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1917-12-03",
+  "notes": "Wisconsin paper carrying Chicago club news."
+ },
+ {
+  "id": "chicago-broad-ax/1917-12-15/p3/a1",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Negro Fellowship League",
+  "description": "Wells-Barnett, as committee chairman, relays Brig. Gen. Barnum's plea for Christmas kits for Black soldiers at Camp Grant, with practical instructions for clubs.",
+  "quote": "I am very anxious that the men of my Brigade shall be as well provided for as the other men and if possible a little better.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Malvern Hill Barnum",
+   "Sadie L. Adams",
+   "City Federation of Colored Women's Clubs",
+   "Negro Fellowship League"
+  ],
+  "event_date": "1917-12-08",
+  "notes": "Letter to Broad Ax editor dated Dec. 8, 1917; headline taken from page_text_before. Also in Defender (reprint)."
+ },
+ {
+  "id": "chicago-broad-ax/1917-12-22/p5/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Barnett Family",
+  "description": "Photo caption and profile of the Ferdinand Barnett family on the eve of the Eighth Regiment's departure, naming Ida B. Wells Barnett and the Rhodes Avenue home.",
+  "quote": "",
+  "people": [
+   "Ferdinand L. Barnett",
+   "Ida B. Wells Barnett",
+   "Alfreda H. Barnett",
+   "F. L. Barnett Jr."
+  ],
+  "event_date": "1917-12",
+  "notes": "Given headline is garbled; real headline not found. Mostly about Ferdinand's career; Ida appears in the family group."
+ },
+ {
+  "id": "chicago-defender/1917-12-29/p5/a6",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "City Federation of Colored Women's Clubs"
+  ],
+  "event_date": "1917-12",
+  "notes": "Club notes with a joint NFL-City Federation soldiers' comfort kit thank-you; no Wells-Barnett named. Contains Uncle Ephraim's Prayer poem."
+ },
+ {
+  "id": "cleveland-gazette/1917-12-29/p2/a1",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Editorial column, Dec. 29, 1917",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "W. E. B. DuBois"
+  ],
+  "event_date": "",
+  "notes": "Multi-topic editorial column; one paragraph says she attacked DuBois over NAACP credit in the Boston Guardian of Dec. 22 (Bundy case)."
+ },
+ {
+  "id": "cleveland-gazette/1918-01-05/p1/a11",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "own",
+  "quality": 3,
+  "headline": "In the East St. Louis, Ill., Massacre Cases—Dr. Leroy Bundy's Wife \"Lets the Cat Out of the Bag\"—Time for an N. A. A. C. P. Housecleaning!",
+  "description": "Wells-Barnett letter rebutting the Crisis, arguing the NAACP took credit and money for the Bundy defense that others raised, and urging an NAACP housecleaning.",
+  "quote": "Not a dollar has been raised with which to put someone on guard of the doings of the Investigation Committee.",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Dr. Leroy N. Bundy",
+   "Mrs. Bundy",
+   "W. E. B. DuBois",
+   "NAACP",
+   "Harry C. Smith"
+  ],
+  "event_date": "1917-12-18",
+  "notes": "Letter dated Dec. 18, 1917; continues in page_text_after and in the next article (a16). Text opens with an unrelated Christmas verse."
+ },
+ {
+  "id": "cleveland-gazette/1918-01-05/p1/a1",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Dr. \"Alphabetical\" DuBois Flayed! Mrs. Ida Wells-Barnett Does Good Job!",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "W. E. B. DuBois"
+  ],
+  "event_date": "",
+  "notes": "Text is advertisements only; the headline in the header belongs to the Wells-Barnett letter printed as the previous (a11) and following (a14) articles. Do not use as a separate entry."
+ },
+ {
+  "id": "cleveland-gazette/1918-01-05/p1/a14",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gazette editor endorses Wells-Barnett's letter, likening DuBois's NAACP credit-claiming to the Birth of a Nation episode and agreeing the NAACP needs a house-cleaning.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "W. E. B. DuBois",
+   "NAACP",
+   "Mrs. Leroy N. Bundy",
+   "Harry C. Smith"
+  ],
+  "event_date": "",
+  "notes": "Editor's note following her letter; no headline."
+ },
+ {
+  "id": "cleveland-gazette/1918-01-05/p2/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "NAACP"
+  ],
+  "event_date": "",
+  "notes": "Editorial column; one line praises her service to the race and the NAACP and refers readers to her letter on page 1."
+ },
+ {
+  "id": "wisconsin-weekly-blade/1918-02-07/p2/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Chicago Federation Presidents' Conference Meets",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett",
+   "Martha Walton",
+   "Irene Goins"
+  ],
+  "event_date": "1918-02",
+  "notes": "She appears only as lecturer on 'Legislation' in a Chicago Federation report."
+ },
+ {
+  "id": "chicago-defender/1918-02-23/p1/a8",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 1,
+  "headline": "We Must Have a Complete Record of the East St. Louis Investigation",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Benjamin Johnson"
+  ],
+  "event_date": "1918-02",
+  "notes": "Defender call for pressure on Congress; mentions NFL will adopt resolutions. She is not named."
+ },
+ {
+  "id": "chicago-defender/1918-03-02/p9/a12",
+  "relevance": "core",
+  "genre": "resolution",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Resolutions Sent to Illinois Congressmen",
+  "description": "Negro Fellowship League resolution demanding Congress print the full East St. Louis riot investigation testimony rather than bury it.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Benjamin Johnson",
+   "Congressman Madden"
+  ],
+  "event_date": "1918-02-17",
+  "notes": "Headline garbled in source; reconstructed from text. Wells-Barnett not named."
+ },
+ {
+  "id": "chicago-defender/1918-03-02/p9/a10",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League"
+  ],
+  "event_date": "1918-03-03",
+  "notes": "Club notes; one NFL notice for an address by an attorney."
+ },
+ {
+  "id": "chicago-defender/1918-03-09/p1/a28",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Chicken Joe Campbell Case to Supreme Court",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett",
+   "Negro Fellowship League",
+   "Ferdinand L. Barnett",
+   "Joe Campbell"
+  ],
+  "event_date": "1918-04-12",
+  "notes": "Wells-Barnett appears in one paragraph announcing her husband's appeal in the Campbell case; the rest of the text is another front-page story."
+ },
+ {
+  "id": "chicago-defender/1918-03-16/p11/a13",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett",
+   "Negro Fellowship League",
+   "Alpha Suffrage Club",
+   "Dr. Bundy"
+  ],
+  "event_date": "1918-03-17",
+  "notes": "NFL notice mentions the president, Mrs. Barnett, got word that Bundy is out on bail; Alpha Suffrage Club meeting listed."
+ },
+ {
+  "id": "chicago-defender/1918-03-30/p12/a3",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Clubs and Fraternal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Alpha Suffrage Club"
+  ],
+  "event_date": "1918-03-31",
+  "notes": "Club notes with NFL and Alpha Suffrage Club meeting notices; she is not named."
+ }
+]

@@ -1,0 +1,411 @@
+[
+ {
+  "id": "colorado-statesman/1909-02-27/p5/a3",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Negro Railroad Employes",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Pullman Company"
+  ],
+  "event_date": "",
+  "notes": "General piece on Black railroad jobs (mostly Pullman porters); Southern Black firemen mentioned in passing; pre-strike; continued"
+ },
+ {
+  "id": "chicago-broad-ax/1909-03-20/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "Trainmen's Brotherhood and Colored Train Porters",
+  "description": "Brief item reporting a Brotherhood of Trainmen move to bar Black train porters from brakeman's duties, read as a plan to push Black men off the roads.",
+  "quote": "",
+  "people": [
+   "National Brotherhood of Trainmen"
+  ],
+  "event_date": "1909-03",
+  "notes": "Credited Ex.; short; pre-strike; headline missing, supplied"
+ },
+ {
+  "id": "advocate/1909-05-20/p1/a4",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "White Firemen and Engine Wipers on Georgia Road Strike",
+  "description": "Wire report of the first night of the white firemen's walkout over Black employment on the Georgia Railroad, with threats of spreading across the L&N.",
+  "quote": "",
+  "people": [
+   "Eugene Ball",
+   "Brotherhood of Locomotive Firemen and Enginemen",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-17",
+  "notes": "Printed headline 'REFUSE' belongs to the preceding item; real headline taken from subhead"
+ },
+ {
+  "id": "advocate/1909-05-20/p4/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Organized Labor and the Negro",
+  "description": "Editorial calling the white firemen's strike proof that unions are as unjust as capital and warning that a Georgia win would bring worse for Black workmen.",
+  "quote": "Let these Georgia men win their fight, and others, more disastrous in their results to the black workman will come on apace.",
+  "people": [
+   "Georgia Railroad",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1909-05",
+  "notes": "Item opens with unrelated education text; strike editorial begins at the 'Organized Labor and the Negro' heading"
+ },
+ {
+  "id": "advocate/1909-05-20/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Bricks Without Straws",
+  "description": "Editorial seeing the strike as another step in the economic squeeze on Black workers, who are barred from unions and from promotion to engineer.",
+  "quote": "He is indiscriminately charged with laziness, yet denied the privilege of working.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05",
+  "notes": "Strike discussed in first two paragraphs only; trailing saloon-licensing text is unrelated"
+ },
+ {
+  "id": "advocate/1909-05-20/p4/a9",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Labor Plan to Abolish Negroes as Workmen Charged by Georgia Railroad Manager",
+  "description": "General Manager Scott charges that the strike opens a five-year union plan to drive Black men from Southern railroads entirely.",
+  "quote": "This strike on the Georgia railroad is just the first step.",
+  "people": [
+   "Thomas K. Scott",
+   "R. A. Burgess",
+   "Brotherhood of Locomotive Firemen and Enginemen"
+  ],
+  "event_date": "1909-05-18",
+  "notes": "Headline reconstructed from OCR; reprinted in Indianapolis Freeman and New York Age"
+ },
+ {
+  "id": "new-york-age/1909-05-20/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "White Firemen on Georgia Railroad to Strike",
+  "description": "Special dispatch on the strike notice, Scott's refusal to yield, and the Brotherhood's aim to remove Black firemen.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "Eugene A. Bull",
+   "Brotherhood of Locomotive Firemen"
+  ],
+  "event_date": "1909-05-15",
+  "notes": "Item begins mid-way through an unrelated piece; strike story starts at 'White Firemen and Enginemen Object to Discrimination'"
+ },
+ {
+  "id": "nashville-globe/1909-05-21/p4/a4",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Georgia Railroad Case",
+  "description": "Editorial answering the strikers with a history of slavery and urging Black firemen to hold their posts, 'but of all things have manhood.'",
+  "quote": "Have peace if possible, but of all things have manhood.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05",
+  "notes": "Misnames the road as Central of Georgia; editorial continues in page_text_after; masthead headline wrong"
+ },
+ {
+  "id": "richmond-planet/1909-05-22/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Organized Labor and the Negro",
+  "description": "Editorial quoting Manager Scott's charge of a union plan to end Black railroad work, predicting the strike will bind Black labor to Southern white business.",
+  "quote": "This attack is not upon the lazy, loafing Negroes but upon the honest industrious ones.",
+  "people": [
+   "Thomas K. Scott",
+   "R. A. Burgess",
+   "A. P. Kelly",
+   "Eugene Ball"
+  ],
+  "event_date": "1909-05-17",
+  "notes": "Text begins mid-poem from a prior item; headline truncated by OCR; also quotes a Chicago jail story"
+ },
+ {
+  "id": "savannah-tribune/1909-05-22/p4/a0",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "",
+  "notes": "Masthead plus short editorial notes; one paragraph says the railroad has as much right to hire Black firemen and business men should not side with strikers"
+ },
+ {
+  "id": "advocate/1909-05-27/p1/a16",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 3,
+  "headline": "Violence in Georgia Railroad Strike",
+  "description": "Report of mobs dragging Black firemen from engines at Thomson, Dearing and elsewhere, with mail delays and the firemen's president threatening a Southwide strike.",
+  "quote": "The Negro firemen have been dragged from engines and beaten by mobs.",
+  "people": [
+   "B. A. Bell",
+   "Carter Tate",
+   "Thomas E. Watson",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-20",
+  "notes": "OCR garbled opening; includes later short items (Washington, May 21; Atlanta, May 21); trailing text about Taft and Republicanism is unrelated"
+ },
+ {
+  "id": "advocate/1909-05-27/p1/a5",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "May Be Drawn into Fight Through Sympathy",
+  "description": "Fifth-day report of violence at Thomson, a sheriff unable to protect train crews, and talk of engineers joining the strike.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "F. A. Burgess",
+   "Governor Hoke Smith",
+   "Ball"
+  ],
+  "event_date": "1909-05-22",
+  "notes": ""
+ },
+ {
+  "id": "advocate/1909-05-27/p1/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 2,
+  "headline": "To Be Settled by U. S. Commissioner of Labor",
+  "description": "Reports Governor Smith's arbitration offer, accepted by the firemen but not the railroad, and the coming of Commissioner Neill.",
+  "quote": "",
+  "people": [
+   "Charles P. Neill",
+   "Governor Hoke Smith",
+   "Thomas K. Scott",
+   "Ball"
+  ],
+  "event_date": "1909-05-24",
+  "notes": ""
+ },
+ {
+  "id": "new-york-age/1909-05-27/p1/a13",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Strike on Georgia Road (continued)",
+  "description": "Dispatch on mob violence, the mail threat, and Scott's account of why he refused the white firemen's seniority demand.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "E. A. Bull",
+   "F. E. Burgess",
+   "Governor Hoke Smith"
+  ],
+  "event_date": "1909-05-25",
+  "notes": "Continuation of the next item (page_text_after of the strike story); headline taken from the neighbor; OCR image-error text in before"
+ },
+ {
+  "id": "new-york-age/1909-05-27/p1/a12",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Strike on Georgia Road",
+  "description": "Headline and lead of the New York Age dispatch on white sympathizers' violence; body is in the neighboring item.",
+  "quote": "",
+  "people": [],
+  "event_date": "1909-05-25",
+  "notes": "Only headline and first sentence; see the companion item beginning 'fere if the mail service'; redundant"
+ },
+ {
+  "id": "new-york-age/1909-05-27/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Strike in Georgia",
+  "description": "Editorial blaming 'white supremacy' agitators for the strike and mob violence, urging state and federal action as Cleveland did in 1894.",
+  "quote": "The crusade has now begun for the discharge of every Negro fireman in the South.",
+  "people": [
+   "E. A. Ball",
+   "Governor Hoke Smith",
+   "President Taft",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05",
+  "notes": "Same page has an unrelated editorial on street-corner conduct"
+ },
+ {
+  "id": "new-york-age/1909-05-27/p4/a7",
+  "relevance": "mention",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Editorial Afterthoughts",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "Hoke Smith",
+   "E. A. Ball"
+  ],
+  "event_date": "",
+  "notes": "Column of paragraphs; one approves Scott's refusal to arbitrate with the 'walking delegate' Ball; item opens with unrelated Supreme Court piece"
+ },
+ {
+  "id": "nashville-globe/1909-05-28/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Georgia Strike Editorial",
+  "description": "Editorial warning that denying Black men railroad jobs will breed crime, and urging white labor to accept working beside them.",
+  "quote": "To deny them the right to earn a living means that the number of criminals will be increased tenfold.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05",
+  "notes": "Printed headline 'Night School Closing' belongs to the preceding editorial; continues in the next item"
+ },
+ {
+  "id": "atlanta-independent/1909-05-29/p4/a6",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Railroad Strike and Its Menaces (continued)",
+  "description": "Black editorial denouncing the strike as a union trust against Black workers and condemning a Tabernacle mass meeting preaching Black inferiority.",
+  "quote": "We are entitled to a chance to earn an honest dollar by the sweat of our brow.",
+  "people": [
+   "Dr. Broughton",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-24",
+  "notes": "Second half of the editorial; first half is the next item; no headline on this piece; slur appears in text; mass meeting 'last Monday'"
+ },
+ {
+  "id": "atlanta-independent/1909-05-29/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "The Georgia Railroad Strike and Its Menaces",
+  "description": "Atlanta Black editorial backing labor's right to organize but calling lawless, mail-blocking strikers a mob and demanding officials suppress them.",
+  "quote": "The cause of labor is not promoted by violence.",
+  "people": [
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05",
+  "notes": "First half of the editorial; continues in the previous item"
+ },
+ {
+  "id": "baltimore-afro-american/1909-05-29/p2/a6",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Georgia Railroad Is Paralyzed by Strike of Firemen",
+  "description": "Account of how fewer than 100 strikers halted rail service across much of Georgia as Commissioner Neill met Manager Scott and arbitration was weighed.",
+  "quote": "It was the communities which the railroad served that stopped every wheel of the system.",
+  "people": [
+   "Charles P. Neill",
+   "Thomas K. Scott",
+   "Ball",
+   "Governor Hoke Smith"
+  ],
+  "event_date": "1909-05-25",
+  "notes": "Opening paragraph is an unrelated counterfeit-bill item; headline appears in page_text_after; mentions the race problem as the force behind the strike"
+ },
+ {
+  "id": "baltimore-afro-american/1909-05-29/p2/a7",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 1,
+  "headline": "Georgia Railroad Is Paralyzed by Strike of Firemen",
+  "description": "Headline and subheads only for the Neill strike story, which runs in the preceding item.",
+  "quote": "",
+  "people": [],
+  "event_date": "1909-05-25",
+  "notes": "Headline-only fragment; body is in the preceding item"
+ },
+ {
+  "id": "baltimore-afro-american/1909-05-29/p4/a8",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 3,
+  "headline": "Strife on the Georgia Railroad",
+  "description": "Black editor reprints a Baltimore News editorial calling the violence against Black firemen a regrettable outbreak that shows the South cannot force Black men into unskilled labor.",
+  "quote": "Negroes have been pulled from trains and brutally beaten by white people along the railroad line.",
+  "people": [
+   "Baltimore News",
+   "Tuskegee",
+   "Hampton"
+  ],
+  "event_date": "1909-05",
+  "notes": "Reprint of Baltimore News editorial with Afro-American introduction; continues in page_text_after; headline missing, supplied"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a18",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "unclear",
+  "quality": 2,
+  "headline": "Fifty Strike in Augusta",
+  "description": "Closing points of Scott's open letter blaming Ball for industrial race strife, notice of a dismissed grievance chairman, and an Atlanta Constitution report of fifty strikers.",
+  "quote": "",
+  "people": [
+   "Thomas K. Scott",
+   "T. A. Campbell",
+   "Ball",
+   "Atlanta Constitution"
+  ],
+  "event_date": "1909-05-17",
+  "notes": "End of Scott's letter dated May 17; begins at point 4; beginning is in the next item; Constitution report included"
+ },
+ {
+  "id": "richmond-planet/1909-05-29/p4/a17",
+  "relevance": "core",
+  "genre": "letter",
+  "origin": "unclear",
+  "quality": 3,
+  "headline": "Here Are the Points",
+  "description": "Scott's open letter arguing Black firemen never block white promotion to engineer, so the white firemen have no real grievance.",
+  "quote": "A negro fireman's seniority neither brings him any nearer the position of engineer, nor puts the white fireman any further away from it.",
+  "people": [
+   "Thomas K. Scott",
+   "Ball",
+   "Georgia Railroad"
+  ],
+  "event_date": "1909-05-17",
+  "notes": "Points 1-3 of Scott's letter; point 4 and signature follow in the next item"
+ }
+]

@@ -1,0 +1,98 @@
+{
+ "baltimore-afro-american": {
+  "place": "Baltimore, Maryland",
+  "title": "The Afro-American"
+ },
+ "chicago-broad-ax": {
+  "place": "Chicago, Illinois",
+  "title": "The Broad Ax"
+ },
+ "chicago-defender": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Defender"
+ },
+ "chicago-whip": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Whip"
+ },
+ "cleveland-gazette": {
+  "place": "Cleveland, Ohio",
+  "title": "The Gazette"
+ },
+ "colorado-statesman": {
+  "place": "Denver, Colorado",
+  "title": "Colorado Statesman"
+ },
+ "colored-american": {
+  "place": "Washington, D.C.",
+  "title": "The Colored American"
+ },
+ "denver-star": {
+  "place": "Denver, Colorado",
+  "title": "Denver Star"
+ },
+ "gary-american": {
+  "place": "Gary, Indiana",
+  "title": "Gary American"
+ },
+ "indianapolis-freeman": {
+  "place": "Indianapolis, Indiana",
+  "title": "The Freeman"
+ },
+ "iowa-bystander": {
+  "place": "Des Moines, Iowa",
+  "title": "Iowa State Bystander"
+ },
+ "kansas-city-advocate": {
+  "place": "Kansas City, Kansas",
+  "title": "Kansas City Advocate"
+ },
+ "montana-plaindealer": {
+  "place": "Helena, Montana",
+  "title": "Montana Plaindealer"
+ },
+ "negro-world": {
+  "place": "New York, New York",
+  "title": "The Negro World"
+ },
+ "new-york-age": {
+  "place": "New York, New York",
+  "title": "New York Age"
+ },
+ "phoenix-tribune": {
+  "place": "Phoenix, Arizona",
+  "title": "Phoenix Tribune"
+ },
+ "pioneer-press": {
+  "place": "Martinsburg, West Virginia",
+  "title": "The Pioneer Press"
+ },
+ "plaindealer": {
+  "place": "Topeka, Kansas",
+  "title": "Plaindealer"
+ },
+ "richmond-planet": {
+  "place": "Richmond, Virginia",
+  "title": "Richmond Planet"
+ },
+ "savannah-tribune": {
+  "place": "Savannah, Georgia",
+  "title": "Savannah Tribune"
+ },
+ "springfield-forum": {
+  "place": "Springfield, Illinois",
+  "title": "The Forum"
+ },
+ "twin-city-herald": {
+  "place": "Minneapolis, Minnesota",
+  "title": "Twin-City Herald"
+ },
+ "washington-bee": {
+  "place": "Washington, D.C.",
+  "title": "Washington Bee"
+ },
+ "wisconsin-weekly-blade": {
+  "place": "Milwaukee, Wisconsin",
+  "title": "Wisconsin Weekly Blade"
+ }
+}

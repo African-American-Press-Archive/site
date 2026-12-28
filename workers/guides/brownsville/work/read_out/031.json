@@ -1,0 +1,403 @@
+[
+ {
+  "id": "baltimore-afro-american/1914-08-15/p3/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial mourning Foraker's 1914 primary defeat, saying he lost office for defending the Brownsville soldiers and that Black Ohioans owed him renomination.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "1914-08",
+  "notes": "Headline missing; headline in neighbor text unrelated"
+ },
+ {
+  "id": "philadelphia-tribune/1914-08-22/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Hon. Joseph B. Foraker",
+  "description": "Editorial regretting Foraker's 1914 primary defeat, recalling his defense of the Brownsville soldiers and claiming it embittered Roosevelt, who ended his career.",
+  "quote": "",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "1914-08",
+  "notes": "Article text also includes an unrelated Roosevelt/Panama item"
+ },
+ {
+  "id": "kansas-city-sun/1914-08-29/p4/a0",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Masthead and editorial paragraphs; Foraker's primary defeat mentioned with no reference to Brownsville"
+ },
+ {
+  "id": "philadelphia-tribune/1914-10-03/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Colonel Roosevelt in Louisiana",
+  "description": "Editorial calling Roosevelt's Brownsville dismissal of the Black troops, without hearing them, a bid for Southern favor, as with his 1914 Louisiana tour.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Brownsville in one paragraph of a political editorial; also covers Maine election"
+ },
+ {
+  "id": "washington-bee/1914-10-31/p4/a14",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Gossip column recalling that Mary Church Terrell denounced Roosevelt over the 25th Infantry in 1906, to chide her silence on Wilson's segregation.",
+  "quote": "",
+  "people": [
+   "Mary Church Terrell",
+   "Theodore Roosevelt",
+   "Woodrow Wilson"
+  ],
+  "event_date": "",
+  "notes": "Brownsville used as a yardstick of past militancy"
+ },
+ {
+  "id": "washington-bee/1914-11-28/p6/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "reprint",
+  "quality": 2,
+  "headline": "One Peculiar Problem of the Democracy",
+  "description": "Boston Herald piece on Democratic presidents' race troubles, noting Black voters turned against Taft primarily over Brownsville.",
+  "quote": "",
+  "people": [
+   "William Howard Taft",
+   "W. M. Trotter",
+   "Grover Cleveland",
+   "Woodrow Wilson"
+  ],
+  "event_date": "",
+  "notes": "Credited to Boston Sunday Herald; OCR interleaved with school advertisement; Brownsville is one sentence"
+ },
+ {
+  "id": "chicago-defender/1915-01-09/p1/a20",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Defender notes Senator Borah's vote on an anti-race amendment, citing his earlier defense of Roosevelt's Brownsville dismissal as proof of hostility to Black interests.",
+  "quote": "",
+  "people": [
+   "William E. Borah",
+   "Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Headline not recoverable; unrelated Walter Russell drowning story precedes in text; article continues on page 7"
+ },
+ {
+  "id": "baltimore-afro-american/1915-01-16/p1/a18",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Funeral of General Burt",
+  "description": "Funeral of Gen. Andrew S. Burt, former commander of the 25th Infantry, who believed his soldiers did not shoot up Brownsville.",
+  "quote": "",
+  "people": [
+   "Andrew S. Burt"
+  ],
+  "event_date": "1915-01-15",
+  "notes": ""
+ },
+ {
+  "id": "cleveland-gazette/1915-02-06/p2/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial paragraph mourning Gen. Andrew Burt, who championed the Brownsville soldiers while Roosevelt and Taft decried them.",
+  "quote": "",
+  "people": [
+   "Andrew S. Burt",
+   "Theodore Roosevelt",
+   "William Howard Taft"
+  ],
+  "event_date": "",
+  "notes": "One paragraph in a column of editorial notes"
+ },
+ {
+  "id": "richmond-planet/1915-05-01/p4/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "The Barnes-Roosevelt Suit",
+  "description": "Editorial on the Barnes libel trial saying Roosevelt sacrificed friends and principles to expediency in the Black Battalion case.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William C. Barnes Jr."
+  ],
+  "event_date": "1915-05",
+  "notes": "Brief reference to the Black Battalion"
+ },
+ {
+  "id": "cleveland-gazette/1915-05-08/p2/a1",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial note: Wilson's praise of Black cavalry means nothing unless he re-enlists all the Black Battalion under Foraker's bill.",
+  "quote": "",
+  "people": [
+   "Woodrow Wilson",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "One paragraph among editorial notes"
+ },
+ {
+  "id": "baltimore-afro-american/1915-11-20/p6/a4",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Booker T. Washington obituary",
+  "description": "Obituary stating Washington opposed the Brownsville discharge, and that Roosevelt's patronage appointments followed Black opposition to Taft in 1908.",
+  "quote": "",
+  "people": [
+   "Booker T. Washington",
+   "Theodore Roosevelt",
+   "Joseph B. Foraker",
+   "Charles W. Anderson",
+   "Ralph W. Tyler"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-sentence; continues in page_text_after"
+ },
+ {
+  "id": "washington-bee/1915-11-20/p4/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Colored Asked to Make December 19th Semi-Centennial of Freedom",
+  "description": "",
+  "quote": "",
+  "people": [
+   "W. M. Trotter",
+   "National Independent Equal Rights League"
+  ],
+  "event_date": "",
+  "notes": "League announcement; Brownsville only as the origin of the league in 1908"
+ },
+ {
+  "id": "philadelphia-tribune/1915-12-11/p4/a7",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial assessing Roosevelt's 1916 prospects: apart from the Brownsville order, he was the least prejudiced president since Grant.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William Howard Taft"
+  ],
+  "event_date": "",
+  "notes": "Brownsville as the exception in a campaign preview"
+ },
+ {
+  "id": "philadelphia-tribune/1916-02-19/p4/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Mr. Foraker Says",
+  "description": "Editorial praising Foraker's Senate defense of the Brownsville soldiers and his memoir's attack on Taft, while weighing Roosevelt's 1916 chances.",
+  "quote": "Foraker is a man whom Afro-Americans will always delight to honor for the gallant and unwavering fight in the Federal Senate he made for justice to them",
+  "people": [
+   "Joseph B. Foraker",
+   "Theodore Roosevelt",
+   "William Howard Taft"
+  ],
+  "event_date": "",
+  "notes": "Headline from page_text_before; OCR slightly garbled; refers to Foraker's Notes of a Busy Life (1916)"
+ },
+ {
+  "id": "pioneer-press/1916-02-26/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editor warns Black men against reviving Brownsville, blames Taft more than Roosevelt, and urges forgiveness for Foraker's treatment.",
+  "quote": "We have always laid the base of the blame on William Howard Taft",
+  "people": [
+   "Theodore Roosevelt",
+   "William Howard Taft",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "A picture mentioned as having revived the issue; follows Roosevelt-for-1916 theme"
+ },
+ {
+  "id": "cleveland-gazette/1916-03-18/p2/a1",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial derides Ralph Tyler, appointed by \"Brownsville\" Roosevelt to undercut Foraker, as an unfit delegate-at-large in 1916.",
+  "quote": "",
+  "people": [
+   "Ralph W. Tyler",
+   "Theodore Roosevelt",
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Brownsville one clause in Ohio Republican politics column"
+ },
+ {
+  "id": "cleveland-gazette/1916-03-18/p2/a12",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Foraker on Brownsville",
+  "description": "Excerpt from Foraker's autobiography arguing that nine years on, no evidence has identified any soldier of the battalion in the affray.",
+  "quote": "not one single particle of testimony has ever yet been produced to identify any man who was a member of that battalion with that affray",
+  "people": [
+   "Joseph B. Foraker"
+  ],
+  "event_date": "",
+  "notes": "Item sits in a sports and news column; headline of article is unrelated; text partly OCR-garbled"
+ },
+ {
+  "id": "pioneer-press/1916-04-01/p2/a12",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "Oldest Enlisted Man",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Otis C. West"
+  ],
+  "event_date": "",
+  "notes": "United Press profile; West recalls being at Fort Brown in 1905 when the 25th was discharged"
+ },
+ {
+  "id": "pioneer-press/1916-04-01/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Editor asks why Black men curse Roosevelt over Brownsville when Taft investigated and recommended the expulsions, citing his other friendly acts.",
+  "quote": "Why keep up a howl, about Theodore Roosevelt anent the Brownsville affair and declare him our worst enemy, when his war Secretary Taft investigated it",
+  "people": [
+   "Theodore Roosevelt",
+   "William Howard Taft"
+  ],
+  "event_date": "",
+  "notes": "Column paragraph following unrelated items"
+ },
+ {
+  "id": "kansas-city-advocate/1916-04-14/p2/a2",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 3,
+  "headline": "Shoot Down Their Protector",
+  "description": "Editorial on the Del Rio killing of Pvt. John Wade, 24th Infantry, linking it to Brownsville and reprinting a Kansas City Journal comparison.",
+  "quote": "a detachment of men from the Twenty-fourth infantry \"shot up the town\" after a disgraceful brawl",
+  "people": [
+   "John Wade",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Includes reprinted Kansas City Journal editorial; text continues in page_text_after"
+ },
+ {
+  "id": "philadelphia-tribune/1916-04-15/p4/a5",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial backing Roosevelt for 1916, conceding Black voters will not forgive the Brownsville order but arguing no rival is better.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "Charles E. Hughes"
+  ],
+  "event_date": "",
+  "notes": "Fragment begins mid-piece"
+ },
+ {
+  "id": "washington-bee/1916-04-15/p7/a1",
+  "relevance": "core",
+  "genre": "poem",
+  "origin": "own",
+  "quality": 3,
+  "headline": "",
+  "description": "Poem honoring Black soldiers' courage from San Juan Hill, protesting that the men who saved Roosevelt were discharged at Brownsville.",
+  "quote": "Were shoved out in ostracism for the burden they had borne",
+  "people": [
+   "Gustavus R. Ford",
+   "Theodore Roosevelt"
+  ],
+  "event_date": "",
+  "notes": "Poem is split by OCR; title not given; interleaved with hotel and Howard University items"
+ },
+ {
+  "id": "pioneer-press/1916-06-10/p2/a3",
+  "relevance": "core",
+  "genre": "editorial",
+  "origin": "own",
+  "quality": 2,
+  "headline": "",
+  "description": "Editorial tribute to Roosevelt as Black Americans' best friend after Grant and Lincoln, claiming Taft was why he discharged the Brownsville soldiers.",
+  "quote": "",
+  "people": [
+   "Theodore Roosevelt",
+   "William Howard Taft"
+  ],
+  "event_date": "",
+  "notes": "Begins mid-article; Brownsville in final sentence"
+ },
+ {
+  "id": "chicago-defender/1916-06-24/p1/a18",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Receives Carnegie Medal",
+  "description": "",
+  "quote": "",
+  "people": [
+   "James Duncan"
+  ],
+  "event_date": "",
+  "notes": "Brownsville mentioned only as a past assignment of the hero"
+ }
+]

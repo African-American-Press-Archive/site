@@ -1,0 +1,396 @@
+[
+ {
+  "id": "chicago-defender/1922-08-05/p4/a19",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Leaves for Richmond",
+  "description": "Society note that Mrs. Ida B. Wells-Barnett and her daughter are leaving for the Richmond convention of Colored Women's Clubs.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Florence Davis"
+  ],
+  "event_date": "1922-08",
+  "notes": "OCR very garbled; Wells-Barnett item is first paragraph of a society column"
+ },
+ {
+  "id": "chicago-defender/1922-08-05/p5/a7",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "New Woman's Magazine",
+  "description": "Notice praising the new Woman's Forum magazine edited by Mrs. Ida B. Wells-Barnett and urging every Chicago woman to buy it.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Woman's Forum"
+  ],
+  "event_date": "",
+  "notes": "Short paragraph inside a Y.M.C.A. column; real headline is not given"
+ },
+ {
+  "id": "st-louis-argus/1922-08-18/p1/a16",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "President Harding Receives Delegations",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Hallie Q. Brown",
+   "Ida Wells Barnett",
+   "Warren G. Harding"
+  ],
+  "event_date": "1922-08-14",
+  "notes": "Name garbled (\"Ida Wells Barnes\") in committee list of NACWC delegation to Harding on Dyer bill; headline from page_text_before"
+ },
+ {
+  "id": "norfolk-journal-and-guide/1922-08-19/p7/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Prominent Race Women at V.N.I.I.",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett of Chicago"
+  ],
+  "event_date": "",
+  "notes": "Mrs. Barnett of Chicago only one of several responding at a reception; identity not certain"
+ },
+ {
+  "id": "chicago-defender/1922-08-26/p5/a15",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Women See Harding",
+  "description": "Brief report that Mrs. Barnett, with Hallie Q. Brown, urged Harding to back the Dyer bill, saying it would have covered Herrin, Ill.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Hallie Q. Brown",
+   "Warren G. Harding"
+  ],
+  "event_date": "1922-08",
+  "notes": "Segment of a Chicago news column; Barnett named only as \"Mrs. Barnett\"; OCR garbled; date line says Aug. 6 but likely mid-August"
+ },
+ {
+  "id": "negro-star/1922-09-01/p3/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "wire",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Barnett",
+   "Hallie Q. Brown"
+  ],
+  "event_date": "",
+  "notes": "ANP column; Mrs. Barnett only in list of attendees at Richmond NACWC convention"
+ },
+ {
+  "id": "chicago-broad-ax/1922-09-16/p3/a0",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Reception to Dr. Minotta",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Adena Minott"
+  ],
+  "event_date": "1922-09-09",
+  "notes": "Farewell reception; Wells-Barnett is one of several speakers named in a caption/headline fragment"
+ },
+ {
+  "id": "chicago-broad-ax/1922-09-16/p3/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Dr. Minott Farewell Reception",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Adena Minott"
+  ],
+  "event_date": "1922-09-09",
+  "notes": "Wells-Barnett one of several who spoke; continuation of reception story"
+ },
+ {
+  "id": "chicago-defender/1922-09-16/p5/a8",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Grace Lyceum Opening",
+  "description": "Announcement that Mrs. Ida Wells Barnett will open Grace Lyceum season with an account of her recent interview with President Harding.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Warren G. Harding"
+  ],
+  "event_date": "1922-09-17",
+  "notes": "OCR garbled; headline \"Grace Lyceum Opening Winter Season This Sunday\""
+ },
+ {
+  "id": "chicago-whip/1922-09-16/p5/a13",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Society",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "Adena Minott"
+  ],
+  "event_date": "1922-09-09",
+  "notes": "Society column; Wells-Barnett one of several who took part in Minott farewell"
+ },
+ {
+  "id": "chicago-defender/1922-09-23/p4/a27",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Ida B. Wells-Barnett Opens Grace Lyceum Season",
+  "description": "Report of her hour-long Grace Lyceum address recounting her 1893 English trip, her press exposures, and her Richmond-Washington Harding delegation.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Warren G. Harding",
+   "Grace Lyceum"
+  ],
+  "event_date": "1922-09-17",
+  "notes": "OCR garbled; sequel to the announcement of Sept 16"
+ },
+ {
+  "id": "savannah-tribune/1922-10-19/p3/a20",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett"
+  ],
+  "event_date": "1922-10",
+  "notes": "List of speakers at Nashville law enforcement conference; reprinted in several papers"
+ },
+ {
+  "id": "chicago-defender/1922-10-21/p5/a9",
+  "relevance": "core",
+  "genre": "column",
+  "origin": "own",
+  "quality": 1,
+  "headline": "",
+  "description": "Club note: the Ida B. Wells Club visited an Old Folks' home, gave gifts, and re-elected Mrs. Cordella West and her staff.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club",
+   "Cordella West"
+  ],
+  "event_date": "1922-10",
+  "notes": "Short item in a club column; headline field is a byline"
+ },
+ {
+  "id": "black-dispatch/1922-11-02/p7/a13",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Sparks from the Law Enforcement Anvil",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett"
+  ],
+  "event_date": "1922-10",
+  "notes": "One-line quotation attributed to her in a column of conference quotes (Nashville, Oct. 3-6); headline taken from text"
+ },
+ {
+  "id": "dallas-express/1922-11-04/p5/a2",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett"
+  ],
+  "event_date": "1922-10",
+  "notes": "Same conference-quotes list as Nov 2 Black Dispatch; OCR garbled; headline field is page masthead"
+ },
+ {
+  "id": "chicago-defender/1922-11-11/p5/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Peace or Antagonism? Mrs. Brown Asks at St. Mark's",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells Barnett",
+   "Charlotte Hawkins Brown"
+  ],
+  "event_date": "1922-11",
+  "notes": "Wells-Barnett only named among women on platform"
+ },
+ {
+  "id": "chicago-broad-ax/1922-11-18/p2/a9",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Patronesses",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett"
+  ],
+  "event_date": "",
+  "notes": "Name in list of patronesses (Appomattox Club event)"
+ },
+ {
+  "id": "chicago-broad-ax/1922-12-16/p3/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "\"Lynch Law Must Go\"",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells",
+   "John Mitchell"
+  ],
+  "event_date": "",
+  "notes": "Dr. M. A. Majors recalling early press fight against lynching; only passing reference to \"Bruce Grit\" (Ida Wells) letters in Memphis Watchman"
+ },
+ {
+  "id": "chicago-broad-ax/1923-01-06/p3/a1",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "S. Laing Williams"
+  ],
+  "event_date": "",
+  "notes": "Column recalling Chicago figures; F. L. Barnett only as law partner of S. Laing Williams; Wells-Barnett not mentioned"
+ },
+ {
+  "id": "chicago-defender/1923-01-06/p11/a8",
+  "relevance": "no",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Mr. and Mrs. Barnett Entertain for Daughter",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett"
+  ],
+  "event_date": "1922-12-31",
+  "notes": "Probably a different Barnett household (2621 Grand Blvd, sister Mrs. Fitts); not confirmed as the Wells-Barnett family"
+ },
+ {
+  "id": "chicago-defender/1923-01-27/p4/a14",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Federation Gives Carnival",
+  "description": "Notice that the Chicago Federation of Colored Women's Clubs will hold a carnival, with Mrs. Ida B. Wells-Barnett chairing entertainment.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Elizabeth Crawley"
+  ],
+  "event_date": "1923-02-12",
+  "notes": "Short paragraph; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1923-01-27/p5/a15",
+  "relevance": "mention",
+  "genre": "other",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Club"
+  ],
+  "event_date": "",
+  "notes": "One-sentence club meeting note in a church/club roundup"
+ },
+ {
+  "id": "chicago-broad-ax/1923-02-03/p1/a2",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Judge Dever"
+  ],
+  "event_date": "",
+  "notes": "Broad Ax boosting Dever for mayor by recalling his refusal in 1906 to contest F. L. Barnett municipal court election; Wells-Barnett not involved"
+ },
+ {
+  "id": "chicago-defender/1923-04-07/p12/a6",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "own",
+  "quality": 0,
+  "headline": "This and That and T'Other",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "She is credited in one line with an anecdote (\"For Sweet Charity's Sake\") in a miscellany column"
+ },
+ {
+  "id": "chicago-defender/1923-05-05/p13/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Race Women Attend Vote League Meet",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "1923-05",
+  "notes": "Des Moines League of Women Voters convention; she represented the press, one sentence"
+ }
+]

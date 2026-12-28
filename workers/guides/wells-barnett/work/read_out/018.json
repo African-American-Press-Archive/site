@@ -1,0 +1,379 @@
+[
+ {
+  "id": "chicago-defender/1920-04-03/p10/a11",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Dine in the Red Room",
+  "description": "Mrs. Wells-Barnett, chairing the Republican national convention fundraising committee, hosts a La Salle Hotel luncheon planning money and seats for Black women delegates.",
+  "quote": "",
+  "people": [
+   "Ida Wells-Barnett",
+   "Mary V. Waring",
+   "Fannie Emanuel"
+  ],
+  "event_date": "1920-03",
+  "notes": "Short item embedded among ads; headline is a subhead"
+ },
+ {
+  "id": "savannah-tribune/1920-04-03/p1/a0",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "No Extradition For Robt. Hill",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine/Robert Hill extradition; Wells-Barnett not mentioned"
+ },
+ {
+  "id": "tulsa-star/1920-04-03/p9/a6",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Mrs. M. A. Johnston",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine victims' mother; no Wells-Barnett"
+ },
+ {
+  "id": "plaindealer/1920-04-09/p1/a13",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Convicted Race Men Need Help",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine defense fund appeal; no Wells-Barnett"
+ },
+ {
+  "id": "washington-bee/1920-04-10/p4/a7",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Death Sentence Affirmed",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; no Wells-Barnett"
+ },
+ {
+  "id": "chicago-defender/1920-04-17/p1/a20",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Pastor of South Park Avenue Church Is Named in Libel Suit",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Hillard T. Green"
+  ],
+  "event_date": "",
+  "notes": "F. L. Barnett as attorney in a libel suit; she is absent"
+ },
+ {
+  "id": "chicago-defender/1920-04-17/p1/a25",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Hand in Chambliss Case",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "James G. Cotter",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss case; OCR garbled; headline from text"
+ },
+ {
+  "id": "chicago-defender/1920-04-24/p1/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Ask Change of Venue",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss case"
+ },
+ {
+  "id": "chicago-whip/1920-05-01/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Nullify Supreme Court's Decision",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss case"
+ },
+ {
+  "id": "dallas-express/1920-05-08/p1/a8",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chambliss Bond Reduced",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Barnett",
+   "James G. Cotter",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss case; unnamed Barnett presumed F. L."
+ },
+ {
+  "id": "omaha-monitor/1920-05-13/p1/a2",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Sentenced to Death for Murder in Race Riot",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; no Wells-Barnett"
+ },
+ {
+  "id": "negro-star/1920-05-21/p3/a5",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Still Reaps Vengeance After Elaine Riot",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; no Wells-Barnett"
+ },
+ {
+  "id": "chicago-defender/1920-05-22/p1/a14",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Bertha's Mother Testifies",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "James G. Cotter"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss trial"
+ },
+ {
+  "id": "chicago-defender/1920-05-22/p1/a15",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chambliss trial testimony (fragment)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Barnett",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Fragment continuing Chambliss trial report; headline recovered from context; OCR garbled"
+ },
+ {
+  "id": "chicago-defender/1920-05-22/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Jurymen Are Ready to Hear the Character of Bertha Wiebeck",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "Francis T. Walker",
+   "James G. Cotter"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss trial"
+ },
+ {
+  "id": "chicago-defender/1920-05-22/p12/a13",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Entertain Delegates",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Republican convention entertainment club item; Wells-Barnett not named"
+ },
+ {
+  "id": "chicago-defender/1920-05-22/p15/a41",
+  "relevance": "core",
+  "genre": "other",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Negro Fellowship League summer boarding notice",
+  "description": "Negro Fellowship League advertisement offering farm boarding for children during summer and a place for mothers.",
+  "quote": "",
+  "people": [
+   "Negro Fellowship League",
+   "Ida B. Wells-Barnett"
+  ],
+  "event_date": "",
+  "notes": "Ad; OCR garbled (name appears as Ida B. Wells Barron, address garbled). Next item advertises her Elaine pamphlet, split off"
+ },
+ {
+  "id": "chicago-defender/1920-05-29/p1/a3",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Chambliss trial report (fragment)",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ferdinand L. Barnett",
+   "James G. Cotter",
+   "Dorsey Chambliss"
+  ],
+  "event_date": "",
+  "notes": "Husband's legal work in Chambliss trial; headline missing; OCR garbled"
+ },
+ {
+  "id": "chicago-broad-ax/1920-06-12/p1/a9",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Phyllis Wheatley Home and Old Folks' Home Fared Well on Tag Day",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Mrs. Ida B. Barnett"
+  ],
+  "event_date": "",
+  "notes": "Her name only in a list of gowned guests; Mrs. H. K. Barnett also listed"
+ },
+ {
+  "id": "negro-star/1920-06-18/p2/a12",
+  "relevance": "no",
+  "genre": "news",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "Appeal Made For Elaine Rioters",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Elaine; no Wells-Barnett"
+ },
+ {
+  "id": "chicago-defender/1920-07-03/p13/a1",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 1,
+  "headline": "Finishes High and Business Course",
+  "description": "Society item on Miss Ida Barnett of 3624 Grand Boulevard, the Wells-Barnett home address, graduating with honors from Lucy Flower High School.",
+  "quote": "",
+  "people": [
+   "Ida Barnett"
+  ],
+  "event_date": "1920-06",
+  "notes": "Society column; daughter identified by address; OCR garbled; headline is a subhead"
+ },
+ {
+  "id": "chicago-whip/1920-07-03/p4/a14",
+  "relevance": "core",
+  "genre": "news",
+  "origin": "own",
+  "quality": 2,
+  "headline": "Mrs. Ida B. Wells Barnett attends nephew's graduation",
+  "description": "Society item: Wells-Barnett travels to Rockford for nephew Jack Wells's graduation, the only Black graduate, headed to Northwestern law.",
+  "quote": "",
+  "people": [
+   "Ida B. Wells-Barnett",
+   "Jack Wells"
+  ],
+  "event_date": "1920-06",
+  "notes": "No headline; item sits after a magazine ad in Chicago Whip column"
+ },
+ {
+  "id": "colorado-statesman/1920-07-17/p1/a1",
+  "relevance": "no",
+  "genre": "column",
+  "origin": "unclear",
+  "quality": 0,
+  "headline": "",
+  "description": "",
+  "quote": "",
+  "people": [],
+  "event_date": "",
+  "notes": "Second half of club women article; Wells-Barnett not named here (see next item)"
+ },
+ {
+  "id": "colorado-statesman/1920-07-17/p1/a0",
+  "relevance": "mention",
+  "genre": "column",
+  "origin": "reprint",
+  "quality": 0,
+  "headline": "What Colored Club Women Have Done",
+  "description": "",
+  "quote": "",
+  "people": [
+   "Ida B. Wells Barnett",
+   "Mary Church Terrell",
+   "Mary Talbert"
+  ],
+  "event_date": "",
+  "notes": "One sentence credits her 1890s anti-lynching crusade in a history of club women; continues in prior item"
+ },
+ {
+  "id": "national-advocate/1920-07-24/p1/a13",
+  "relevance": "mention",
+  "genre": "news",
+  "origin": "own",
+  "quality": 0,
+  "headline": "Race Leader, Ferd. Barnett, in Duluth Defending His Race",
+  "description": "",
+  "quote": "",
+  "people": [
+   "F. L. Barnett",
+   "R. C. McCullough"
+  ],
+  "event_date": "",
+  "notes": "Husband defending Duluth lynching prisoners; she is not mentioned"
+ }
+]

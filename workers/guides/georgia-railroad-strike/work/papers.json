@@ -1,0 +1,118 @@
+{
+ "advocate": {
+  "place": "Charleston, West Virginia",
+  "title": "The Advocate"
+ },
+ "amsterdam-news": {
+  "place": "New York, New York",
+  "title": "Amsterdam News"
+ },
+ "atlanta-independent": {
+  "place": "Atlanta, Georgia",
+  "title": "The Atlanta Independent"
+ },
+ "baltimore-afro-american": {
+  "place": "Baltimore, Maryland",
+  "title": "The Afro-American"
+ },
+ "chicago-broad-ax": {
+  "place": "Chicago, Illinois",
+  "title": "The Broad Ax"
+ },
+ "chicago-defender": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Defender"
+ },
+ "chicago-whip": {
+  "place": "Chicago, Illinois",
+  "title": "Chicago Whip"
+ },
+ "cleveland-gazette": {
+  "place": "Cleveland, Ohio",
+  "title": "The Gazette"
+ },
+ "colorado-statesman": {
+  "place": "Denver, Colorado",
+  "title": "Colorado Statesman"
+ },
+ "denver-star": {
+  "place": "Denver, Colorado",
+  "title": "Denver Star"
+ },
+ "gary-american": {
+  "place": "Gary, Indiana",
+  "title": "Gary American"
+ },
+ "houston-informer": {
+  "place": "Houston, Texas",
+  "title": "Houston Informer"
+ },
+ "iowa-bystander": {
+  "place": "Des Moines, Iowa",
+  "title": "Iowa State Bystander"
+ },
+ "mcdowell-times": {
+  "place": "Keystone, West Virginia",
+  "title": "McDowell Times"
+ },
+ "nashville-globe": {
+  "place": "Nashville, Tennessee",
+  "title": "Nashville Globe"
+ },
+ "negro-star": {
+  "place": "Wichita, Kansas",
+  "title": "Negro Star"
+ },
+ "new-york-age": {
+  "place": "New York, New York",
+  "title": "New York Age"
+ },
+ "norfolk-journal-and-guide": {
+  "place": "Norfolk, Virginia",
+  "title": "Norfolk Journal and Guide"
+ },
+ "phoenix-tribune": {
+  "place": "Phoenix, Arizona",
+  "title": "Phoenix Tribune"
+ },
+ "pittsburgh-courier": {
+  "place": "Pittsburgh, Pennsylvania",
+  "title": "Pittsburgh Courier"
+ },
+ "plaindealer": {
+  "place": "Topeka, Kansas",
+  "title": "Plaindealer"
+ },
+ "richmond-planet": {
+  "place": "Richmond, Virginia",
+  "title": "Richmond Planet"
+ },
+ "savannah-tribune": {
+  "place": "Savannah, Georgia",
+  "title": "Savannah Tribune"
+ },
+ "seattle-enterprise": {
+  "place": "Seattle, Washington",
+  "title": "The Enterprise"
+ },
+ "seattle-republican": {
+  "place": "Seattle, Washington",
+  "title": "Seattle Republican"
+ },
+ "st-louis-argus": {
+  "place": "St. Louis, Missouri",
+  "title": "St. Louis Argus"
+ },
+ "washington-bee": {
+  "place": "Washington, D.C.",
+  "title": "Washington Bee"
+ },
+ "washington-tribune": {
+  "place": "Washington, D.C.",
+  "title": "Washington Tribune"
+ },
+ "wichita-searchlight": {
+  "place": "Wichita, Kansas",
+  "title": "Wichita Searchlight"
+ }
+}
