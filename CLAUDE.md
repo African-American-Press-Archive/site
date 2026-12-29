@@ -6,7 +6,7 @@ The legacy vanilla-JS GitHub Pages site that used to live in the repo root was d
 
 ## Active branch
 
-Development happens on `feat/workers-rewrite`; `main` is kept identical to it. Keep the `CNAME` file (`archive.dangerouspress.org`) until that hostname's DNS no longer points at GitHub Pages: removing it while the record still points there would leave the subdomain open to takeover.
+Development happens on `feat/workers-rewrite`; `main` is kept identical to it.
 
 ## Deploying the Worker
 
@@ -26,7 +26,7 @@ npm run dev                   # local dev against local D1
 | `dangerouspress.org` | Worker (canonical) |
 | `www.dangerouspress.org` | Worker → 301 to apex |
 | `beta.dangerouspress.org` | Worker → 301 to apex |
-| `archive.dangerouspress.org` | Retired. DNS still points at GitHub Pages, which now has no site to serve; the Worker has a redirect for it once DNS moves |
+| `archive.dangerouspress.org` | Removed December 29, 2026: no DNS record, and GitHub Pages is off. Its redirect in `src/index.ts` is unused |
 | `pages.dangerouspress.org` | R2 bucket, direct image hosting |
 
 ## Bindings
