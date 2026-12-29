@@ -254,7 +254,7 @@ export async function searchOCR(
   const phase1 = Date.now();
   const [main, filteredCount, baseCount] = await Promise.all([
     t.d1('d1_results', db.prepare(
-      `SELECT pg.page_num, pg.image_url, i.id as issue_id, i.date, i.thumbnail_url, i.ocr_excerpt, i.paper_slug,
+      `SELECT pg.page_num, pg.printed_page, pg.image_url, i.id as issue_id, i.date, i.thumbnail_url, i.ocr_excerpt, i.paper_slug,
               p.title as paper_title, p.location
        FROM (SELECT rowid AS id, rank AS r FROM ocr_search WHERE ocr_search MATCH ? AND rowid >= ? AND rowid < ?
              ORDER BY ${order} LIMIT ? OFFSET ?) m

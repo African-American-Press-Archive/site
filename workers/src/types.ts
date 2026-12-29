@@ -69,6 +69,7 @@ export interface SearchResult {
   ocr_excerpt: string | null;
   paper_slug: string;
   page_num: number;
+  printed_page: number | null;
   paper_title: string;
   location: string | null;
 }

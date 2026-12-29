@@ -41,10 +41,8 @@ export async function issuePageHandler(
         : null;
     }));
 
-    const safePageNum = Math.max(1, Math.min(pageNum, issue.page_count || 1));
-
     return c.html(
-      issuePage(paper, issue, pages, adjacent.prev, adjacent.next, safePageNum, notes),
+      issuePage(paper, issue, pages, adjacent.prev, adjacent.next, notes),
       200,
       { 'Cache-Control': 'public, max-age=604800' },
     );

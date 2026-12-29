@@ -86,7 +86,6 @@ export function issuePage(
   pages: Page[],
   prev: Issue | null,
   next: Issue | null,
-  pageNum: number = 1,
   notes: IssueNote[] = [],
 ): string {
   const displayDate = formatDateLong(issue.date);
@@ -169,9 +168,9 @@ export function issuePage(
       ${nextHtml}
     </nav>
     ${ocrHtml}
-    <button id="open-viewer" class="open-viewer-btn hidden" data-initial-page="${pageNum}"></button>
+    <button id="open-viewer" class="open-viewer-btn hidden"></button>
     <script src="/porter.js" defer></script>
-    <script src="/viewer.js" defer></script>
+    <script src="/viewer.js?v=2" defer></script>
   `;
 
   const ogImage = pages[0]?.thumbnail_url ?? pages[0]?.image_url ?? paper.thumbnail_url ?? undefined;

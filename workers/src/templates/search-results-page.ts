@@ -48,7 +48,7 @@ function resultCard(result: SearchResult, query: string): string {
       <a href="${escapeAttr(issueUrl)}" class="search-result-title">${escapeHtml(result.paper_title)}</a>
       <span class="search-result-date">${escapeHtml(dateLabel)}</span>
       ${result.location ? `<span class="search-result-location">${escapeHtml(result.location)}</span>` : ''}
-      <span class="search-result-page">p.${result.page_num}</span>
+      <span class="search-result-page">p.${result.printed_page ?? result.page_num}</span>
     </div>
     <p class="search-result-excerpt">${result.excerpt}</p>
     <a href="${escapeAttr(issueUrl)}?page=${result.page_num}&q=${encodeURIComponent(query)}" class="search-result-link">View page →</a>

@@ -13,7 +13,9 @@
 
   var pages = pageThumbs.map(function (el) {
     return {
-      num: parseInt(el.dataset.page, 10),
+      // The number in the scan's file name (page_03.jpg = 3), which ?page= links use.
+      // Read from the URL, not data-page, so cached issue pages stay right.
+      num: parseInt((el.dataset.imageUrl.match(/page_(\d+)\.\w+$/) || [])[1] || el.dataset.page, 10),
       imageUrl: el.dataset.imageUrl,
     };
   });
@@ -21,7 +23,8 @@
   var openBtn = document.getElementById('open-viewer');
   var issueTitleEl = document.querySelector('.issue-header h1');
   var issueTitle = issueTitleEl ? issueTitleEl.textContent.trim() : '';
-  var initialPage = openBtn ? parseInt(openBtn.dataset.initialPage || '1', 10) : 1;
+  // ?page=N is a page's number, not its place in the list: hidden scans leave gaps.
+  var initialPage = parseInt(new URLSearchParams(window.location.search).get('page'), 10);
 
   // ── Viewer state ─────────────────────────────────────────────────────────
   const ZOOM_MIN = 1;
@@ -179,7 +182,8 @@
       buildThumbnails();
     }
 
-    state.currentPageIndex = Math.max(0, (initialPage - 1));
+    // A hidden or unknown page opens the front of the issue
+    state.currentPageIndex = Math.max(0, pages.findIndex(function (p) { return p.num === initialPage; }));
     state.zoomLevel = 1;
     panState.translateX = 0;
     panState.translateY = 0;
@@ -999,11 +1003,10 @@
   if (openBtn) openBtn.addEventListener('click', openViewer);
 
   // Wire up page card clicks — open viewer on that page
-  pageCards.forEach(function (card) {
+  pageCards.forEach(function (card, i) {
     card.addEventListener('click', function (e) {
       e.preventDefault();
-      var pageNum = parseInt(card.dataset.page, 10);
-      initialPage = pageNum;
+      initialPage = pages[i].num;
       openViewer();
     });
   });
